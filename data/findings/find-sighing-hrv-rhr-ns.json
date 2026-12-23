@@ -2,13 +2,13 @@
   "record": {
     "prescriptionId": "rx-cyclic-sighing",
     "passageId": "pass-balban-hrv-rhr",
-    "population": "Adults recruited remotely during COVID-19, randomized (combined breathwork n=84: cyclic sighing 30, box breathing 21, cyclic hyperventilation with retention 33; mindfulness meditation n=24)",
-    "sampleSize": 108,
+    "population": "Adults recruited remotely during COVID-19 and analysed (all breathwork n=78, mindfulness meditation n=22); 84 and 24 were randomized",
+    "sampleSize": 100,
     "comparator": "Mindfulness meditation (equivalent daily duration)",
     "outcome": "Slope of daily heart rate variability (RMSSD) and resting heart rate",
     "timepoint": "Across 28 days of daily practice",
     "result": "No significant change in heart rate variability or resting heart rate was found over the study in either the mindfulness meditation or combined breathwork groups, and no individual breathwork arm, including cyclic sighing, differed significantly from mindfulness meditation on these measures.",
-    "limitations": "Null result across both physiological measures; the paper reports the individual-arm comparisons as a secondary analysis with data not shown.",
+    "limitations": "Fewer people were analysed than randomized, and the paper does not explain the gap. Results for each breathing group are described but not shown.",
     "id": "find-sighing-hrv-rhr-ns"
   },
   "review": {

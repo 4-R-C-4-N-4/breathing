@@ -2,7 +2,7 @@
   "record": {
     "id": "rx-box-breathing-tsst",
     "techniqueId": "tech-box-breathing",
-    "patternId": "pat-box-breathing",
+    "patternId": "pat-inhale-hold-exhale-hold",
     "passageId": "pass-mcallister-box-protocol",
     "timing": {
       "kind": "fixed-ms",
@@ -27,7 +27,7 @@
       },
       "repetitions": null
     },
-    "notes": "A distinct, fixed-second version of box breathing (4-4-4-4 seconds) paced by a visual timer, used immediately before an acute stress task; a separate prescription from the five-minute self-paced version in Balban et al. 2023."
+    "notes": "Four seconds a side, paced by a visual timer for five minutes just before a stress test. The paper does not say whether to breathe through the nose or mouth."
   },
   "review": {
     "status": "draft",

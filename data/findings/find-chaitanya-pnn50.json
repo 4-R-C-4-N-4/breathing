@@ -8,7 +8,7 @@
     "outcome": "Heart rate variability (pNN50)",
     "timepoint": "After four weeks of daily practice",
     "result": "pNN50 increased in the resonance-breathing group from 30.39 to 54.82 (within-group p=0.02) and differed significantly from the control group after four weeks (between-group p=0.05); the control group showed no significant change (p=0.99).",
-    "limitations": "Randomized sample size is per arm; only healthy men without regular exercise, yoga or meditation practice were included, limiting generalizability to women and other groups.",
+    "limitations": "The difference between groups sits right at the usual cut-off (p = 0.05), so it is borderline. Randomized sample size is per arm; only healthy men without regular exercise, yoga or meditation practice were included, limiting generalizability to women and other groups.",
     "id": "find-chaitanya-pnn50"
   },
   "review": {

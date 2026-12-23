@@ -3,7 +3,7 @@
     "id": "rx-hyp-plavini",
     "techniqueId": "tech-hyp-plavini",
     "patternId": null,
-    "unmappedReason": "The verse describes a resulting buoyant, air-filled body rather than any inhale/exhale/retention sequence; there is no breath phase to place in this vocabulary.",
+    "unmappedReason": "The verse describes a body filled with air until it floats. It does not describe breathing in, holding or breathing out.",
     "passageId": "pass-hyp-ii-70",
     "timing": {
       "kind": "unspecified"
@@ -12,7 +12,7 @@
       "duration": null,
       "repetitions": null
     },
-    "notes": "No mechanics beyond the resulting state are given in this translation."
+    "notes": "This translation describes only the result, not how to breathe."
   },
   "review": {
     "status": "draft",

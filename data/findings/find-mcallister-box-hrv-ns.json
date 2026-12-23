@@ -7,7 +7,7 @@
     "comparator": "Normal breathing before the stress test",
     "outcome": "Heart rate variability (RMSSD, SDNN)",
     "timepoint": "Across the stress-test protocol",
-    "result": "No significant treatment main effect or treatment-by-time interaction was found for RMSSD or SDNN comparing box breathing with normal breathing (all p>0.17).",
+    "result": "No significant treatment main effect or treatment-by-time interaction was found for RMSSD or SDNN comparing box breathing with normal breathing (all p ≥ 0.17).",
     "limitations": "A null HRV result does not contradict the significant heart-rate, anxiety and amylase findings for box breathing; heart rate and HRV were measured on separate devices in this study. Single acute-stress exposure in a laboratory/virtual setting, not a sustained-practice trial.",
     "id": "find-mcallister-box-hrv-ns"
   },

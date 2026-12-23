@@ -23,7 +23,14 @@
       },
       "repetitions": null
     },
-    "notes": "A single prompted breath repeated once every 30 seconds for 5 minutes, with normal breathing in between prompts."
+    "notes": "A single prompted breath repeated once every 30 seconds for 5 minutes, with normal breathing in between prompts.",
+    "omissions": [
+      {
+        "kind": "other",
+        "description": "Normal breathing between prompts. The long exhale is done once every 30 seconds, not back to back.",
+        "passageId": "pass-mcallister-pe-protocol"
+      }
+    ]
   },
   "review": {
     "status": "draft",

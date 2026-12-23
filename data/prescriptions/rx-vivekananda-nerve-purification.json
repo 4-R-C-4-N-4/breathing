@@ -1,1 +1,22 @@
-{"record":{"id":"rx-vivekananda-nerve-purification","techniqueId":"tech-vivekananda-nerve-purification","patternId":"pat-alternate-nostril-no-hold","passageId":"pass-vivekananda-nerve-purification","timing":{"kind":"variable","rule":"Fill the left nostril to capacity, then without any interval expel through the right; then inhale through the right and expel through the left, again to capacity. No breath count is stated, only \"according to one's capacity\", and no hold is mentioned between inhale and exhale on either side.","passageId":"pass-vivekananda-nerve-purification"},"session":{"duration":null,"repetitions":{"value":3,"unit":"round","passageId":"pass-vivekananda-nerve-purification"}},"notes":"Quoted from Śaṅkarācārya via Vivekananda as a preliminary to Pranayama proper, practised 3 to 5 rounds at each of four times of day (before dawn, midday, evening, midnight) for fifteen days to a month. Repetitions records the lower bound of the stated 3-to-5-round count; the source gives no clock duration for a session."},"review":{"status":"draft","collector":"traditional-collector-3"}}
+{
+  "record": {
+    "id": "rx-vivekananda-nerve-purification",
+    "techniqueId": "tech-vivekananda-nerve-purification",
+    "patternId": "pat-alternate-nostril-no-hold",
+    "passageId": "pass-vivekananda-nerve-purification",
+    "timing": {
+      "kind": "variable",
+      "rule": "Fill the left nostril to capacity, then without any interval expel through the right; then inhale through the right and expel through the left, again to capacity. No breath count is stated, only \"according to one's capacity\", and no hold is mentioned between inhale and exhale on either side.",
+      "passageId": "pass-vivekananda-nerve-purification"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "Vivekananda quotes this from Śaṅkarācārya as preparation for prāṇāyāma. It is done three or five times at each of four times of day: before dawn, midday, evening and midnight."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-3"
+  }
+}

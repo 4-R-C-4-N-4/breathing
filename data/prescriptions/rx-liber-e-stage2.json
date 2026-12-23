@@ -1,1 +1,32 @@
-{"record":{"id":"rx-liber-e-stage2","techniqueId":"tech-liber-e-pranayama","patternId":"pat-liber-e-same-nostril-cycle","passageId":"pass-liber-e-iv","timing":{"kind":"fixed-ms","values":[30000,15000,30000,15000],"passageIds":["pass-liber-e-iv","pass-liber-e-iv","pass-liber-e-iv","pass-liber-e-iv"]},"session":{"duration":null,"repetitions":null},"notes":"IV.2: once Stage 1 (20s/10s) is easy, the same same-nostril, hands-switching cycle is lengthened to 30 seconds exhale and 15 seconds inhale."},"review":{"status":"draft","collector":"traditional-collector-3"}}
+{
+  "record": {
+    "id": "rx-liber-e-stage2",
+    "techniqueId": "tech-liber-e-pranayama",
+    "patternId": "pat-liber-e-same-nostril-cycle",
+    "passageId": "pass-liber-e-iv",
+    "timing": {
+      "kind": "fixed-ms",
+      "values": [
+        30000,
+        15000,
+        30000,
+        15000
+      ],
+      "passageIds": [
+        "pass-liber-e-iv",
+        "pass-liber-e-iv",
+        "pass-liber-e-iv",
+        "pass-liber-e-iv"
+      ]
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "Second stage, tried once the first is easy: 30 seconds out and 15 in, through one nostril and then the other."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-3"
+  }
+}

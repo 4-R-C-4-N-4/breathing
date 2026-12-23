@@ -7,8 +7,8 @@
     "comparator": "Normal breathing, no pranayama (control group)",
     "outcome": "Double product",
     "timepoint": "Immediately after the single practice session",
-    "result": "Double product fell in the Bhramari group from 6834.3 to 6204.3 (within-group p = 0.0003).",
-    "limitations": "The size of the between-group difference is not reported. One session in adolescents, unblinded.",
+    "result": "Double product fell in the Bhramari group from 6834.3 to 6204.3 (within-group p = 0.0003) and was lower than in the control group afterwards (p < 0.001).",
+    "limitations": "Double product is an estimate of the heart’s workload, not a health outcome. One session in adolescents, unblinded.",
     "id": "find-kuppusamy-dop"
   },
   "review": {
