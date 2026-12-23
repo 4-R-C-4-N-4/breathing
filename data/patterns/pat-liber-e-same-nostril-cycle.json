@@ -2,9 +2,33 @@
   "record": {
     "id": "pat-liber-e-same-nostril-cycle",
     "phases": [
-      {"action": "exhale", "route": "left-nostril", "sound": "unspecified"},
-      {"action": "inhale", "route": "left-nostril", "sound": "unspecified"}
+      {
+        "action": "exhale",
+        "route": "left-nostril",
+        "sound": "unspecified"
+      },
+      {
+        "action": "inhale",
+        "route": "left-nostril",
+        "sound": "unspecified"
+      },
+      {
+        "action": "exhale",
+        "route": "right-nostril",
+        "sound": "unspecified"
+      },
+      {
+        "action": "inhale",
+        "route": "right-nostril",
+        "sound": "unspecified"
+      }
     ]
   },
-  "review": {"status": "draft", "collector": "traditional-collector"}
+  "review": {
+    "status": "reviewed",
+    "collector": "traditional-collector",
+    "reviewer": "editorial-ai-texts",
+    "date": "2026-12-23",
+    "revision": "affb537e48992ce0cda8afc112623b78950a568139d3818211229642ee3587a2"
+  }
 }

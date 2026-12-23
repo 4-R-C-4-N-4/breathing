@@ -13,7 +13,10 @@
     "summary": "The four sides represent an intake, a pause, an outward breath and a second pause. Each side was assigned the same length."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector"
+    "status": "reviewed",
+    "collector": "clinical-collector",
+    "reviewer": "editorial-ai-studies",
+    "date": "2026-12-23",
+    "revision": "3c15233e5b7f7f353e6d1ccc46352fc6843d6b41a3b01a5138f3240420056889"
   }
 }

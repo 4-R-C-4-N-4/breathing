@@ -3,15 +3,20 @@
     "id": "src-regardie-golden-dawn-1937",
     "kind": "text",
     "title": "The Golden Dawn",
-    "creators": ["Israel Regardie"],
+    "creators": [
+      "Israel Regardie"
+    ],
     "edition": "Volume I, 1st edition, 1937",
     "language": "en",
     "url": "https://archive.org/stream/IsraelRegardie-thegoldenDawn-vol1-1937/IsraelRegardie-Golden-dawn-vol1-1937_djvu.txt",
     "accessed": "2026-12-23",
-    "rights": "1937 first edition accessed as a scanned full-text transcription on the Internet Archive. Copyright status of this edition and of later Llewellyn editions was not evaluated here; treat as rights-unconfirmed pending a legal check before any redistribution beyond citation."
+    "rights": "Bibliographic details and original summary only. Consult the linked edition for reuse terms."
   },
   "review": {
-    "status": "draft",
-    "collector": "traditional-collector"
+    "status": "reviewed",
+    "collector": "traditional-collector",
+    "reviewer": "editorial-ai-texts",
+    "date": "2026-12-23",
+    "revision": "0e75ca2720b5cac627fd022a665fc0c20689ae9eb01daf4bbca7021f4d45c0e3"
   }
 }

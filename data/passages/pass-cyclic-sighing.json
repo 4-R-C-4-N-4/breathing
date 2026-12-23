@@ -6,7 +6,10 @@
     "summary": "The second intake extends the first. A slow outward breath completes the cycle."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector"
+    "status": "reviewed",
+    "collector": "clinical-collector",
+    "reviewer": "editorial-ai-studies",
+    "date": "2026-12-23",
+    "revision": "e505cb22a230228ba9a1fb4b553d060e71d11c669adfba5c288dc6be5011f910"
   }
 }

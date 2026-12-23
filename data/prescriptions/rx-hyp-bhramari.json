@@ -14,7 +14,10 @@
     "notes": "The difference between the two phases is qualitative. No ratio or airway route is supplied here."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector"
+    "status": "reviewed",
+    "collector": "clinical-collector",
+    "reviewer": "editorial-ai-texts",
+    "date": "2026-12-23",
+    "revision": "4bae401668eee014fc3f7a3e188a2751cabe165bb68377bb313132f856d083e0"
   }
 }

@@ -2,10 +2,28 @@
   "record": {
     "id": "pat-surya-bhedana",
     "phases": [
-      {"action": "inhale", "route": "right-nostril", "sound": "unspecified"},
-      {"action": "hold-after-inhale", "route": "unspecified", "sound": "unspecified"},
-      {"action": "exhale", "route": "left-nostril", "sound": "unspecified"}
+      {
+        "action": "inhale",
+        "route": "right-nostril",
+        "sound": "unspecified"
+      },
+      {
+        "action": "hold-after-inhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      },
+      {
+        "action": "exhale",
+        "route": "left-nostril",
+        "sound": "unspecified"
+      }
     ]
   },
-  "review": {"status": "draft", "collector": "traditional-collector"}
+  "review": {
+    "status": "reviewed",
+    "collector": "traditional-collector",
+    "reviewer": "editorial-ai-texts",
+    "date": "2026-12-23",
+    "revision": "2997e981adafb7aeb52fce9a9d4247b06f0351708762054756faeb12942d5cac"
+  }
 }

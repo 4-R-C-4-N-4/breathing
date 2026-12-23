@@ -2,11 +2,23 @@
   "record": {
     "id": "tech-hyp-bhastrika",
     "names": [
-      {"text": "Bhastrik\u0101", "lang": "sa", "role": "preferred", "passageId": "pass-hyp-ii-59-62"},
-      {"text": "Bellows Breath", "lang": "en", "role": "translation", "passageId": "pass-hyp-ii-59-62"}
+      {
+        "text": "Bhastrikā",
+        "lang": "sa",
+        "role": "preferred",
+        "passageId": "pass-hyp-ii-59-62"
+      }
     ],
-    "lineages": ["hatha-yoga"],
+    "lineages": [
+      "hatha-yoga"
+    ],
     "settings": []
   },
-  "review": {"status": "draft", "collector": "traditional-collector"}
+  "review": {
+    "status": "reviewed",
+    "collector": "traditional-collector",
+    "reviewer": "editorial-ai-texts",
+    "date": "2026-12-23",
+    "revision": "71e897cf8444f20dbf6d6f1d69fb3df2c5f32a3c60d7dff3d079076a49e8d97e"
+  }
 }

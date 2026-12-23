@@ -6,11 +6,20 @@
     "passageId": "pass-hyp-ii-48-50",
     "timing": {
       "kind": "variable",
-      "rule": "Breath is held 'until felt from the toenails to the crown of the hair' \u2014 a felt-sense endpoint, not a numeric duration.",
+      "rule": "The author describes a sensation from nails to hair rather than a duration.",
       "passageId": "pass-hyp-ii-48-50"
     },
-    "session": {"duration": null, "repetitions": null},
-    "notes": "Mechanics from II.48\u201349. Verse 50 instructs repeating 'again and again' with no count given."
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "Mechanics from II.48–49. Verse 50 instructs repeating 'again and again' with no count given."
   },
-  "review": {"status": "draft", "collector": "traditional-collector"}
+  "review": {
+    "status": "reviewed",
+    "collector": "traditional-collector",
+    "reviewer": "editorial-ai-texts",
+    "date": "2026-12-23",
+    "revision": "321d0cf076865c32b637ee48e73ed11fafe6ca0af460fc52cd696e192a5c0b15"
+  }
 }

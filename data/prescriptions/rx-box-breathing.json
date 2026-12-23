@@ -20,7 +20,10 @@
     "notes": "Five minutes. Nasal breathing was preferred but not required. The protocol allowed a shorter count to avoid strain. The published lookup leaves gaps between bands."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector"
+    "status": "reviewed",
+    "collector": "clinical-collector",
+    "reviewer": "editorial-ai-studies",
+    "date": "2026-12-23",
+    "revision": "37ebff0a3f6135cd8136d46e2f52766536a4f3b98bb79ba65c6bd9593c708a19"
   }
 }

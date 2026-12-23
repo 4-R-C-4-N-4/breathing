@@ -15,7 +15,10 @@
     "unmappedReason": "Muscular engagement and visualization are material to the account and outside the phase vocabulary."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector"
+    "status": "reviewed",
+    "collector": "clinical-collector",
+    "reviewer": "editorial-ai-studies",
+    "date": "2026-12-23",
+    "revision": "545f167102363bf7d20e38bc9743236ea881acbd2cb8b24fb7836266a1038728"
   }
 }

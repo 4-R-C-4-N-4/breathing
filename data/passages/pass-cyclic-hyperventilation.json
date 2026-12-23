@@ -6,7 +6,10 @@
     "summary": "The trial distinguished repeated deep breaths with passive exhalation from a pause after the last complete exhalation of each round."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector"
+    "status": "reviewed",
+    "collector": "clinical-collector",
+    "reviewer": "editorial-ai-texts",
+    "date": "2026-12-23",
+    "revision": "f1704adcfa0db69a891f851c8faf1f70e6a4b740943be6112328affaec2e7873"
   }
 }

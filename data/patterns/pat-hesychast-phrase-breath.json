@@ -2,9 +2,23 @@
   "record": {
     "id": "pat-hesychast-phrase-breath",
     "phases": [
-      {"action": "inhale", "route": "unspecified", "sound": "unspecified"},
-      {"action": "exhale", "route": "unspecified", "sound": "unspecified"}
+      {
+        "action": "inhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      },
+      {
+        "action": "exhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      }
     ]
   },
-  "review": {"status": "draft", "collector": "traditional-collector"}
+  "review": {
+    "status": "reviewed",
+    "collector": "traditional-collector",
+    "reviewer": "editorial-ai-texts",
+    "date": "2026-12-23",
+    "revision": "5db92ae92870ae9e691ffbcb14c62b88e246c7b9f7568ddbe1950c0b296f0f66"
+  }
 }

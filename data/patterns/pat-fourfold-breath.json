@@ -2,11 +2,33 @@
   "record": {
     "id": "pat-fourfold-breath",
     "phases": [
-      {"action": "hold-after-exhale", "route": "unspecified", "sound": "unspecified"},
-      {"action": "inhale", "route": "unspecified", "sound": "unspecified"},
-      {"action": "hold-after-inhale", "route": "unspecified", "sound": "unspecified"},
-      {"action": "exhale", "route": "unspecified", "sound": "unspecified"}
+      {
+        "action": "hold-after-exhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      },
+      {
+        "action": "inhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      },
+      {
+        "action": "hold-after-inhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      },
+      {
+        "action": "exhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      }
     ]
   },
-  "review": {"status": "draft", "collector": "traditional-collector"}
+  "review": {
+    "status": "reviewed",
+    "collector": "traditional-collector",
+    "reviewer": "editorial-ai-texts",
+    "date": "2026-12-23",
+    "revision": "95144034dae56a9fe1f01ec9b1b8b8e6adf48c75f812510ddb522a3b3fdeba92"
+  }
 }

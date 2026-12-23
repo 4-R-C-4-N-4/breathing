@@ -6,7 +6,10 @@
     "summary": "Sinh compares the sound to a wasp. It accompanies both a forceful intake and a slow release."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector"
+    "status": "reviewed",
+    "collector": "clinical-collector",
+    "reviewer": "editorial-ai-texts",
+    "date": "2026-12-23",
+    "revision": "91821a35b274e0382e1db71ee80f04325a7f4d361a41c84c5e0396ee2b216be5"
   }
 }

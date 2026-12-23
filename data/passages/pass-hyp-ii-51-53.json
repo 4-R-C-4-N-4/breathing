@@ -2,12 +2,15 @@
   "record": {
     "id": "pass-hyp-ii-51-53",
     "sourceId": "src-hyp-sinh-1915",
-    "locator": "Hatha Yoga Pradipika II.51\u201353 (Sinh translation, p.23)",
-    "summary": "With the mouth closed, the yogi draws air through the nostrils so it is felt and heard passing from the throat to the chest, holds it confined 'as before' (referring back to the prior kumbhaka instruction, with no independent numeric value here), then releases it slowly through the left nostril (I\u1e0b\u0101); the text calls this Ujj\u0101y\u012b and says it may be performed in any posture or activity, walking or standing. No duration or count is specified.",
+    "locator": "Hatha Yoga Pradipika II.51–53",
+    "summary": "The audible intake runs from throat to chest. After a retention the breath is released through the left nostril. The text mentions walking or sitting.",
     "guruLinks": []
   },
   "review": {
-    "status": "draft",
-    "collector": "traditional-collector"
+    "status": "reviewed",
+    "collector": "traditional-collector",
+    "reviewer": "editorial-ai-texts",
+    "date": "2026-12-23",
+    "revision": "2af6e81e62ffd2b4f7b2d9f6049ff823c3dba65aabde897086c0ec2ed4db85b6"
   }
 }

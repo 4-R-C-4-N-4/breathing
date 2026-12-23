@@ -3,15 +3,20 @@
     "id": "src-crowley-liber-e-1909",
     "kind": "text",
     "title": "Liber E vel Exercitiorum sub figurâ IX",
-    "creators": ["Aleister Crowley"],
+    "creators": [
+      "Aleister Crowley"
+    ],
     "edition": "First published in The Equinox I(1), 1909; citation uses the Hermetic Library 'Technical Libers' transcription, which the site notes differs slightly in wording from the Equinox printing",
     "language": "en",
     "url": "https://hermetic.com/crowley/libers/lib9",
     "accessed": "2026-12-23",
-    "rights": "1909 publication, public domain in the US as a pre-1928 work. The hosting site (Ordo Templi Orientis / Hermetic Library) attaches a non-commercial research-use notice to its transcription; verify current OTO guidance before any reuse beyond citation."
+    "rights": "Bibliographic details and original summary only. Consult the linked edition for reuse terms."
   },
   "review": {
-    "status": "draft",
-    "collector": "traditional-collector"
+    "status": "reviewed",
+    "collector": "traditional-collector",
+    "reviewer": "editorial-ai-texts",
+    "date": "2026-12-23",
+    "revision": "0e03c862b4ba875c0f34b30b7699eeecfbda211931be0172333bbde49a77c1dd"
   }
 }

@@ -2,11 +2,29 @@
   "record": {
     "id": "tech-hyp-nadi-shodhana",
     "names": [
-      {"text": "Alternate Nostril Breathing", "lang": "en", "role": "preferred", "passageId": "pass-hyp-ii-7-10"},
-      {"text": "Anuloma Viloma", "lang": "sa", "role": "source-term", "passageId": "pass-hyp-ii-7-10"}
+      {
+        "text": "Alternate nostril breathing",
+        "role": "preferred",
+        "lang": "en",
+        "editorialReason": "Descriptive English index heading for the alternating sides in II.7–9."
+      },
+      {
+        "text": "Nāḍī Śodhana",
+        "role": "preferred",
+        "lang": "sa-Latn",
+        "editorialReason": "Editorial search label for the purification described in II.10, not a quotation of the heading."
+      }
     ],
-    "lineages": ["hatha-yoga"],
+    "lineages": [
+      "hatha-yoga"
+    ],
     "settings": []
   },
-  "review": {"status": "draft", "collector": "traditional-collector"}
+  "review": {
+    "status": "reviewed",
+    "collector": "traditional-collector",
+    "reviewer": "editorial-ai-texts",
+    "date": "2026-12-23",
+    "revision": "86e3a935400dc079aed72973b5378138ee1b1bd888c5ca7f0dd0fd1c3218fddf"
+  }
 }

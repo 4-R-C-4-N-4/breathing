@@ -2,9 +2,23 @@
   "record": {
     "id": "pat-bhastrika-bellows",
     "phases": [
-      {"action": "exhale", "route": "nose", "sound": "audible"},
-      {"action": "inhale", "route": "nose", "sound": "audible"}
+      {
+        "action": "exhale",
+        "route": "nose",
+        "sound": "unspecified"
+      },
+      {
+        "action": "inhale",
+        "route": "nose",
+        "sound": "audible"
+      }
     ]
   },
-  "review": {"status": "draft", "collector": "traditional-collector"}
+  "review": {
+    "status": "reviewed",
+    "collector": "traditional-collector",
+    "reviewer": "editorial-ai-texts",
+    "date": "2026-12-23",
+    "revision": "96276b68699934164670d3ba521a2ac5e3c7b28ea114d21b70879961b2174505"
+  }
 }

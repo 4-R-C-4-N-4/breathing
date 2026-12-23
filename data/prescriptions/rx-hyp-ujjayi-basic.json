@@ -9,8 +9,17 @@
       "rule": "Breath is held 'as before' (i.e. as in the preceding kumbhaka instruction elsewhere in the chapter), with no independent numeric value given in this passage.",
       "passageId": "pass-hyp-ii-51-53"
     },
-    "session": {"duration": null, "repetitions": null},
-    "notes": "Mechanics from II.51\u201352. Verse 53 states it may be performed in any posture or activity, including walking or standing; that is a usage note, not a session count, and is not mapped to session fields."
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "The translation specifies the side of release but does not explicitly identify the intake route."
   },
-  "review": {"status": "draft", "collector": "traditional-collector"}
+  "review": {
+    "status": "reviewed",
+    "collector": "traditional-collector",
+    "reviewer": "editorial-ai-texts",
+    "date": "2026-12-23",
+    "revision": "3b344b51d93dbc05e6d214b8341d8f3b1eb13b7244137ba9e55c45da7a3c9bf8"
+  }
 }

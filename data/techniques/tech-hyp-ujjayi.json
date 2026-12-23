@@ -2,11 +2,23 @@
   "record": {
     "id": "tech-hyp-ujjayi",
     "names": [
-      {"text": "Ujj\u0101y\u012b", "lang": "sa", "role": "preferred", "passageId": "pass-hyp-ii-51-53"},
-      {"text": "Victorious Breath", "lang": "en", "role": "translation", "passageId": "pass-hyp-ii-51-53"}
+      {
+        "text": "Ujjāyī",
+        "lang": "sa",
+        "role": "preferred",
+        "passageId": "pass-hyp-ii-51-53"
+      }
     ],
-    "lineages": ["hatha-yoga"],
+    "lineages": [
+      "hatha-yoga"
+    ],
     "settings": []
   },
-  "review": {"status": "draft", "collector": "traditional-collector"}
+  "review": {
+    "status": "reviewed",
+    "collector": "traditional-collector",
+    "reviewer": "editorial-ai-texts",
+    "date": "2026-12-23",
+    "revision": "47a7c09692e64b85c0cbc7dba8153eeac82238d3c1fb4c58cc470c18008103a3"
+  }
 }

@@ -2,11 +2,23 @@
   "record": {
     "id": "tech-hyp-surya-bhedana",
     "names": [
-      {"text": "S\u016brya Bhedana", "lang": "sa", "role": "preferred", "passageId": "pass-hyp-ii-48-50"},
-      {"text": "Sun-Piercing Breath", "lang": "en", "role": "translation", "passageId": "pass-hyp-ii-48-50"}
+      {
+        "text": "Sūrya Bhedana",
+        "lang": "sa",
+        "role": "preferred",
+        "passageId": "pass-hyp-ii-48-50"
+      }
     ],
-    "lineages": ["hatha-yoga"],
+    "lineages": [
+      "hatha-yoga"
+    ],
     "settings": []
   },
-  "review": {"status": "draft", "collector": "traditional-collector"}
+  "review": {
+    "status": "reviewed",
+    "collector": "traditional-collector",
+    "reviewer": "editorial-ai-texts",
+    "date": "2026-12-23",
+    "revision": "3d2a4328c00bc2a2f6461e47e5bda0859ef0d2294326daa2a5e7284da99d5a4e"
+  }
 }

@@ -22,7 +22,10 @@
     "notes": "The paced portion followed a preparation. Each phase lasted about 5.5 seconds, not an exact fixed deadline. Sessions lasted about ten minutes daily for four weeks. Only the equal proportion is encoded."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector"
+    "status": "reviewed",
+    "collector": "clinical-collector",
+    "reviewer": "editorial-ai-studies",
+    "date": "2026-12-23",
+    "revision": "65fe5dc39d057469c7494f4fab6d3b1b8023193fe9664b8ae455334ed6f14efd"
   }
 }

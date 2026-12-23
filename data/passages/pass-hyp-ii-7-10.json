@@ -2,8 +2,8 @@
   "record": {
     "id": "pass-hyp-ii-7-10",
     "sourceId": "src-hyp-sinh-1915",
-    "locator": "Hatha Yoga Pradipika II.7\u201311 (Sinh translation, p.14)",
-    "summary": "Seated in Padm\u00e2sana, the yogi draws breath slowly through the left nostril, holds it according to his capacity (yath\u0101-\u015bakti, no numeric value given), then exhales through the right; the next round reverses sides, inhaling through whichever nostril last exhaled and exhaling through the other. Verse 10 says three months of this alternating practice clears the n\u0101d\u00eds. Verse 11 adds a daily schedule of kumbhakas performed four times a day (morning, noon, evening, midnight), built up gradually to 80 holds per session and 320 per day, with no seconds-based timing stated.",
+    "locator": "Hatha Yoga Pradipika II.7–11",
+    "summary": "A left-sided intake precedes retention and release on the right. The next intake is on the right, reversing the sequence. The author frames this as purification.",
     "guruLinks": [
       {
         "url": "https://guru-ai.org/read/hinduism/yoga-sutras-book-02/049",
@@ -13,7 +13,10 @@
     ]
   },
   "review": {
-    "status": "draft",
-    "collector": "traditional-collector"
+    "status": "reviewed",
+    "collector": "traditional-collector",
+    "reviewer": "editorial-ai-texts",
+    "date": "2026-12-23",
+    "revision": "d38ffe0cdee27dfb57f3637bd645674656e12121a5a5240f15be78852dd4610c"
   }
 }

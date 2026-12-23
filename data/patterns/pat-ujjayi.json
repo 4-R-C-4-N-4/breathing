@@ -2,10 +2,28 @@
   "record": {
     "id": "pat-ujjayi",
     "phases": [
-      {"action": "inhale", "route": "nose", "sound": "audible"},
-      {"action": "hold-after-inhale", "route": "unspecified", "sound": "unspecified"},
-      {"action": "exhale", "route": "left-nostril", "sound": "unspecified"}
+      {
+        "action": "inhale",
+        "route": "unspecified",
+        "sound": "audible"
+      },
+      {
+        "action": "hold-after-inhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      },
+      {
+        "action": "exhale",
+        "route": "left-nostril",
+        "sound": "unspecified"
+      }
     ]
   },
-  "review": {"status": "draft", "collector": "traditional-collector"}
+  "review": {
+    "status": "reviewed",
+    "collector": "traditional-collector",
+    "reviewer": "editorial-ai-texts",
+    "date": "2026-12-23",
+    "revision": "16235534396949f3c69e700895f0e8bfa149aad55894d46640d1ebcbb79294c7"
+  }
 }

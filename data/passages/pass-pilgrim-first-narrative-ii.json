@@ -2,12 +2,15 @@
   "record": {
     "id": "pass-pilgrim-first-narrative-ii",
     "sourceId": "src-pilgrim-french-1931",
-    "locator": "The Way of a Pilgrim (French trans., 1931), First Narrative, section II, p.31",
-    "summary": "Alone in the forest, the pilgrim reports learning to accompany the Jesus Prayer with his breathing 'in the manner taught by the saints, Gregory of Sinai, Callistus and Ignatius': drawing the breath in, he looked inward at his heart and said 'Lord Jesus Christ'; breathing out, he said 'have mercy on me.' He describes practising this first for an hour, then two hours, then for as long as he could, and eventually for nearly the whole day, with no stated count, ratio or seconds.",
+    "locator": "Section II · account of prayer with the breath, attribution to Gregory of Sinai, Callistus and Ignatius",
+    "summary": "The pilgrim describes inward attention to the heart. The invocation of Jesus accompanies the incoming breath, the plea for mercy the outgoing breath. This is an account of prayer, not a pacing exercise.",
     "guruLinks": []
   },
   "review": {
-    "status": "draft",
-    "collector": "traditional-collector"
+    "status": "reviewed",
+    "collector": "traditional-collector",
+    "reviewer": "editorial-ai-texts",
+    "date": "2026-12-23",
+    "revision": "ba7b87bf63c3664f1e434663b95a6d583c54020fc116060bb9c3bc0f7e309e4e"
   }
 }

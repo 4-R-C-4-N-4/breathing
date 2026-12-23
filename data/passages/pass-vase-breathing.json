@@ -6,7 +6,10 @@
     "summary": "The researchers describe a retained breath accompanied by contractions of abdominal and pelvic muscles. They distinguish forceful and gentle forms with different purposes and visualizations."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector"
+    "status": "reviewed",
+    "collector": "clinical-collector",
+    "reviewer": "editorial-ai-studies",
+    "date": "2026-12-23",
+    "revision": "e77d249fa5e83bd0e5079f223d32d1d51be8621bb2f8bd7351d00d06a667631b"
   }
 }

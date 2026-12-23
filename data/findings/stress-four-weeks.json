@@ -12,7 +12,10 @@
     "limitations": "The count is randomized participants, not completers. Self-report; a null result does not prove equivalence."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector"
+    "status": "reviewed",
+    "collector": "clinical-collector",
+    "reviewer": "editorial-ai-studies",
+    "date": "2026-12-23",
+    "revision": "634d5545129d4ee743f45c7cfac3f3bb7974c47c3d4eef870ab78bdc1bcef1c6"
   }
 }

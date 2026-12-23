@@ -18,7 +18,10 @@
     "notes": "The five-minute protocol preferred two nasal intakes and a mouth exhalation. An all-nasal alternative was allowed. No fixed phase lengths were prescribed."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector"
+    "status": "reviewed",
+    "collector": "clinical-collector",
+    "reviewer": "editorial-ai-studies",
+    "date": "2026-12-23",
+    "revision": "86195dd71609f7225df5ebb2bcc2020eb24df86bbcef086171722d8f52694db2"
   }
 }

@@ -5,15 +5,35 @@
     "patternId": "pat-liber-e-same-nostril-cycle",
     "passageId": "pass-liber-e-iv",
     "timing": {
-      "kind": "ratio",
-      "values": [20, 10],
-      "passageIds": ["pass-liber-e-iv", "pass-liber-e-iv"]
+      "kind": "fixed-ms",
+      "values": [
+        20000,
+        10000,
+        20000,
+        10000
+      ],
+      "passageIds": [
+        "pass-liber-e-iv",
+        "pass-liber-e-iv",
+        "pass-liber-e-iv",
+        "pass-liber-e-iv"
+      ]
     },
     "session": {
-      "duration": {"value": 1, "unit": "hour", "passageId": "pass-liber-e-iv"},
+      "duration": {
+        "value": 1,
+        "unit": "hour",
+        "passageId": "pass-liber-e-iv"
+      },
       "repetitions": null
     },
-    "notes": "First of five escalating stages in Liber E Part IV (exhale 20s / inhale 10s through one nostril, then the other). Later named stages (equal 15-second phases with a held breath; 40s out/20s in; 20s out/10s in with a 30-second hold) are described in the source but not separately encoded as prescriptions in this draft."
+    "notes": "Only IV.1 is encoded here. The original hour is a source detail, not a recommended duration."
   },
-  "review": {"status": "draft", "collector": "traditional-collector"}
+  "review": {
+    "status": "reviewed",
+    "collector": "traditional-collector",
+    "reviewer": "editorial-ai-texts",
+    "date": "2026-12-23",
+    "revision": "3a7d17ba7e1a73bf1a0990540efe9fcba6588ccefdfc8d4f3a77ecff9e60b638"
+  }
 }

@@ -14,7 +14,10 @@
     "notes": "The text refers back to an earlier retention. No phase lengths are specified here. The English rendering does not require a rolled tongue."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector"
+    "status": "reviewed",
+    "collector": "clinical-collector",
+    "reviewer": "editorial-ai-texts",
+    "date": "2026-12-23",
+    "revision": "7bc5f7d3ed8daf848453d1b338efdd8e528a0131f56b7fca2babbbf5fd0ac6b0"
   }
 }
