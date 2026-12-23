@@ -1,0 +1,24 @@
+{
+  "record": {
+    "id": "rx-kapalabhati-breath-of-fire",
+    "techniqueId": "tech-kapalabhati-breath-of-fire",
+    "patternId": "pat-hesychast-phrase-breath",
+    "passageId": "pass-hyp-kapalabhati-v35",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": {
+        "value": 1,
+        "unit": "round",
+        "passageId": "pass-hyp-kapalabhati-v35"
+      }
+    },
+    "notes": "Verse 35 of the Pancham Sinh translation: inhalation and exhalation performed very quickly, 'like a pair of bellows of a blacksmith'. The verse gives no route (nose or mouth) and no count, so both are kept unspecified here; it is listed as one of the six cleansing duties performed before formal pranayama."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

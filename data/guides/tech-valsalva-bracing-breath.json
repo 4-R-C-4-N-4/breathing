@@ -1,0 +1,36 @@
+{
+  "techniqueId": "tech-valsalva-bracing-breath",
+  "for": [
+    "performance"
+  ],
+  "summary": "Brace your core with one held breath through the hardest part of a heavy lift.",
+  "steps": [
+    "Take a breath low into your belly and sides before you lift.",
+    "Brace your core 360 degrees around that breath.",
+    "Hold the breath through the hardest part of the rep.",
+    "Exhale near the top, then reset before the next rep."
+  ],
+  "rounds": 1,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 2,
+          "cue": "Brace and breathe in"
+        },
+        {
+          "do": "hold",
+          "seconds": 4,
+          "cue": "Hold through the lift"
+        },
+        {
+          "do": "out",
+          "seconds": 2,
+          "cue": "Exhale at the top"
+        }
+      ]
+    }
+  ],
+  "note": "Ask a doctor first if you have high blood pressure or heart disease."
+}

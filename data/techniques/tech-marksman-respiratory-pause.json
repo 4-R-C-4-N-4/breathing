@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-marksman-respiratory-pause",
+    "names": [
+      {
+        "text": "Marksman's respiratory pause",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-usar-respiratory-pause"
+      }
+    ],
+    "lineages": [
+      "military"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

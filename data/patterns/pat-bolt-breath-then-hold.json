@@ -1,0 +1,26 @@
+{
+  "record": {
+    "id": "pat-bolt-breath-then-hold",
+    "phases": [
+      {
+        "action": "inhale",
+        "route": "nose",
+        "sound": "unspecified"
+      },
+      {
+        "action": "exhale",
+        "route": "nose",
+        "sound": "unspecified"
+      },
+      {
+        "action": "hold-after-exhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

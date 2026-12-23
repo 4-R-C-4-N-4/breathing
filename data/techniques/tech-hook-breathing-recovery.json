@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-hook-breathing-recovery",
+    "names": [
+      {
+        "text": "Hook breathing (recovery breath)",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-hook-breathing"
+      }
+    ],
+    "lineages": [
+      "freediving"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

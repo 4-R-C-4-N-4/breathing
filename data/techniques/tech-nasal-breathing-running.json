@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-nasal-breathing-running",
+    "names": [
+      {
+        "text": "Nasal-only breathing for running",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-nasal-running-protocol"
+      }
+    ],
+    "lineages": [
+      "sport"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

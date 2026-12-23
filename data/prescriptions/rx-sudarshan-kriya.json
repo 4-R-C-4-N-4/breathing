@@ -1,0 +1,62 @@
+{
+  "record": {
+    "id": "rx-sudarshan-kriya",
+    "techniqueId": "tech-sudarshan-kriya",
+    "patternId": null,
+    "passageId": "pass-sky-four-components",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "SKY has four taught components. Here the first three are staged: slow Ujjayi (2-4 breaths/minute, breath felt at the throat), rapid Bhastrika (about 30 breaths/minute), and 'Om' chanted three times with a long exhale. The fourth component, Sudarshan Kriya proper, is an advanced cyclical practice moving through slow, medium and fast breathing, but the paper does not state its phase-by-phase pattern, so it is left out of the stages.",
+    "omissions": [
+      {
+        "kind": "other",
+        "description": "A fourth, advanced component -- Sudarshan Kriya proper, cycling through slow, medium and fast rhythmic breathing -- is named but its phase-by-phase pattern is not described in this source.",
+        "passageId": "pass-sky-four-components"
+      }
+    ],
+    "stages": [
+      {
+        "patternId": "pat-ujjayi-throat-breath",
+        "timing": {
+          "kind": "variable",
+          "rule": "2-4 breaths per minute.",
+          "passageId": "pass-sky-four-components"
+        },
+        "repetitions": null
+      },
+      {
+        "patternId": "pat-ghs-bhastrika",
+        "timing": {
+          "kind": "variable",
+          "rule": "About 30 breaths per minute.",
+          "passageId": "pass-sky-four-components"
+        },
+        "repetitions": {
+          "value": 30,
+          "unit": "breath",
+          "passageId": "pass-sky-four-components"
+        }
+      },
+      {
+        "patternId": "pat-om-chant-exhale",
+        "timing": {
+          "kind": "unspecified"
+        },
+        "repetitions": {
+          "value": 3,
+          "unit": "breath",
+          "passageId": "pass-sky-four-components"
+        }
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

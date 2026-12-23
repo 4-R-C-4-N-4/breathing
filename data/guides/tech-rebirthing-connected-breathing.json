@@ -1,0 +1,32 @@
+{
+  "techniqueId": "tech-rebirthing-connected-breathing",
+  "for": [
+    "meditation",
+    "calm"
+  ],
+  "summary": "Breathe continuously with no pause between in and out, letting it grow fuller over time.",
+  "steps": [
+    "Lie down comfortably and close your eyes.",
+    "Breathe in, then straight into breathing out, with no pause between them.",
+    "Let each breath grow a little fuller and more energetic than the last.",
+    "Stay with this connected breath for the whole session."
+  ],
+  "minutes": 20,
+  "stages": [
+    {
+      "repeat": 15,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 3,
+          "cue": "No pause"
+        },
+        {
+          "do": "out",
+          "seconds": 3,
+          "cue": "Straight into out"
+        }
+      ]
+    }
+  ]
+}

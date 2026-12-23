@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-bolt-score-control-pause",
+    "names": [
+      {
+        "text": "BOLT score (control pause)",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-bolt-score"
+      }
+    ],
+    "lineages": [
+      "freediving"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

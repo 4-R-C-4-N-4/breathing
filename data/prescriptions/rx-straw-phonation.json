@@ -1,0 +1,24 @@
+{
+  "record": {
+    "id": "rx-straw-phonation",
+    "techniqueId": "tech-straw-phonation",
+    "patternId": "pat-straw-phonation-exhale",
+    "passageId": "pass-titze-straw-method",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": {
+        "value": 3,
+        "unit": "minute",
+        "passageId": "pass-titze-straw-method"
+      },
+      "repetitions": null
+    },
+    "notes": "Hum or sing into a thin straw held firmly between the lips, with no air leaking around the straw or through the nose, for 2-5 minutes: start with slow pitch glides low to high, then sing a familiar tune through the straw. Effort should come from the belly, not the throat."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

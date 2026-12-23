@@ -1,0 +1,32 @@
+{
+  "techniqueId": "tech-holotropic-breathwork",
+  "for": [
+    "meditation"
+  ],
+  "summary": "Breathe faster and freer than usual, at your own pace, with music to carry you.",
+  "steps": [
+    "Lie down and relax your whole body first.",
+    "Play evocative, wordless music.",
+    "Let your breathing grow faster and fuller than usual, at whatever pace feels right.",
+    "Stay with the faster breath for the length of the music, then let it quiet down."
+  ],
+  "minutes": 30,
+  "stages": [
+    {
+      "repeat": 20,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 1.5,
+          "cue": "Fuller, faster"
+        },
+        {
+          "do": "out",
+          "seconds": 1.5,
+          "cue": "Let go"
+        }
+      ]
+    }
+  ],
+  "note": "Do this lying down, and only if you have no heart or blood pressure condition."
+}

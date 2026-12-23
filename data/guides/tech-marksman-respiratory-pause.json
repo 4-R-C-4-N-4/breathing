@@ -1,0 +1,45 @@
+{
+  "techniqueId": "tech-marksman-respiratory-pause",
+  "for": [
+    "focus"
+  ],
+  "summary": "Find the natural pause after a normal exhale, and act during that still moment.",
+  "steps": [
+    "Breathe in, then out, then in, then out normally.",
+    "Let the breath settle into its own natural pause after the out-breath.",
+    "Hold still in that pause and do the precise task.",
+    "Breathe normally again once you're done."
+  ],
+  "rounds": 1,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 2,
+          "cue": "Normal breath"
+        },
+        {
+          "do": "out",
+          "seconds": 2,
+          "cue": "Normal breath"
+        },
+        {
+          "do": "in",
+          "seconds": 2,
+          "cue": "Normal breath"
+        },
+        {
+          "do": "out",
+          "seconds": 2,
+          "cue": "Normal breath"
+        },
+        {
+          "do": "hold",
+          "seconds": 4,
+          "cue": "Settle and hold"
+        }
+      ]
+    }
+  ]
+}

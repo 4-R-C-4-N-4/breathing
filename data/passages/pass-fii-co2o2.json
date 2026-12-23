@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "pass-fii-co2o2",
+    "sourceId": "freedivinginstructors-co2o2-2023",
+    "locator": "Article body",
+    "summary": "CO2 and O2 tolerance tables are sets of eight short breath holds with limited recovery between them, done dry on land or supervised in water. In an O2 table the breathe-up (vent) time stays constant while the breath-hold time slowly increases, creating a growing oxygen deficit. In a CO2 table the breath-hold time stays constant and fairly short while the breathe-up time between holds gets shorter each round, so CO2 is not fully cleared and builds up. Never do both tables the same day; at most one or two tolerance sessions a week."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

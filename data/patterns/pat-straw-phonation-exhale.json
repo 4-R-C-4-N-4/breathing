@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "pat-straw-phonation-exhale",
+    "phases": [
+      {
+        "action": "inhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      },
+      {
+        "action": "exhale",
+        "route": "mouth",
+        "sound": "audible"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

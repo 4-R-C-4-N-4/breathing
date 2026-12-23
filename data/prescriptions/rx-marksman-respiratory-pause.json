@@ -1,0 +1,24 @@
+{
+  "record": {
+    "id": "rx-marksman-respiratory-pause",
+    "techniqueId": "tech-marksman-respiratory-pause",
+    "patternId": "pat-exhale-then-hold-unspecified-route",
+    "passageId": "pass-usar-respiratory-pause",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": {
+        "value": 1,
+        "unit": "round",
+        "passageId": "pass-usar-respiratory-pause"
+      }
+    },
+    "notes": "Taught as part of a four-step rifle checklist: breathe in, out, in, out, then let the breath settle into the natural pause that follows a normal exhale, hold there, and fire during that pause. The source itself argues this step is over-taught relative to sight alignment and trigger squeeze, but documents it as the classic sequence. No specific hold duration is given."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

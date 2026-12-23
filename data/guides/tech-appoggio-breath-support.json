@@ -1,0 +1,33 @@
+{
+  "techniqueId": "tech-appoggio-breath-support",
+  "for": [
+    "focus",
+    "lungs"
+  ],
+  "summary": "Breathe in, then let the breath out slowly and evenly to support a sung phrase.",
+  "steps": [
+    "Breathe in low and open, without raising your shoulders.",
+    "Begin your phrase or note.",
+    "Hold the breath back gently so it releases slowly, not all at once.",
+    "Let the last of the air out only as the phrase ends."
+  ],
+  "minutes": 5,
+  "stages": [
+    {
+      "repeat": 4,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 3,
+          "cue": "Open, low breath"
+        },
+        {
+          "do": "out",
+          "seconds": 10,
+          "via": "mouth",
+          "cue": "Let it out evenly"
+        }
+      ]
+    }
+  ]
+}

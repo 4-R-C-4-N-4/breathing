@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-valsalva-bracing-breath",
+    "names": [
+      {
+        "text": "Bracing breath (Valsalva for lifting)",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-valsalva-lifting"
+      }
+    ],
+    "lineages": [
+      "sport"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

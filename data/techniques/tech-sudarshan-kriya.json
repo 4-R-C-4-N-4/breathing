@@ -1,0 +1,22 @@
+{
+  "record": {
+    "id": "tech-sudarshan-kriya",
+    "names": [
+      {
+        "text": "Sudarshan Kriya Yoga (SKY)",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-sky-four-components"
+      }
+    ],
+    "lineages": [
+      "breathwork",
+      "hatha-yoga"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

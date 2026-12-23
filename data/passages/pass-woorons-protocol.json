@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "pass-woorons-protocol",
+    "sourceId": "woorons-2008",
+    "locator": "Methods",
+    "summary": "Trained runners in the hypoventilation group ran 24 minutes at 70% of max oxygen uptake while holding their breath at functional residual capacity (after a normal exhale, before the next inhale) repeatedly during the run, instead of breathing normally. Twelve sessions of 55 minutes were done over 4 weeks. This did not change maximal oxygen uptake or time to exhaustion, but it reduced the normal rise in blood acidosis seen with training, suggesting an improvement in the muscles' buffering capacity."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

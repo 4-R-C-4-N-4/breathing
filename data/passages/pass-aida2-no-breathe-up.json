@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "pass-aida2-no-breathe-up",
+    "sourceId": "aida2-manual-2026",
+    "locator": "Ch. 4.1 'No need for a special breath-up'; Ch. 3.5-3.6",
+    "summary": "AIDA2 teaches that a healthy body at rest is already close to fully oxygenated, so there is no special 'breath-up' that loads extra oxygen before a dive. The last phase before a breath hold should instead be physical and mental relaxation and focus on the natural breath, done low in the belly. Hyperventilating before a hold is discouraged: it raises heart rate, reduces blood flow to the brain and can bring on a blackout earlier, not later."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

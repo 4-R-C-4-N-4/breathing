@@ -1,0 +1,20 @@
+{
+  "record": {
+    "id": "voicescience-appoggio",
+    "kind": "text",
+    "title": "Appoggio",
+    "creators": [
+      "Voice Science (voicescience.org)",
+      "quoting Francesco Lamperti, 1890"
+    ],
+    "edition": "Lexicon entry, accessed 2026",
+    "language": "en",
+    "url": "https://www.voicescience.org/lexicon/appoggio/",
+    "accessed": "2026-12-23",
+    "rights": "Original summary only; direct quotations of Lamperti (1890, public domain) kept short."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

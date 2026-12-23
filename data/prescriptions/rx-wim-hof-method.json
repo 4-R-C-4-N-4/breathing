@@ -1,0 +1,59 @@
+{
+  "record": {
+    "id": "rx-wim-hof-method",
+    "techniqueId": "tech-wim-hof-method",
+    "patternId": null,
+    "passageId": "pass-wimhof-official-steps",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": {
+        "value": 4,
+        "unit": "round",
+        "passageId": "pass-wimhof-official-steps"
+      }
+    },
+    "notes": "Official steps: 30 deep breaths in through the nose or mouth with the belly pushed out, let go through the mouth without force; after the last exhale, hold until the urge to breathe returns; then one giant recovery breath, held 15 seconds, completes a round. 3-4 rounds. The official page warns it can rarely cause loss of consciousness, so always sit or lie down, never near water or while driving.",
+    "stages": [
+      {
+        "patternId": "pat-pursed-lip-breathing",
+        "timing": {
+          "kind": "unspecified"
+        },
+        "repetitions": {
+          "value": 30,
+          "unit": "breath",
+          "passageId": "pass-wimhof-official-steps"
+        }
+      },
+      {
+        "patternId": "pat-hold-after-exhale-only",
+        "timing": {
+          "kind": "unspecified"
+        },
+        "repetitions": null
+      },
+      {
+        "patternId": "pat-ghs-bhramari-internal-sound",
+        "timing": {
+          "kind": "fixed-ms",
+          "values": [
+            1000,
+            15000
+          ],
+          "passageIds": [
+            "pass-wimhof-official-steps",
+            "pass-wimhof-official-steps"
+          ]
+        },
+        "repetitions": null
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

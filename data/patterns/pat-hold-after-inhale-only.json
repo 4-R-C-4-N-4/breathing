@@ -1,0 +1,16 @@
+{
+  "record": {
+    "id": "pat-hold-after-inhale-only",
+    "phases": [
+      {
+        "action": "hold-after-inhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

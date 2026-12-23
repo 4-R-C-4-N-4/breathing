@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-glossopharyngeal-insufflation",
+    "names": [
+      {
+        "text": "Lung packing (glossopharyngeal insufflation)",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-potkin-gi-method"
+      }
+    ],
+    "lineages": [
+      "freediving"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

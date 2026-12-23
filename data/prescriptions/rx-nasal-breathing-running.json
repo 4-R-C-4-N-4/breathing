@@ -1,0 +1,24 @@
+{
+  "record": {
+    "id": "rx-nasal-breathing-running",
+    "techniqueId": "tech-nasal-breathing-running",
+    "patternId": "pat-coherent-breathing",
+    "passageId": "pass-nasal-running-protocol",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": {
+        "value": 6,
+        "unit": "minute",
+        "passageId": "pass-nasal-running-protocol"
+      },
+      "repetitions": null
+    },
+    "notes": "In the source case study, every run for 6 weeks -- easy runs, intervals and time trials -- was done breathing only through the nose, no mouth breathing allowed. Pace was slower and breathless in week one, then recovered and ultimately exceeded the earlier mouth-breathing pace by week six, alongside a 77% longer breath hold and a faster 5 km time. Session length in the guide below is a single easy run, not the full 6-week program; no breathing rate or cadence is given in the source."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

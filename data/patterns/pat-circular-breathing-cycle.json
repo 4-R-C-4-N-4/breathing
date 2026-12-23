@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "pat-circular-breathing-cycle",
+    "phases": [
+      {
+        "action": "exhale",
+        "route": "mouth",
+        "sound": "unspecified"
+      },
+      {
+        "action": "inhale",
+        "route": "nose",
+        "sound": "unspecified"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

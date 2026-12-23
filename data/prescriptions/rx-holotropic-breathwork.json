@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "rx-holotropic-breathwork",
+    "techniqueId": "tech-holotropic-breathwork",
+    "patternId": null,
+    "passageId": "pass-grof-breathwork-session",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "Led in pairs ('breather' and 'sitter') with evocative music and supportive bodywork, after a relaxation exercise. Breathers are guided to increase the rhythm of their breath and then continue breathing faster than usual, at their own pace, for the session. No specific inhale, exhale or hold pattern, route or sound is given; the source gives only the instruction to breathe faster and more freely.",
+    "unmappedReason": "The source describes breathing faster at one's own pace with evocative music, but states no ordered sequence of inhale, exhale or hold phases."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

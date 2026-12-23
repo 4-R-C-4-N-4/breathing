@@ -1,0 +1,16 @@
+{
+  "record": {
+    "id": "pat-single-inhale-mouth",
+    "phases": [
+      {
+        "action": "inhale",
+        "route": "mouth",
+        "sound": "unspecified"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

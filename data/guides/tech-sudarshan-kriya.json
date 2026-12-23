@@ -1,0 +1,63 @@
+{
+  "techniqueId": "tech-sudarshan-kriya",
+  "for": [
+    "calm",
+    "meditation"
+  ],
+  "summary": "Slow throat breathing, then fast bellows breath, then three long 'Om' chants.",
+  "steps": [
+    "Sit comfortably with your spine tall.",
+    "Breathe slowly through your nose, feeling it touch your throat, a few breaths a minute.",
+    "Switch to fast, forceful nose breathing for about a minute.",
+    "Finish by chanting 'Om' three times with a long, slow exhale each time."
+  ],
+  "minutes": 6,
+  "stages": [
+    {
+      "repeat": 6,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 8,
+          "via": "nose",
+          "cue": "Slow, throat breath"
+        },
+        {
+          "do": "out",
+          "seconds": 8,
+          "via": "nose",
+          "cue": "Slow, throat breath"
+        }
+      ]
+    },
+    {
+      "repeat": 30,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 1,
+          "via": "nose",
+          "cue": "Fast and forceful"
+        },
+        {
+          "do": "out",
+          "seconds": 1,
+          "via": "nose",
+          "cue": "Fast and forceful"
+        }
+      ]
+    },
+    {
+      "repeat": 3,
+      "phases": [
+        {
+          "do": "out",
+          "seconds": 10,
+          "via": "mouth",
+          "cue": "Chant Om, long exhale"
+        }
+      ]
+    }
+  ],
+  "note": "The full, advanced Kriya sequence should be learned from a trained teacher."
+}

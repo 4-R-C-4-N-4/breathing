@@ -1,0 +1,32 @@
+{
+  "techniqueId": "tech-kapalabhati-breath-of-fire",
+  "for": [
+    "energy"
+  ],
+  "summary": "Quick, bellows-like breaths in and out, like a blacksmith's bellows.",
+  "steps": [
+    "Sit tall with a relaxed belly.",
+    "Breathe in and out quickly and evenly, one right after the other.",
+    "Keep the pace light and steady, not strained.",
+    "Rest and breathe normally when you're done."
+  ],
+  "rounds": 1,
+  "stages": [
+    {
+      "repeat": 20,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 0.6,
+          "cue": "Quick, light"
+        },
+        {
+          "do": "out",
+          "seconds": 0.6,
+          "cue": "Quick, light"
+        }
+      ]
+    }
+  ],
+  "note": "Stop and breathe normally if you feel light-headed."
+}

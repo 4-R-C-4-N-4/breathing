@@ -1,0 +1,20 @@
+{
+  "record": {
+    "id": "oxygen-advantage-bolt",
+    "kind": "text",
+    "title": "Body Oxygen Level Test (BOLT score)",
+    "creators": [
+      "Patrick McKeown",
+      "Oxygen Advantage"
+    ],
+    "edition": "Website, accessed 2026",
+    "language": "en",
+    "url": "https://oxygenadvantage.com/body-oxygen-level-test",
+    "accessed": "2026-12-23",
+    "rights": "Original summary only."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

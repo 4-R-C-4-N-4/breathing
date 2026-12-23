@@ -1,0 +1,16 @@
+{
+  "record": {
+    "id": "pat-om-chant-exhale",
+    "phases": [
+      {
+        "action": "exhale",
+        "route": "mouth",
+        "sound": "audible"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

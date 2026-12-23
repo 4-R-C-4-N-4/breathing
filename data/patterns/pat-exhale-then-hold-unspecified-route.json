@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "pat-exhale-then-hold-unspecified-route",
+    "phases": [
+      {
+        "action": "exhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      },
+      {
+        "action": "hold-after-exhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

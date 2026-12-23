@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-holotropic-breathwork",
+    "names": [
+      {
+        "text": "Holotropic breathwork",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-grof-breathwork-session"
+      }
+    ],
+    "lineages": [
+      "breathwork"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

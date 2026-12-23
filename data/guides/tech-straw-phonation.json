@@ -1,0 +1,33 @@
+{
+  "techniqueId": "tech-straw-phonation",
+  "for": [
+    "lungs",
+    "focus"
+  ],
+  "summary": "Hum or sing into a thin straw to gently stretch and reset your voice.",
+  "steps": [
+    "Hold a thin straw firmly between your lips.",
+    "Glide your pitch slowly from your lowest note to your highest.",
+    "Keep all the air going through the straw, none through your nose.",
+    "After a few minutes, hum your favourite tune through it."
+  ],
+  "minutes": 3,
+  "stages": [
+    {
+      "repeat": 6,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 2,
+          "cue": "Quick breath"
+        },
+        {
+          "do": "out",
+          "seconds": 8,
+          "via": "mouth",
+          "cue": "Hum through the straw"
+        }
+      ]
+    }
+  ]
+}

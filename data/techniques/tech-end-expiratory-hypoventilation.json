@@ -1,0 +1,23 @@
+{
+  "record": {
+    "id": "tech-end-expiratory-hypoventilation",
+    "names": [
+      {
+        "text": "End-expiratory breath holds (hypoventilation training)",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-woorons-protocol"
+      }
+    ],
+    "lineages": [
+      "sport"
+    ],
+    "settings": [
+      "clinical"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

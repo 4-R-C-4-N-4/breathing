@@ -1,0 +1,38 @@
+{
+  "techniqueId": "tech-glossopharyngeal-insufflation",
+  "for": [
+    "breath-hold",
+    "lungs"
+  ],
+  "summary": "A gentle version of a freediving skill: small mouth gulps to top up a full breath.",
+  "steps": [
+    "Sit or lie down safely; never try this standing or near water.",
+    "Breathe in fully through your nose.",
+    "Close your throat, take a small gulp of air into your mouth, then push it in.",
+    "Repeat a few gentle gulps, then let your breath go. Stop if you feel dizzy or faint."
+  ],
+  "rounds": 1,
+  "stages": [
+    {
+      "repeat": 10,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 1,
+          "via": "mouth",
+          "cue": "Small gulp"
+        }
+      ]
+    },
+    {
+      "phases": [
+        {
+          "do": "hold",
+          "seconds": 5,
+          "cue": "Pause gently"
+        }
+      ]
+    }
+  ],
+  "note": "Do this on dry land, lying or sitting down."
+}

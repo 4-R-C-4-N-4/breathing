@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-rebirthing-connected-breathing",
+    "names": [
+      {
+        "text": "Rebirthing (conscious connected breathing)",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-positivehealth-rebirthing-account"
+      }
+    ],
+    "lineages": [
+      "breathwork"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

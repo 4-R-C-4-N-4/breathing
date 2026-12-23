@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-straw-phonation",
+    "names": [
+      {
+        "text": "Straw phonation",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-titze-straw-method"
+      }
+    ],
+    "lineages": [
+      "singing"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

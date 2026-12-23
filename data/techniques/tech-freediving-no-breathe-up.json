@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-freediving-no-breathe-up",
+    "names": [
+      {
+        "text": "Freediver's relaxed breathe-up",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-aida2-no-breathe-up"
+      }
+    ],
+    "lineages": [
+      "freediving"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

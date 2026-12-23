@@ -1,0 +1,25 @@
+{
+  "record": {
+    "id": "rx-freediving-no-breathe-up",
+    "techniqueId": "tech-freediving-no-breathe-up",
+    "patternId": "pat-coherent-breathing",
+    "passageId": "pass-aida2-no-breathe-up",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": {
+        "value": 3,
+        "unit": "minute",
+        "passageId": "pass-aida2-no-breathe-up"
+      },
+      "repetitions": null
+    },
+    "notes": "AIDA2 explicitly teaches there is no special 'breath-up' that loads extra oxygen; the last minutes before a hold are just relaxed, belly-led natural breathing. Recorded as an observed breath, not an instructed pattern.",
+    "regulation": "observed"
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

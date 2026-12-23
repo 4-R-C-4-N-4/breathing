@@ -1,0 +1,25 @@
+{
+  "record": {
+    "id": "woorons-2008",
+    "kind": "paper",
+    "title": "Effects of a 4-week training with voluntary hypoventilation carried out at low pulmonary volumes",
+    "creators": [
+      "Xavier Woorons",
+      "Pascal Mollard",
+      "Aurelien Pichon",
+      "Alain Duvallet",
+      "Jean-Paul Richalet",
+      "Christine Lamberto"
+    ],
+    "edition": "Respiratory Physiology & Neurobiology 160(2), 123-130 (2008)",
+    "doi": "10.1016/j.resp.2007.09.010",
+    "language": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18160351",
+    "accessed": "2026-12-23",
+    "rights": "Original summary and bibliographic facts only. No paper text or figures reproduced."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

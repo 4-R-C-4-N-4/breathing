@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-kapalabhati-breath-of-fire",
+    "names": [
+      {
+        "text": "Kapalabhati (skull-shining breath)",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-hyp-kapalabhati-v35"
+      }
+    ],
+    "lineages": [
+      "hatha-yoga"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

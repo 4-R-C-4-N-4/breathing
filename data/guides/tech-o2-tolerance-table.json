@@ -1,0 +1,257 @@
+{
+  "techniqueId": "tech-o2-tolerance-table",
+  "for": [
+    "breath-hold"
+  ],
+  "summary": "Eight rounds: a steady 2-minute rest, with the hold growing longer each round.",
+  "steps": [
+    "Lie down or sit safely; never try this alone in water.",
+    "Breathe normally for a full 2 minutes.",
+    "Take one easy full breath, then hold for the time shown.",
+    "Stop early if you feel dizzy or unwell."
+  ],
+  "minutes": 22,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 1,
+          "via": "nose"
+        },
+        {
+          "do": "out",
+          "seconds": 120,
+          "via": "nose",
+          "cue": "Breathe easy"
+        }
+      ]
+    },
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 2,
+          "via": "nose",
+          "cue": "Full breath"
+        },
+        {
+          "do": "hold",
+          "seconds": 60,
+          "cue": "Stay relaxed"
+        }
+      ]
+    },
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 1,
+          "via": "nose"
+        },
+        {
+          "do": "out",
+          "seconds": 120,
+          "via": "nose",
+          "cue": "Breathe easy"
+        }
+      ]
+    },
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 2,
+          "via": "nose",
+          "cue": "Full breath"
+        },
+        {
+          "do": "hold",
+          "seconds": 75,
+          "cue": "Stay relaxed"
+        }
+      ]
+    },
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 1,
+          "via": "nose"
+        },
+        {
+          "do": "out",
+          "seconds": 120,
+          "via": "nose",
+          "cue": "Breathe easy"
+        }
+      ]
+    },
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 2,
+          "via": "nose",
+          "cue": "Full breath"
+        },
+        {
+          "do": "hold",
+          "seconds": 90,
+          "cue": "Stay relaxed"
+        }
+      ]
+    },
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 1,
+          "via": "nose"
+        },
+        {
+          "do": "out",
+          "seconds": 120,
+          "via": "nose",
+          "cue": "Breathe easy"
+        }
+      ]
+    },
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 2,
+          "via": "nose",
+          "cue": "Full breath"
+        },
+        {
+          "do": "hold",
+          "seconds": 105,
+          "cue": "Stay relaxed"
+        }
+      ]
+    },
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 1,
+          "via": "nose"
+        },
+        {
+          "do": "out",
+          "seconds": 120,
+          "via": "nose",
+          "cue": "Breathe easy"
+        }
+      ]
+    },
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 2,
+          "via": "nose",
+          "cue": "Full breath"
+        },
+        {
+          "do": "hold",
+          "seconds": 120,
+          "cue": "Stay relaxed"
+        }
+      ]
+    },
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 1,
+          "via": "nose"
+        },
+        {
+          "do": "out",
+          "seconds": 120,
+          "via": "nose",
+          "cue": "Breathe easy"
+        }
+      ]
+    },
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 2,
+          "via": "nose",
+          "cue": "Full breath"
+        },
+        {
+          "do": "hold",
+          "seconds": 135,
+          "cue": "Stay relaxed"
+        }
+      ]
+    },
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 1,
+          "via": "nose"
+        },
+        {
+          "do": "out",
+          "seconds": 120,
+          "via": "nose",
+          "cue": "Breathe easy"
+        }
+      ]
+    },
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 2,
+          "via": "nose",
+          "cue": "Full breath"
+        },
+        {
+          "do": "hold",
+          "seconds": 150,
+          "cue": "Stay relaxed"
+        }
+      ]
+    },
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 1,
+          "via": "nose"
+        },
+        {
+          "do": "out",
+          "seconds": 120,
+          "via": "nose",
+          "cue": "Breathe easy"
+        }
+      ]
+    },
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 2,
+          "via": "nose",
+          "cue": "Full breath"
+        },
+        {
+          "do": "hold",
+          "seconds": 165,
+          "cue": "Stay relaxed"
+        }
+      ]
+    }
+  ],
+  "note": "Do this on dry land, lying or sitting down."
+}

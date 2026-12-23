@@ -1,0 +1,31 @@
+{
+  "record": {
+    "id": "rx-valsalva-bracing-breath",
+    "techniqueId": "tech-valsalva-bracing-breath",
+    "patternId": "pat-ghs-bhramari-internal-sound",
+    "passageId": "pass-valsalva-lifting",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": {
+        "value": 1,
+        "unit": "round",
+        "passageId": "pass-valsalva-lifting"
+      }
+    },
+    "notes": "One brace per rep of a heavy lift: breathe into the belly and sides, hold through the hardest part of the rep (e.g. the descent and drive out of a squat), then exhale near lockout and reset before the next rep. Not held for a whole set. People with high blood pressure, heart disease or a stroke history should ask a physician before lifting this way.",
+    "omissions": [
+      {
+        "kind": "muscular",
+        "description": "The trunk is actively braced 360 degrees around the held breath to raise intra-abdominal pressure and stiffen the spine; this muscular bracing is not expressed by the phases.",
+        "passageId": "pass-valsalva-lifting"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

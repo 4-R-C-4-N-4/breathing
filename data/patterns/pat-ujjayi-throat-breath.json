@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "pat-ujjayi-throat-breath",
+    "phases": [
+      {
+        "action": "inhale",
+        "route": "nose",
+        "sound": "audible"
+      },
+      {
+        "action": "exhale",
+        "route": "nose",
+        "sound": "audible"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

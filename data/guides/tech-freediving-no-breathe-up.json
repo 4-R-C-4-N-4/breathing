@@ -1,0 +1,34 @@
+{
+  "techniqueId": "tech-freediving-no-breathe-up",
+  "for": [
+    "breath-hold",
+    "calm"
+  ],
+  "summary": "No special breath-up needed: just relax and let your breathing settle before a hold.",
+  "steps": [
+    "Lie down or sit comfortably.",
+    "Breathe low into your belly, naturally, through your nose.",
+    "Let go of tension in your shoulders, jaw and face with every out-breath.",
+    "Stay like this until you feel calm, not rushed."
+  ],
+  "minutes": 3,
+  "stages": [
+    {
+      "repeat": 6,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 4,
+          "via": "nose",
+          "cue": "Low and easy"
+        },
+        {
+          "do": "out",
+          "seconds": 5,
+          "via": "nose",
+          "cue": "Let it go"
+        }
+      ]
+    }
+  ]
+}

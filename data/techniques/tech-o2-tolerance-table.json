@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-o2-tolerance-table",
+    "names": [
+      {
+        "text": "O2 tolerance table",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-fii-co2o2"
+      }
+    ],
+    "lineages": [
+      "freediving"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

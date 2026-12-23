@@ -1,0 +1,34 @@
+{
+  "techniqueId": "tech-circular-breathing-wind",
+  "for": [
+    "lungs",
+    "focus"
+  ],
+  "summary": "Keep a tone going forever by puffing your cheeks and sneaking a breath through your nose.",
+  "steps": [
+    "Puff your cheeks out and seal your lips, breathing only through your nose for now.",
+    "Push air out through pursed lips using your puffed cheeks while you take a quick breath in through your nose.",
+    "Refill your cheeks with a strong 'HA' breath from your belly.",
+    "Repeat the cycle until it feels like one unbroken stream."
+  ],
+  "minutes": 5,
+  "stages": [
+    {
+      "repeat": 10,
+      "phases": [
+        {
+          "do": "out",
+          "seconds": 3,
+          "via": "mouth",
+          "cue": "Squeeze cheeks out"
+        },
+        {
+          "do": "in",
+          "seconds": 1,
+          "via": "nose",
+          "cue": "Sneak a breath"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-circular-breathing-wind",
+    "names": [
+      {
+        "text": "Circular breathing",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-didge-circular-breathing"
+      }
+    ],
+    "lineages": [
+      "wind-music"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

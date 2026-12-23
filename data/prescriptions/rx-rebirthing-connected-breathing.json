@@ -1,0 +1,24 @@
+{
+  "record": {
+    "id": "rx-rebirthing-connected-breathing",
+    "techniqueId": "tech-rebirthing-connected-breathing",
+    "patternId": "pat-hesychast-phrase-breath",
+    "passageId": "pass-positivehealth-rebirthing-account",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": {
+        "value": 40,
+        "unit": "minute",
+        "passageId": "pass-positivehealth-rebirthing-account"
+      },
+      "repetitions": null
+    },
+    "notes": "Lying down, breathe continuously with no pause between the in-breath and the out-breath, letting the breath grow from shallow toward steadily more energetic over the session, with a Rebirther's encouragement. No route, sound or exact pace is given in the source; the connectedness (no pause) is the only stated rule, so no hold phase appears."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

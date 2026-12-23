@@ -1,0 +1,59 @@
+{
+  "techniqueId": "tech-wim-hof-method",
+  "for": [
+    "energy",
+    "focus"
+  ],
+  "summary": "Thirty full breaths, then a hold, then one giant recovery breath. 3-4 rounds.",
+  "steps": [
+    "Sit or lie down somewhere safe, never near water or driving.",
+    "Take 30 deep breaths: full in, easy out, letting the belly rise.",
+    "After the last exhale, hold until you feel the urge to breathe.",
+    "Take one giant breath in, hold 15 seconds, then let go."
+  ],
+  "rounds": 4,
+  "stages": [
+    {
+      "repeat": 30,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 1.6,
+          "via": "nose",
+          "cue": "Deep in"
+        },
+        {
+          "do": "out",
+          "seconds": 1.4,
+          "via": "mouth",
+          "cue": "Let go"
+        }
+      ]
+    },
+    {
+      "phases": [
+        {
+          "do": "hold",
+          "seconds": 30,
+          "cue": "Hold, relaxed",
+          "open": true
+        }
+      ]
+    },
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 3,
+          "cue": "One giant breath"
+        },
+        {
+          "do": "hold",
+          "seconds": 15,
+          "cue": "Hold 15 seconds"
+        }
+      ]
+    }
+  ],
+  "note": "Do this on dry land, lying or sitting down."
+}

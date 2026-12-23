@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "pass-bolt-score",
+    "sourceId": "oxygen-advantage-bolt",
+    "locator": "Instruction section",
+    "summary": "To measure the BOLT (Body Oxygen Level Test) score, take a normal, silent breath in through the nose, then allow a normal, silent breath out through the nose, then pinch the nose closed with the fingers and count the seconds until the first distinct desire to breathe in. Best measured just after waking. A score of 10s is poor, 20s suboptimal, 30s good, and 40+ seconds excellent; many athletes reach about 40 seconds with training."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

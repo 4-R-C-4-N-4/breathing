@@ -1,0 +1,51 @@
+{
+  "record": {
+    "id": "rx-glossopharyngeal-insufflation",
+    "techniqueId": "tech-glossopharyngeal-insufflation",
+    "patternId": null,
+    "passageId": "pass-potkin-gi-method",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": {
+        "value": 20,
+        "unit": "breath",
+        "passageId": "pass-potkin-gi-method"
+      }
+    },
+    "notes": "In the study, divers performed 15-30 of these mouth gulps, totalling about 30 seconds, after a full inhale. The maneuver caused a sharp fall in blood pressure and a rise in heart rate, and reduced pumping by both sides of the heart; it is linked to light-headedness and loss of consciousness in other reports. Recorded here as a single repeated action (mouth gulp into closed-glottis lungs); the full breath that precedes the gulps and the brief hold afterward are not separately staged.",
+    "omissions": [
+      {
+        "kind": "other",
+        "description": "A full nasal inhale to total lung capacity precedes the mouth gulps, and the glottis opens and closes between each gulp; neither the glottis mechanics nor the exact pump count are expressed by the phases.",
+        "passageId": "pass-potkin-gi-method"
+      }
+    ],
+    "stages": [
+      {
+        "patternId": "pat-single-inhale-mouth",
+        "timing": {
+          "kind": "unspecified"
+        },
+        "repetitions": {
+          "value": 20,
+          "unit": "breath",
+          "passageId": "pass-potkin-gi-method"
+        }
+      },
+      {
+        "patternId": "pat-hold-after-inhale-only",
+        "timing": {
+          "kind": "unspecified"
+        },
+        "repetitions": null
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}

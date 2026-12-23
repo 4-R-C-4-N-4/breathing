@@ -1,0 +1,31 @@
+{
+  "record": {
+    "id": "rx-hook-breathing-recovery",
+    "techniqueId": "tech-hook-breathing-recovery",
+    "patternId": "pat-inhale-hold-exhale",
+    "passageId": "pass-hook-breathing",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": {
+        "value": 2,
+        "unit": "minute",
+        "passageId": "pass-hook-breathing"
+      },
+      "repetitions": null
+    },
+    "notes": "Used right after surfacing from a dive, not during the dive itself. The brief hold is a Valsalva-like interruption of the exhale, and the exhale that follows is pushed out against resistance (pursed lips or a closed-off throat) rather than let go freely; that resisted quality is not expressed by the phases themselves.",
+    "omissions": [
+      {
+        "kind": "muscular",
+        "description": "The exhale is performed against resistance (pursed lips or a narrowed throat) to keep airway pressure positive, not released freely.",
+        "passageId": "pass-hook-breathing"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-holds"
+  }
+}
