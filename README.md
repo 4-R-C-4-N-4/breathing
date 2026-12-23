@@ -2,7 +2,7 @@
 
 Guided breathing practices for calm, sleep, focus, energy and meditation. Pick one, press Begin and follow the circle.
 
-A field guide to breathing practices. Follow a name to a documented version, or start with a pattern and discover the names associated with it. A shared rhythm is not evidence of a shared origin. This is a reference collection, not a breathing coach or medical advice.
+Behind the guides is an open dataset of where each practice comes from, usable without the website.
 
 [Browse](https://4-r-c-4-n-4.github.io/breathing/) · [Download JSON](https://4-r-c-4-n-4.github.io/breathing/breathmark.json) · [BDF 0.2](format/0.2/README.md) · [Research](research/leads/) · [Status](PROGRESS.md)
 
