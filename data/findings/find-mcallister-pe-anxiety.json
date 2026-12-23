@@ -12,7 +12,10 @@
     "id": "find-mcallister-pe-anxiety"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-findings-2",
+    "date": "2026-12-23",
+    "revision": "3b741e969601ba46b93637c2e13a18aab7deb80c24e920fea0f7152dfccdbab0"
   }
 }

@@ -20,7 +20,10 @@
     "notes": "Taught as part of inhaler training for COPD; patients rested when they had difficulty continuing."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector-2"
+    "status": "reviewed",
+    "collector": "clinical-collector-2",
+    "reviewer": "editorial-ai-protocols-1",
+    "date": "2026-12-23",
+    "revision": "3a5090fe312c57c1abefebdafe1cd06553f914982f9a60e9464d26787fad5b05"
   }
 }

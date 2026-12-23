@@ -12,7 +12,10 @@
     "id": "find-kuppusamy-hr"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-findings-2",
+    "date": "2026-12-23",
+    "revision": "b89c4b8a9dce1ed6d1e96d8fa84dfffd74e444fb7c8426a750ba64dbfcadf94e"
   }
 }

@@ -12,7 +12,10 @@
     "id": "find-kuppusamy-rpp"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-findings-2",
+    "date": "2026-12-23",
+    "revision": "55a1edd2b1b34d90549f639123c7055dd100776c6a662dd99eaa2d63273376f1"
   }
 }

@@ -12,7 +12,10 @@
     "id": "find-vagedes-buteyko-cp"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-findings-2",
+    "date": "2026-12-23",
+    "revision": "e7f7f6cf00ef5bb856f95b46e0e7249131fa0069107e3c2ea2175473ef9ee4b8"
   }
 }

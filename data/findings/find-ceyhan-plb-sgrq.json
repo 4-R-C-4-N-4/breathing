@@ -12,7 +12,10 @@
     "limitations": "A null result does not prove equivalence. Patients were allocated by clinic day, not one by one, and completed the scales themselves. Only those who finished four weeks were analysed (67 of 78), and home practice was self-reported."
   },
   "review": {
-    "status": "draft",
-    "collector": "integrating-editor"
+    "status": "reviewed",
+    "collector": "integrating-editor",
+    "reviewer": "editorial-ai-findings-2",
+    "date": "2026-12-23",
+    "revision": "d036b9dfb8be3ed6d197c72348c50ba3cb023b2c6cdaa8bc9640b430285d1081"
   }
 }

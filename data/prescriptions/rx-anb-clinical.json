@@ -15,7 +15,10 @@
     "unmappedReason": "The published methods do not give the nostril order, any holds or a count. They refer to a separate handout for participants."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector-2"
+    "status": "reviewed",
+    "collector": "clinical-collector-2",
+    "reviewer": "editorial-ai-final-1",
+    "date": "2026-12-23",
+    "revision": "4939cf8508b89f1d4d9d7c0e0738c874f671737d635bce27701750e391df0a73"
   }
 }

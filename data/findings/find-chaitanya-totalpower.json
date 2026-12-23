@@ -12,7 +12,10 @@
     "id": "find-chaitanya-totalpower"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-final-1",
+    "date": "2026-12-23",
+    "revision": "63804767e55039e6a0bb4cdac51c12e1410d6ba598e94b724db178cc8297a6c2"
   }
 }

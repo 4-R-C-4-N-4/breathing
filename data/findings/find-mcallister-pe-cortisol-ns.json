@@ -12,7 +12,10 @@
     "id": "find-mcallister-pe-cortisol-ns"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-findings-2",
+    "date": "2026-12-23",
+    "revision": "06ee5a6c7d69cb77a50d83f8e99c82c10bb7de8e4934000d2863bb6c9a5c8949"
   }
 }

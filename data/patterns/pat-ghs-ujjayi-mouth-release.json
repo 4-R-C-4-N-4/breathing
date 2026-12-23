@@ -20,7 +20,10 @@
     ]
   },
   "review": {
-    "status": "draft",
-    "collector": "traditional-collector-2"
+    "status": "reviewed",
+    "collector": "traditional-collector-2",
+    "reviewer": "editorial-ai-asia-1",
+    "date": "2026-12-23",
+    "revision": "1259f47d9c265bf83d3752340ae010e9a79eec7b4a3b2db3c8a8ef7b1f3d13a9"
   }
 }

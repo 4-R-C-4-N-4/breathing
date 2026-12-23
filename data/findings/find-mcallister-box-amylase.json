@@ -12,7 +12,10 @@
     "id": "find-mcallister-box-amylase"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-findings-2",
+    "date": "2026-12-23",
+    "revision": "30d80acf1fec87fd72224101deb425607698a882cbe49c2bb0d710fb81942336"
   }
 }

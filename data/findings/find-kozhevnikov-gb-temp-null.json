@@ -12,7 +12,10 @@
     "limitations": "Uncontrolled within-subject observation with no comparison group; consistent with practitioners' own account that Gentle Breath maintains rather than raises heat, but the sample is only four meditators."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector-2"
+    "status": "reviewed",
+    "collector": "clinical-collector-2",
+    "reviewer": "editorial-ai-findings-1",
+    "date": "2026-12-23",
+    "revision": "523f1509e03901b2c47a10e3fc6f41918c60ffd5d61c0a4dafef0e8685f84382"
   }
 }

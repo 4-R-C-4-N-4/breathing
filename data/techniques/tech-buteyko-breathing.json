@@ -15,7 +15,10 @@
     ]
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector-2"
+    "status": "reviewed",
+    "collector": "clinical-collector-2",
+    "reviewer": "editorial-ai-studies-2",
+    "date": "2026-12-23",
+    "revision": "ca2f2ebf3f84678c1418b503437745a69563a0d3259eb0b9946035c4d3bd884a"
   }
 }

@@ -6,7 +6,10 @@
     "summary": "A linear mixed-effects model found the combined breathwork group had a significantly larger daily increase in positive affect than the mindfulness meditation group, with the benefit growing over more days of adherence."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector-2"
+    "status": "reviewed",
+    "collector": "clinical-collector-2",
+    "reviewer": "editorial-ai-studies-2",
+    "date": "2026-12-23",
+    "revision": "465f8967996776442f83c947ee93f962144a35fb9156ebc45c1f3eb4938d5e25"
   }
 }

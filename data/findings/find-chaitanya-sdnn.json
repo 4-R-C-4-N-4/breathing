@@ -12,7 +12,10 @@
     "id": "find-chaitanya-sdnn"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-findings-1",
+    "date": "2026-12-23",
+    "revision": "ce7e56d56a38da147d8bbf16b7aaa3ef9a8c7ec46b264b3c131d2089a8382c38"
   }
 }

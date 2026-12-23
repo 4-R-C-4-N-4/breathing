@@ -1,1 +1,29 @@
-{"record":{"id":"pat-ramacharaka-retained-breath","phases":[{"action":"inhale","route":"unspecified","sound":"unspecified"},{"action":"hold-after-inhale","route":"unspecified","sound":"unspecified"},{"action":"exhale","route":"mouth","sound":"unspecified"}]},"review":{"status":"draft","collector":"traditional-collector-3"}}
+{
+  "record": {
+    "id": "pat-ramacharaka-retained-breath",
+    "phases": [
+      {
+        "action": "inhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      },
+      {
+        "action": "hold-after-inhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      },
+      {
+        "action": "exhale",
+        "route": "mouth",
+        "sound": "unspecified"
+      }
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "collector": "traditional-collector-3",
+    "reviewer": "editorial-ai-west-1",
+    "date": "2026-12-23",
+    "revision": "8ebb38bda6c7bfb686f6194b30c87d4556f34a64dc2b3529c7ee11b5de172842"
+  }
+}

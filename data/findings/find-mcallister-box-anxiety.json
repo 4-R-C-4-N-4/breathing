@@ -12,7 +12,10 @@
     "id": "find-mcallister-box-anxiety"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-findings-2",
+    "date": "2026-12-23",
+    "revision": "654198715c14458f6735d388abd436200b8278d386a77d753eec1d424a0cad7e"
   }
 }

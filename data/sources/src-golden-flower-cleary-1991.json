@@ -15,7 +15,10 @@
     "doiReason": "Modern trade translation of a pre-modern text; publisher assigns no DOI."
   },
   "review": {
-    "status": "draft",
-    "collector": "traditional-collector-2"
+    "status": "reviewed",
+    "collector": "traditional-collector-2",
+    "reviewer": "editorial-ai-sources-2",
+    "date": "2026-12-23",
+    "revision": "24e4667511136533c3056d22f1051b6623077a0a3d669f79e8c65d005ae655bc"
   }
 }

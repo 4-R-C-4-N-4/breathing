@@ -12,7 +12,10 @@
     "id": "find-chaitanya-rmssd-ns"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-findings-1",
+    "date": "2026-12-23",
+    "revision": "9847c03c3608363f37f6d6a71b769c420cee1828a3e7c8cd5f898127106c081e"
   }
 }

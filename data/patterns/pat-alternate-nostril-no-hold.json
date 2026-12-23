@@ -1,1 +1,34 @@
-{"record":{"id":"pat-alternate-nostril-no-hold","phases":[{"action":"inhale","route":"left-nostril","sound":"unspecified"},{"action":"exhale","route":"right-nostril","sound":"unspecified"},{"action":"inhale","route":"right-nostril","sound":"unspecified"},{"action":"exhale","route":"left-nostril","sound":"unspecified"}]},"review":{"status":"draft","collector":"traditional-collector-3"}}
+{
+  "record": {
+    "id": "pat-alternate-nostril-no-hold",
+    "phases": [
+      {
+        "action": "inhale",
+        "route": "left-nostril",
+        "sound": "unspecified"
+      },
+      {
+        "action": "exhale",
+        "route": "right-nostril",
+        "sound": "unspecified"
+      },
+      {
+        "action": "inhale",
+        "route": "right-nostril",
+        "sound": "unspecified"
+      },
+      {
+        "action": "exhale",
+        "route": "left-nostril",
+        "sound": "unspecified"
+      }
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "collector": "traditional-collector-3",
+    "reviewer": "editorial-ai-west-1",
+    "date": "2026-12-23",
+    "revision": "d905a29cdf59a351e1dcabff327e032e67c1ae5929060bca0a4a8053ffd94ea4"
+  }
+}

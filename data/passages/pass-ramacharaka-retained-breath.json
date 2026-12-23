@@ -7,7 +7,10 @@
     "guruLinks": []
   },
   "review": {
-    "status": "draft",
-    "collector": "traditional-collector-3"
+    "status": "reviewed",
+    "collector": "traditional-collector-3",
+    "reviewer": "editorial-ai-west-1",
+    "date": "2026-12-23",
+    "revision": "fefc0758281b4b31f1a76ea539e3e3722713c86a1843c0670512e860592ec72e"
   }
 }

@@ -15,7 +15,10 @@
     "regulation": "observed"
   },
   "review": {
-    "status": "draft",
-    "collector": "traditional-collector-2"
+    "status": "reviewed",
+    "collector": "traditional-collector-2",
+    "reviewer": "editorial-ai-sources-2",
+    "date": "2026-12-23",
+    "revision": "593c703eca13f37525ef05dd9e9da532c60725fa79a6a8770db5b536d81ad946"
   }
 }

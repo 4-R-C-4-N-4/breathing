@@ -1,1 +1,44 @@
-{"record":{"id":"pat-liber-e-same-nostril-cycle-with-hold","phases":[{"action":"exhale","route":"left-nostril","sound":"unspecified"},{"action":"inhale","route":"left-nostril","sound":"unspecified"},{"action":"hold-after-inhale","route":"unspecified","sound":"unspecified"},{"action":"exhale","route":"right-nostril","sound":"unspecified"},{"action":"inhale","route":"right-nostril","sound":"unspecified"},{"action":"hold-after-inhale","route":"unspecified","sound":"unspecified"}]},"review":{"status":"draft","collector":"traditional-collector-3"}}
+{
+  "record": {
+    "id": "pat-liber-e-same-nostril-cycle-with-hold",
+    "phases": [
+      {
+        "action": "exhale",
+        "route": "left-nostril",
+        "sound": "unspecified"
+      },
+      {
+        "action": "inhale",
+        "route": "left-nostril",
+        "sound": "unspecified"
+      },
+      {
+        "action": "hold-after-inhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      },
+      {
+        "action": "exhale",
+        "route": "right-nostril",
+        "sound": "unspecified"
+      },
+      {
+        "action": "inhale",
+        "route": "right-nostril",
+        "sound": "unspecified"
+      },
+      {
+        "action": "hold-after-inhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      }
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "collector": "traditional-collector-3",
+    "reviewer": "editorial-ai-west-1",
+    "date": "2026-12-23",
+    "revision": "96adfa46c96af0253d2f7f81e3a334c84646633abdc2a3977aafbda835a287f9"
+  }
+}

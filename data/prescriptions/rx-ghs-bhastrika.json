@@ -25,7 +25,10 @@
     ]
   },
   "review": {
-    "status": "draft",
-    "collector": "traditional-collector-2"
+    "status": "reviewed",
+    "collector": "traditional-collector-2",
+    "reviewer": "editorial-ai-final-1",
+    "date": "2026-12-23",
+    "revision": "eb049f0b9e8a1500443f3f83343c26c7933eec88c5f9023db3987c5f2b48462d"
   }
 }

@@ -22,7 +22,10 @@
     "notes": "Counted in paces while walking, not seconds. It starts at 4 paces in and 4 out, then lengthens in steps to 24 and 24."
   },
   "review": {
-    "status": "draft",
-    "collector": "traditional-collector-3"
+    "status": "reviewed",
+    "collector": "traditional-collector-3",
+    "reviewer": "editorial-ai-final-1",
+    "date": "2026-12-23",
+    "revision": "fa1c863af339b459b422c15779d137afb4fea5771b6249744ed76110c3b9e166"
   }
 }

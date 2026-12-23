@@ -1,1 +1,24 @@
-{"record":{"id":"tech-ramacharaka-complete-breath","names":[{"text":"The Yogi Complete Breath","lang":"en","role":"preferred","passageId":"pass-ramacharaka-complete-breath"}],"lineages":["new-thought"],"settings":[]},"review":{"status":"draft","collector":"traditional-collector-3"}}
+{
+  "record": {
+    "id": "tech-ramacharaka-complete-breath",
+    "names": [
+      {
+        "text": "The Yogi Complete Breath",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-ramacharaka-complete-breath"
+      }
+    ],
+    "lineages": [
+      "new-thought"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "reviewed",
+    "collector": "traditional-collector-3",
+    "reviewer": "editorial-ai-west-1",
+    "date": "2026-12-23",
+    "revision": "103a3f4802b62706035efdf4fabe945c0db6909284a2f88c012d14a540bda3fc"
+  }
+}

@@ -15,7 +15,10 @@
     "doiReason": "Pre-modern translated text with no assigned DOI."
   },
   "review": {
-    "status": "draft",
-    "collector": "traditional-collector-2"
+    "status": "reviewed",
+    "collector": "traditional-collector-2",
+    "reviewer": "editorial-ai-asia-1",
+    "date": "2026-12-23",
+    "revision": "3b7cbe2f25e2a5f89ed0fc14ce83b151b58dc42e55192ac8b339f55688c0783c"
   }
 }

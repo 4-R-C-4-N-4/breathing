@@ -44,7 +44,10 @@
     ]
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector"
+    "status": "reviewed",
+    "collector": "clinical-collector",
+    "reviewer": "editorial-ai-protocols-1",
+    "date": "2026-12-23",
+    "revision": "61f0f8020bdf0a2a8dd53e00220aed614f6338ea3c65e0e69537492cefe168e8"
   }
 }

@@ -30,7 +30,10 @@
     "notes": "Four seconds a side, paced by a visual timer for five minutes just before a stress test. The paper does not say whether to breathe through the nose or mouth."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector-2"
+    "status": "reviewed",
+    "collector": "clinical-collector-2",
+    "reviewer": "editorial-ai-final-1",
+    "date": "2026-12-23",
+    "revision": "81cebd85a93e7f34bdd47076b49aea1583a6d2808a1b61b299ffe949f94e4a54"
   }
 }

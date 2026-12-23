@@ -12,7 +12,10 @@
     "id": "find-sighing-positive-affect"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-findings-1",
+    "date": "2026-12-23",
+    "revision": "6b96a3af895f92e729ebe05e99808e845495f630552b276f793b0f5ab0e7a0f4"
   }
 }

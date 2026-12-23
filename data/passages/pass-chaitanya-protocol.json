@@ -6,7 +6,10 @@
     "summary": "The resonance-breathing rate was found individually using the Lehrer and Gevirtz protocol; in this sample it settled at 6 to 6.5 breaths per minute. The intervention group then practiced 20 minutes of paced breathing at that rate daily, with no inhale-to-exhale split reported."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector-2"
+    "status": "reviewed",
+    "collector": "clinical-collector-2",
+    "reviewer": "editorial-ai-studies-2",
+    "date": "2026-12-23",
+    "revision": "ef5b3c005d26a3683da2a7cbf40bab69275494faf7e029cc0ef185765fe58d2f"
   }
 }

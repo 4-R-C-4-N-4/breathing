@@ -6,7 +6,10 @@
     "summary": "After three months the intervention group's median migraine attack frequency was lower than the control group's (12 vs 17, p=0.002) and its MIDAS score was lower (27.34 vs 33.96, p=0.003). Attack severity fell in both groups with no significant between-group difference (p=0.074)."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector-2"
+    "status": "reviewed",
+    "collector": "clinical-collector-2",
+    "reviewer": "editorial-ai-findings-1",
+    "date": "2026-12-23",
+    "revision": "4fbbd5e30d9537024bf486f62fb7dfc24048d94272c8ed0cded1fdd705ceb0ef"
   }
 }

@@ -12,7 +12,10 @@
     "id": "find-mcallister-box-hrv-ns"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-final-1",
+    "date": "2026-12-23",
+    "revision": "29be067cfdc6ff77350816af72a00615007e909b344868b6f7aa331a19d14b35"
   }
 }

@@ -6,7 +6,10 @@
     "summary": "The Buteyko course taught deliberate hypoventilation exercises and extended breath-holds after a normal exhalation (the control pause), repeated during a five-day group course and twice daily at home for 20 minutes over three months. The paper describes a breath-hold maneuver and reduced-volume breathing, not a timed inhale-exhale cycle."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector-2"
+    "status": "reviewed",
+    "collector": "clinical-collector-2",
+    "reviewer": "editorial-ai-studies-2",
+    "date": "2026-12-23",
+    "revision": "3c6d1e3f8fb51b971daf9b53d7c8185b0fa4d6bfb5c0a0bf355301573c91415e"
   }
 }

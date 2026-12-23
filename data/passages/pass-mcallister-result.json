@@ -6,7 +6,10 @@
     "summary": "Across the three randomized arms (normal breathing n=22, box breathing n=22, prolonged exhalation n=22), both box breathing and prolonged exhalation showed significant within-arm attenuation of the post-stressor rise in heart rate, state anxiety and salivary alpha-amylase, each driven by a significant treatment-by-time interaction. Direct post-stressor pairwise contrasts against normal breathing reached significance for heart rate and alpha-amylase with box breathing, and for alpha-amylase with prolonged exhalation, but not for heart rate or anxiety with prolonged exhalation, nor for anxiety with box breathing. Heart rate variability, cortisol and cognitive performance did not differ significantly across the three conditions."
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-findings-2",
+    "date": "2026-12-23",
+    "revision": "a6145e791097502203a11a47e1868a81d161b75c1058908a7c3e600406a7e9fc"
   }
 }

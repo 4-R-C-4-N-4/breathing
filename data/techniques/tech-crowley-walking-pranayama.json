@@ -1,1 +1,25 @@
-{"record":{"id":"tech-crowley-walking-pranayama","names":[{"text":"Walking Pranayama (Liber RU, Third Practice)","lang":"en","role":"preferred","passageId":"pass-liber-ru-third-practice"}],"lineages":["western-occult","thelema"],"settings":[]},"review":{"status":"draft","collector":"traditional-collector-3"}}
+{
+  "record": {
+    "id": "tech-crowley-walking-pranayama",
+    "names": [
+      {
+        "text": "Walking Pranayama (Liber RU, Third Practice)",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-liber-ru-third-practice"
+      }
+    ],
+    "lineages": [
+      "western-occult",
+      "thelema"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "reviewed",
+    "collector": "traditional-collector-3",
+    "reviewer": "editorial-ai-west-1",
+    "date": "2026-12-23",
+    "revision": "d3bc9f9320ac6a9e977499e390fed0a61f95970180c6974507986bd8a19761c4"
+  }
+}

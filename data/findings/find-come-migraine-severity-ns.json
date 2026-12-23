@@ -12,7 +12,10 @@
     "id": "find-come-migraine-severity-ns"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-findings-1",
+    "date": "2026-12-23",
+    "revision": "8899b5eb41623e6c9f8dffa7225b1511a63ac0bdc0cb7b00e733853aacc094f0"
   }
 }

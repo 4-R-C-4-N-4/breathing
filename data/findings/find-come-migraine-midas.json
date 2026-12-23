@@ -12,7 +12,10 @@
     "id": "find-come-migraine-midas"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-findings-1",
+    "date": "2026-12-23",
+    "revision": "c5ee90180c2dc3aa6320750a9d2954289361b4f7c3e376793de83e88737c5a4c"
   }
 }

@@ -12,7 +12,10 @@
     "id": "find-sighing-resprate"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-final-1",
+    "date": "2026-12-23",
+    "revision": "4a07ce848ce9ee75069760cb5e164a5fab00bc5fcf24f7a23fa67eefc6303fc0"
   }
 }

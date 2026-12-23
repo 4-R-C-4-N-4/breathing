@@ -6,7 +6,10 @@
     "summary": "The box-breathing group followed an equal 4-second inhale, 4-second hold, 4-second exhale, 4-second hold cycle for 5 minutes, paced by a visual prompt timer."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector-2"
+    "status": "reviewed",
+    "collector": "clinical-collector-2",
+    "reviewer": "editorial-ai-studies-2",
+    "date": "2026-12-23",
+    "revision": "680b87d1848125f10a00a6ab67ec11ee73ae42b268c048d928cc1364e1f91d86"
   }
 }

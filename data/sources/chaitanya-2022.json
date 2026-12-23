@@ -17,7 +17,10 @@
     "rights": "Original summary and bibliographic facts only. No paper text or figures reproduced."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector-2"
+    "status": "reviewed",
+    "collector": "clinical-collector-2",
+    "reviewer": "editorial-ai-studies-2",
+    "date": "2026-12-23",
+    "revision": "03e5dcecc8c35424ce5b45fda923327ce255ab26eb40bd8e5cc4f5b72f52aa83"
   }
 }

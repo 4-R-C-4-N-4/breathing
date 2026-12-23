@@ -12,7 +12,10 @@
     "id": "find-kuppusamy-pp-ns"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-findings-2",
+    "date": "2026-12-23",
+    "revision": "c1d12d44da84dc7d0d8e68c0efbf714d3896a5114c9d7c34220c734da74e8726"
   }
 }

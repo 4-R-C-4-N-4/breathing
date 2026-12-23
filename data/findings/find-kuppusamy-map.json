@@ -12,7 +12,10 @@
     "id": "find-kuppusamy-map"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-findings-2",
+    "date": "2026-12-23",
+    "revision": "0e523bf5f446c6201dcd2fb0e472c84a4780125168e90e149446d43b412335b4"
   }
 }

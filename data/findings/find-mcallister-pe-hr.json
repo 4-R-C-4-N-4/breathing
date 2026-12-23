@@ -12,7 +12,10 @@
     "id": "find-mcallister-pe-hr"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-findings-2",
+    "date": "2026-12-23",
+    "revision": "9f619febcffe5a9b25cd5871a518775a200f088ffc4f60c4b939cf88379502c2"
   }
 }

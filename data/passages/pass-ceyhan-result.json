@@ -6,7 +6,10 @@
     "summary": "Both groups improved on every scale. The change was larger with pursed-lip breathing for overall COPD impact (CAT, p = 0.002) and breathlessness (mMRC, p = 0.040). Quality of life (SGRQ) did not differ between the groups (group × time p = 0.154 for the total score)."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector-2"
+    "status": "reviewed",
+    "collector": "clinical-collector-2",
+    "reviewer": "editorial-ai-findings-2",
+    "date": "2026-12-23",
+    "revision": "36efdf17651cdd9df8bcd6038bf5b51e01be4779eb138d17ede846825a5f7c8a"
   }
 }

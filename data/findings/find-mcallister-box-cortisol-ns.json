@@ -12,7 +12,10 @@
     "id": "find-mcallister-box-cortisol-ns"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-findings-2",
+    "date": "2026-12-23",
+    "revision": "afea4eb25816c598e8d244a9c6fc871d8bca3f2e9abaf7b3d1a5e6864c378c3a"
   }
 }

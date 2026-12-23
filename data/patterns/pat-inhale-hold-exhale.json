@@ -20,7 +20,10 @@
     ]
   },
   "review": {
-    "status": "draft",
-    "collector": "integrating-editor"
+    "status": "reviewed",
+    "collector": "integrating-editor",
+    "reviewer": "editorial-ai-sources-2",
+    "date": "2026-12-23",
+    "revision": "25e77b7113956c5b3ab0fff6cc92be03bbb9c1c2178f6f0d3a0158c13bc75b13"
   }
 }

@@ -22,7 +22,10 @@
     "notes": "Counted in paces while walking, not seconds. The out breath is twice the in breath: 4 and 8 paces at first, lengthening to 12 and 24."
   },
   "review": {
-    "status": "draft",
-    "collector": "traditional-collector-3"
+    "status": "reviewed",
+    "collector": "traditional-collector-3",
+    "reviewer": "editorial-ai-final-1",
+    "date": "2026-12-23",
+    "revision": "d6a64ae313ae29227e1c5bc8b22354a4ec6464fcbebbd62283b7ea271c1308af"
   }
 }

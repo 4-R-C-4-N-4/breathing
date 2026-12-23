@@ -16,7 +16,10 @@
     "doiReason": "Mid-20th-century trade translation/compilation; publisher assigns no DOI."
   },
   "review": {
-    "status": "draft",
-    "collector": "traditional-collector-2"
+    "status": "reviewed",
+    "collector": "traditional-collector-2",
+    "reviewer": "editorial-ai-sources-2",
+    "date": "2026-12-23",
+    "revision": "5d7246b9dbddf1f06ff3c5fcff82125efe72d19fdf81e39d6dec01d6f88b3121"
   }
 }

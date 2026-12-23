@@ -12,7 +12,10 @@
     "id": "find-mcallister-box-hr"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-findings-2",
+    "date": "2026-12-23",
+    "revision": "cf50f4b4291d3c692046a2ec6c2a056c4b3e4bf228766178b4ac4dc6e521150e"
   }
 }

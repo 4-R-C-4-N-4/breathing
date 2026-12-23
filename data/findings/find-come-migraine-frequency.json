@@ -12,7 +12,10 @@
     "id": "find-come-migraine-frequency"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-findings-1",
+    "date": "2026-12-23",
+    "revision": "087738823d729bfc98133d5d27fea09994292b9df650ccb35bac41d0da3a9142"
   }
 }

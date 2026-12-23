@@ -12,7 +12,10 @@
     "limitations": "Patients were allocated by clinic day, not one by one, and completed the scales themselves. Only those who finished four weeks were analysed (67 of 78), and home practice was self-reported."
   },
   "review": {
-    "status": "draft",
-    "collector": "integrating-editor"
+    "status": "reviewed",
+    "collector": "integrating-editor",
+    "reviewer": "editorial-ai-findings-2",
+    "date": "2026-12-23",
+    "revision": "805d4c1a4493057f6ac8ecb0db488ea342f61bf4c9c67d9df8f92bdff24ef127"
   }
 }

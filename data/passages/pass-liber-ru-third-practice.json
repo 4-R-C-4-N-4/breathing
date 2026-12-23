@@ -1,2 +1,16 @@
-{"record":{"id":"pass-liber-ru-third-practice","sourceId":"src-crowley-liber-ru-1911","locator":"Liber RU vel Spiritus CCVI, §6 \"Third practice\"","summary":"During walking, the Zelator paces a mantra or count to his footfall and practises Pranayama without retention, beginning with an indrawing of the breath for 4 paces and a breathing out for 4 paces, gradually increasing to 6.6, 8.8, 12.12, 16.16 and 24.24 paces. He then practises \"in the proper proportion\" 4.8, 6.12, 8.16 and 12.24 (inhale to exhale as 1:2), and may afterward add a gradually increasing period of Kumbhakam (retention) to either series.",
-"guruLinks":[]},"review":{"status":"draft","collector":"traditional-collector-3"}}
+{
+  "record": {
+    "id": "pass-liber-ru-third-practice",
+    "sourceId": "src-crowley-liber-ru-1911",
+    "locator": "Liber RU vel Spiritus CCVI, §6 \"Third practice\"",
+    "summary": "During walking, the Zelator paces a mantra or count to his footfall and practises Pranayama without retention, beginning with an indrawing of the breath for 4 paces and a breathing out for 4 paces, gradually increasing to 6.6, 8.8, 12.12, 16.16 and 24.24 paces. He then practises \"in the proper proportion\" 4.8, 6.12, 8.16 and 12.24 (inhale to exhale as 1:2), and may afterward add a gradually increasing period of Kumbhakam (retention) to either series.",
+    "guruLinks": []
+  },
+  "review": {
+    "status": "reviewed",
+    "collector": "traditional-collector-3",
+    "reviewer": "editorial-ai-west-1",
+    "date": "2026-12-23",
+    "revision": "30924c50e0b2fedd2560e65923fb91ec63ed5329bcd4bdd524652f9754953404"
+  }
+}

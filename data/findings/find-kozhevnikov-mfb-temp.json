@@ -12,7 +12,10 @@
     "limitations": "No comparison group and only six meditators, so the rise cannot be attributed to the breathing alone. The practice also included visualisation."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector-2"
+    "status": "reviewed",
+    "collector": "clinical-collector-2",
+    "reviewer": "editorial-ai-findings-1",
+    "date": "2026-12-23",
+    "revision": "f1c97fb2f9798d5e6e10378ed2ddcc2431accab56af1d73a7c93bb21dc637520"
   }
 }

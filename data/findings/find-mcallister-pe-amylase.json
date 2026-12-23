@@ -12,7 +12,10 @@
     "id": "find-mcallister-pe-amylase"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-findings-2",
+    "date": "2026-12-23",
+    "revision": "3ea12cce625af0cfb095f7983a8bafa1221e0039a57a6cd9e98604d0cfcf50ee"
   }
 }

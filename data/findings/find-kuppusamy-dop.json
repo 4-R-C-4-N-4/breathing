@@ -12,7 +12,10 @@
     "id": "find-kuppusamy-dop"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-final-1",
+    "date": "2026-12-23",
+    "revision": "e506eec06ad7700327287b49e93b12b765d875b40edac1533b2b02362605219c"
   }
 }

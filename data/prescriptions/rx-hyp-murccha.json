@@ -14,7 +14,10 @@
     "notes": "The verse names Jalandhara Bandha at the end of the intake and a slow release but gives no numeric hold length."
   },
   "review": {
-    "status": "draft",
-    "collector": "traditional-collector-2"
+    "status": "reviewed",
+    "collector": "traditional-collector-2",
+    "reviewer": "editorial-ai-sources-2",
+    "date": "2026-12-23",
+    "revision": "a9f4ff5a151e2067cd90566d6ff717b21ce874c517136a77bcab10561d97d37c"
   }
 }

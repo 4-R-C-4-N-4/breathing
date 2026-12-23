@@ -12,7 +12,10 @@
     "id": "find-vierra-hrv-sd"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-findings-2",
+    "date": "2026-12-23",
+    "revision": "af9a502f2d36dbbddc9861fbef371ff56ce48fde097d6a934848f4523299e095"
   }
 }

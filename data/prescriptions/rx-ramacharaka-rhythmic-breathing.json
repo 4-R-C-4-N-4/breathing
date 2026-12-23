@@ -26,7 +26,10 @@
     "notes": "Counted in the practitioner’s own pulse beats, not seconds. Each hold is half as long as the breath in or out. The author later lengthens the breaths to about fifteen beats in the same proportion."
   },
   "review": {
-    "status": "draft",
-    "collector": "traditional-collector-3"
+    "status": "reviewed",
+    "collector": "traditional-collector-3",
+    "reviewer": "editorial-ai-final-1",
+    "date": "2026-12-23",
+    "revision": "cc7589176fdb810842cb1d636f5b18d771fdf47d810379c4dcc0656f7aaabb82"
   }
 }

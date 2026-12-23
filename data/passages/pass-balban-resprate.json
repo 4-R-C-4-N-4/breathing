@@ -6,7 +6,10 @@
     "summary": "The combined breathwork group's respiratory-rate slope fell significantly more than the mindfulness meditation group's; among individual arms, only cyclic sighing differed significantly from mindfulness meditation on this measure."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector-2"
+    "status": "reviewed",
+    "collector": "clinical-collector-2",
+    "reviewer": "editorial-ai-findings-1",
+    "date": "2026-12-23",
+    "revision": "7ce0b2c64fed7fc0051676438456c8d7eb6747f66e974b2eb01feacc58a1b620"
   }
 }

@@ -12,7 +12,10 @@
     "id": "find-vierra-sbp-sd"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-findings-2",
+    "date": "2026-12-23",
+    "revision": "2f2beb469b81431a1b6bb0258c696a61d4d2c0a09d3ec8a9de66f9b561b2ed3b"
   }
 }

@@ -6,7 +6,10 @@
     "summary": "Heart rate fell significantly after the Bhramari group's practice; the text and results table give this as p=0.006, while the abstract states p=0.001 for the same value. Mean arterial pressure, rate pressure product and double product also fell significantly in the Bhramari group and were marked as significantly different from the control group in the table. Pulse pressure fell but was not statistically significant (p=0.0592) either within the Bhramari group or against the control group."
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-findings-2",
+    "date": "2026-12-23",
+    "revision": "d792fab53b014b32a15c44153ba91275907ffc141eda8b8ec8fac320e8e4821c"
   }
 }

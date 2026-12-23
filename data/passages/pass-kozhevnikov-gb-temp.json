@@ -6,7 +6,10 @@
     "summary": "No elevation in core body temperature was observed among the four participants who performed only the Gentle Breath baseline or meditation condition; their final average temperature was 36.42 degrees C (SD 0.14), consistent with normal."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector-2"
+    "status": "reviewed",
+    "collector": "clinical-collector-2",
+    "reviewer": "editorial-ai-findings-1",
+    "date": "2026-12-23",
+    "revision": "ddebfc15e8e034466a0e59b67588eeefa277d2f9496fcd2921ba8988957ed1fe"
   }
 }

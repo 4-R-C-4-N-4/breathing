@@ -12,7 +12,10 @@
     "id": "find-vagedes-buteyko-fev1-ns"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-findings-2",
+    "date": "2026-12-23",
+    "revision": "f5d349b82278df234d9f7a7161ddda6f9cf8264a0f5c22d8ce405c6fbd2dac39"
   }
 }

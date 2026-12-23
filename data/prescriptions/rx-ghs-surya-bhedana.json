@@ -16,7 +16,10 @@
     "notes": "The breath in is always through the right nostril and the breath out through the left."
   },
   "review": {
-    "status": "draft",
-    "collector": "traditional-collector-2"
+    "status": "reviewed",
+    "collector": "traditional-collector-2",
+    "reviewer": "editorial-ai-final-1",
+    "date": "2026-12-23",
+    "revision": "05ca3d140a0fd8f212295ac8dbcfeca99bbe4a0a42d8165a19470697c2756751"
   }
 }

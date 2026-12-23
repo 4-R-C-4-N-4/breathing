@@ -15,7 +15,10 @@
     "notes": "The sūtras name three places where the breath can be stilled, plus a fourth beyond them. They give no counts."
   },
   "review": {
-    "status": "draft",
-    "collector": "traditional-collector-2"
+    "status": "reviewed",
+    "collector": "traditional-collector-2",
+    "reviewer": "editorial-ai-final-1",
+    "date": "2026-12-23",
+    "revision": "54b34c76667ab617933e4eda9deeeff5045a426afbb34bda2a1881d816ca30cb"
   }
 }

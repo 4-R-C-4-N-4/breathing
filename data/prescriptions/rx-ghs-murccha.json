@@ -15,7 +15,10 @@
     "notes": "Verse 83 is much briefer than the account in the Haṭha Yoga Pradīpikā."
   },
   "review": {
-    "status": "draft",
-    "collector": "traditional-collector-2"
+    "status": "reviewed",
+    "collector": "traditional-collector-2",
+    "reviewer": "editorial-ai-final-1",
+    "date": "2026-12-23",
+    "revision": "9df23398db0bfb0840bdf5ce11f07071eff4320acdf52ac13a0fe27020ccc6e4"
   }
 }

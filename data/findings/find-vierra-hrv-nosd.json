@@ -12,7 +12,10 @@
     "id": "find-vierra-hrv-nosd"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-final-1",
+    "date": "2026-12-23",
+    "revision": "da27f6b7d94316f737258f619597a45fd1ce3f9d3075245b34efd5a410322fab"
   }
 }

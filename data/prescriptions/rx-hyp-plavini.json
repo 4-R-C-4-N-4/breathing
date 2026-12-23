@@ -15,7 +15,10 @@
     "notes": "This translation describes only the result, not how to breathe."
   },
   "review": {
-    "status": "draft",
-    "collector": "traditional-collector-2"
+    "status": "reviewed",
+    "collector": "traditional-collector-2",
+    "reviewer": "editorial-ai-final-1",
+    "date": "2026-12-23",
+    "revision": "c2049d3c9659e07b52effa272334187bc17d04ea98649a4e3e433fc41b4ea8d0"
   }
 }

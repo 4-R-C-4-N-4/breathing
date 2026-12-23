@@ -6,7 +6,10 @@
     "summary": "The prolonged-exhalation group performed a deep inhalation through the nose for 3 seconds followed by a slow, controlled exhalation through pursed lips for 6 seconds, repeating this single breath once every 30 seconds for 5 minutes while breathing normally between prompted breaths."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector-2"
+    "status": "reviewed",
+    "collector": "clinical-collector-2",
+    "reviewer": "editorial-ai-studies-2",
+    "date": "2026-12-23",
+    "revision": "b5c11b5d8045f0af3780a1cbf891ce609d6b21fcad98a8f67f403e0fce25f890"
   }
 }

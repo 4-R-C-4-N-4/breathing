@@ -1,1 +1,29 @@
-{"record":{"id":"pat-ramacharaka-complete-breath","phases":[{"action":"inhale","route":"nose","sound":"unspecified"},{"action":"hold-after-inhale","route":"unspecified","sound":"unspecified"},{"action":"exhale","route":"unspecified","sound":"unspecified"}]},"review":{"status":"draft","collector":"traditional-collector-3"}}
+{
+  "record": {
+    "id": "pat-ramacharaka-complete-breath",
+    "phases": [
+      {
+        "action": "inhale",
+        "route": "nose",
+        "sound": "unspecified"
+      },
+      {
+        "action": "hold-after-inhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      },
+      {
+        "action": "exhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      }
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "collector": "traditional-collector-3",
+    "reviewer": "editorial-ai-west-1",
+    "date": "2026-12-23",
+    "revision": "a1a46d535e3c51ecba25a5d55c7d1b17d24af122c99627b5afaa19d45218ed5e"
+  }
+}

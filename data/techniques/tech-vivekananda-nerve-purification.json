@@ -1,1 +1,30 @@
-{"record":{"id":"tech-vivekananda-nerve-purification","names":[{"text":"Purification of the Nerves","lang":"en","role":"preferred","passageId":"pass-vivekananda-nerve-purification"},{"text":"Nāḍī Śuddhi","lang":"sa-Latn","role":"preferred","editorialReason":"Common transliterated name for this preparatory nostril-alternating practice in the wider Hatha/Raja Yoga literature; not Vivekananda's own wording, which does not name the exercise."}],"lineages":["modern-yoga"],"settings":[]},"review":{"status":"draft","collector":"traditional-collector-3"}}
+{
+  "record": {
+    "id": "tech-vivekananda-nerve-purification",
+    "names": [
+      {
+        "text": "Purification of the Nerves",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-vivekananda-nerve-purification"
+      },
+      {
+        "text": "Nāḍī Śuddhi",
+        "lang": "sa-Latn",
+        "role": "preferred",
+        "editorialReason": "Common transliterated name for this preparatory nostril-alternating practice in the wider Hatha/Raja Yoga literature; not Vivekananda's own wording, which does not name the exercise."
+      }
+    ],
+    "lineages": [
+      "modern-yoga"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "reviewed",
+    "collector": "traditional-collector-3",
+    "reviewer": "editorial-ai-west-1",
+    "date": "2026-12-23",
+    "revision": "cb44364aab381e64fb9242512fd7a2ec2592e5373b4eb2690542e9bb38c6ee42"
+  }
+}

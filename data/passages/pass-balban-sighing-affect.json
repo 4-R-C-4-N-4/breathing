@@ -6,7 +6,10 @@
     "summary": "Comparing each breathwork arm separately with mindfulness meditation, only cyclic sighing showed a significantly larger increase in positive affect than mindfulness meditation; the other two breathwork arms were numerically higher but not significantly different."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector-2"
+    "status": "reviewed",
+    "collector": "clinical-collector-2",
+    "reviewer": "editorial-ai-findings-1",
+    "date": "2026-12-23",
+    "revision": "993e50cc42301fe8f3b1176e91876713797026a38fa69355fd93b4f775d8a0b9"
   }
 }

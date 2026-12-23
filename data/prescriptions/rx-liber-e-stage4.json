@@ -26,7 +26,10 @@
     "notes": "Fourth stage: no hold, with 40 seconds out and 20 in on each side."
   },
   "review": {
-    "status": "draft",
-    "collector": "traditional-collector-3"
+    "status": "reviewed",
+    "collector": "traditional-collector-3",
+    "reviewer": "editorial-ai-final-1",
+    "date": "2026-12-23",
+    "revision": "ed0585b92ad6f296fb6fb7c15dda1c22d4a46991ff388d0d001855f22da9ef85"
   }
 }

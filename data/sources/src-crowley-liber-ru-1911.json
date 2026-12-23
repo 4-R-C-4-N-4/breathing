@@ -1,1 +1,22 @@
-{"record":{"id":"src-crowley-liber-ru-1911","kind":"text","title":"Liber RU vel Spiritus sub figurâ CCVI","creators":["Aleister Crowley"],"edition":"First published in The Equinox I(7), 1912; citation uses the Hermetic Library \"Technical Libers\" transcription","language":"en","url":"https://hermetic.com/crowley/libers/lib206","accessed":"2026-12-23","rights":"Bibliographic details and original summary only. Consult the linked edition for reuse terms."},"review":{"status":"draft","collector":"traditional-collector-3"}}
+{
+  "record": {
+    "id": "src-crowley-liber-ru-1911",
+    "kind": "text",
+    "title": "Liber RU vel Spiritus sub figurâ CCVI",
+    "creators": [
+      "Aleister Crowley"
+    ],
+    "edition": "First published in The Equinox I(7), 1912; citation uses the Hermetic Library \"Technical Libers\" transcription",
+    "language": "en",
+    "url": "https://hermetic.com/crowley/libers/lib206",
+    "accessed": "2026-12-23",
+    "rights": "Bibliographic details and original summary only. Consult the linked edition for reuse terms."
+  },
+  "review": {
+    "status": "reviewed",
+    "collector": "traditional-collector-3",
+    "reviewer": "editorial-ai-west-1",
+    "date": "2026-12-23",
+    "revision": "811c06f4951d9e63c95247403986111071d39a187ae5a0eef39fdd86dc1e60ce"
+  }
+}

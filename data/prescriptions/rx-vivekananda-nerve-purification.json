@@ -16,7 +16,10 @@
     "notes": "Vivekananda quotes this from Śaṅkarācārya as preparation for prāṇāyāma. It is done three or five times at each of four times of day: before dawn, midday, evening and midnight."
   },
   "review": {
-    "status": "draft",
-    "collector": "traditional-collector-3"
+    "status": "reviewed",
+    "collector": "traditional-collector-3",
+    "reviewer": "editorial-ai-final-1",
+    "date": "2026-12-23",
+    "revision": "38aaab2006c799c0914531eb8308afdddd41208fff9b5172b4d98f935c323246"
   }
 }

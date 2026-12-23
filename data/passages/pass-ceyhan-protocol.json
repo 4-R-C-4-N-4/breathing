@@ -6,7 +6,10 @@
     "summary": "Patients were trained to breathe in through the nose for 2 to 3 seconds, purse the lips, and exhale for 4 to 6 seconds without inflating the cheeks or tightening the abdomen, repeating for about 10 minutes with rest as needed."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector-2"
+    "status": "reviewed",
+    "collector": "clinical-collector-2",
+    "reviewer": "editorial-ai-studies-2",
+    "date": "2026-12-23",
+    "revision": "9e93c93f5f91bc92bf38c392f514163b9a416e32f09b05b4642b7fb60cdf0194"
   }
 }

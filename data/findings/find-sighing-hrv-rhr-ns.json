@@ -12,7 +12,10 @@
     "id": "find-sighing-hrv-rhr-ns"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-final-1",
+    "date": "2026-12-23",
+    "revision": "dc2610abb8d3395beab56deade84c4d13746d45c70d116601fb70824bac8bda1"
   }
 }

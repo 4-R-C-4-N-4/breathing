@@ -6,7 +6,10 @@
     "summary": "No significant changes were found in heart rate variability or resting heart rate over the course of the study in either the mindfulness meditation or breathwork groups, and no individual breathwork arm differed from mindfulness meditation on these measures."
   },
   "review": {
-    "status": "draft",
-    "collector": "clinical-collector-2"
+    "status": "reviewed",
+    "collector": "clinical-collector-2",
+    "reviewer": "editorial-ai-findings-1",
+    "date": "2026-12-23",
+    "revision": "a588dbf5a0051e5f07509ca0e2e909bf9a483ee226bb398235d228c1430f2056"
   }
 }

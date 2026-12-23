@@ -1,4 +1,6 @@
-# Phase 2 · corpus and browsing (in progress)
+# Phase 2 · corpus and browsing (pilot-2 ready, not published)
+
+- pilot-2: 38 techniques, 50 versions, 22 sources, 43 findings from 10 papers. Review rounds, corrections and gaps are in [research/pilot-2.md](research/pilot-2.md). The live site is still pilot-1 until Ivy approves the release.
 
 - Baseline: 14 techniques, 7 sources, 1 finding. Collectors work in `bm2-clinical`, `bm2-asia` and `bm2-west`; their records stay draft until a different agent has read the final text.
 - Reader: index grouped by tradition, shape, timing or name; facet filters with counts in the URL; tradition by breath-shape overview; breath line on every mapped entry (solid to scale, dashed order only). Labels are derived from recorded fields; The first cut kept BDF 0.1.

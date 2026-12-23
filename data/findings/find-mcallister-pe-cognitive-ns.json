@@ -12,7 +12,10 @@
     "id": "find-mcallister-pe-cognitive-ns"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-findings-2",
+    "date": "2026-12-23",
+    "revision": "58c862bd9f5837c8ba00223b4c242aac1fdcb8dd5256d7f6175c412cb644935b"
   }
 }

@@ -13,7 +13,10 @@
     "rights": "Public domain in the US (published before 1923). Bibliographic details and original summary only."
   },
   "review": {
-    "status": "draft",
-    "collector": "traditional-collector-3"
+    "status": "reviewed",
+    "collector": "traditional-collector-3",
+    "reviewer": "editorial-ai-sources-2",
+    "date": "2026-12-23",
+    "revision": "c5f7ed5b1238b811537b791b06fcd25eacf07b6caac5188d3e569342ae89b733"
   }
 }

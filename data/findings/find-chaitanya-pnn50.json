@@ -12,7 +12,10 @@
     "id": "find-chaitanya-pnn50"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-final-1",
+    "date": "2026-12-23",
+    "revision": "ea005ce7014e34daf62786cd36657d76026c5355a169d6020f8004e8bcf4aab5"
   }
 }

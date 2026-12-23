@@ -12,7 +12,10 @@
     "id": "find-mcallister-box-cognitive-ns"
   },
   "review": {
-    "status": "draft",
-    "collector": "findings-editor"
+    "status": "reviewed",
+    "collector": "findings-editor",
+    "reviewer": "editorial-ai-findings-2",
+    "date": "2026-12-23",
+    "revision": "1908fad3684a0d194dad2aa508fb560f9551fbe335107bc76556ca52f636fe10"
   }
 }

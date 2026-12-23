@@ -26,7 +26,10 @@
     "notes": "Second stage, tried once the first is easy: 30 seconds out and 15 in, through one nostril and then the other."
   },
   "review": {
-    "status": "draft",
-    "collector": "traditional-collector-3"
+    "status": "reviewed",
+    "collector": "traditional-collector-3",
+    "reviewer": "editorial-ai-final-1",
+    "date": "2026-12-23",
+    "revision": "520155118bc20079c315a93f4beaa66e39106ae207703163429231897038f500"
   }
 }

@@ -1,1 +1,24 @@
-{"record":{"id":"tech-ramacharaka-vocal-breath","names":[{"text":"The Yogi Vocal Breath","lang":"en","role":"preferred","passageId":"pass-ramacharaka-vocal-breath"}],"lineages":["new-thought"],"settings":[]},"review":{"status":"draft","collector":"traditional-collector-3"}}
+{
+  "record": {
+    "id": "tech-ramacharaka-vocal-breath",
+    "names": [
+      {
+        "text": "The Yogi Vocal Breath",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-ramacharaka-vocal-breath"
+      }
+    ],
+    "lineages": [
+      "new-thought"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "reviewed",
+    "collector": "traditional-collector-3",
+    "reviewer": "editorial-ai-west-1",
+    "date": "2026-12-23",
+    "revision": "c36bbad7b10544c505b52c037178f5f63914dc636b011821830b6d83c8dd5cb3"
+  }
+}
