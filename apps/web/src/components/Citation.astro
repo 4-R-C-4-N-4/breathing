@@ -1,0 +1,32 @@
+---
+// Renders one passage citation: locator, source, rights and any
+// verified Guru links. This is the only place readers see "why".
+interface GuruLink { url: string; label: string; relationship: string; }
+interface Passage { id: string; locator: string; summary: string; guruLinks?: GuruLink[]; }
+interface Source {
+  id: string; title: string; creators: string[]; edition: string;
+  translator?: string; url: string; language: string; rights: string; accessed: string;
+}
+interface Props { passage: Passage; source: Source; }
+const { passage, source } = Astro.props as Props;
+---
+<div class="citation">
+  <p class="locator">{source.title}, {passage.locator}</p>
+  <p>{passage.summary}</p>
+  <p class="rights">
+    {source.creators.join(', ')} · {source.edition}{source.translator ? `, trans. ${source.translator}` : ''}
+    · accessed {source.accessed} · {source.rights}
+  </p>
+  <p><a class="source-link" href={source.url} rel="noopener">Read the source →</a></p>
+  {passage.guruLinks && passage.guruLinks.length > 0 && (
+    <ul class="guru-links">
+      {passage.guruLinks.map((g) => (
+        <li>
+          <a href={g.url} rel="noopener">
+            {g.relationship === 'same-edition' ? 'Read in Guru' : 'Related reading'}: {g.label}
+          </a>
+        </li>
+      ))}
+    </ul>
+  )}
+</div>

@@ -1,0 +1,104 @@
+---
+import Layout from '../layouts/Layout.astro';
+import bundle from '../data/bundle.json';
+import { indexBundle, foldName } from '../lib/model.mjs';
+
+const idx = indexBundle(bundle);
+const sampleData = bundle.mode === 'fixture';
+
+const cards = bundle.techniques
+  .map((t) => {
+    const preferred = t.names.find((n) => n.role === 'preferred') || t.names[0];
+    const aliases = t.names.filter((n) => n !== preferred).map((n) => n.text);
+    return {
+      id: t.id,
+      preferred: preferred.text,
+      aliases,
+      lineages: t.lineages,
+      settings: t.settings,
+      folded: [preferred.text, ...aliases].map(foldName).join(' '),
+    };
+  })
+  .sort((a, b) => a.preferred.localeCompare(b.preferred));
+---
+<Layout title="Index" sampleData={sampleData} description="Search techniques by name, alias or transliteration.">
+  <h1>Breathmark</h1>
+  <p class="lede">
+    A comparative field guide to breathing practices across traditions, texts and studies.
+    Every entry traces to a cited passage. Search a name below, or browse the full list.
+  </p>
+
+  <form class="search-form" id="search-form" role="search">
+    <label class="js-only" for="q" style="position:absolute;left:-9999px;">Search names</label>
+    <input
+      type="search"
+      id="q"
+      name="q"
+      placeholder="Search a name, alias or transliteration…"
+      autocomplete="off"
+    />
+    <button type="button" id="clear-btn" class="clear-search">Clear search</button>
+  </form>
+
+  <p id="no-results" class="no-results" hidden>
+    No names matched. <button type="button" id="clear-inline">Clear search</button>
+  </p>
+
+  <ul class="card-list" id="card-list">
+    {cards.map((c) => (
+      <li class="card" data-folded={c.folded}>
+        <a class="card-title" href={`techniques/${c.id}/`}>{c.preferred}</a>
+        <div class="tags">
+          {c.lineages.map((l) => <span class="tag">{l}</span>)}
+          {c.settings.map((s) => <span class="tag">{s}</span>)}
+          {c.lineages.length === 0 && c.settings.length === 0 && <span class="tag">uncategorized</span>}
+        </div>
+        {c.aliases.length > 0 && <p class="aliases">Also: {c.aliases.join(' · ')}</p>}
+      </li>
+    ))}
+  </ul>
+</Layout>
+
+<script>
+  // Progressive enhancement only: the full list above already renders
+  // and links work with JavaScript disabled or failed.
+  const input = document.getElementById('q');
+  const items = Array.from(document.querySelectorAll('#card-list .card'));
+  const noResults = document.getElementById('no-results');
+  const clearBtn = document.getElementById('clear-btn');
+  const clearInline = document.getElementById('clear-inline');
+
+  function fold(text) {
+    return text
+      .normalize('NFKD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase()
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  function applyFilter() {
+    const term = fold(input.value);
+    let visible = 0;
+    for (const item of items) {
+      const match = term === '' || item.dataset.folded.includes(term);
+      item.hidden = !match;
+      if (match) visible += 1;
+    }
+    noResults.hidden = visible !== 0;
+    clearBtn.classList.toggle('visible', term !== '');
+  }
+
+  function clearSearch() {
+    input.value = '';
+    applyFilter();
+    input.focus();
+  }
+
+  if (input) {
+    input.addEventListener('input', applyFilter);
+    clearBtn.addEventListener('click', clearSearch);
+    clearInline.addEventListener('click', clearSearch);
+    document.getElementById('search-form').addEventListener('submit', (e) => e.preventDefault());
+  }
+</script>

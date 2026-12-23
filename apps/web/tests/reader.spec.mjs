@@ -1,0 +1,194 @@
+// Browser tests for the Breathmark reader.
+// Builds the fixture (and a synthetic catalog-mode bundle) then drives
+// a real Chromium via Playwright to exercise the behaviours required
+// by docs/spec.md's "Verification commands" / test:web section.
+
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import { createServer } from 'node:http';
+import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { chromium } from 'playwright';
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+const webDir = path.resolve(here, '..');
+const repoRoot = path.resolve(webDir, '..', '..');
+
+const MIME = {
+  '.html': 'text/html; charset=utf-8',
+  '.css': 'text/css; charset=utf-8',
+  '.js': 'text/javascript; charset=utf-8',
+  '.json': 'application/json; charset=utf-8',
+  '.svg': 'image/svg+xml',
+};
+
+function serveStatic(rootDir) {
+  return createServer(async (req, res) => {
+    let urlPath = decodeURIComponent(req.url.split('?')[0]);
+    if (urlPath.endsWith('/')) urlPath += 'index.html';
+    let filePath = path.join(rootDir, urlPath);
+    if (!filePath.startsWith(rootDir)) {
+      res.writeHead(403).end();
+      return;
+    }
+    try {
+      const body = await readFile(filePath);
+      const ext = path.extname(filePath);
+      res.writeHead(200, { 'content-type': MIME[ext] || 'application/octet-stream' });
+      res.end(body);
+    } catch {
+      res.writeHead(404).end('not found');
+    }
+  });
+}
+
+function listen(server) {
+  return new Promise((resolve) => {
+    server.listen(0, '127.0.0.1', () => resolve(server.address().port));
+  });
+}
+
+function close(server) {
+  return new Promise((resolve) => server.close(resolve));
+}
+
+test('reader: fixture preview behaves per spec', async (t) => {
+  // Build the fixture preview fresh.
+  execFileSync(process.execPath, [path.join(webDir, 'build.mjs'), '--fixture'], {
+    cwd: repoRoot,
+    stdio: 'inherit',
+  });
+
+  const previewRoot = path.join(repoRoot, 'preview');
+  assert(existsSync(path.join(previewRoot, 'breathing', 'index.html')), 'preview build produced index.html');
+
+  const server = serveStatic(previewRoot);
+  const port = await listen(server);
+  const base = `http://127.0.0.1:${port}/breathing/`;
+
+  const browser = await chromium.launch({
+    executablePath: process.env.CHROME_BIN || undefined,
+  });
+
+  try {
+    const page = await browser.newPage();
+
+    await t.test('direct nested load works without visiting the index first', async () => {
+      const res = await page.goto(`${base}techniques/tech-box/`, { waitUntil: 'load' });
+      assert.equal(res.status(), 200);
+      await assert.doesNotReject(page.waitForSelector('h1:has-text("Box breathing")'));
+    });
+
+    await t.test('fixture pages are visibly marked Sample data', async () => {
+      await page.goto(base, { waitUntil: 'load' });
+      const banner = await page.textContent('.sample-banner');
+      assert.match(banner, /Sample data/i);
+    });
+
+    await t.test('accented / diacritic search finds a plain-ascii query and vice versa', async () => {
+      await page.goto(base, { waitUntil: 'load' });
+      await page.fill('#q', 'prana');
+      const visibleTitles = await page.$$eval(
+        '#card-list .card:not([hidden]) .card-title',
+        (nodes) => nodes.map((n) => n.textContent.trim()),
+      );
+      assert(visibleTitles.includes('Box breathing'), 'folded search matches diacritic alias Prāṇa demo');
+      assert(visibleTitles.includes('Fourfold Breath'), 'folded search matches second diacritic alias');
+
+      await page.fill('#q', 'zzz-nonexistent');
+      const noResults = await page.isVisible('#no-results');
+      assert(noResults, 'an unmatched query shows the no-results message with Clear search');
+      await page.click('#clear-inline');
+      const inputValue = await page.inputValue('#q');
+      assert.equal(inputValue, '', 'Clear search empties the query');
+    });
+
+    await t.test('unknown timing renders as words, not equal-width segments', async () => {
+      await page.goto(`${base}techniques/tech-box/`, { waitUntil: 'load' });
+      const text = await page.textContent('body');
+      assert.match(text, /Timing not specified in the source/);
+      const svgCount = await page.$$eval('svg', (nodes) => nodes.length);
+      assert(svgCount >= 2, 'both the mapped and unmapped-timing diagram variants render');
+    });
+
+    await t.test('citation navigation: follow a pattern link to another name, then Back', async () => {
+      await page.goto(`${base}techniques/tech-box/`, { waitUntil: 'load' });
+      const sourceLink = page.locator('a.source-link').first();
+      assert(await sourceLink.count() > 0, 'a citation link to the external source is present');
+      await assert.doesNotReject(sourceLink.getAttribute('href'));
+
+      await page.click('a[href*="/patterns/pat-four/"]');
+      await page.waitForSelector('h1:has-text("Pattern")');
+      await page.click('a[href*="/techniques/tech-fourfold/"]');
+      await page.waitForSelector('h1:has-text("Fourfold Breath")');
+
+      await page.goBack();
+      await page.waitForSelector('h1:has-text("Pattern")');
+      await page.goBack();
+      await page.waitForSelector('h1:has-text("Box breathing")');
+    });
+
+    await t.test('no horizontal overflow at 360 CSS pixels, with search active', async () => {
+      await page.setViewportSize({ width: 360, height: 740 });
+      await page.goto(base, { waitUntil: 'load' });
+      await page.fill('#q', 'prāṇa');
+      const [scrollWidth, clientWidth] = await page.evaluate(() => [
+        document.documentElement.scrollWidth,
+        document.documentElement.clientWidth,
+      ]);
+      assert.equal(scrollWidth, clientWidth, `no horizontal overflow (scrollWidth=${scrollWidth}, clientWidth=${clientWidth})`);
+
+      await page.goto(`${base}techniques/tech-box/`, { waitUntil: 'load' });
+      const [sw2, cw2] = await page.evaluate(() => [
+        document.documentElement.scrollWidth,
+        document.documentElement.clientWidth,
+      ]);
+      assert.equal(sw2, cw2, 'technique page has no horizontal overflow at 360px');
+    });
+  } finally {
+    await browser.close();
+    await close(server);
+  }
+});
+
+test('reader: catalog-mode build contains no fixture content', async () => {
+  const tmpDir = path.join(repoRoot, '.tmp-test-catalog');
+  await rm(tmpDir, { recursive: true, force: true });
+  await mkdir(tmpDir, { recursive: true });
+
+  const fixture = JSON.parse(await readFile(path.join(repoRoot, 'fixtures', '0.1', 'example.json'), 'utf8'));
+  const catalogBundle = { ...fixture, mode: 'catalog', edition: 'test-catalog-edition' };
+  const bundlePath = path.join(tmpDir, 'breathmark.json');
+  await writeFile(bundlePath, JSON.stringify(catalogBundle));
+
+  execFileSync(
+    process.execPath,
+    [path.join(webDir, 'build.mjs'), '--bundle', path.relative(repoRoot, bundlePath)],
+    { cwd: repoRoot, stdio: 'inherit' },
+  );
+
+  const distRoot = path.join(repoRoot, 'dist');
+  const indexHtml = await readFile(path.join(distRoot, 'breathing', 'index.html'), 'utf8');
+  assert.doesNotMatch(indexHtml, /Sample data/i);
+
+  await rm(tmpDir, { recursive: true, force: true });
+});
+
+test('reader: a fixture-mode bundle is refused for production build', async () => {
+  let caught = null;
+  try {
+    execFileSync(
+      process.execPath,
+      [path.join(webDir, 'build.mjs'), '--bundle', 'fixtures/0.1/example.json'],
+      { cwd: repoRoot, stdio: 'pipe' },
+    );
+  } catch (err) {
+    caught = err;
+  }
+  assert(caught, 'build.mjs should exit non-zero when given a fixture-mode bundle for production');
+  const output = `${caught.stdout || ''}${caught.stderr || ''}`;
+  assert.match(output, /refus/i);
+});

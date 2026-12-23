@@ -1,0 +1,74 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import RhythmDiagram from '../../components/RhythmDiagram.astro';
+import bundle from '../../data/bundle.json';
+import { indexBundle, namesForPattern, rhythmKey, timingSummary, phaseWord, routeWord, soundWord } from '../../lib/model.mjs';
+
+export function getStaticPaths() {
+  return bundle.patterns.map((p) => ({ params: { id: p.id } }));
+}
+
+const idx = indexBundle(bundle);
+const { id } = Astro.params;
+const pattern = idx.patterns.get(id);
+const sampleData = bundle.mode === 'fixture';
+const names = namesForPattern(idx, pattern.id);
+
+const groups = new Map();
+for (const entry of names) {
+  const key = rhythmKey(entry.prescription) ?? '__unspecified__';
+  const list = groups.get(key) || [];
+  list.push(entry);
+  groups.set(key, list);
+}
+---
+<Layout title={`Pattern ${pattern.id}`} sampleData={sampleData} description="Every name attached to this mechanical pattern.">
+  <p class="breadcrumb"><a href="../../">Index</a> › Pattern</p>
+  <h1>Pattern · {pattern.id}</h1>
+  <p class="lede">
+    This page lists every name whose source describes this exact ordered sequence of
+    actions, routes and sounds — the shared mechanics, not a shared history.
+  </p>
+
+  <h2>Mechanics</h2>
+  <ol class="phase-words">
+    {pattern.phases.map((p) => (
+      <li>{phaseWord(p.action)}, {routeWord(p.route)}, {soundWord(p.sound)}</li>
+    ))}
+  </ol>
+
+  <h2>Names sharing this pattern</h2>
+  {[...groups.entries()].map(([key, entries]) => (
+    <div class="rhythm-group">
+      {key === '__unspecified__' ? (
+        <span class="match-note">Timing unspecified — rhythm not comparable</span>
+      ) : (
+        <span class="match-note">Same rhythm · ratio {key}</span>
+      )}
+      <ul class="name-list">
+        {entries.map((e) => (
+          <li>
+            <a href={`../../techniques/${e.technique.id}/`}>{e.displayName.text}</a>
+            <span class="role">{timingSummary(e.prescription.timing)}</span>
+          </li>
+        ))}
+      </ul>
+      <div class="diagram-wrap">
+        <RhythmDiagram
+          id={`${pattern.id}-${key}`}
+          title={`pattern ${pattern.id}`}
+          phases={pattern.phases}
+          values={key === '__unspecified__' ? null : entries[0].prescription.timing.values}
+        />
+      </div>
+    </div>
+  ))}
+
+  {groups.size > 1 && (
+    <p class="no-results" style="padding-top:0;">
+      These groups share mechanics but different recorded rhythms, or an unspecified rhythm
+      that cannot be compared to any other. Matching mechanics never implies a historical
+      link; see each technique's citations for what its source actually says.
+    </p>
+  )}
+</Layout>

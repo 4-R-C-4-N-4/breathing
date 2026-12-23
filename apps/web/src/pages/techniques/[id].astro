@@ -1,0 +1,86 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import RhythmDiagram from '../../components/RhythmDiagram.astro';
+import Citation from '../../components/Citation.astro';
+import bundle from '../../data/bundle.json';
+import { indexBundle, prescriptionsByPassage, timingSummary, routeWord, soundWord, phaseWord } from '../../lib/model.mjs';
+
+export function getStaticPaths() {
+  return bundle.techniques.map((t) => ({ params: { id: t.id } }));
+}
+
+const idx = indexBundle(bundle);
+const { id } = Astro.params;
+const technique = idx.techniques.get(id);
+const sampleData = bundle.mode === 'fixture';
+const preferred = technique.names.find((n) => n.role === 'preferred') || technique.names[0];
+const groups = prescriptionsByPassage(idx, technique);
+---
+<Layout title={preferred.text} sampleData={sampleData} description={`Breathmark entry for ${preferred.text}.`}>
+  <p class="breadcrumb"><a href="../../">Index</a> › Technique</p>
+  <h1>{preferred.text}</h1>
+  <div class="pill-row">
+    {technique.lineages.map((l) => <span class="pill">{l}</span>)}
+    {technique.settings.map((s) => <span class="pill">{s}</span>)}
+  </div>
+
+  <h2>Names</h2>
+  <ul class="name-list">
+    {technique.names.map((n) => (
+      <li>
+        {n.text}<span class="role">{n.role} · {n.lang}</span>
+        {n.editorialReason && <> — <em>{n.editorialReason}</em></>}
+      </li>
+    ))}
+  </ul>
+
+  <h2>Versions in the record</h2>
+  {[...groups.entries()].map(([passageId, rxs]) => {
+    const passage = idx.passages.get(passageId);
+    const source = idx.sources.get(passage.sourceId);
+    return (
+      <div>
+        <Citation passage={passage} source={source} />
+        {rxs.map((rx) => {
+          const pattern = rx.patternId ? idx.patterns.get(rx.patternId) : null;
+          const values = rx.timing && (rx.timing.kind === 'ratio' || rx.timing.kind === 'fixed-ms') ? rx.timing.values : null;
+          return (
+            <div class="version-block">
+              {pattern ? (
+                <>
+                  <div class="diagram-wrap">
+                    <RhythmDiagram id={rx.id} title={preferred.text} phases={pattern.phases} values={values} />
+                  </div>
+                  <dl>
+                    <dt>Pattern</dt>
+                    <dd><a href={`../../patterns/${pattern.id}/`}>{pattern.id}</a> — see other names sharing this pattern</dd>
+                    <dt>Timing</dt>
+                    <dd>{timingSummary(rx.timing)}</dd>
+                    <dt>Session</dt>
+                    <dd>
+                      {rx.session.repetitions ? `${rx.session.repetitions.value} ${rx.session.repetitions.unit}${rx.session.repetitions.value === 1 ? '' : 's'}` : 'Repetitions unspecified'}
+                      {' · '}
+                      {rx.session.duration ? `${rx.session.duration.value} ${rx.session.duration.unit}` : 'Duration unspecified'}
+                    </dd>
+                    <dt>Notes</dt>
+                    <dd>{rx.notes}</dd>
+                  </dl>
+                </>
+              ) : (
+                <>
+                  <p><strong>Unmapped.</strong> {rx.unmappedReason}</p>
+                  <dl>
+                    <dt>Timing</dt>
+                    <dd>{timingSummary(rx.timing)}</dd>
+                    <dt>Notes</dt>
+                    <dd>{rx.notes}</dd>
+                  </dl>
+                </>
+              )}
+            </div>
+          );
+        })}
+      </div>
+    );
+  })}
+</Layout>
