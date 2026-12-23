@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "pass-cuh-recovery-breathing",
+    "sourceId": "cuh-nhs-breathlessness",
+    "locator": "Section: 'Recovery breathing' / 'The 3Fs of recovery breathing'",
+    "summary": "When breathless or panicky, use a Fan on the face, lean Forward, and Focus on long breaths out, through pursed lips if that helps, breathing in through the nose and letting the out-breath run longer than the in-breath."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

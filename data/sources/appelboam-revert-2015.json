@@ -1,0 +1,23 @@
+{
+  "record": {
+    "id": "appelboam-revert-2015",
+    "kind": "paper",
+    "title": "Postural modification to the standard Valsalva manoeuvre for emergency treatment of supraventricular tachycardias (REVERT): a randomised controlled trial",
+    "creators": [
+      "Andrew Appelboam",
+      "Audrey Reuben",
+      "Celia Mann",
+      "et al."
+    ],
+    "edition": "The Lancet 386(10005):1747-1753 (2015)",
+    "doi": "10.1016/S0140-6736(15)61485-4",
+    "url": "https://www.thelancet.com/article/S0140-6736(15)61485-4/fulltext",
+    "language": "en",
+    "accessed": "2026-12-23",
+    "rights": "Original summary of methods and results table only. No figures reproduced."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

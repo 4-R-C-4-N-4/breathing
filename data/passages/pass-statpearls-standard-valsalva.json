@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "pass-statpearls-standard-valsalva",
+    "sourceId": "statpearls-valsalva-2024",
+    "locator": "Section: 'Technique or Treatment' / 'Standard Valsalva Maneuver'",
+    "summary": "The patient sits, lies supine, or semi-recumbent and performs a forced expiration against a closed glottis. The optimal combination for autonomic testing is 40 mm Hg of pressure sustained for 15 seconds, often performed by blowing into a tube connected to a manometer."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

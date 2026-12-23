@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "pass-acbt-protocol",
+    "sourceId": "cuh-nhs-acbt",
+    "locator": "Section: 'The three stages of ACBT'",
+    "summary": "Breathing control: relaxed nose-in, mouth-out breathing for one to two minutes. Thoracic expansion: a long slow breath in through the nose, held for up to five seconds, then breathed out through the mouth at a comfortable speed. Forced expiratory technique (huff): a slightly deeper breath in through the nose, then an open-mouth huff out as if steaming a mirror, one or two huffs before coughing."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

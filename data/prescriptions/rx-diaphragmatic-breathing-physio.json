@@ -1,0 +1,39 @@
+{
+  "record": {
+    "id": "rx-diaphragmatic-breathing-physio",
+    "techniqueId": "tech-diaphragmatic-breathing-physio",
+    "patternId": "pat-pursed-lip-breathing",
+    "passageId": "pass-royal-berkshire-diaphragmatic",
+    "timing": {
+      "kind": "ratio",
+      "values": [
+        4,
+        6
+      ],
+      "passageIds": [
+        "pass-royal-berkshire-diaphragmatic",
+        "pass-royal-berkshire-diaphragmatic"
+      ]
+    },
+    "session": {
+      "duration": {
+        "value": 5,
+        "unit": "minute",
+        "passageId": "pass-royal-berkshire-diaphragmatic"
+      },
+      "repetitions": null
+    },
+    "notes": "In for a count of 4 through the nose, out for a count of 6 through pursed lips, lying or seated with one hand on the chest and one below the ribs; practised 5 to 10 minutes during a rest period.",
+    "omissions": [
+      {
+        "kind": "other",
+        "description": "One hand rests on the upper chest and one below the ribs to feel that the chest stays still.",
+        "passageId": "pass-royal-berkshire-diaphragmatic"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

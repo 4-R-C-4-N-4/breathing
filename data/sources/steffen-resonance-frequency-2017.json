@@ -1,0 +1,23 @@
+{
+  "record": {
+    "id": "steffen-resonance-frequency-2017",
+    "kind": "paper",
+    "title": "The Impact of Resonance Frequency Breathing on Measures of Heart Rate Variability, Blood Pressure, and Mood",
+    "creators": [
+      "Patrick R. Steffen",
+      "Tara Austin",
+      "Andrew DeBarros",
+      "Timothy Brown"
+    ],
+    "edition": "Frontiers in Psychology 8:1980 (2017)",
+    "doi": "10.3389/fpsyg.2017.01980",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5575449",
+    "language": "en",
+    "accessed": "2026-12-23",
+    "rights": "Original summary of methods and results table only. No figures reproduced."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

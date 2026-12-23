@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-modified-valsalva",
+    "names": [
+      {
+        "text": "Modified Valsalva maneuver",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-revert-modified-valsalva"
+      }
+    ],
+    "lineages": [],
+    "settings": [
+      "clinical"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "techniqueId": "tech-diaphragmatic-breathing-physio",
+  "for": [
+    "lungs",
+    "calm"
+  ],
+  "summary": "Belly breathing in for 4, out for 6 through pursed lips.",
+  "steps": [
+    "Lie down with knees bent, or sit comfortably.",
+    "Put one hand on your chest, one below your ribs.",
+    "Breathe in through your nose for a count of 4, feeling your belly rise.",
+    "Breathe out through pursed lips for a count of 6, feeling your belly fall."
+  ],
+  "minutes": 5,
+  "stages": [
+    {
+      "repeat": 12,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 4,
+          "via": "nose",
+          "cue": "Belly rises"
+        },
+        {
+          "do": "out",
+          "seconds": 6,
+          "via": "mouth",
+          "cue": "Pursed lips out"
+        }
+      ]
+    }
+  ],
+  "note": "Keep your chest hand still; only the belly hand should move."
+}

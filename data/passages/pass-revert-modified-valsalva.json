@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "pass-revert-modified-valsalva",
+    "sourceId": "appelboam-revert-2015",
+    "locator": "Methods: 'Procedures'",
+    "summary": "Both groups performed a 40 mm Hg, 15-second standardised forced-expiration strain in a semi-recumbent position. The modified-Valsalva group was then immediately repositioned supine with passive leg raise for 15 seconds before returning to semi-recumbent; the standard group remained semi-recumbent throughout."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

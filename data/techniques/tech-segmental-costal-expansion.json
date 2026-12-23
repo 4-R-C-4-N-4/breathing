@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-segmental-costal-expansion",
+    "names": [
+      {
+        "text": "Segmental costal expansion breathing",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-segmental-expansion-protocol"
+      }
+    ],
+    "lineages": [
+      "physiotherapy"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

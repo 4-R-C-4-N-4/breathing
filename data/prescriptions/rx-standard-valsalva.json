@@ -1,0 +1,31 @@
+{
+  "record": {
+    "id": "rx-standard-valsalva",
+    "techniqueId": "tech-standard-valsalva",
+    "patternId": "pat-inhale-hold-exhale",
+    "passageId": "pass-statpearls-standard-valsalva",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": {
+        "value": 15,
+        "unit": "second",
+        "passageId": "pass-statpearls-standard-valsalva"
+      },
+      "repetitions": null
+    },
+    "notes": "40 mmHg of forced-expiration strain sustained for 15 seconds against a closed glottis is the stated optimal combination; the source gives a pressure and duration for the strain, not seconds for the breath in or out, so the pattern timing stays unspecified.",
+    "omissions": [
+      {
+        "kind": "muscular",
+        "description": "A sustained forced exhalation effort against a closed glottis, typically against resistance such as a tube and manometer.",
+        "passageId": "pass-statpearls-standard-valsalva"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

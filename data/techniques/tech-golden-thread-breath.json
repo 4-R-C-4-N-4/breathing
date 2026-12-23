@@ -1,0 +1,22 @@
+{
+  "record": {
+    "id": "tech-golden-thread-breath",
+    "names": [
+      {
+        "text": "Golden thread breath",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-golden-thread-breath"
+      }
+    ],
+    "lineages": [
+      "hatha-yoga",
+      "childbirth"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

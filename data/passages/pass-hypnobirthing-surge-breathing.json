@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "pass-hypnobirthing-surge-breathing",
+    "sourceId": "hypnobirthing-australia-breathing",
+    "locator": "Section: 'For the Surge Breathing'",
+    "summary": "For surge breathing, imagine filling an inner balloon while slowly drawing breath up through the nose for as long as comfortable, then breathing out again through the nose, directing the breath down as the balloon gently deflates."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

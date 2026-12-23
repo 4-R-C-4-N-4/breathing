@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "pass-bernardi-rosary-findings",
+    "sourceId": "bernardi-bmj-2001",
+    "locator": "Results",
+    "summary": "Baroreflex sensitivity increased significantly from 9.5 (SD 4.6) ms/mm Hg during free talking to 11.5 (SD 4.9) ms/mm Hg during recitation of the Ave Maria or the mantra (P<0.05), both of which slowed breathing to almost exactly 6 breaths per minute."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

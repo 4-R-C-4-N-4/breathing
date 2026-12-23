@@ -1,0 +1,33 @@
+{
+  "record": {
+    "id": "rx-rosary-mantra-breathing",
+    "techniqueId": "tech-rosary-mantra-breathing",
+    "patternId": "pat-mantra-exhale",
+    "passageId": "pass-bernardi-rosary-protocol",
+    "timing": {
+      "kind": "variable",
+      "rule": "Each cycle (a prayer phrase or mantra spoken freely, inhale through the nose then exhale while speaking) took close to 10 seconds, with no stated split between the in- and out-breath.",
+      "passageId": "pass-bernardi-rosary-protocol"
+    },
+    "session": {
+      "duration": {
+        "value": 6,
+        "unit": "minute",
+        "passageId": "pass-bernardi-rosary-protocol"
+      },
+      "repetitions": null
+    },
+    "notes": "Each cycle of the Ave Maria, or of the mantra 'om-mani-padme-om', recited freely without instructed pace, took close to 10 seconds and slowed breathing to about 6 breaths per minute; the 6-minute duration matches the paced-breathing comparison sequence in the same study.",
+    "omissions": [
+      {
+        "kind": "articulation",
+        "description": "A full prayer phrase (Ave Maria) or mantra is spoken aloud across the breath cycle.",
+        "passageId": "pass-bernardi-rosary-protocol"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

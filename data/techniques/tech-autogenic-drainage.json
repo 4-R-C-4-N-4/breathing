@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-autogenic-drainage",
+    "names": [
+      {
+        "text": "Autogenic drainage",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-autogenic-drainage-protocol"
+      }
+    ],
+    "lineages": [
+      "respiratory-therapy"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

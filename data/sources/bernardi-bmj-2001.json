@@ -1,0 +1,23 @@
+{
+  "record": {
+    "id": "bernardi-bmj-2001",
+    "kind": "paper",
+    "title": "Effect of rosary prayer and yoga mantras on autonomic cardiovascular rhythms: comparative study",
+    "creators": [
+      "Luciano Bernardi",
+      "Peter Sleight",
+      "Gabriele Bandinelli",
+      "et al."
+    ],
+    "edition": "BMJ 323(7327):1446-1449 (2001)",
+    "doi": "10.1136/bmj.323.7327.1446",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC61046/",
+    "language": "en",
+    "accessed": "2026-12-23",
+    "rights": "Original summary of methods and results table only. No figures reproduced."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

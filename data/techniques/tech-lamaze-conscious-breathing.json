@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-lamaze-conscious-breathing",
+    "names": [
+      {
+        "text": "Conscious breathing (Lamaze)",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-lamaze-conscious-breathing"
+      }
+    ],
+    "lineages": [
+      "childbirth"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

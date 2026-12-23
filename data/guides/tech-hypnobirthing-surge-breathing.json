@@ -1,0 +1,34 @@
+{
+  "techniqueId": "tech-hypnobirthing-surge-breathing",
+  "for": [
+    "pregnancy",
+    "calm"
+  ],
+  "summary": "Breathe up and over a surge like a gentle wave, nose only.",
+  "steps": [
+    "Relax your face and jaw completely.",
+    "Breathe in gently through your nose, filling slowly.",
+    "Picture an inner balloon filling as you rise toward the peak.",
+    "Breathe out through your nose, picturing the balloon deflating."
+  ],
+  "minutes": 5,
+  "stages": [
+    {
+      "repeat": 6,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 5,
+          "via": "nose",
+          "cue": "Balloon fills"
+        },
+        {
+          "do": "out",
+          "seconds": 5,
+          "via": "nose",
+          "cue": "Balloon softens"
+        }
+      ]
+    }
+  ]
+}

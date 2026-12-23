@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-recovery-breathing-breathlessness",
+    "names": [
+      {
+        "text": "Recovery breathing",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-cuh-recovery-breathing"
+      }
+    ],
+    "lineages": [
+      "respiratory-therapy"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

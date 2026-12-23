@@ -1,0 +1,19 @@
+{
+  "record": {
+    "id": "george-eliot-nhs-pursed-lip",
+    "kind": "text",
+    "title": "Pursed Lip Breathing",
+    "creators": [
+      "George Eliot Hospital NHS Trust"
+    ],
+    "edition": "George Eliot Hospital patient leaflet",
+    "language": "en",
+    "url": "https://www.geh.nhs.uk/patients-and-visitors/patients/patient-leaflets/pursed-lip-breathing",
+    "accessed": "2026-12-23",
+    "rights": "Original summary only. No leaflet text reproduced."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

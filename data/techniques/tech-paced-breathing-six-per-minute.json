@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-paced-breathing-six-per-minute",
+    "names": [
+      {
+        "text": "Paced breathing at six breaths per minute",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-bernardi-rosary-protocol"
+      }
+    ],
+    "lineages": [],
+    "settings": [
+      "clinical"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

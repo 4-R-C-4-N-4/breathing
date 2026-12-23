@@ -1,0 +1,16 @@
+{
+  "record": {
+    "id": "pat-reverse-valsalva-inhale",
+    "phases": [
+      {
+        "action": "inhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

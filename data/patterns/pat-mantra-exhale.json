@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "pat-mantra-exhale",
+    "phases": [
+      {
+        "action": "inhale",
+        "route": "nose",
+        "sound": "unspecified"
+      },
+      {
+        "action": "exhale",
+        "route": "mouth",
+        "sound": "audible"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

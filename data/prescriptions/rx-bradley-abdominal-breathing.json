@@ -1,0 +1,27 @@
+{
+  "record": {
+    "id": "rx-bradley-abdominal-breathing",
+    "techniqueId": "tech-bradley-abdominal-breathing",
+    "patternId": "pat-hesychast-phrase-breath",
+    "passageId": "pass-bradley-abdominal-breathing",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "The source names 'deep and complete relaxation and abdominal breathing' as one of the six needs of the labouring woman, taught with a coach, but gives no counts, route or sequence, so timing is unspecified.",
+    "omissions": [
+      {
+        "kind": "other",
+        "description": "Taught alongside full-body relaxation and a coach who guides the mother's response.",
+        "passageId": "pass-bradley-abdominal-breathing"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

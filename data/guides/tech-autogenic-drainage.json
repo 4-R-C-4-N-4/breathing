@@ -1,0 +1,38 @@
+{
+  "techniqueId": "tech-autogenic-drainage",
+  "for": [
+    "lungs"
+  ],
+  "summary": "Quiet breaths at different depths to move mucus without coughing.",
+  "steps": [
+    "Sit upright or lie on your side.",
+    "Breathe in gently through your nose and hold for 3 seconds.",
+    "Breathe out through your mouth like a forceful sigh, lips in an O shape.",
+    "Repeat, taking slightly bigger breaths as you feel or hear crackling, then huff and cough."
+  ],
+  "rounds": 10,
+  "stages": [
+    {
+      "repeat": 10,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 2,
+          "via": "nose",
+          "cue": "Gentle breath in"
+        },
+        {
+          "do": "hold",
+          "seconds": 3
+        },
+        {
+          "do": "out",
+          "seconds": 3,
+          "via": "mouth",
+          "cue": "Forceful sigh"
+        }
+      ]
+    }
+  ],
+  "note": "Try not to cough until secretions feel high in your chest."
+}

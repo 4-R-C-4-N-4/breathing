@@ -1,0 +1,29 @@
+{
+  "record": {
+    "id": "rx-autogenic-drainage",
+    "techniqueId": "tech-autogenic-drainage",
+    "patternId": "pat-autogenic-drainage-breath",
+    "passageId": "pass-autogenic-drainage-protocol",
+    "timing": {
+      "kind": "variable",
+      "rule": "Breathe in gently through the nose to the needed lung volume, hold for a count of three, then sigh out forcefully through an 'o'-shaped mouth; only the hold has a stated count.",
+      "passageId": "pass-autogenic-drainage-protocol"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "Breathe in gently to the needed lung volume, hold for a count of three, then sigh out forcefully through an 'o'-shaped mouth; the hold is the only counted value given, repeated at low, then medium, then high lung volumes until a huff and cough are needed.",
+    "omissions": [
+      {
+        "kind": "other",
+        "description": "Breaths are repeated at increasing lung volume (low, then medium, then high) depending on where crackles are heard, ending with a huff and cough.",
+        "passageId": "pass-autogenic-drainage-protocol"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

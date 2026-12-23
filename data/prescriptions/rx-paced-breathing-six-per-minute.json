@@ -1,0 +1,33 @@
+{
+  "record": {
+    "id": "rx-paced-breathing-six-per-minute",
+    "techniqueId": "tech-paced-breathing-six-per-minute",
+    "patternId": "pat-hesychast-phrase-breath",
+    "passageId": "pass-bernardi-rosary-protocol",
+    "timing": {
+      "kind": "variable",
+      "rule": "Paced by an electronic metronome and visual signal at 6 breaths per minute (one full breath every 10 seconds); the source does not split the 10 seconds between the in- and out-breath.",
+      "passageId": "pass-bernardi-rosary-protocol"
+    },
+    "session": {
+      "duration": {
+        "value": 6,
+        "unit": "minute",
+        "passageId": "pass-bernardi-rosary-protocol"
+      },
+      "repetitions": null
+    },
+    "notes": "Breathing was paced by an electronic metronome and a visual signal at 6 breaths per minute (one full breath every 10 seconds) for 6 minutes; the source does not split the 10 seconds between the in- and out-breath, so the even 5/5 split is this record's own even division, not a stated value.",
+    "omissions": [
+      {
+        "kind": "other",
+        "description": "Paced by an external metronome and visual signal rather than by mental count.",
+        "passageId": "pass-bernardi-rosary-protocol"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

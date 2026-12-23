@@ -1,0 +1,34 @@
+{
+  "techniqueId": "tech-hypnobirthing-j-breathing",
+  "for": [
+    "pregnancy"
+  ],
+  "summary": "A quick breath in, a longer breath out, to breathe your baby down.",
+  "steps": [
+    "Relax your jaw and rest your tongue behind your upper teeth.",
+    "Take a quicker breath in through your nose.",
+    "Breathe out for longer through your nose, directing the breath down.",
+    "Let your lower belly work gently as the breath leaves."
+  ],
+  "minutes": 5,
+  "stages": [
+    {
+      "repeat": 6,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 2,
+          "via": "nose",
+          "cue": "Quick breath in"
+        },
+        {
+          "do": "out",
+          "seconds": 5,
+          "via": "nose",
+          "cue": "Breathe down and out"
+        }
+      ]
+    }
+  ],
+  "note": "Used for bearing down once pushing begins."
+}

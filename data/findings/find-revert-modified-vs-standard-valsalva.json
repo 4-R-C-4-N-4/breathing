@@ -1,0 +1,18 @@
+{
+  "record": {
+    "id": "find-revert-modified-vs-standard-valsalva",
+    "prescriptionId": "rx-modified-valsalva",
+    "passageId": "pass-revert-findings",
+    "population": "Intention-to-treat, randomised adults with supraventricular tachycardia presenting to UK emergency departments (214 per group).",
+    "sampleSize": 428,
+    "comparator": "Standard semi-recumbent Valsalva manoeuvre (40 mmHg, 15 s strain, no leg raise).",
+    "outcome": "Return to sinus rhythm at 1 minute after the manoeuvre.",
+    "timepoint": "1 minute after the intervention.",
+    "result": "43% (93/214) with the modified manoeuvre vs 17% (37/214) with the standard manoeuvre reverted to sinus rhythm (adjusted OR 3.7, 95% CI 2.3-5.8, p<0.0001).",
+    "limitations": "Treating clinicians were not masked to allocation; outcome assessment was confirmed by a masked investigator from ECG."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

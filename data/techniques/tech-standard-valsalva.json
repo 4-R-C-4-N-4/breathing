@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-standard-valsalva",
+    "names": [
+      {
+        "text": "Standard Valsalva maneuver",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-statpearls-standard-valsalva"
+      }
+    ],
+    "lineages": [],
+    "settings": [
+      "clinical"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

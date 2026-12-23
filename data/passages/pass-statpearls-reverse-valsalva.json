@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "pass-statpearls-reverse-valsalva",
+    "sourceId": "statpearls-valsalva-2024",
+    "locator": "Section: 'Technique or Treatment' / 'Reverse Valsalva Maneuver'",
+    "summary": "Sitting, the patient is asked to inhale against resistance for 10 seconds while keeping the nose pinched and the mouth closed tightly, increasing vagal tone; if effective it resolves supraventricular tachycardia within 15 seconds."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

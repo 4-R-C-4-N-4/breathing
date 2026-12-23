@@ -1,0 +1,41 @@
+{
+  "techniqueId": "tech-modified-valsalva",
+  "for": [
+    "heart"
+  ],
+  "summary": "A strain followed by lying flat with legs raised, to reset a racing heart.",
+  "steps": [
+    "Sit semi-reclined.",
+    "Take a breath in, then bear down and hold for 15 seconds.",
+    "Immediately lie flat and have your legs lifted for 15 seconds.",
+    "Sit back up slowly and rest."
+  ],
+  "rounds": 1,
+  "stages": [
+    {
+      "repeat": 1,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 2
+        },
+        {
+          "do": "hold",
+          "seconds": 15,
+          "cue": "Bear down"
+        }
+      ]
+    },
+    {
+      "repeat": 1,
+      "phases": [
+        {
+          "do": "rest",
+          "seconds": 15,
+          "cue": "Lie flat, legs up"
+        }
+      ]
+    }
+  ],
+  "note": "More effective than the standard strain alone in a clinical trial; repeat once if it does not work the first time."
+}

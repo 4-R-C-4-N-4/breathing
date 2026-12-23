@@ -1,0 +1,33 @@
+{
+  "techniqueId": "tech-bradley-abdominal-breathing",
+  "for": [
+    "pregnancy",
+    "calm"
+  ],
+  "summary": "Deep, slow belly breathing to relax fully through labour.",
+  "steps": [
+    "Lie back or recline somewhere dim and quiet.",
+    "Close your eyes and soften your whole body.",
+    "Breathe in deeply, feeling your belly rise.",
+    "Breathe out slowly and let go of any tension."
+  ],
+  "minutes": 5,
+  "stages": [
+    {
+      "repeat": 8,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 4,
+          "cue": "Belly rises"
+        },
+        {
+          "do": "out",
+          "seconds": 5,
+          "cue": "Let go"
+        }
+      ]
+    }
+  ],
+  "note": "Best practised lying back with a coach or partner close by."
+}

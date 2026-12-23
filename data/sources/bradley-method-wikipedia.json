@@ -1,0 +1,19 @@
+{
+  "record": {
+    "id": "bradley-method-wikipedia",
+    "kind": "text",
+    "title": "Bradley method of natural childbirth",
+    "creators": [
+      "Wikipedia contributors"
+    ],
+    "edition": "Wikipedia, retrieved 2026-12-23",
+    "language": "en",
+    "url": "https://en.wikipedia.org/wiki/Bradley_method_of_natural_childbirth",
+    "accessed": "2026-12-23",
+    "rights": "Original summary only. No article text reproduced."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

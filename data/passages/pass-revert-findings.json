@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "pass-revert-findings",
+    "sourceId": "appelboam-revert-2015",
+    "locator": "Findings",
+    "summary": "37 of 214 (17%) participants assigned to the standard Valsalva manoeuvre achieved sinus rhythm at one minute, compared with 93 of 214 (43%) assigned to the modified Valsalva manoeuvre (adjusted odds ratio 3.7, 95% CI 2.3-5.8, p<0.0001)."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-diaphragmatic-breathing-physio",
+    "names": [
+      {
+        "text": "Diaphragmatic breathing",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-royal-berkshire-diaphragmatic"
+      }
+    ],
+    "lineages": [
+      "physiotherapy"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

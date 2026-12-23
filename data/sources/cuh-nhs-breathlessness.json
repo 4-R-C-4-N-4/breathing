@@ -1,0 +1,19 @@
+{
+  "record": {
+    "id": "cuh-nhs-breathlessness",
+    "kind": "text",
+    "title": "Leaflet 3: Breathing techniques to ease breathlessness",
+    "creators": [
+      "Cambridge University Hospitals NHS Foundation Trust"
+    ],
+    "edition": "CUH patient information leaflet",
+    "language": "en",
+    "url": "https://www.cuh.nhs.uk/patient-information/breathing-techniques-to-ease-breathlessness/",
+    "accessed": "2026-12-23",
+    "rights": "Original summary only. No leaflet text reproduced."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

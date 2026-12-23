@@ -1,0 +1,29 @@
+{
+  "record": {
+    "id": "rx-hypnobirthing-surge-breathing",
+    "techniqueId": "tech-hypnobirthing-surge-breathing",
+    "patternId": "pat-coherent-breathing",
+    "passageId": "pass-hypnobirthing-surge-breathing",
+    "timing": {
+      "kind": "variable",
+      "rule": "Draw the in-breath up through the nose for as long as is comfortable, then breathe out through the nose for a similar unhurried length as the surge passes.",
+      "passageId": "pass-hypnobirthing-surge-breathing"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "Used through a surge (contraction); no counted timing is given, only that the in-breath should be slow and the out-breath unhurried.",
+    "omissions": [
+      {
+        "kind": "visualisation",
+        "description": "Imagine filling and gently deflating an inner balloon, or riding over a wave.",
+        "passageId": "pass-hypnobirthing-surge-breathing"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

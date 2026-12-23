@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-postpartum-diaphragmatic-breathing",
+    "names": [
+      {
+        "text": "Postpartum diaphragmatic breathing",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-postpartum-diaphragmatic-breathing"
+      }
+    ],
+    "lineages": [
+      "physiotherapy"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

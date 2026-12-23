@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-resonance-frequency-breathing",
+    "names": [
+      {
+        "text": "Resonance frequency breathing",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-resonance-frequency-protocol"
+      }
+    ],
+    "lineages": [],
+    "settings": [
+      "clinical"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

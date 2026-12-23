@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "pass-bradley-abdominal-breathing",
+    "sourceId": "bradley-method-wikipedia",
+    "locator": "Section: 'Principles'",
+    "summary": "Robert Bradley's method is built on 'the six needs of the labouring woman', including deep and complete relaxation and abdominal breathing, taught alongside a coach's support, to help women labour without drugs."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

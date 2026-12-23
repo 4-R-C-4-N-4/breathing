@@ -1,0 +1,19 @@
+{
+  "record": {
+    "id": "royal-berkshire-diaphragmatic-breathing",
+    "kind": "text",
+    "title": "Diaphragmatic breathing technique",
+    "creators": [
+      "Royal Berkshire NHS Foundation Trust"
+    ],
+    "edition": "RBFT Rheumatology (Occupational Therapy) patient leaflet, January 2026",
+    "language": "en",
+    "url": "https://www.royalberkshire.nhs.uk/media/o3enkdmc/diaphragmatic-breathing-technique_jan26.pdf",
+    "accessed": "2026-12-23",
+    "rights": "Original summary only. No leaflet text reproduced."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

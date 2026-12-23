@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-rosary-mantra-breathing",
+    "names": [
+      {
+        "text": "Rosary and mantra breathing",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-bernardi-rosary-protocol"
+      }
+    ],
+    "lineages": [],
+    "settings": [
+      "clinical"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

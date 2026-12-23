@@ -1,0 +1,27 @@
+{
+  "record": {
+    "id": "rx-lamaze-conscious-breathing",
+    "techniqueId": "tech-lamaze-conscious-breathing",
+    "patternId": "pat-hesychast-phrase-breath",
+    "passageId": "pass-lamaze-conscious-breathing",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "The source explicitly says there is no single right pace, route or sound; slow, deep breathing through a contraction is offered as a default, with faster shallow panting as labour progresses. No count is given, so the timing and routes are left unspecified rather than invented.",
+    "omissions": [
+      {
+        "kind": "movement",
+        "description": "Often paired with swaying, rocking or changing position through a contraction.",
+        "passageId": "pass-lamaze-conscious-breathing"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

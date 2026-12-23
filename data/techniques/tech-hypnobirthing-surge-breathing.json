@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-hypnobirthing-surge-breathing",
+    "names": [
+      {
+        "text": "Surge breathing (hypnobirthing)",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-hypnobirthing-surge-breathing"
+      }
+    ],
+    "lineages": [
+      "childbirth"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "record": {
+    "id": "rx-recovery-breathing-breathlessness",
+    "techniqueId": "tech-recovery-breathing-breathlessness",
+    "patternId": "pat-pursed-lip-breathing",
+    "passageId": "pass-cuh-recovery-breathing",
+    "timing": {
+      "kind": "variable",
+      "rule": "Breathe in through the nose, then let the breath out run longer than the breath in, through pursed lips if helpful.",
+      "passageId": "pass-cuh-recovery-breathing"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "Used when breathless or panicky: fan the face, lean forward, and focus on a longer breath out. No counts are given, only that out should outlast in.",
+    "omissions": [
+      {
+        "kind": "movement",
+        "description": "Lean forward, supported, and use a hand-held fan on the face.",
+        "passageId": "pass-cuh-recovery-breathing"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

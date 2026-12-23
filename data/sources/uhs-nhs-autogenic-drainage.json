@@ -1,0 +1,19 @@
+{
+  "record": {
+    "id": "uhs-nhs-autogenic-drainage",
+    "kind": "text",
+    "title": "Autogenic drainage - patient information",
+    "creators": [
+      "University Hospital Southampton NHS Foundation Trust"
+    ],
+    "edition": "UHS patient information factsheet 749, version 3",
+    "language": "en",
+    "url": "https://www.uhs.nhs.uk/Media/UHS-website-2019/Patientinformation/Respiratory/Autogenic-drainage-749-PIL.pdf",
+    "accessed": "2026-12-23",
+    "rights": "Original summary only. No leaflet text reproduced."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

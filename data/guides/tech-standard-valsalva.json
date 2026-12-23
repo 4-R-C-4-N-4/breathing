@@ -1,0 +1,35 @@
+{
+  "techniqueId": "tech-standard-valsalva",
+  "for": [
+    "heart"
+  ],
+  "summary": "A firm, timed strain used to help calm a racing heart.",
+  "steps": [
+    "Sit or lie semi-reclined.",
+    "Take a breath in.",
+    "Bear down and hold the strain for 15 seconds, as if blowing into a straw.",
+    "Release and breathe out, then rest."
+  ],
+  "rounds": 1,
+  "stages": [
+    {
+      "repeat": 1,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 2
+        },
+        {
+          "do": "hold",
+          "seconds": 15,
+          "cue": "Bear down"
+        },
+        {
+          "do": "out",
+          "seconds": 3
+        }
+      ]
+    }
+  ],
+  "note": "Known in medicine as a vagal manoeuvre for a racing heart; it is not a breathing exercise to try alone for new or severe symptoms."
+}

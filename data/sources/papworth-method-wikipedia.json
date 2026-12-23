@@ -1,0 +1,19 @@
+{
+  "record": {
+    "id": "papworth-method-wikipedia",
+    "kind": "text",
+    "title": "Papworth method",
+    "creators": [
+      "Wikipedia contributors"
+    ],
+    "edition": "Wikipedia, retrieved 2026-12-23",
+    "language": "en",
+    "url": "https://en.wikipedia.org/wiki/Papworth_method",
+    "accessed": "2026-12-23",
+    "rights": "Original summary only. No article text reproduced."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

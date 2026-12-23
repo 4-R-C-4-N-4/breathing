@@ -1,0 +1,33 @@
+{
+  "techniqueId": "tech-recovery-breathing-breathlessness",
+  "for": [
+    "lungs"
+  ],
+  "summary": "Fan, lean forward, and breathe out long to recover from breathlessness.",
+  "steps": [
+    "If you have one, point a fan at your face.",
+    "Lean forward, resting your arms on your knees or a table.",
+    "Breathe in through your nose.",
+    "Breathe out for longer than you breathed in, through pursed lips if that helps."
+  ],
+  "minutes": 3,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 2,
+          "via": "nose",
+          "cue": "Breathe in"
+        },
+        {
+          "do": "out",
+          "seconds": 4,
+          "via": "mouth",
+          "cue": "Long breath out"
+        }
+      ]
+    }
+  ],
+  "note": "Use this any time you feel breathless or panicky, not just during exercise."
+}

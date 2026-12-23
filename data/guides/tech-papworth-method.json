@@ -1,0 +1,33 @@
+{
+  "techniqueId": "tech-papworth-method",
+  "for": [
+    "lungs",
+    "calm"
+  ],
+  "summary": "Easy nose breathing, low and slow, matched to what you're doing.",
+  "steps": [
+    "Notice if you're breathing fast or high in your chest.",
+    "Close your mouth and breathe in gently through your nose.",
+    "Let the breath out through your nose too, slow and unforced.",
+    "Keep this gentle nose breathing going as you carry on with your activity."
+  ],
+  "minutes": 5,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 3,
+          "via": "nose",
+          "cue": "Gentle breath in"
+        },
+        {
+          "do": "out",
+          "seconds": 4,
+          "via": "nose",
+          "cue": "Slow breath out"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "pass-resonance-frequency-protocol",
+    "sourceId": "steffen-resonance-frequency-2017",
+    "locator": "Methods: 'Procedure'",
+    "summary": "After each participant's personal resonance frequency was identified between 4.5 and 7.0 breaths per minute (most commonly 5.5/min) using a breathing pacer, the resonance-frequency group breathed at that paced rate, guided by the pacer, for 15 minutes."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

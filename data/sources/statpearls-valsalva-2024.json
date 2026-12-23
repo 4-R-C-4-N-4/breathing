@@ -1,0 +1,22 @@
+{
+  "record": {
+    "id": "statpearls-valsalva-2024",
+    "kind": "text",
+    "title": "Valsalva Maneuver",
+    "creators": [
+      "Shival Srivastav",
+      "Radia Jamil",
+      "Anterpreet Dua",
+      "Roman Zeltser"
+    ],
+    "edition": "StatPearls, NCBI Bookshelf, NBK537248",
+    "language": "en",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK537248/",
+    "accessed": "2026-12-23",
+    "rights": "Original summary only. No article text reproduced."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

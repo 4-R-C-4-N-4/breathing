@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-reverse-valsalva",
+    "names": [
+      {
+        "text": "Reverse Valsalva maneuver",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-statpearls-reverse-valsalva"
+      }
+    ],
+    "lineages": [],
+    "settings": [
+      "clinical"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

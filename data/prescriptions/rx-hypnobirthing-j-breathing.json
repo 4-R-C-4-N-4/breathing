@@ -1,0 +1,29 @@
+{
+  "record": {
+    "id": "rx-hypnobirthing-j-breathing",
+    "techniqueId": "tech-hypnobirthing-j-breathing",
+    "patternId": "pat-coherent-breathing",
+    "passageId": "pass-hypnobirthing-j-breathing",
+    "timing": {
+      "kind": "variable",
+      "rule": "A quicker breath in through the nose, then a longer breath out through the nose, directing the breath down and out while bearing down.",
+      "passageId": "pass-hypnobirthing-j-breathing"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "Used for bearing down in the second stage. The source gives a relative rhythm (quick in, longer out) but no counts.",
+    "omissions": [
+      {
+        "kind": "muscular",
+        "description": "The stomach muscles work as the breath goes out, bearing the baby down.",
+        "passageId": "pass-hypnobirthing-j-breathing"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

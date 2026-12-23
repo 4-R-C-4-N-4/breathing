@@ -1,0 +1,18 @@
+{
+  "record": {
+    "id": "find-bernardi-rosary-baroreflex",
+    "prescriptionId": "rx-rosary-mantra-breathing",
+    "passageId": "pass-bernardi-rosary-findings",
+    "population": "23 healthy adults (16 men, 7 women) in Florence and Pavia, Italy.",
+    "sampleSize": 23,
+    "comparator": "Free talking (unpaced conversational speech).",
+    "outcome": "Baroreflex sensitivity (ms/mmHg).",
+    "timepoint": "Within the same recording session, each condition about 3-6 minutes.",
+    "result": "Baroreflex sensitivity rose from 9.5 (SD 4.6) ms/mmHg during free talking to 11.5 (SD 4.9) ms/mmHg during recitation of the Ave Maria or mantra (P<0.05).",
+    "limitations": "Small, healthy, non-randomised repeated-measures sample; conditions were not blinded and order effects were only partly controlled."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}

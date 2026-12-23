@@ -1,0 +1,27 @@
+{
+  "record": {
+    "id": "rx-papworth-method",
+    "techniqueId": "tech-papworth-method",
+    "patternId": "pat-coherent-breathing",
+    "passageId": "pass-papworth-method",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "The source describes nose breathing and a pattern matched to current activity, replacing rapid shallow upper-chest breathing with slower abdominal and diaphragmatic breathing, but gives no counts or session length.",
+    "omissions": [
+      {
+        "kind": "other",
+        "description": "Paired with relaxation exercises and training to notice and correct over-breathing during daily activity.",
+        "passageId": "pass-papworth-method"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-birth-heart"
+  }
+}
