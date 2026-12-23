@@ -1,0 +1,35 @@
+{
+  "techniqueId": "tech-agnisara-kriya",
+  "summary": "Hold the breath out and pump the belly toward the spine. A hatha yoga fire-breath cleanse.",
+  "steps": [
+    "Stand or sit and take a full breath in, then breathe all the way out.",
+    "With the breath held out, pump your belly in toward your spine, again and again.",
+    "When you need to breathe, relax and inhale gently.",
+    "Rest a few normal breaths, then repeat."
+  ],
+  "rounds": 5,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "out",
+          "seconds": 4
+        },
+        {
+          "do": "hold",
+          "seconds": 15,
+          "cue": "Pump the belly"
+        },
+        {
+          "do": "in",
+          "seconds": 4
+        }
+      ]
+    }
+  ],
+  "note": "Pump the belly roughly 10-15 times during each held-out pause.",
+  "for": [
+    "energy",
+    "lungs"
+  ]
+}

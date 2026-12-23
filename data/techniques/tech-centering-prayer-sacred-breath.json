@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-centering-prayer-sacred-breath",
+    "names": [
+      {
+        "text": "Centering Prayer (sacred breath)",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-centering-prayer-sacred-breath"
+      }
+    ],
+    "lineages": [
+      "catholic"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "pat-inayat-fire",
+    "phases": [
+      {
+        "action": "inhale",
+        "route": "mouth",
+        "sound": "silent"
+      },
+      {
+        "action": "exhale",
+        "route": "nose",
+        "sound": "silent"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}

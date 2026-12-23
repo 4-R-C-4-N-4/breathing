@@ -1,0 +1,30 @@
+{
+  "techniqueId": "tech-centering-prayer-sacred-breath",
+  "summary": "Sit quietly and let a single sacred word or a soft breath rest in the background. A Christian contemplative prayer.",
+  "steps": [
+    "Sit comfortably with your eyes closed.",
+    "Lightly introduce a sacred word, or simply notice your breath, as a sign of openness.",
+    "Breathe naturally; when you notice you're caught up in thought, gently return to the word or breath.",
+    "After the sitting, stay in silence for a couple more minutes before opening your eyes."
+  ],
+  "minutes": 20,
+  "natural": true,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 4
+        },
+        {
+          "do": "out",
+          "seconds": 4
+        }
+      ]
+    }
+  ],
+  "for": [
+    "calm",
+    "meditation"
+  ]
+}

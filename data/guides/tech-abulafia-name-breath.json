@@ -1,0 +1,36 @@
+{
+  "techniqueId": "tech-abulafia-name-breath",
+  "summary": "Hold the breath as long as you comfortably can, then let it go with a long, open sound.",
+  "steps": [
+    "Sit alone in a quiet place.",
+    "Breathe in slowly and evenly.",
+    "Hold the breath for as long as feels strong and easy, not strained.",
+    "Let the breath go slowly, with a long, soft sound as it leaves."
+  ],
+  "rounds": 7,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 5
+        },
+        {
+          "do": "hold",
+          "seconds": 10,
+          "open": true
+        },
+        {
+          "do": "out",
+          "seconds": 6,
+          "cue": "Let it sound"
+        }
+      ]
+    }
+  ],
+  "note": "Stop the hold well before any strain; length is personal, not fixed.",
+  "for": [
+    "focus",
+    "meditation"
+  ]
+}

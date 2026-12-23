@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-soham-breath",
+    "names": [
+      {
+        "text": "So'ham / Hamsa breath",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-vbt-soham-hamsa"
+      }
+    ],
+    "lineages": [
+      "tantra"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}

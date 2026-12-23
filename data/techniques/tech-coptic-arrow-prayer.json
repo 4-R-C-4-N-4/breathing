@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-coptic-arrow-prayer",
+    "names": [
+      {
+        "text": "Coptic Arrow Prayer",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-coptic-arrow-prayer"
+      }
+    ],
+    "lineages": [
+      "eastern-christian"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}

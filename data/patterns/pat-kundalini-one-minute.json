@@ -1,0 +1,26 @@
+{
+  "record": {
+    "id": "pat-kundalini-one-minute",
+    "phases": [
+      {
+        "action": "inhale",
+        "route": "nose",
+        "sound": "silent"
+      },
+      {
+        "action": "hold-after-inhale",
+        "route": "unspecified",
+        "sound": "silent"
+      },
+      {
+        "action": "exhale",
+        "route": "nose",
+        "sound": "silent"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "record": {
+    "id": "rx-naqshbandi-habs-i-dam",
+    "techniqueId": "tech-naqshbandi-habs-i-dam",
+    "patternId": "pat-naqshbandi-habs",
+    "passageId": "pass-sezer-habs-i-dam-steps",
+    "timing": {
+      "kind": "variable",
+      "rule": "Hold the breath to its own breaking point while attending to the two heartbeats, silently reciting \"Al\" on the first beat and \"lah\" on the second.",
+      "passageId": "pass-sezer-habs-i-dam-steps"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": {
+        "value": 5,
+        "unit": "round",
+        "passageId": "pass-sezer-habs-i-dam-steps"
+      }
+    },
+    "notes": "The source caps practice at 3 to 5 times a day and states it should only be learned under a murshid's guidance.",
+    "omissions": [
+      {
+        "kind": "visualisation",
+        "description": "Attending to the heartbeat's two sounds and silently pairing them with the syllables of \"Allah\" during the hold.",
+        "passageId": "pass-sezer-habs-i-dam-steps"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}

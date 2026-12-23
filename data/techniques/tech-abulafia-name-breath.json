@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-abulafia-name-breath",
+    "names": [
+      {
+        "text": "Abulafia's breath with the Name",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-idel-abulafia-breath-strength"
+      }
+    ],
+    "lineages": [
+      "jewish"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}

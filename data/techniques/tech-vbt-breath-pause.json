@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-vbt-breath-pause",
+    "names": [
+      {
+        "text": "Vijnana Bhairava breath-turn pause",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-vbt-breath-pause"
+      }
+    ],
+    "lineages": [
+      "tantra"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}

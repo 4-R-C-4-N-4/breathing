@@ -1,0 +1,26 @@
+{
+  "record": {
+    "id": "pat-abulafia-name",
+    "phases": [
+      {
+        "action": "inhale",
+        "route": "unspecified",
+        "sound": "silent"
+      },
+      {
+        "action": "hold-after-inhale",
+        "route": "unspecified",
+        "sound": "silent"
+      },
+      {
+        "action": "exhale",
+        "route": "unspecified",
+        "sound": "audible"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}

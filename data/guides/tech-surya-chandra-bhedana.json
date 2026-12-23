@@ -1,0 +1,36 @@
+{
+  "techniqueId": "tech-surya-chandra-bhedana",
+  "summary": "Breathe in the right nostril, hold, and out the left. A hatha yoga alternate-nostril practice for alertness.",
+  "steps": [
+    "Sit comfortably and close the left nostril with a finger.",
+    "Breathe in slowly through the right nostril.",
+    "Close both nostrils and hold the breath briefly.",
+    "Release the right nostril and breathe out through the left.",
+    "Repeat, always in on the right and out on the left."
+  ],
+  "rounds": 20,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 5,
+          "via": "right nostril"
+        },
+        {
+          "do": "hold",
+          "seconds": 5
+        },
+        {
+          "do": "out",
+          "seconds": 5,
+          "via": "left nostril"
+        }
+      ]
+    }
+  ],
+  "for": [
+    "energy",
+    "focus"
+  ]
+}

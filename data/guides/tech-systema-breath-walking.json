@@ -1,0 +1,34 @@
+{
+  "techniqueId": "tech-systema-breath-walking",
+  "summary": "Match your steps to your breath while walking, then slowly lengthen each breath. A Russian Systema drill.",
+  "steps": [
+    "Walk at a normal, relaxed pace.",
+    "Breathe in fully over one step, then out fully over one step.",
+    "After a few rounds, stretch the in-breath and out-breath to two steps each, then three, building up gradually.",
+    "When you reach a comfortable peak, work back down to one step per breath."
+  ],
+  "minutes": 6,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 2,
+          "via": "nose",
+          "cue": "One step"
+        },
+        {
+          "do": "out",
+          "seconds": 2,
+          "via": "mouth",
+          "cue": "One step"
+        }
+      ]
+    }
+  ],
+  "note": "Lengthen the steps-per-breath gradually; never strain the inhale.",
+  "for": [
+    "energy",
+    "focus"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-dadirri-deep-listening",
+    "names": [
+      {
+        "text": "Dadirri (deep listening)",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-dadirri-reflection"
+      }
+    ],
+    "lineages": [
+      "aboriginal-australian"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}

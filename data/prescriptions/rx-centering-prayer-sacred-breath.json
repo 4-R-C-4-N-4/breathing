@@ -1,0 +1,25 @@
+{
+  "record": {
+    "id": "rx-centering-prayer-sacred-breath",
+    "techniqueId": "tech-centering-prayer-sacred-breath",
+    "patternId": "pat-hesychast-phrase-breath",
+    "passageId": "pass-centering-prayer-sacred-breath",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": {
+        "value": 20,
+        "unit": "minute",
+        "passageId": "pass-centering-prayer-sacred-breath"
+      },
+      "repetitions": null
+    },
+    "notes": "The minimum sitting time is 20 minutes, twice a day, followed by two minutes of silence; the breath (or a sacred word) is only gently noticed, never managed or counted.",
+    "regulation": "observed"
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}

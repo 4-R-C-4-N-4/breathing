@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "pat-inayat-water",
+    "phases": [
+      {
+        "action": "inhale",
+        "route": "nose",
+        "sound": "silent"
+      },
+      {
+        "action": "exhale",
+        "route": "mouth",
+        "sound": "silent"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}

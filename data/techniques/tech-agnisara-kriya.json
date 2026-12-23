@@ -1,0 +1,27 @@
+{
+  "record": {
+    "id": "tech-agnisara-kriya",
+    "names": [
+      {
+        "text": "Agnisara Kriya (fire-purification pump)",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-gheranda-agnisara"
+      },
+      {
+        "text": "Vahnisara",
+        "lang": "en",
+        "role": "alias",
+        "passageId": "pass-gheranda-agnisara"
+      }
+    ],
+    "lineages": [
+      "hatha-yoga"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}

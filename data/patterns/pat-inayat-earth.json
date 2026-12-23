@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "pat-inayat-earth",
+    "phases": [
+      {
+        "action": "inhale",
+        "route": "nose",
+        "sound": "silent"
+      },
+      {
+        "action": "exhale",
+        "route": "nose",
+        "sound": "silent"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}

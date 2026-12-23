@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "rx-coptic-arrow-prayer",
+    "techniqueId": "tech-coptic-arrow-prayer",
+    "patternId": null,
+    "unmappedReason": "The source describes repeating a short prayer phrase several tens of times within a few minutes; it gives no inhale/exhale/hold sequence or breath routing.",
+    "passageId": "pass-coptic-arrow-prayer",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "Practised before morning or evening prayers, at midday rest, or at bedtime; the phrase itself (for example \"My Lord Jesus Christ, have mercy upon me\") is repeated at a natural, unhurried pace rather than a counted breath pattern."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}

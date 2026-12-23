@@ -1,0 +1,34 @@
+{
+  "record": {
+    "id": "rx-abulafia-name-breath",
+    "techniqueId": "tech-abulafia-name-breath",
+    "patternId": "pat-abulafia-name",
+    "passageId": "pass-idel-abulafia-breath-strength",
+    "timing": {
+      "kind": "variable",
+      "rule": "Lengthen the held breath only as long as one's strength for holding allows, then utter the Name's letters on the exhale.",
+      "passageId": "pass-idel-abulafia-breath-strength"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "The article explains this breath accompanies head movements, and sometimes hand movements, while chanting permutations of the divine Name; it draws an explicit parallel to the yogic rule of holding kumbhaka only as long as strength allows.",
+    "omissions": [
+      {
+        "kind": "movement",
+        "description": "Head movements, and at times hand movements, performed together with the breath while the letters of the Name are chanted.",
+        "passageId": "pass-idel-abulafia-breath-strength"
+      },
+      {
+        "kind": "articulation",
+        "description": "Chanting specific permutations of a divine Name (such as the 72-letter Ayin-Bet name) on the breath.",
+        "passageId": "pass-idel-abulafia-breath-strength"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}

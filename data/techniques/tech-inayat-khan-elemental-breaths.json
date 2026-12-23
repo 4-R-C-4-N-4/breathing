@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-inayat-khan-elemental-breaths",
+    "names": [
+      {
+        "text": "Purification Breaths (element breaths)",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-inayatiyya-purification"
+      }
+    ],
+    "lineages": [
+      "sufi"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "record": {
+    "id": "rx-agnisara-kriya",
+    "techniqueId": "tech-agnisara-kriya",
+    "patternId": null,
+    "unmappedReason": "The source describes a repeated abdominal/muscular pump (pressing the navel toward the spine) done during a breath retention, not an ordered sequence of inhale/exhale/hold phases.",
+    "passageId": "pass-gheranda-agnisara",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": {
+        "value": 100,
+        "unit": "round",
+        "passageId": "pass-gheranda-agnisara"
+      }
+    },
+    "notes": "Done while the breath is held; the text's unit is 100 presses of the navel toward the spine, not a breath count. (No pattern or stages are mapped here, so this version carries no omissions field; the navel-pump detail lives in the notes above.)"
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}

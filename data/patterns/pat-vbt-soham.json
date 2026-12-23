@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "pat-vbt-soham",
+    "phases": [
+      {
+        "action": "exhale",
+        "route": "unspecified",
+        "sound": "audible"
+      },
+      {
+        "action": "inhale",
+        "route": "unspecified",
+        "sound": "audible"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}

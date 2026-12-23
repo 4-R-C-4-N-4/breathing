@@ -1,0 +1,27 @@
+{
+  "record": {
+    "id": "rx-huna-pikopiko",
+    "techniqueId": "tech-huna-pikopiko",
+    "patternId": "pat-huna-pikopiko",
+    "passageId": "pass-huna-pikopiko",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "The breath keeps its own natural rhythm; only the point of attention changes between the inhale (crown of the head) and the exhale (navel). Continue for as long as feels useful.",
+    "omissions": [
+      {
+        "kind": "visualisation",
+        "description": "Placing attention on the crown of the head during the inhale and on the navel during the exhale.",
+        "passageId": "pass-huna-pikopiko"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}

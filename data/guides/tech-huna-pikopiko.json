@@ -1,0 +1,31 @@
+{
+  "techniqueId": "tech-huna-pikopiko",
+  "summary": "Breathe naturally while moving your attention from the crown of your head to your navel. A Hawaiian centering breath.",
+  "steps": [
+    "Notice your natural breathing without changing it.",
+    "Find the crown of your head and your navel with your attention.",
+    "As you breathe in, rest your attention at the crown of your head.",
+    "As you breathe out, rest your attention at your navel.",
+    "Keep breathing this way for as long as you like."
+  ],
+  "minutes": 5,
+  "natural": true,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 4
+        },
+        {
+          "do": "out",
+          "seconds": 4
+        }
+      ]
+    }
+  ],
+  "for": [
+    "calm",
+    "energy"
+  ]
+}

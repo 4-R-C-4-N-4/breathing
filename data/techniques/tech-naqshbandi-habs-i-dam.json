@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-naqshbandi-habs-i-dam",
+    "names": [
+      {
+        "text": "Habs-i Dam (breath retention dhikr)",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-sezer-habs-i-dam-steps"
+      }
+    ],
+    "lineages": [
+      "sufi"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}

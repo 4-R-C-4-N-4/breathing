@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "pat-huna-pikopiko",
+    "phases": [
+      {
+        "action": "inhale",
+        "route": "unspecified",
+        "sound": "silent"
+      },
+      {
+        "action": "exhale",
+        "route": "unspecified",
+        "sound": "silent"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}

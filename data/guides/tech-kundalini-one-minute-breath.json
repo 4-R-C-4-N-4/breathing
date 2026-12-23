@@ -1,0 +1,37 @@
+{
+  "techniqueId": "tech-kundalini-one-minute-breath",
+  "summary": "One full breath a minute: 20 seconds in, 20 held, 20 out. Build up slowly.",
+  "steps": [
+    "Sit tall and get very comfortable.",
+    "Breathe in slowly for a count of 20, filling low then high.",
+    "Hold gently for a count of 20.",
+    "Breathe out slowly and evenly for a count of 20.",
+    "If 20 feels too long, start at 10 or 15 and build up over days."
+  ],
+  "minutes": 5,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 20,
+          "via": "nose"
+        },
+        {
+          "do": "hold",
+          "seconds": 20
+        },
+        {
+          "do": "out",
+          "seconds": 20,
+          "via": "nose"
+        }
+      ]
+    }
+  ],
+  "note": "Work up gradually from 10-10-10 or 15-15-15 toward the full 20-20-20 count.",
+  "for": [
+    "calm",
+    "focus"
+  ]
+}

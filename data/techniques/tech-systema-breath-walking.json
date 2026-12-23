@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-systema-breath-walking",
+    "names": [
+      {
+        "text": "Systema breath-walking",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-systema-breath-walking"
+      }
+    ],
+    "lineages": [
+      "systema"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}

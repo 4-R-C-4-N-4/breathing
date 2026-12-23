@@ -1,0 +1,30 @@
+{
+  "techniqueId": "tech-coptic-arrow-prayer",
+  "summary": "Repeat a short, heartfelt prayer phrase many times in a few quiet minutes. A Coptic contemplative practice.",
+  "steps": [
+    "Choose a quiet moment, such as before sleep or before prayer.",
+    "Say a short phrase softly, such as 'My Lord Jesus Christ, have mercy upon me.'",
+    "Repeat it slowly and attentively, many times, at your own unhurried pace.",
+    "Let the phrase settle from your lips into quiet attention, then into your heart."
+  ],
+  "minutes": 5,
+  "natural": true,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 4
+        },
+        {
+          "do": "out",
+          "seconds": 4
+        }
+      ]
+    }
+  ],
+  "for": [
+    "calm",
+    "focus"
+  ]
+}

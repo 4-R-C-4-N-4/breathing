@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-alexander-whispered-ah",
+    "names": [
+      {
+        "text": "Whispered \"Ah\"",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-alexander-whispered-ah"
+      }
+    ],
+    "lineages": [],
+    "settings": [
+      "somatic-education"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}

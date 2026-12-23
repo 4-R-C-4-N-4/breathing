@@ -1,0 +1,33 @@
+{
+  "techniqueId": "tech-alexander-whispered-ah",
+  "summary": "Smile, let your jaw drop, and whisper a long, open 'Ah' on the out-breath. An Alexander Technique release.",
+  "steps": [
+    "Think of something that makes you smile.",
+    "Let your jaw fall open gently, without pulling your head back.",
+    "Whisper 'Ah' for as long as that breath lasts, then stop before squeezing.",
+    "Close your mouth and wait for the next breath to come in through your nose on its own.",
+    "Repeat for several breaths."
+  ],
+  "rounds": 6,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "out",
+          "seconds": 6,
+          "via": "mouth",
+          "cue": "Ah"
+        },
+        {
+          "do": "in",
+          "seconds": 3,
+          "via": "nose"
+        }
+      ]
+    }
+  ],
+  "for": [
+    "calm",
+    "lungs"
+  ]
+}

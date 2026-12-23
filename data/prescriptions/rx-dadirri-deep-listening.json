@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "rx-dadirri-deep-listening",
+    "techniqueId": "tech-dadirri-deep-listening",
+    "patternId": "pat-hesychast-phrase-breath",
+    "passageId": "pass-dadirri-reflection",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "No breath technique is stated; the practice is to let the breath settle on its own while listening in stillness, with no need of words.",
+    "regulation": "observed"
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}

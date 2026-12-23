@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "pat-alexander-ah",
+    "phases": [
+      {
+        "action": "exhale",
+        "route": "mouth",
+        "sound": "audible"
+      },
+      {
+        "action": "inhale",
+        "route": "nose",
+        "sound": "silent"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}

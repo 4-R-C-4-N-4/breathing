@@ -1,0 +1,22 @@
+{
+  "record": {
+    "id": "rx-systema-breath-walking",
+    "techniqueId": "tech-systema-breath-walking",
+    "patternId": "pat-pursed-lip-breathing",
+    "passageId": "pass-systema-breath-walking",
+    "timing": {
+      "kind": "variable",
+      "rule": "Match one full inhale to a fixed number of walking steps and one full exhale to the same number of steps; start at one step per phase, raise the step count every few circuits up to a comfortable peak (commonly up to seven or more), then lower it back down to one.",
+      "passageId": "pass-systema-breath-walking"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "A pyramid structure: step count rises then falls back to one step per inhale and one step per exhale, keeping roughly the same number of circuits at each count."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}

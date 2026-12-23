@@ -1,0 +1,19 @@
+{
+  "record": {
+    "id": "inayatiyya-purification",
+    "kind": "text",
+    "title": "Purification",
+    "creators": [
+      "Inayatiyya (Sufi Order founded on the teachings of Hazrat Inayat Khan)"
+    ],
+    "edition": "inayatiorder.org teachings page",
+    "language": "en",
+    "url": "https://inayatiorder.org/teachings/purification",
+    "accessed": "2026-12-23",
+    "rights": "Official public teaching page of the Inayatiyya. Original short summary only."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-cultures"
+  }
+}
