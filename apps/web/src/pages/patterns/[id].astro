@@ -24,7 +24,7 @@ for (const entry of names) {
 ---
 <Layout title={`Pattern ${pattern.id}`} sampleData={sampleData} description="Every name attached to this mechanical pattern.">
   <p class="breadcrumb"><a href="../../">Index</a> › Pattern</p>
-  <h1>Pattern · {pattern.id}</h1>
+  <h1>Pattern · {names[0]?.displayName.text}</h1>
   <p class="lede">
     This page lists every name whose source describes this exact ordered sequence of
     actions, routes and sounds — the shared mechanics, not a shared history.
@@ -41,9 +41,9 @@ for (const entry of names) {
   {[...groups.entries()].map(([key, entries]) => (
     <div class="rhythm-group">
       {key === '__unspecified__' ? (
-        <span class="match-note">Timing unspecified — rhythm not comparable</span>
+        <span class="match-note">No fixed ratio for comparison</span>
       ) : (
-        <span class="match-note">Same rhythm · ratio {key}</span>
+        <span class="match-note">Relative timing · ratio {key}</span>
       )}
       <ul class="name-list">
         {entries.map((e) => (
@@ -57,6 +57,7 @@ for (const entry of names) {
         <RhythmDiagram
           id={`${pattern.id}-${key}`}
           title={`pattern ${pattern.id}`}
+          unit={entries[0].prescription.timing.kind}
           phases={pattern.phases}
           values={key === '__unspecified__' ? null : entries[0].prescription.timing.values}
         />
@@ -71,4 +72,19 @@ for (const entry of names) {
       link; see each technique's citations for what its source actually says.
     </p>
   )}
+  <h2>Compare across sources</h2>
+  <p>These entries share a feature, not necessarily a rhythm or a historical connection.</p>
+  <ul class="name-list">
+    {bundle.prescriptions.filter(r=>r.patternId && r.patternId!==id).map(r=>{
+      const other=idx.patterns.get(r.patternId);
+      const t=idx.techniques.get(r.techniqueId);
+      const common=pattern.phases.filter(p=>other.phases.some(o=>o.action===p.action));
+      const exact=common.length===pattern.phases.length && other.phases.length===common.length && common.every((p,i)=>other.phases[i].action===p.action);
+      const match=exact && rhythmKey(r) && names.some(n=>rhythmKey(n.prescription)===rhythmKey(r));
+      const shared=common.find(p=>p.action.startsWith('hold'))||common[0];
+      if(!shared)return null;
+      return <li><a href={`../../techniques/${t.id}/`}>{t.names.find(n=>n.role==='preferred').text}</a>
+        <span class="role">{[...t.lineages,...t.settings].join(' · ')} · {match?'Same rhythm':exact?'Same action sequence':`Shared action: ${phaseWord(shared.action)}`}</span></li>;
+    })}
+  </ul>
 </Layout>

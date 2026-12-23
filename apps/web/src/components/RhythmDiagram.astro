@@ -11,8 +11,9 @@ interface Props {
   values?: number[] | null; // same length as phases, or null/omitted if unknown
   id: string;
   title: string;
+  unit?: string;
 }
-const { phases, values, id, title } = Astro.props as Props;
+const { phases, values, id, title, unit } = Astro.props as Props;
 const known = Array.isArray(values) && values.length === phases.length;
 const total = known ? values.reduce((a, b) => a + b, 0) : phases.length;
 const size = 220;
@@ -52,7 +53,7 @@ const arcs = phases.map((phase, i) => {
 ---
 
 <figure class="rhythm-diagram" aria-describedby={`${id}-text`}>
-  <svg
+  {known && <svg
     viewBox={`0 0 ${size} ${size}`}
     width={size}
     height={size}
@@ -72,17 +73,17 @@ const arcs = phases.map((phase, i) => {
       />
     ))}
     <circle cx={cx} cy={cy} r="3" fill="#1b1b17" />
-  </svg>
+  </svg>}
   <figcaption class="sr-only" id={`${id}-text`}>
     <ol class="phase-words">
       {phases.map((phase, i) => (
         <li>
           {phaseWord(phase.action)}, {routeWord(phase.route)}, {soundWord(phase.sound)}
-          {known ? ` — ${values![i]} part${values![i] === 1 ? '' : 's'}` : ''}
+          {known ? ` — ${values![i]} ${unit==='fixed-ms'?'ms':values![i]===1?'part':'parts'}` : ''}
         </li>
       ))}
     </ol>
-    {!known && <p>Timing not specified; arcs shown as equal reference segments only.</p>}
+    {!known && <p>No fixed proportions recorded. Sequence only.</p>}
   </figcaption>
 </figure>
 

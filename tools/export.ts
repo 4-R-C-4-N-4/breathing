@@ -49,6 +49,10 @@ export function buildPortableEdition(records: AuthoredRecord[], edition: string)
     keep.add(r.id);
     keep.add(rec.techniqueId as string);
     if (rec.patternId) keep.add(rec.patternId as string);
+    const {timing,session}=rec as {timing:{passageId?:string,passageIds?:string[]},session:Record<string,{passageId:string}|null>};
+    for(const ref of [timing?.passageId,...(timing?.passageIds??[]), session?.duration?.passageId,session?.repetitions?.passageId]){
+      if(ref) keep.add(ref);
+    }
     keep.add(rec.passageId as string);
   }
 
@@ -64,13 +68,6 @@ export function buildPortableEdition(records: AuthoredRecord[], edition: string)
     }
   }
 
-  // Passages bring in their reviewed source.
-  for (const r of records) {
-    if (r.kind !== 'passages' || !keep.has(r.id)) continue;
-    const rec = r.record as Record<string, unknown>;
-    if (reviewed(rec.sourceId as string)) keep.add(rec.sourceId as string);
-  }
-
   // Findings reachable from a kept, reviewed prescription, with a reviewed passage.
   for (const r of records) {
     if (r.kind !== 'findings' || r.review.status !== 'reviewed') continue;
@@ -79,6 +76,13 @@ export function buildPortableEdition(records: AuthoredRecord[], edition: string)
       keep.add(r.id);
       keep.add(rec.passageId as string);
     }
+  }
+
+  // Passages bring in their reviewed source.
+  for (const r of records) {
+    if (r.kind !== 'passages' || !keep.has(r.id)) continue;
+    const rec = r.record as Record<string, unknown>;
+    if (reviewed(rec.sourceId as string)) keep.add(rec.sourceId as string);
   }
 
   const bundle: Bundle = {

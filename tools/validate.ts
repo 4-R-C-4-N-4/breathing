@@ -147,6 +147,10 @@ export function checkAuthoredRecords(records: AuthoredRecord[]): ValidationIssue
     if (r.kind === 'prescriptions') {
       deps.push(rec.techniqueId as string, rec.passageId as string);
       if (rec.patternId) deps.push(rec.patternId as string);
+      const {timing,session}=rec as {timing:{passageId?:string,passageIds?:string[]},session:Record<string,{passageId:string}|null>};
+      for(const ref of [timing?.passageId,...(timing?.passageIds??[]), session?.duration?.passageId,session?.repetitions?.passageId]){
+        if(ref) deps.push(ref);
+      }
     }
     if (r.kind === 'findings') {
       deps.push(rec.prescriptionId as string, rec.passageId as string);

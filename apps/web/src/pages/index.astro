@@ -16,16 +16,26 @@ const cards = bundle.techniques
       aliases,
       lineages: t.lineages,
       settings: t.settings,
-      folded: [preferred.text, ...aliases].map(foldName).join(' '),
+      folded: [preferred.text, ...aliases, ...t.lineages,...t.settings,
+        ...bundle.prescriptions.filter(r=>r.techniqueId===t.id).flatMap(r=>{
+          const work=idx.sources.get(idx.passages.get(r.passageId).sourceId);
+          return [work.title,...work.creators,work.translator||''];
+        })].map(foldName).join(' '),
     };
   })
   .sort((a, b) => a.preferred.localeCompare(b.preferred));
 ---
 <Layout title="Index" sampleData={sampleData} description="Search techniques by name, alias or transliteration.">
-  <h1>Breathmark</h1>
+  <div class="folio">
+    <div><p class="eyebrow">Field notes &nbsp; / &nbsp; {bundle.edition.replaceAll('-', ' ')}</p>
+    <h1>Breathmark</h1></div>
+    <svg viewBox="-100 -80 200 160" aria-hidden="true" fill="none" stroke="currentColor">
+      {Array.from({length:19},(_,i)=><ellipse rx={76-i*1.6} ry={15+i*1.8} transform={`rotate(${i*9-80})`} />)}
+    </svg>
+  </div>
   <p class="lede">
     A comparative field guide to breathing practices across traditions, texts and studies.
-    Every entry traces to a cited passage. Search a name below, or browse the full list.
+    Follow a name to its source, or compare how different texts describe a breath.
   </p>
 
   <form class="search-form" id="search-form" role="search">
@@ -34,7 +44,7 @@ const cards = bundle.techniques
       type="search"
       id="q"
       name="q"
-      placeholder="Search a name, alias or transliteration…"
+      placeholder="Search names, texts or authors…"
       autocomplete="off"
     />
     <button type="button" id="clear-btn" class="clear-search">Clear search</button>
@@ -44,6 +54,7 @@ const cards = bundle.techniques
     No names matched. <button type="button" id="clear-inline">Clear search</button>
   </p>
 
+  <div class="eyebrow rule">Index · {cards.length} techniques <span>{bundle.sources.length} sources</span></div>
   <ul class="card-list" id="card-list">
     {cards.map((c) => (
       <li class="card" data-folded={c.folded}>
@@ -96,6 +107,7 @@ const cards = bundle.techniques
   }
 
   if (input) {
+    window.addEventListener('pageshow', applyFilter);
     input.addEventListener('input', applyFilter);
     clearBtn.addEventListener('click', clearSearch);
     clearInline.addEventListener('click', clearSearch);

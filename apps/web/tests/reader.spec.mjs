@@ -154,27 +154,12 @@ test('reader: fixture preview behaves per spec', async (t) => {
   }
 });
 
-test('reader: catalog-mode build contains no fixture content', async () => {
-  const tmpDir = path.join(repoRoot, '.tmp-test-catalog');
-  await rm(tmpDir, { recursive: true, force: true });
-  await mkdir(tmpDir, { recursive: true });
-
-  const fixture = JSON.parse(await readFile(path.join(repoRoot, 'fixtures', '0.1', 'example.json'), 'utf8'));
-  const catalogBundle = { ...fixture, mode: 'catalog', edition: 'test-catalog-edition' };
-  const bundlePath = path.join(tmpDir, 'breathmark.json');
-  await writeFile(bundlePath, JSON.stringify(catalogBundle));
-
-  execFileSync(
-    process.execPath,
-    [path.join(webDir, 'build.mjs'), '--bundle', path.relative(repoRoot, bundlePath)],
-    { cwd: repoRoot, stdio: 'inherit' },
-  );
-
-  const distRoot = path.join(repoRoot, 'dist');
-  const indexHtml = await readFile(path.join(distRoot, 'breathing', 'index.html'), 'utf8');
-  assert.doesNotMatch(indexHtml, /Sample data/i);
-
-  await rm(tmpDir, { recursive: true, force: true });
+test('reader: public download matches catalog, not the sample', async () => {
+  const file = path.join(repoRoot,'dist','breathing','breathmark.json');
+  const body=await readFile(file,'utf8');
+  assert.equal(body,await readFile(path.join(repoRoot,'dist','breathmark.json'),'utf8'));
+  assert.equal(JSON.parse(body).mode,'catalog');
+  assert.doesNotMatch(body,/Synthetic A|Prāṇa demo/);
 });
 
 test('reader: a fixture-mode bundle is refused for production build', async () => {

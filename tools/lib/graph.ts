@@ -49,12 +49,25 @@ export function checkGraph(bundle: Bundle): ValidationIssue[] {
     }
   }
 
+  const mechanics = new Set<string>();
+  for(const p of bundle.patterns){
+    const key=JSON.stringify((p.phases as Record<string, unknown>[]).map(x=>[x.action,x.route,x.sound]));
+    if(mechanics.has(key)) issues.push({file:`patterns/${p.id}`,field:'phases',reason:'duplicate pattern'});
+    mechanics.add(key);
+  }
+  for(const s of bundle.sources){
+    if(s.kind==='paper'&&!s.doi&&!s.doiReason) issues.push({file:`sources/${s.id}`,field:'doi',reason:'paper requires DOI or explanation'});
+  }
   for (const passage of bundle.passages ?? []) {
     checkRef(`passages/${passage.id}`, 'sourceId', passage.sourceId, 'sources');
   }
 
   for (const technique of bundle.techniques ?? []) {
     const names = (technique.names as Record<string, unknown>[]) ?? [];
+    for(const lang of new Set(names.map(n=>n.lang))){
+      if(names.filter(n=>n.lang===lang&&n.role==='preferred').length!==1)
+        issues.push({file:`techniques/${technique.id}`,field:'names',reason:`expected one preferred label for ${lang}`});
+    }
     for (const [i, name] of names.entries()) {
       const file = `techniques/${technique.id}`;
       if (name.passageId !== undefined) {
@@ -90,10 +103,12 @@ export function checkGraph(bundle: Bundle): ValidationIssue[] {
       checkRef(file, 'patternId', rx.patternId, 'patterns');
     }
     const timing = rx.timing as Record<string, unknown> | undefined;
+    const pattern=byKindById.get('patterns')?.get(rx.patternId as string);
+    if(rx.patternId===null && timing?.kind!=='unspecified') issues.push({file,field:'timing',reason:'unmapped timing must be unspecified'});
     if (timing && (timing.kind === 'fixed-ms' || timing.kind === 'ratio')) {
       const values = (timing.values as unknown[]) ?? [];
       const passageIds = (timing.passageIds as unknown[]) ?? [];
-      if (values.length !== passageIds.length) {
+      if (values.length !== passageIds.length || values.length !== (pattern?.phases as unknown[])?.length) {
         issues.push({
           file,
           field: 'timing',

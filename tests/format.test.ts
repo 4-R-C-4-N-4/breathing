@@ -25,6 +25,18 @@ type TestBundle = {
   findings: Record<string, unknown>[];
 };
 
+test('rejects repeated mechanics, invalid phase counts and missing primary labels',()=>{
+ const b=fullValidBundle();
+ b.patterns.push(pattern('pat-y'));
+ assert.throws(()=>validateBundle(b),ValidationFailure);
+ b.patterns.pop();
+ b.prescriptions[0].timing={kind:'ratio',values:[1,1],passageIds:['pass-x','pass-x']};
+ assert.throws(()=>validateBundle(b),ValidationFailure);
+ b.prescriptions[0].timing={kind:'unspecified'};
+ b.techniques[0].names=[{role:'alias',lang:'en',text:'A',passageId:'pass-x'}];
+ assert.throws(()=>validateBundle(b),ValidationFailure);
+});
+
 function emptyBundle(overrides: Partial<TestBundle> = {}): TestBundle {
   return {
     formatVersion: '0.1',

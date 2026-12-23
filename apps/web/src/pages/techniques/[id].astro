@@ -49,11 +49,11 @@ const groups = prescriptionsByPassage(idx, technique);
               {pattern ? (
                 <>
                   <div class="diagram-wrap">
-                    <RhythmDiagram id={rx.id} title={preferred.text} phases={pattern.phases} values={values} />
+                    <RhythmDiagram unit={rx.timing.kind} id={rx.id} title={preferred.text} phases={pattern.phases} values={values} />
                   </div>
                   <dl>
                     <dt>Pattern</dt>
-                    <dd><a href={`../../patterns/${pattern.id}/`}>{pattern.id}</a> — see other names sharing this pattern</dd>
+                    <dd><a href={`../../patterns/${pattern.id}/`}>View pattern and related entries →</a></dd>
                     <dt>Timing</dt>
                     <dd>{timingSummary(rx.timing)}</dd>
                     <dt>Session</dt>
@@ -82,5 +82,11 @@ const groups = prescriptionsByPassage(idx, technique);
         })}
       </div>
     );
+  })}
+  {bundle.findings.filter(f=>idx.prescriptions.get(f.prescriptionId).techniqueId===id).map(f=>{
+    const p=idx.passages.get(f.passageId);
+    return <section><h2>Research finding</h2><h3>{f.outcome} · {f.timepoint}</h3>
+      <p>{f.result}</p><p>{f.population} (n = {f.sampleSize}). Comparison: {f.comparator ?? 'none'}.</p>
+      <p>{f.limitations}</p><Citation passage={p} source={idx.sources.get(p.sourceId)}/></section>
   })}
 </Layout>

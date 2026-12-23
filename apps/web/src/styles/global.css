@@ -294,3 +294,21 @@ footer.site {
 }
 
 noscript .js-only { display: none; }
+
+/* Field-guide cover and index */
+:root { --accent: #963e23; --accent-ink:#63301f; --ink:#163c38; --paper:#f8f6ee; --max:54rem; }
+body {overflow-wrap:anywhere; border-top:4px solid var(--ink)}
+.folio {display:flex; align-items:center; justify-content:space-between; border-top:1px solid var(--ink);padding-top:1rem}
+.folio svg {width:24%;color:var(--accent);stroke-width:.9}
+.folio h1 {font-size:clamp(2rem,9vw,5.75rem);font-weight:400;letter-spacing:-.066em;line-height:1.05;margin:.2em 0}
+.eyebrow {font:600 .71rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0}
+.rule {display:flex;justify-content:space-between;padding:1rem 0}
+.card {position:relative;padding:1.1rem 2rem 1.1rem 0}
+.card a.card-title {color:var(--ink);font-weight:400;font-size:1.42rem;line-height:1.25}
+.card a.card-title:after {content:'↗';position:absolute;inset:0;text-align:right;padding-top:1rem;color:var(--accent)}
+.card:hover {background:var(--paper-raised)}
+.card .tags .tag {border:none;padding:0;color:#5a5146;letter-spacing:.12em}
+[hidden]{display:none!important}
+.name-list .role {white-space:normal}
+@media(min-width:760px){.card-list{display:grid;grid-template-columns:1fr 1fr;gap:0 2rem}.card:last-child{border-bottom:0}}
+@media(max-width:460px){.masthead{gap:.25rem}.masthead .kicker{font-size:.64rem}.search-form input {min-width:0}.folio .eyebrow{font-size:.6rem}}

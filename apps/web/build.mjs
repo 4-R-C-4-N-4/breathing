@@ -52,7 +52,7 @@ if (!existsSync(bundlePath)) {
 
 const bundle = JSON.parse(readFileSync(bundlePath, 'utf8'));
 
-if (!isFixtureBuild && bundle.mode === 'fixture') {
+if (!isFixtureBuild && bundle.mode !== 'catalog') {
   console.error(
     `Refusing to build production output from a fixture-mode bundle (${bundlePath}). ` +
       'Use --fixture for a preview, or supply a catalog-mode bundle for production.',
@@ -64,6 +64,10 @@ if (isFixtureBuild && bundle.mode !== 'fixture') {
   process.exit(1);
 }
 
+const {tsImport}=await import('tsx/esm/api');
+const {validateBundle}=await tsImport('../../tools/validate.ts', import.meta.url);
+validateBundle(bundle);
+if(!isFixtureBuild && !bundle.prescriptions.length) throw Error('Empty production catalog');
 // Write the bundle where the Astro pages statically import it from.
 const dataDir = path.join(webDir, 'src', 'data');
 mkdirSync(dataDir, { recursive: true });
@@ -97,6 +101,7 @@ if (result.status !== 0) {
 }
 
 cpSync(astroOutDir, outDir, { recursive: true });
+if (!isFixtureBuild) cpSync(bundlePath,path.join(outDir,'breathmark.json'));
 rmSync(astroOutDir, { recursive: true, force: true });
 
 console.log(`Built ${isFixtureBuild ? 'fixture preview' : 'production edition'} -> ${outDir}`);
