@@ -1,0 +1,18 @@
+{
+  "record": {
+    "prescriptionId": "rx-resonance-breathing",
+    "passageId": "pass-chaitanya-result",
+    "population": "Young men aged 18-30, randomized (resonance-breathing group n=25, control group n=25)",
+    "sampleSize": 50,
+    "comparator": "No-intervention control group (normal breathing)",
+    "outcome": "Heart rate variability (total power)",
+    "timepoint": "After four weeks of daily practice",
+    "result": "Total power increased in the resonance-breathing group from 3570.23 to 5543.38 ms^2 (within-group p=0.002) and differed significantly from the control group after four weeks (between-group p=0.05); the control group showed no significant change (p=0.73).",
+    "limitations": "Randomized sample size is per arm; only healthy men without regular exercise, yoga or meditation practice were included, limiting generalizability to women and other groups.",
+    "id": "find-chaitanya-totalpower"
+  },
+  "review": {
+    "status": "draft",
+    "collector": "findings-editor"
+  }
+}

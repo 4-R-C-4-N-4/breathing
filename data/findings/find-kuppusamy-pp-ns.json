@@ -1,0 +1,18 @@
+{
+  "record": {
+    "prescriptionId": "rx-bhramari-clinical",
+    "passageId": "pass-kuppusamy-result",
+    "population": "Healthy adolescents, randomized (Bhramari pranayama group n=30, control group n=30)",
+    "sampleSize": 60,
+    "comparator": "Normal breathing, no pranayama (control group)",
+    "outcome": "Pulse pressure",
+    "timepoint": "Immediately after the single practice session",
+    "result": "Pulse pressure fell slightly in the Bhramari group (42.7 to 40.45 mmHg) but the text and results table both give this as not statistically significant (p=0.0592), and the table shows no significant difference from the control group either.",
+    "limitations": "A prior version of this finding reported pulse pressure as falling significantly; the text and table give p=0.0592, which is not significant. Single immediate-effect session in adolescents, not a sustained-practice trial; overall sex ratio across both groups (38 males, 22 females) was unbalanced; no blinding was possible for a breathing exercise. A null result does not prove the practice has no effect on pulse pressure.",
+    "id": "find-kuppusamy-pp-ns"
+  },
+  "review": {
+    "status": "draft",
+    "collector": "findings-editor"
+  }
+}

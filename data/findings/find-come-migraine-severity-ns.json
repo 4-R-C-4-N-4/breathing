@@ -1,0 +1,18 @@
+{
+  "record": {
+    "prescriptionId": "rx-anb-clinical",
+    "passageId": "pass-come-result",
+    "population": "Adults aged 18-50 with diagnosed migraine, randomized (intervention n=43, control n=43)",
+    "sampleSize": 86,
+    "comparator": "Usual care, no breathing instruction",
+    "outcome": "Migraine attack severity (visual analogue scale)",
+    "timepoint": "Three months after starting the intervention",
+    "result": "Attack severity fell within both groups (intervention p=0.001, control p=0.001), but there was no significant between-group difference after three months (4 vs 7 median VAS score, p=0.074).",
+    "limitations": "A null between-group result does not prove the intervention has no effect on severity; both groups received the same baseline migraine education, which may explain the shared improvement. Open-label design with no sham or blinding; self-reported diary-based outcomes; the exact breathing mechanics taught to participants are not described in the available text.",
+    "id": "find-come-migraine-severity-ns"
+  },
+  "review": {
+    "status": "draft",
+    "collector": "findings-editor"
+  }
+}

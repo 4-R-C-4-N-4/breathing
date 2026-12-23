@@ -1,0 +1,18 @@
+{
+  "record": {
+    "prescriptionId": "rx-buteyko-breathing",
+    "passageId": "pass-vagedes-result",
+    "population": "Adults with asthma, randomized (Buteyko group n=30, usual-treatment group n=30)",
+    "sampleSize": 60,
+    "comparator": "Usual asthma therapy without Buteyko training",
+    "outcome": "Forced expiratory volume in 1 second (FEV1)",
+    "timepoint": "Three months after starting training",
+    "result": "FEV1 did not change significantly in either the Buteyko group or the usual-treatment group over three months.",
+    "limitations": "A null result for lung function does not contradict the significant control-pause finding in the same participants, which the paper interprets as a breathing-pattern change rather than a change in airway calibre. All 60 randomized participants were analysed with single imputation used for a small proportion of missing data.",
+    "id": "find-vagedes-buteyko-fev1-ns"
+  },
+  "review": {
+    "status": "draft",
+    "collector": "findings-editor"
+  }
+}

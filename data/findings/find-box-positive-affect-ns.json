@@ -1,18 +1,18 @@
 {
   "record": {
-    "id": "find-box-positive-affect-ns",
     "prescriptionId": "rx-box-breathing",
     "passageId": "pass-balban-sighing-affect",
-    "population": "Adults recruited remotely during COVID-19, randomized online (per-arm n given in Figure 4 legend: box breathing n=19)",
-    "sampleSize": 19,
+    "population": "Adults recruited remotely during COVID-19, randomized (box breathing n=21, mindfulness meditation n=24)",
+    "sampleSize": 45,
     "comparator": "Mindfulness meditation (equivalent daily duration)",
     "outcome": "Daily positive affect (PANAS)",
     "timepoint": "Across 28 days of daily practice",
     "result": "Box breathing had a numerically higher daily increase in positive affect than mindfulness meditation, but the mixed-effects comparison was not statistically significant.",
-    "limitations": "Small per-arm sample limits power to detect an arm-specific difference; a non-significant result is not evidence of equivalence."
+    "limitations": "Small per-arm sample limits power to detect an arm-specific difference; a non-significant result is not evidence of equivalence.",
+    "id": "find-box-positive-affect-ns"
   },
   "review": {
     "status": "draft",
-    "collector": "clinical-collector-2"
+    "collector": "findings-editor"
   }
 }

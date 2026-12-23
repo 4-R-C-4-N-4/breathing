@@ -1,0 +1,18 @@
+{
+  "record": {
+    "prescriptionId": "rx-478-breathing",
+    "passageId": "pass-vierra-hrv-result",
+    "population": "Healthy adults aged 19-25 without sleep deprivation (n=21)",
+    "sampleSize": 21,
+    "comparator": "Participants' own pre-breathing baseline (within-subject)",
+    "outcome": "Systolic blood pressure",
+    "timepoint": "Immediately after three sets of 4-7-8 breathing control",
+    "result": "Systolic blood pressure fell significantly after the breathing control in the group without sleep deprivation (p<0.05).",
+    "limitations": "Single immediate post-practice measurement, not a sustained-practice trial; no inactive control group sat quietly instead, so the breathing's effect cannot be separated from rest or repeated measurement. The paper found no significant between-group (sleep-deprived vs not) difference on these measures, only within-group pre/post changes.",
+    "id": "find-vierra-sbp-nosd"
+  },
+  "review": {
+    "status": "draft",
+    "collector": "findings-editor"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "record": {
+    "prescriptionId": "rx-prolonged-exhalation",
+    "passageId": "pass-mcallister-result",
+    "population": "Healthy adults completing a virtual Trier Social Stress Test, randomized (prolonged exhalation n=22, normal breathing n=22)",
+    "sampleSize": 44,
+    "comparator": "Normal breathing before the stress test",
+    "outcome": "State anxiety (State Anxiety Inventory)",
+    "timepoint": "Immediately after the virtual stress test",
+    "result": "Normal breathing's anxiety rose after the stressor (+1.6, p<0.001) while prolonged exhalation showed no change (-0.2, p=0.59); the prolonged-exhalation-vs-normal-breathing contrast at the same post-stressor timepoint was not itself significant (p=0.78).",
+    "limitations": "The only significant between-group anxiety difference occurred before the breathing task, not after. Single acute-stress exposure in a laboratory/virtual setting, not a sustained-practice trial.",
+    "id": "find-mcallister-pe-anxiety"
+  },
+  "review": {
+    "status": "draft",
+    "collector": "findings-editor"
+  }
+}

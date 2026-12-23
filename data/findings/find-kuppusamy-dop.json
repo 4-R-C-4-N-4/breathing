@@ -1,0 +1,18 @@
+{
+  "record": {
+    "prescriptionId": "rx-bhramari-clinical",
+    "passageId": "pass-kuppusamy-result",
+    "population": "Healthy adolescents, randomized (Bhramari pranayama group n=30, control group n=30)",
+    "sampleSize": 60,
+    "comparator": "Normal breathing, no pranayama (control group)",
+    "outcome": "Double product",
+    "timepoint": "Immediately after the single practice session",
+    "result": "Double product fell in the Bhramari group from 6834.3 to 6204.3 (within-group p=0.0003). The results table marks this as highly significantly different from the control group as well; the exact between-group p-value is not legible beyond the significance band shown.",
+    "limitations": "Single immediate-effect session in adolescents, not a sustained-practice trial; overall sex ratio across both groups (38 males, 22 females) was unbalanced; no blinding was possible for a breathing exercise. The table's between-group significance marks for this row were partly illegible in the source scan.",
+    "id": "find-kuppusamy-dop"
+  },
+  "review": {
+    "status": "draft",
+    "collector": "findings-editor"
+  }
+}

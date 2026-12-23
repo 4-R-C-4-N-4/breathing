@@ -1,0 +1,18 @@
+{
+  "record": {
+    "prescriptionId": "rx-478-breathing",
+    "passageId": "pass-vierra-hrv-result",
+    "population": "Healthy adults aged 19-25 with sleep deprivation (n=22)",
+    "sampleSize": 22,
+    "comparator": "Participants' own pre-breathing baseline (within-subject)",
+    "outcome": "Heart rate variability (time-domain measures, total power and very-low-frequency power)",
+    "timepoint": "Immediately after three sets of 4-7-8 breathing control",
+    "result": "In the sleep-deprived group, time-domain measures, total power and very-low-frequency power fell significantly after the breathing control (p<0.05 each); this is a different pattern from the group without sleep deprivation, which showed no change in these measures but did show changes in low- and high-frequency power.",
+    "limitations": "Single immediate post-practice measurement, not a sustained-practice trial; no inactive control group sat quietly instead, so the breathing's effect cannot be separated from rest or repeated measurement. The paper found no significant between-group (sleep-deprived vs not) difference on these measures, only within-group pre/post changes.",
+    "id": "find-vierra-hrv-sd"
+  },
+  "review": {
+    "status": "draft",
+    "collector": "findings-editor"
+  }
+}

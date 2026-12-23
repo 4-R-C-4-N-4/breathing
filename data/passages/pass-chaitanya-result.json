@@ -3,10 +3,10 @@
     "id": "pass-chaitanya-result",
     "sourceId": "chaitanya-2022",
     "locator": "Results",
-    "summary": "After four weeks, SDNN, pNN50 and total power increased significantly in the resonance-breathing group (p<0.05) compared with both its own baseline and the no-intervention control group; the control group showed no change over the same interval."
+    "summary": "After four weeks, SDNN (p=0.001), pNN50 (p=0.02-0.05) and total power (p=0.002-0.05) increased significantly in the resonance-breathing group (n=25) compared with both its own baseline and the no-intervention control group (n=25); the control group showed no change over the same interval. RMSSD did not change significantly within the resonance-breathing group or against the control group."
   },
   "review": {
     "status": "draft",
-    "collector": "clinical-collector-2"
+    "collector": "findings-editor"
   }
 }

@@ -1,18 +1,18 @@
 {
   "record": {
-    "id": "find-vagedes-buteyko-cp",
     "prescriptionId": "rx-buteyko-breathing",
     "passageId": "pass-vagedes-result",
-    "population": "Adults with asthma, Buteyko group (randomized)",
-    "sampleSize": 30,
+    "population": "Adults with asthma, randomized (Buteyko group n=30, usual-treatment group n=30)",
+    "sampleSize": 60,
     "comparator": "Usual asthma therapy without Buteyko training",
     "outcome": "Voluntary control pause duration (breath-hold after normal exhalation)",
     "timepoint": "Three months after starting training",
-    "result": "The control pause showed a significant time-by-group interaction (F(1,58.09)=28.70, p<0.001) and significant main effects of study group (F(1,58.27)=5.91, p=0.018) and time (F(1,58.36)=17.67, p<0.001) favoring the Buteyko group; forced expiratory volume in 1 second did not change significantly in either group.",
-    "limitations": "Sample size is randomized participants per arm (n=30 each) with single imputation used for a small proportion of missing data; no blinding was possible for a self-administered breathing therapy."
+    "result": "The control pause showed a significant time-by-group interaction (F(1,58.09)=28.70, p<0.001) and significant main effects of study group (F(1,58.27)=5.91, p=0.018) and time (F(1,58.36)=17.67, p<0.001) favoring the Buteyko group.",
+    "limitations": "All 60 randomized participants were analysed with single imputation used for a small proportion of missing data (about 2-4%); no blinding was possible for a self-administered breathing therapy.",
+    "id": "find-vagedes-buteyko-cp"
   },
   "review": {
     "status": "draft",
-    "collector": "clinical-collector-2"
+    "collector": "findings-editor"
   }
 }

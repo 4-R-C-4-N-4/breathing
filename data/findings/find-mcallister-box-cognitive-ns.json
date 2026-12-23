@@ -1,0 +1,18 @@
+{
+  "record": {
+    "prescriptionId": "rx-box-breathing-tsst",
+    "passageId": "pass-mcallister-result",
+    "population": "Healthy adults completing a virtual Trier Social Stress Test, randomized (box breathing n=22, normal breathing n=22)",
+    "sampleSize": 44,
+    "comparator": "Normal breathing before the stress test",
+    "outcome": "Cognitive performance (Stroop task, mental arithmetic)",
+    "timepoint": "Immediately after the virtual stress test",
+    "result": "No significant treatment effects or interactions were found for any cognitive-performance measure comparing box breathing with normal breathing (all p>0.10).",
+    "limitations": "Single acute-stress exposure in a laboratory/virtual setting, not a sustained-practice trial.",
+    "id": "find-mcallister-box-cognitive-ns"
+  },
+  "review": {
+    "status": "draft",
+    "collector": "findings-editor"
+  }
+}
