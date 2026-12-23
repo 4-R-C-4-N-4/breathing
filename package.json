@@ -3,14 +3,27 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "test:contract":"node --test tests/contract.test.mjs",
-    "test:format":"npm run test:contract && tsx --test tests/format.test.ts",
-    "data:check":"tsx tools/validate.ts",
-    "data:export":"tsx tools/export.ts",
-    "test:portable":"node --test tests/portable.test.mjs",
-    "web:fixture":"node apps/web/build.mjs --fixture",
-    "web:build":"node apps/web/build.mjs",
-    "test:web":"node --test apps/web/tests/reader.spec.mjs"
+    "test:contract": "node --test tests/contract.test.mjs",
+    "test:format": "npm run test:contract && tsx --test tests/format.test.ts",
+    "data:check": "tsx tools/validate.ts",
+    "data:export": "tsx tools/export.ts",
+    "test:portable": "node --test tests/portable.test.mjs",
+    "web:fixture": "node apps/web/build.mjs --fixture",
+    "web:build": "node apps/web/build.mjs",
+    "test:web": "node --test apps/web/tests/reader.spec.mjs",
+    "verify": "npm run test:format && npm run data:check && npm run data:export -- --edition pilot-1 && npm run test:portable && npm run web:fixture && npm run web:build -- --bundle dist/breathmark.json && npm run test:web && node --test tests/catalog.test.mjs"
   },
-  "devDependencies":{"astro":"6.4.8","ajv":"^8.17.1","ajv-formats":"^3.0.1","tsx":"^4.20.0","playwright":"^1.56.0","typescript":"^5.9.0","@types/node":"^22"}
+  "devDependencies": {
+    "@types/node": "^22",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "astro": "7.5.3",
+    "playwright": "^1.56.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  },
+  "overrides": {
+    "css-select": "7.0.0",
+    "css-what": "8.1.0"
+  }
 }
