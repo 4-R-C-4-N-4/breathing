@@ -10,7 +10,7 @@
     "Hold the breath through the hardest part of the rep.",
     "Exhale near the top, then reset before the next rep."
   ],
-  "rounds": 1,
+  "rounds": 5,
   "stages": [
     {
       "phases": [
@@ -28,9 +28,13 @@
           "do": "out",
           "seconds": 2,
           "cue": "Exhale at the top"
+        },
+        {
+          "do": "rest",
+          "seconds": 4,
+          "cue": "Reset"
         }
       ]
     }
-  ],
-  "note": "Ask a doctor first if you have high blood pressure or heart disease."
+  ]
 }

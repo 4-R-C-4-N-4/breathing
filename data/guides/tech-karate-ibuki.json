@@ -1,6 +1,9 @@
 {
   "techniqueId": "tech-karate-ibuki",
-  "for": ["energy", "focus"],
+  "for": [
+    "energy",
+    "focus"
+  ],
   "summary": "Hard karate breath: deep quiet inhale, then a powerful, audible, full-body exhale.",
   "steps": [
     "Stand in a stable, rooted stance.",
@@ -13,10 +16,19 @@
     {
       "repeat": 10,
       "phases": [
-        { "do": "in", "seconds": 4, "via": "nose", "cue": "Fill the belly" },
-        { "do": "out", "seconds": 4, "via": "mouth", "cue": "Powerful exhale" }
+        {
+          "do": "in",
+          "seconds": 4,
+          "via": "nose",
+          "cue": "Fill the belly"
+        },
+        {
+          "do": "out",
+          "seconds": 4,
+          "via": "mouth",
+          "cue": "Powerful exhale"
+        }
       ]
     }
-  ],
-  "note": "Not for high blood pressure, hernia, glaucoma or pregnancy without guidance; stop if dizzy."
+  ]
 }

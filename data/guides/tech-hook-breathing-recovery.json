@@ -1,8 +1,7 @@
 {
   "techniqueId": "tech-hook-breathing-recovery",
   "for": [
-    "breath-hold",
-    "lungs"
+    "breath-hold"
   ],
   "summary": "The recovery breath freedivers use right after surfacing from a hold.",
   "steps": [
@@ -11,7 +10,7 @@
     "Let the air out slowly against softly pursed lips.",
     "Repeat for a few breaths until you feel steady again."
   ],
-  "rounds": 1,
+  "rounds": 2,
   "stages": [
     {
       "repeat": 3,
@@ -31,6 +30,15 @@
           "seconds": 5,
           "via": "mouth",
           "cue": "Press out slowly"
+        }
+      ]
+    },
+    {
+      "phases": [
+        {
+          "do": "rest",
+          "seconds": 10,
+          "cue": "Breathe normally"
         }
       ]
     }

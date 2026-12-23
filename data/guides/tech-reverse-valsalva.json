@@ -13,12 +13,20 @@
   "rounds": 1,
   "stages": [
     {
-      "repeat": 1,
       "phases": [
         {
-          "do": "in",
+          "do": "out",
+          "seconds": 4
+        },
+        {
+          "do": "hold",
           "seconds": 10,
           "cue": "Try to inhale"
+        },
+        {
+          "do": "rest",
+          "seconds": 30,
+          "cue": "Breathe normally"
         }
       ]
     }

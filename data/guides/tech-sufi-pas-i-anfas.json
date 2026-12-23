@@ -1,6 +1,9 @@
 {
   "techniqueId": "tech-sufi-pas-i-anfas",
-  "for": ["meditation", "calm"],
+  "for": [
+    "meditation",
+    "calm"
+  ],
   "summary": "Watch your own natural breath, silently naming it on the way in and out.",
   "steps": [
     "Sit quietly and let your breath find its own rhythm.",
@@ -13,8 +16,16 @@
   "stages": [
     {
       "phases": [
-        { "do": "in", "seconds": 4, "cue": "Allah" },
-        { "do": "out", "seconds": 4, "cue": "Hu" }
+        {
+          "do": "in",
+          "seconds": 4,
+          "cue": "Allah"
+        },
+        {
+          "do": "out",
+          "seconds": 4,
+          "cue": "Hu"
+        }
       ]
     }
   ]

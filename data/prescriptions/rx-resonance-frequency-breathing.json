@@ -1,7 +1,7 @@
 {
   "record": {
     "id": "rx-resonance-frequency-breathing",
-    "techniqueId": "tech-resonance-frequency-breathing",
+    "techniqueId": "tech-resonance-breathing",
     "patternId": "pat-hesychast-phrase-breath",
     "passageId": "pass-resonance-frequency-protocol",
     "timing": {

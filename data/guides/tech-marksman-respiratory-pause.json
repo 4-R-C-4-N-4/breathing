@@ -10,7 +10,6 @@
     "Hold still in that pause and do the precise task.",
     "Breathe normally again once you're done."
   ],
-  "rounds": 1,
   "stages": [
     {
       "phases": [
@@ -41,5 +40,6 @@
         }
       ]
     }
-  ]
+  ],
+  "minutes": 2
 }

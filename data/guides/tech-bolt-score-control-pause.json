@@ -13,6 +13,7 @@
   "rounds": 1,
   "stages": [
     {
+      "repeat": 3,
       "phases": [
         {
           "do": "in",
@@ -25,15 +26,23 @@
           "seconds": 3,
           "via": "nose",
           "cue": "Normal breath"
-        },
+        }
+      ]
+    },
+    {
+      "phases": [
         {
           "do": "hold",
+          "seconds": 25,
+          "open": true,
+          "cue": "Pinch your nose"
+        },
+        {
+          "do": "rest",
           "seconds": 20,
-          "cue": "Count seconds",
-          "open": true
+          "cue": "Breathe normally"
         }
       ]
     }
-  ],
-  "note": "Do this on dry land, lying or sitting down."
+  ]
 }

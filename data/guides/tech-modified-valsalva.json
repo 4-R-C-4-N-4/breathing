@@ -13,29 +13,28 @@
   "rounds": 1,
   "stages": [
     {
-      "repeat": 1,
       "phases": [
         {
           "do": "in",
-          "seconds": 2
+          "seconds": 3
         },
         {
           "do": "hold",
           "seconds": 15,
-          "cue": "Bear down"
-        }
-      ]
-    },
-    {
-      "repeat": 1,
-      "phases": [
+          "cue": "Bear down hard"
+        },
         {
           "do": "rest",
           "seconds": 15,
           "cue": "Lie flat, legs up"
+        },
+        {
+          "do": "rest",
+          "seconds": 45,
+          "cue": "Sit back, breathe"
         }
       ]
     }
   ],
-  "note": "More effective than the standard strain alone in a clinical trial; repeat once if it does not work the first time."
+  "note": "If your heart keeps racing, or you feel faint or have chest pain, get medical help."
 }

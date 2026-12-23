@@ -11,7 +11,7 @@
     "After the last exhale, hold until you feel the urge to breathe.",
     "Take one giant breath in, hold 15 seconds, then let go."
   ],
-  "rounds": 4,
+  "rounds": 3,
   "stages": [
     {
       "repeat": 30,
@@ -44,13 +44,17 @@
       "phases": [
         {
           "do": "in",
-          "seconds": 3,
+          "seconds": 4,
           "cue": "One giant breath"
         },
         {
           "do": "hold",
-          "seconds": 15,
-          "cue": "Hold 15 seconds"
+          "seconds": 15
+        },
+        {
+          "do": "out",
+          "seconds": 4,
+          "cue": "Let go"
         }
       ]
     }

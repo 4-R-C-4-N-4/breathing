@@ -13,11 +13,10 @@
   "rounds": 1,
   "stages": [
     {
-      "repeat": 1,
       "phases": [
         {
           "do": "in",
-          "seconds": 2
+          "seconds": 3
         },
         {
           "do": "hold",
@@ -26,10 +25,16 @@
         },
         {
           "do": "out",
-          "seconds": 3
+          "seconds": 4,
+          "cue": "Release"
+        },
+        {
+          "do": "rest",
+          "seconds": 30,
+          "cue": "Breathe normally"
         }
       ]
     }
   ],
-  "note": "Known in medicine as a vagal manoeuvre for a racing heart; it is not a breathing exercise to try alone for new or severe symptoms."
+  "note": "If your heart keeps racing, or you feel faint or have chest pain, get medical help."
 }

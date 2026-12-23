@@ -10,23 +10,32 @@
     "Keep the pace light and steady, not strained.",
     "Rest and breathe normally when you're done."
   ],
-  "rounds": 1,
+  "rounds": 3,
   "stages": [
     {
       "repeat": 20,
       "phases": [
         {
-          "do": "in",
+          "do": "out",
           "seconds": 0.6,
+          "via": "nose",
           "cue": "Quick, light"
         },
         {
-          "do": "out",
+          "do": "in",
           "seconds": 0.6,
-          "cue": "Quick, light"
+          "via": "nose"
+        }
+      ]
+    },
+    {
+      "phases": [
+        {
+          "do": "rest",
+          "seconds": 20,
+          "cue": "Breathe normally"
         }
       ]
     }
-  ],
-  "note": "Stop and breathe normally if you feel light-headed."
+  ]
 }

@@ -43,7 +43,7 @@
         }
       },
       {
-        "patternId": "pat-om-chant-exhale",
+        "patternId": "pat-huff-exhale",
         "timing": {
           "kind": "unspecified"
         },

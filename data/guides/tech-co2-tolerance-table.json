@@ -10,19 +10,12 @@
     "Take one easy full breath, then hold gently for 1:30.",
     "Stay calm through each round as the rest shortens."
   ],
-  "minutes": 12,
   "stages": [
     {
       "phases": [
         {
-          "do": "in",
-          "seconds": 1,
-          "via": "nose"
-        },
-        {
-          "do": "out",
+          "do": "rest",
           "seconds": 120,
-          "via": "nose",
           "cue": "Breathe easy"
         }
       ]
@@ -45,14 +38,8 @@
     {
       "phases": [
         {
-          "do": "in",
-          "seconds": 1,
-          "via": "nose"
-        },
-        {
-          "do": "out",
+          "do": "rest",
           "seconds": 105,
-          "via": "nose",
           "cue": "Breathe easy"
         }
       ]
@@ -75,14 +62,8 @@
     {
       "phases": [
         {
-          "do": "in",
-          "seconds": 1,
-          "via": "nose"
-        },
-        {
-          "do": "out",
+          "do": "rest",
           "seconds": 90,
-          "via": "nose",
           "cue": "Breathe easy"
         }
       ]
@@ -105,14 +86,8 @@
     {
       "phases": [
         {
-          "do": "in",
-          "seconds": 1,
-          "via": "nose"
-        },
-        {
-          "do": "out",
+          "do": "rest",
           "seconds": 75,
-          "via": "nose",
           "cue": "Breathe easy"
         }
       ]
@@ -135,14 +110,8 @@
     {
       "phases": [
         {
-          "do": "in",
-          "seconds": 1,
-          "via": "nose"
-        },
-        {
-          "do": "out",
+          "do": "rest",
           "seconds": 60,
-          "via": "nose",
           "cue": "Breathe easy"
         }
       ]
@@ -165,14 +134,8 @@
     {
       "phases": [
         {
-          "do": "in",
-          "seconds": 1,
-          "via": "nose"
-        },
-        {
-          "do": "out",
+          "do": "rest",
           "seconds": 45,
-          "via": "nose",
           "cue": "Breathe easy"
         }
       ]
@@ -195,14 +158,8 @@
     {
       "phases": [
         {
-          "do": "in",
-          "seconds": 1,
-          "via": "nose"
-        },
-        {
-          "do": "out",
+          "do": "rest",
           "seconds": 30,
-          "via": "nose",
           "cue": "Breathe easy"
         }
       ]
@@ -225,14 +182,8 @@
     {
       "phases": [
         {
-          "do": "in",
-          "seconds": 1,
-          "via": "nose"
-        },
-        {
-          "do": "out",
+          "do": "rest",
           "seconds": 15,
-          "via": "nose",
           "cue": "Breathe easy"
         }
       ]
@@ -249,9 +200,19 @@
           "do": "hold",
           "seconds": 90,
           "cue": "Stay relaxed"
+        }
+      ]
+    },
+    {
+      "phases": [
+        {
+          "do": "rest",
+          "seconds": 30,
+          "cue": "Breathe easy"
         }
       ]
     }
   ],
-  "note": "Do this on dry land, lying or sitting down."
+  "note": "Do this on dry land, lying or sitting down.",
+  "rounds": 1
 }
