@@ -1,0 +1,15 @@
+{
+  "record": {
+    "id": "rx-cold-face-dive-reflex",
+    "techniqueId": "tech-cold-face-dive-reflex",
+    "patternId": "pat-inhale-hold-exhale",
+    "passageId": "pass-coldface-test-protocol",
+    "timing": { "kind": "unspecified" },
+    "session": { "duration": null, "repetitions": null },
+    "notes": "The breath is held at the mid-respiratory point while the face is immersed in 4\u00b0C water for 30 seconds; the inhale and exhale either side of the hold are not timed by the protocol.",
+    "omissions": [
+      { "kind": "other", "description": "The protocol immerses the face in near-freezing water for the duration of the hold, an element the phases cannot express.", "passageId": "pass-coldface-test-protocol" }
+    ]
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

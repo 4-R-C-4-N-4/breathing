@@ -1,0 +1,15 @@
+{
+  "record": {
+    "id": "rx-om-chanting-bp",
+    "techniqueId": "tech-om-chanting-bp",
+    "patternId": "pat-chant-exhale",
+    "passageId": "pass-om-chanting-protocol",
+    "timing": { "kind": "ratio", "values": [1, 2], "passageIds": ["pass-om-chanting-protocol", "pass-om-chanting-protocol"] },
+    "session": { "duration": { "value": 5, "unit": "minute", "passageId": "pass-om-chanting-protocol" }, "repetitions": { "value": 15, "unit": "breath", "passageId": "pass-om-chanting-protocol" } },
+    "notes": "Each 'Om' chant lasts about 20 seconds in total, with the 'O' sound taking roughly a third of it and the prolonged 'M' the remaining two-thirds; chanted 3 times a minute for 5 minutes, about 15 chants.",
+    "omissions": [
+      { "kind": "articulation", "description": "The exhale is shaped into the 'O' then 'M' sounds of the chant, an articulation the phases cannot express beyond marking the exhale as audible.", "passageId": "pass-om-chanting-protocol" }
+    ]
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

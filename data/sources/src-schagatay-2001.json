@@ -1,0 +1,15 @@
+{
+  "record": {
+    "id": "src-schagatay-2001",
+    "kind": "paper",
+    "title": "Role of spleen emptying in prolonging apneas in humans",
+    "creators": ["Erika Schagatay", "Berit Andersson", "Marcus Hallen", "Angelica Palsson"],
+    "edition": "Journal of Applied Physiology 90(4), 1623-1629 (2001)",
+    "doi": "10.1152/jappl.2001.90.4.1623",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11247970",
+    "language": "en",
+    "accessed": "2026-12-23",
+    "rights": "Original summary and bibliographic facts only."
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

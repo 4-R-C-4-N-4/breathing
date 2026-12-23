@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "rx-lip-trill-singers",
+    "techniqueId": "tech-lip-trill-singers",
+    "patternId": "pat-nose-in-audible-mouth-out",
+    "passageId": "pass-cuh-lip-trill-steps",
+    "timing": { "kind": "variable", "rule": "Hold the lip trill on the out-breath for as long as it feels relaxed, stopping before running out of breath.", "passageId": "pass-cuh-lip-trill-steps" },
+    "session": { "duration": null, "repetitions": { "value": 10, "unit": "round", "passageId": "pass-cuh-lip-trill-steps" } },
+    "notes": "Breathe in through the nose, then vibrate the lips together on the out-breath, without voicing, repeated 10 times; the leaflet also describes adding voice and vowels once the plain trill feels easy."
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

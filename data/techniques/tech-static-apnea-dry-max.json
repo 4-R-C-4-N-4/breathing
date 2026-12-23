@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "tech-static-apnea-dry-max",
+    "names": [
+      { "text": "Static apnea with final breath", "lang": "en", "role": "preferred", "passageId": "pass-dryapnea-sex-protocol" },
+      { "text": "Dry maximal breath-hold", "lang": "en", "role": "alias", "passageId": "pass-dryapnea-sex-protocol" }
+    ],
+    "lineages": ["freediving"],
+    "settings": ["clinical"]
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

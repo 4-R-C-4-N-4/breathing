@@ -1,0 +1,11 @@
+{
+  "record": {
+    "id": "tech-yuksel-second-stage-breathing",
+    "names": [
+      { "text": "Yuksel second-stage breathing exercise", "lang": "en", "role": "preferred", "passageId": "pass-yuksel-second-stage" }
+    ],
+    "lineages": ["childbirth", "midwifery"],
+    "settings": ["clinical"]
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

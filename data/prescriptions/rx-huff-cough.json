@@ -1,0 +1,15 @@
+{
+  "record": {
+    "id": "rx-huff-cough",
+    "techniqueId": "tech-huff-cough",
+    "patternId": "pat-nose-in-audible-mouth-out",
+    "passageId": "pass-leeds-huff",
+    "timing": { "kind": "unspecified" },
+    "session": { "duration": null, "repetitions": null },
+    "notes": "A breath in, then a quick squeeze of air out through an open mouth and throat (not a cough), using the tummy muscles; no seconds are given, and huffing should always be followed by relaxed breathing control.",
+    "omissions": [
+      { "kind": "other", "description": "The huff is one part of the wider Active Cycle of Breathing Technique, which also includes relaxed breathing control and deeper thoracic expansion breaths around it.", "passageId": "pass-leeds-huff" }
+    ]
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

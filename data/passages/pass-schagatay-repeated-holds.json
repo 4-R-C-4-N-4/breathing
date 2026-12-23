@@ -1,0 +1,9 @@
+{
+  "record": {
+    "id": "pass-schagatay-repeated-holds",
+    "sourceId": "src-schagatay-2001",
+    "locator": "Methods",
+    "summary": "Twenty resting subjects lying prone, ten of them splenectomised, performed a series of five maximal voluntary breath-holds with the face immersed in 10°C water, spaced two minutes apart, with blood sampled between holds. In subjects with an intact spleen, haematocrit and haemoglobin rose and the point at which the diaphragm began involuntary contractions was delayed across the series; splenectomised subjects showed neither effect, though the diving bradycardia appeared in both groups."
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

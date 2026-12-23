@@ -1,0 +1,9 @@
+{
+  "record": {
+    "id": "pass-resperate-protocol",
+    "sourceId": "src-logtenberg-resperate-2009",
+    "locator": "Methods, device-guided breathing",
+    "summary": "Hypertensive patients used the Resperate device, which listens to the breath and generates musical tones guiding the user to breathe more slowly, with the exhale tone lasting longer than the inhale tone, aiming for a rate below 10 breaths per minute. Patients did at least 45 minutes a week, preferably 10-15 minutes daily; the group that reached a mean rate of about 6 breaths per minute showed a smaller blood-pressure drop than a small subgroup that stayed above 10, a result the paper flags as unexpected."
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

@@ -1,0 +1,15 @@
+{
+  "record": {
+    "id": "rx-32-rhythmic-running",
+    "techniqueId": "tech-32-rhythmic-running",
+    "patternId": "pat-hesychast-phrase-breath",
+    "passageId": "pass-ala-32-rhythmic",
+    "timing": { "kind": "ratio", "values": [3, 2], "passageIds": ["pass-ala-32-rhythmic", "pass-ala-32-rhythmic"] },
+    "session": { "duration": null, "repetitions": null },
+    "notes": "Inhale over three footstrikes and exhale over two, using belly breathing; at a quicker pace the page says the pattern can shift to two steps in and one step out.",
+    "omissions": [
+      { "kind": "movement", "description": "The ratio counts footstrikes while running, a movement element the phases cannot express.", "passageId": "pass-ala-32-rhythmic" }
+    ]
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

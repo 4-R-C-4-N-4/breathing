@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "tech-labour-puff-puff-blow",
+    "names": [
+      { "text": "Puff-puff-blow breathing (transition)", "lang": "en", "role": "preferred", "passageId": "pass-rotunda-puff-puff-blow" },
+      { "text": "Pant-pant-blow", "lang": "en", "role": "alias", "passageId": "pass-rotunda-puff-puff-blow" }
+    ],
+    "lineages": ["childbirth", "midwifery"],
+    "settings": []
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

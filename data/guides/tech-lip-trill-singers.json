@@ -1,0 +1,18 @@
+{
+  "techniqueId": "tech-lip-trill-singers",
+  "for": ["performance"],
+  "summary": "Buzz your lips on the out-breath to warm up steady, even singing.",
+  "steps": [
+    "Breathe in quietly through your nose.",
+    "Breathe out and let your lips vibrate loosely together, like a motorboat.",
+    "Hold the trill as long as feels easy, stopping before you run out of air.",
+    "Repeat 10 times."
+  ],
+  "rounds": 10,
+  "stages": [
+    { "phases": [
+      { "do": "in", "seconds": 2, "via": "nose" },
+      { "do": "out", "seconds": 5, "via": "mouth", "cue": "Trill" }
+    ] }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "techniqueId": "tech-32-rhythmic-running",
+  "for": ["performance"],
+  "summary": "Inhale for three footstrikes and exhale for two while running easy.",
+  "steps": [
+    "As you run at an easy pace, start noticing your footstrikes.",
+    "Breathe in over three steps.",
+    "Breathe out over two steps.",
+    "Keep the pattern going, shifting to a quicker ratio if you speed up."
+  ],
+  "minutes": 10,
+  "stages": [
+    { "phases": [
+      { "do": "in", "seconds": 2 },
+      { "do": "out", "seconds": 1 }
+    ] }
+  ],
+  "note": "The ratio is counted in footstrikes, not seconds; adjust to your stride."
+}

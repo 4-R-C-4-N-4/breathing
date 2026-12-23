@@ -1,0 +1,11 @@
+{
+  "record": {
+    "id": "tech-labour-panting-crowning",
+    "names": [
+      { "text": "Panting to slow crowning", "lang": "en", "role": "preferred", "passageId": "pass-hse-panting-crowning" }
+    ],
+    "lineages": ["childbirth", "midwifery"],
+    "settings": []
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

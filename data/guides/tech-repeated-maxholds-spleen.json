@@ -1,0 +1,21 @@
+{
+  "techniqueId": "tech-repeated-maxholds-spleen",
+  "for": ["breath-hold"],
+  "summary": "Five maximal breath-holds, two minutes apart, from a freediving study.",
+  "steps": [
+    "Breathe normally, then take a full breath in.",
+    "Hold your breath for as long as you comfortably can.",
+    "Breathe out and recover for two minutes.",
+    "Repeat for a total of five holds."
+  ],
+  "rounds": 5,
+  "stages": [
+    { "phases": [
+      { "do": "in", "seconds": 3 },
+      { "do": "hold", "seconds": 60, "open": true, "cue": "Hold maximally" },
+      { "do": "out", "seconds": 3 },
+      { "do": "rest", "seconds": 120 }
+    ] }
+  ],
+  "note": "Do this on dry land, lying or sitting down."
+}

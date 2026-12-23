@@ -1,0 +1,10 @@
+{
+  "record": {
+    "id": "pat-panting-mouth",
+    "phases": [
+      { "action": "inhale", "route": "mouth", "sound": "unspecified" },
+      { "action": "exhale", "route": "mouth", "sound": "audible" }
+    ]
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

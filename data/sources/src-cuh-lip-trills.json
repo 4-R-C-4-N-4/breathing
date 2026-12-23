@@ -1,0 +1,14 @@
+{
+  "record": {
+    "id": "src-cuh-lip-trills",
+    "kind": "text",
+    "title": "Lip trills exercises",
+    "creators": ["Cambridge University Hospitals NHS Foundation Trust"],
+    "edition": "Patient information leaflet, accessed 2026",
+    "url": "https://cuh.nhs.uk/patient-information/lip-trills-exercises",
+    "language": "en",
+    "accessed": "2026-12-23",
+    "rights": "Original summary only."
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

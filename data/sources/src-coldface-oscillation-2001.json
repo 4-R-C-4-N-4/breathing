@@ -1,0 +1,15 @@
+{
+  "record": {
+    "id": "src-coldface-oscillation-2001",
+    "kind": "paper",
+    "title": "Decremental oscillation curve fitting of heart rate response following face immersion into cold water",
+    "creators": ["Japanese Journal of Physiology authors"],
+    "edition": "Japanese Journal of Physiology 47(6), 545-550 (1997)",
+    "doi": "10.2170/jjphysiol.47.545",
+    "url": "https://doi.org/10.2170/jjphysiol.47.545",
+    "language": "en",
+    "accessed": "2026-12-23",
+    "rights": "Original summary and bibliographic facts only."
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

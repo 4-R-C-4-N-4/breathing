@@ -1,0 +1,15 @@
+{
+  "record": {
+    "id": "rx-labour-open-glottis-pushing",
+    "techniqueId": "tech-labour-open-glottis-pushing",
+    "patternId": "pat-hesychast-phrase-breath",
+    "passageId": "pass-eole-open-glottis",
+    "timing": { "kind": "variable", "rule": "Push for as long as possible on one prolonged exhale, after a deep inhale.", "passageId": "pass-eole-open-glottis" },
+    "session": { "duration": null, "repetitions": null },
+    "notes": "This is the open-glottis arm of a trial comparing it with closed-glottis (Valsalva) pushing. No fixed duration is given; the instruction is to push for as long as possible on the exhale rather than hold the breath.",
+    "omissions": [
+      { "kind": "muscular", "description": "The woman is told to pull in her stomach and use the abdominal muscles to help the fetus descend, a muscular action phases cannot express.", "passageId": "pass-eole-open-glottis" }
+    ]
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

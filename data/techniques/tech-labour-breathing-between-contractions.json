@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "tech-labour-breathing-between-contractions",
+    "names": [
+      { "text": "Breathing between contractions", "lang": "en", "role": "preferred", "passageId": "pass-eohu-between-contractions" },
+      { "text": "Deep cleansing breathing", "lang": "en", "role": "alias", "passageId": "pass-eohu-between-contractions" }
+    ],
+    "lineages": ["childbirth", "midwifery"],
+    "settings": []
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

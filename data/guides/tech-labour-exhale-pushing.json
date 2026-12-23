@@ -1,0 +1,18 @@
+{
+  "techniqueId": "tech-labour-exhale-pushing",
+  "for": ["pregnancy"],
+  "summary": "Breathe in, then push down on the breath out, guided by your midwife.",
+  "steps": [
+    "Take a deep breath in.",
+    "As you breathe out, push down as if passing a bowel movement.",
+    "Take another breath when you need to and push again.",
+    "Rest between contractions and have a drink."
+  ],
+  "rounds": 4,
+  "stages": [
+    { "phases": [
+      { "do": "in", "seconds": 3 },
+      { "do": "out", "seconds": 6, "cue": "Push down" }
+    ] }
+  ]
+}

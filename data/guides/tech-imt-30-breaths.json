@@ -1,0 +1,20 @@
+{
+  "techniqueId": "tech-imt-30-breaths",
+  "for": ["lungs"],
+  "summary": "30 fast, deep breaths against a resistance device to train breathing muscles.",
+  "steps": [
+    "Breathe out fully, then breathe in fast, deep and noisy against the device.",
+    "Breathe out slowly and quietly.",
+    "Pause until you feel the urge to breathe in again.",
+    "Repeat for 30 breaths."
+  ],
+  "rounds": 30,
+  "stages": [
+    { "phases": [
+      { "do": "in", "seconds": 2, "via": "mouth", "cue": "Fast, deep" },
+      { "do": "out", "seconds": 4, "via": "mouth" },
+      { "do": "hold", "seconds": 2, "open": true }
+    ] }
+  ],
+  "note": "Use a calibrated inspiratory muscle training device."
+}

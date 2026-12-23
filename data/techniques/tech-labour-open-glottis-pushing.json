@@ -1,0 +1,11 @@
+{
+  "record": {
+    "id": "tech-labour-open-glottis-pushing",
+    "names": [
+      { "text": "Spontaneous open-glottis pushing", "lang": "en", "role": "preferred", "passageId": "pass-eole-open-glottis" }
+    ],
+    "lineages": ["childbirth", "midwifery"],
+    "settings": ["clinical"]
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

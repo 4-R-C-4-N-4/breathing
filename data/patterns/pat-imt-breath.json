@@ -1,0 +1,11 @@
+{
+  "record": {
+    "id": "pat-imt-breath",
+    "phases": [
+      { "action": "inhale", "route": "mouth", "sound": "audible" },
+      { "action": "exhale", "route": "mouth", "sound": "unspecified" },
+      { "action": "hold-after-exhale", "route": "unspecified", "sound": "unspecified" }
+    ]
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

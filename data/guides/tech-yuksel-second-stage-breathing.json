@@ -1,0 +1,20 @@
+{
+  "techniqueId": "tech-yuksel-second-stage-breathing",
+  "for": ["pregnancy"],
+  "summary": "Fill your lungs, hold, and push down steadily while bearing down.",
+  "steps": [
+    "Fill your stomach, then your lungs, breathing in.",
+    "Hold the breath as long as you can while pushing down.",
+    "Or breathe out slowly through your mouth while you push.",
+    "Take a new breath and push again until the contraction eases."
+  ],
+  "rounds": 4,
+  "stages": [
+    { "phases": [
+      { "do": "in", "seconds": 3 },
+      { "do": "hold", "seconds": 6 },
+      { "do": "out", "seconds": 6, "via": "mouth" }
+    ] }
+  ],
+  "note": "Keep the muscles from stomach to knee relaxed as you push."
+}

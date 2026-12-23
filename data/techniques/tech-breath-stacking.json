@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "tech-breath-stacking",
+    "names": [
+      { "text": "Breath stacking", "lang": "en", "role": "preferred", "passageId": "pass-breathstacking-steps" },
+      { "text": "Air stacking", "lang": "en", "role": "alias", "passageId": "pass-breathstacking-steps" }
+    ],
+    "lineages": ["physiotherapy", "respiratory-therapy"],
+    "settings": []
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

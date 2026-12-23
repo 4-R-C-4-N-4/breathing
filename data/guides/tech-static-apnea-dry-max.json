@@ -1,0 +1,26 @@
+{
+  "techniqueId": "tech-static-apnea-dry-max",
+  "for": ["breath-hold"],
+  "summary": "A capped first hold, then a maximal second hold, two minutes apart.",
+  "steps": [
+    "Take a full breath in.",
+    "Hold your breath for up to one minute, then breathe out.",
+    "Rest for two minutes.",
+    "Take a full breath in again and hold for as long as you can."
+  ],
+  "rounds": 2,
+  "stages": [
+    { "phases": [
+      { "do": "in", "seconds": 3 },
+      { "do": "hold", "seconds": 60, "cue": "Hold" },
+      { "do": "out", "seconds": 3 },
+      { "do": "rest", "seconds": 120 }
+    ] },
+    { "phases": [
+      { "do": "in", "seconds": 3 },
+      { "do": "hold", "seconds": 90, "open": true, "cue": "Hold maximally" },
+      { "do": "out", "seconds": 3 }
+    ] }
+  ],
+  "note": "Do this on dry land, lying or sitting down."
+}

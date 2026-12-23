@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "tech-left-nostril-breathing-bp",
+    "names": [
+      { "text": "Left-nostril breathing for blood pressure", "lang": "en", "role": "preferred", "passageId": "pass-telles-chandranadi-protocol" },
+      { "text": "Chandra nadi pranayama", "lang": "en", "role": "alias", "passageId": "pass-telles-chandranadi-protocol" }
+    ],
+    "lineages": ["hatha-yoga"],
+    "settings": ["clinical"]
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

@@ -1,0 +1,14 @@
+{
+  "record": {
+    "id": "pat-puff-puff-blow",
+    "phases": [
+      { "action": "inhale", "route": "unspecified", "sound": "unspecified" },
+      { "action": "exhale", "route": "mouth", "sound": "audible" },
+      { "action": "inhale", "route": "unspecified", "sound": "unspecified" },
+      { "action": "exhale", "route": "mouth", "sound": "audible" },
+      { "action": "inhale", "route": "unspecified", "sound": "unspecified" },
+      { "action": "exhale", "route": "mouth", "sound": "audible" }
+    ]
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

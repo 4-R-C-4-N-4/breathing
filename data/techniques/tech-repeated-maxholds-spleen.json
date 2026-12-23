@@ -1,0 +1,11 @@
+{
+  "record": {
+    "id": "tech-repeated-maxholds-spleen",
+    "names": [
+      { "text": "Repeated maximal breath-holds with spleen contraction", "lang": "en", "role": "preferred", "passageId": "pass-schagatay-repeated-holds" }
+    ],
+    "lineages": ["freediving", "ama-diving"],
+    "settings": ["clinical"]
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

@@ -1,0 +1,14 @@
+{
+  "record": {
+    "id": "src-ala-runners-breathing",
+    "kind": "text",
+    "title": "Breathing Basics for Runners",
+    "creators": ["American Lung Association"],
+    "edition": "Web page, accessed 2026",
+    "url": "https://www.lung.org/blog/breathing-basics-for-runners",
+    "language": "en",
+    "accessed": "2026-12-23",
+    "rights": "Original summary only."
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

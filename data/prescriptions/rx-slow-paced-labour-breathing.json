@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "rx-slow-paced-labour-breathing",
+    "techniqueId": "tech-slow-paced-labour-breathing",
+    "patternId": "pat-pursed-lip-breathing",
+    "passageId": "pass-rotunda-slow-paced",
+    "timing": { "kind": "ratio", "values": [3, 6], "passageIds": ["pass-rotunda-slow-paced", "pass-rotunda-slow-paced"] },
+    "session": { "duration": null, "repetitions": null },
+    "notes": "Used through a first-stage contraction; the leaflet gives the breath-in/breath-out seconds as an example, not a fixed count."
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

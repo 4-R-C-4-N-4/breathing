@@ -1,0 +1,22 @@
+{
+  "techniqueId": "tech-labour-puff-puff-blow",
+  "for": ["pregnancy"],
+  "summary": "Puff, puff, blow at the peak of a contraction, like blowing out a candle.",
+  "steps": [
+    "At the peak of a contraction, purse your lips.",
+    "Puff out twice, short and quick.",
+    "Follow with one longer blow out, like blowing out a candle.",
+    "Return to slow tummy breathing as the peak passes."
+  ],
+  "rounds": 5,
+  "stages": [
+    { "phases": [
+      { "do": "in", "seconds": 1 },
+      { "do": "out", "seconds": 1, "via": "mouth", "cue": "Puff" },
+      { "do": "in", "seconds": 1 },
+      { "do": "out", "seconds": 1, "via": "mouth", "cue": "Puff" },
+      { "do": "in", "seconds": 1 },
+      { "do": "out", "seconds": 2, "via": "mouth", "cue": "Blow" }
+    ] }
+  ]
+}

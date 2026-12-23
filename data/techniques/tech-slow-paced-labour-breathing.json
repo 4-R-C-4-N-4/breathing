@@ -1,0 +1,11 @@
+{
+  "record": {
+    "id": "tech-slow-paced-labour-breathing",
+    "names": [
+      { "text": "Slow paced breathing for first-stage labour", "lang": "en", "role": "preferred", "passageId": "pass-rotunda-slow-paced" }
+    ],
+    "lineages": ["childbirth", "midwifery"],
+    "settings": []
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

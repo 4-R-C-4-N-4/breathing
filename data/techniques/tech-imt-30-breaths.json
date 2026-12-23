@@ -1,0 +1,11 @@
+{
+  "record": {
+    "id": "tech-imt-30-breaths",
+    "names": [
+      { "text": "Inspiratory muscle training, 30 breaths", "lang": "en", "role": "preferred", "passageId": "pass-imt-30-breaths-instructions" }
+    ],
+    "lineages": ["respiratory-therapy"],
+    "settings": ["clinical"]
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

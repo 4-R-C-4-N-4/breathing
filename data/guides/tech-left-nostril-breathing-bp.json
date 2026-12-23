@@ -1,0 +1,19 @@
+{
+  "techniqueId": "tech-left-nostril-breathing-bp",
+  "for": ["heart", "calm"],
+  "summary": "Breathe slowly through your left nostril only, right nostril closed.",
+  "steps": [
+    "Sit upright with your eyes closed.",
+    "Close your right nostril gently with your right thumb.",
+    "Breathe in through your left nostril for a count of 5.",
+    "Breathe out through your left nostril for a count of 5.",
+    "Continue for about 5 minutes."
+  ],
+  "minutes": 5,
+  "stages": [
+    { "phases": [
+      { "do": "in", "seconds": 5, "via": "left nostril" },
+      { "do": "out", "seconds": 5, "via": "left nostril" }
+    ] }
+  ]
+}

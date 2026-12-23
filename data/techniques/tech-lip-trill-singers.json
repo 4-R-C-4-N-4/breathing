@@ -1,0 +1,11 @@
+{
+  "record": {
+    "id": "tech-lip-trill-singers",
+    "names": [
+      { "text": "Lip trill", "lang": "en", "role": "preferred", "passageId": "pass-cuh-lip-trill-steps" }
+    ],
+    "lineages": ["singing"],
+    "settings": []
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

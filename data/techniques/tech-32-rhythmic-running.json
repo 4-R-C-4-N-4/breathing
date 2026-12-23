@@ -1,0 +1,11 @@
+{
+  "record": {
+    "id": "tech-32-rhythmic-running",
+    "names": [
+      { "text": "3:2 rhythmic breathing for running", "lang": "en", "role": "preferred", "passageId": "pass-ala-32-rhythmic" }
+    ],
+    "lineages": ["sport"],
+    "settings": []
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

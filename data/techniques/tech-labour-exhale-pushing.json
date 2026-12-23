@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "tech-labour-exhale-pushing",
+    "names": [
+      { "text": "Breathing out and pushing", "lang": "en", "role": "preferred", "passageId": "pass-hse-exhale-pushing" },
+      { "text": "Coached pushing", "lang": "en", "role": "alias", "passageId": "pass-hse-exhale-pushing" }
+    ],
+    "lineages": ["childbirth", "midwifery"],
+    "settings": []
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

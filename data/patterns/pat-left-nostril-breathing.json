@@ -1,0 +1,10 @@
+{
+  "record": {
+    "id": "pat-left-nostril-breathing",
+    "phases": [
+      { "action": "inhale", "route": "left-nostril", "sound": "unspecified" },
+      { "action": "exhale", "route": "left-nostril", "sound": "unspecified" }
+    ]
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

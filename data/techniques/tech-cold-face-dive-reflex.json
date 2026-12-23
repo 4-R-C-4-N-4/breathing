@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "tech-cold-face-dive-reflex",
+    "names": [
+      { "text": "Cold-face breath-hold (dive reflex)", "lang": "en", "role": "preferred", "passageId": "pass-coldface-test-protocol" },
+      { "text": "Cold face test", "lang": "en", "role": "alias", "passageId": "pass-coldface-test-protocol" }
+    ],
+    "lineages": ["freediving"],
+    "settings": ["clinical"]
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

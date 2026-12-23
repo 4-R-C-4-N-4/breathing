@@ -1,0 +1,10 @@
+{
+  "record": {
+    "id": "pat-chant-exhale",
+    "phases": [
+      { "action": "inhale", "route": "unspecified", "sound": "unspecified" },
+      { "action": "exhale", "route": "mouth", "sound": "audible" }
+    ]
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

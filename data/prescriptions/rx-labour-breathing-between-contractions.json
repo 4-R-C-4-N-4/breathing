@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "rx-labour-breathing-between-contractions",
+    "techniqueId": "tech-labour-breathing-between-contractions",
+    "patternId": "pat-pursed-lip-breathing",
+    "passageId": "pass-eohu-between-contractions",
+    "timing": { "kind": "unspecified" },
+    "session": { "duration": null, "repetitions": null },
+    "notes": "Deep cleansing breath used at the start and end of each contraction; between contractions the page's general tip is just to breathe normally and let the body rest, with no fixed pattern given for that part."
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}

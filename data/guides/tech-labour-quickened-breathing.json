@@ -1,0 +1,19 @@
+{
+  "techniqueId": "tech-labour-quickened-breathing",
+  "for": ["pregnancy"],
+  "summary": "A faster version of slow breathing for when a contraction gets stronger.",
+  "steps": [
+    "Start with slow tummy breathing as the contraction builds.",
+    "As it gets stronger, let your breathing quicken to match it.",
+    "Keep your breath out longer than your breath in.",
+    "Slow back down as the contraction eases."
+  ],
+  "minutes": 5,
+  "stages": [
+    { "phases": [
+      { "do": "in", "seconds": 2, "via": "nose" },
+      { "do": "out", "seconds": 3, "via": "mouth" }
+    ] }
+  ],
+  "note": "Go only as fast as feels comfortable; slow down if you feel dizzy."
+}

@@ -1,0 +1,9 @@
+{
+  "record": {
+    "id": "pass-imt-30-breaths-instructions",
+    "sourceId": "src-imt-osa-feasibility-2021",
+    "locator": "Methods, basic instructions quoted to participants",
+    "summary": "Participants were told: inhalations against the device's resistance should be fast, deep and noisy, with the shoulders relaxed and the diaphragm expanding to fill the lungs as much as possible; exhalations should be much slower and quieter than the inhalations; to prevent light-headedness, hold the breath after each exhale until the urge to breathe in again returns. Thirty such breaths made one session."
+  },
+  "review": { "status": "draft", "collector": "collector-gaps" }
+}
