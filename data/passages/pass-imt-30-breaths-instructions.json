@@ -5,5 +5,11 @@
     "locator": "Methods, basic instructions quoted to participants",
     "summary": "Participants were told: inhalations against the device's resistance should be fast, deep and noisy, with the shoulders relaxed and the diaphragm expanding to fill the lungs as much as possible; exhalations should be much slower and quieter than the inhalations; to prevent light-headedness, hold the breath after each exhale until the urge to breathe in again returns. Thirty such breaths made one session."
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "c4a17053e3228c346c71b9db48b61dfa16d63fed5cb1e6ded550ea3641ebbf84"
+  }
 }

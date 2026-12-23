@@ -4,16 +4,36 @@
     "techniqueId": "tech-liu-zi-jue",
     "patternId": "pat-karate-ibuki",
     "passageId": "pass-henz-liuzijue-method",
-    "timing": { "kind": "unspecified" },
+    "timing": {
+      "kind": "unspecified"
+    },
     "session": {
       "duration": null,
-      "repetitions": { "value": 6, "unit": "round", "passageId": "pass-henz-liuzijue-method" }
+      "repetitions": {
+        "value": 6,
+        "unit": "round",
+        "passageId": "pass-henz-liuzijue-method"
+      }
     },
     "notes": "The source gives no seconds for the inhale or exhale. Each of the six sounds is paired with its own movement and repeated six times before moving to the next sound; this record draws that as six rounds of a generic inhale/exhale.",
     "omissions": [
-      { "kind": "movement", "description": "Each sound is paired with a specific coordinated arm or body movement, not encoded here.", "passageId": "pass-henz-liuzijue-method" },
-      { "kind": "articulation", "description": "Each of the six sounds (xu, he, hu, si, chui, xi) has its own mouth and tongue shape; the pattern records only a generic audible exhale.", "passageId": "pass-henz-liuzijue-method" }
+      {
+        "kind": "movement",
+        "description": "Each sound is paired with a specific coordinated arm or body movement, not encoded here.",
+        "passageId": "pass-henz-liuzijue-method"
+      },
+      {
+        "kind": "articulation",
+        "description": "Each of the six sounds (xu, he, hu, si, chui, xi) has its own mouth and tongue shape; the pattern records only a generic audible exhale.",
+        "passageId": "pass-henz-liuzijue-method"
+      }
     ]
   },
-  "review": { "status": "draft", "collector": "collector-world" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-world",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "10a5a35af9e27352610913d532779699fd754ad36a5e8f6f3a48347fcfd3741c"
+  }
 }

@@ -2,9 +2,23 @@
   "record": {
     "id": "pat-karate-ibuki",
     "phases": [
-      { "action": "inhale", "route": "nose", "sound": "silent" },
-      { "action": "exhale", "route": "mouth", "sound": "audible" }
+      {
+        "action": "inhale",
+        "route": "nose",
+        "sound": "silent"
+      },
+      {
+        "action": "exhale",
+        "route": "mouth",
+        "sound": "audible"
+      }
     ]
   },
-  "review": { "status": "draft", "collector": "collector-world" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-world",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "2f8acde96c00d5aea73e56cabc2f874ed74e03b67d1583518f117505b3a62dec"
+  }
 }

@@ -3,7 +3,10 @@
     "id": "src-telles-chandranadi-2012",
     "kind": "paper",
     "title": "Immediate effect of chandra nadi pranayama (left unilateral forced nostril breathing) on cardiovascular parameters in hypertensive patients",
-    "creators": ["Shirley Telles", "et al."],
+    "creators": [
+      "Shirley Telles",
+      "et al."
+    ],
     "edition": "International Journal of Yoga, PMC3410188 (2012)",
     "doi": "10.4103/0973-6131.98221",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3410188/",
@@ -11,5 +14,11 @@
     "accessed": "2026-12-23",
     "rights": "Original summary and bibliographic facts only."
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "0411c6da1d21aa7f05a1a76476af70f17ca18a5e3071a9c3a2a768783a33a9c2"
+  }
 }

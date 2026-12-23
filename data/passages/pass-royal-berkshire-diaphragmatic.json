@@ -6,7 +6,10 @@
     "summary": "Lying with knees bent, one hand on the upper chest and one below the rib cage, breathe in slowly through the nose for a count of 4 so the stomach moves out, then breathe out slowly through pursed lips for a count of 6 so the stomach falls; the upper chest stays still throughout. Practise for 5 to 10 minutes."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-birth-heart"
+    "status": "reviewed",
+    "collector": "collector-birth-heart",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "ffd5d5415e3d69fee1ef484c37fe04bed7acb4b2a66adc16da6bb235680ffa08"
   }
 }

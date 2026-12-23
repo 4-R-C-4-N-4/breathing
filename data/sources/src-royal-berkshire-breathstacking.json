@@ -3,12 +3,20 @@
     "id": "src-royal-berkshire-breathstacking",
     "kind": "text",
     "title": "Breath stacking with and without a lung volume recruitment bag",
-    "creators": ["Royal Berkshire NHS Foundation Trust, Respiratory Medicine"],
+    "creators": [
+      "Royal Berkshire NHS Foundation Trust, Respiratory Medicine"
+    ],
     "edition": "Patient information leaflet, April 2026",
     "url": "https://www.royalberkshire.nhs.uk/media/mjij3gc2/breath-stacking_apr26.pdf",
     "language": "en",
     "accessed": "2026-12-23",
     "rights": "Original summary only."
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "695010a55574bc1b1c5ac7d91f8647eaba6727b5e4e9ffd87f746e4563745969"
+  }
 }

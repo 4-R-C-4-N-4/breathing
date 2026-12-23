@@ -14,7 +14,10 @@
     "rights": "Original summary only; direct quotations of Lamperti (1890, public domain) kept short."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-holds"
+    "status": "reviewed",
+    "collector": "collector-holds",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "f9d602e9b2db5d00d26ebea054303da8074ffc23c8bed4dc342102fa6a8f97a9"
   }
 }

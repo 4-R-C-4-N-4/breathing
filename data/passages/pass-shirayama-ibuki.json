@@ -6,7 +6,10 @@
     "summary": "Standing with the feet apart, breathe in through the nose, then hold the breath while moving the hands down to the navel; as the hands move down, breathe out through the mouth. This sequence -- inhale, hold, exhale -- is repeated three times before continuing the misogi ritual."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-eastasia"
+    "status": "reviewed",
+    "collector": "collector-eastasia",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "d45353246e323bf56ffa1ce6aef997fadb7e1c0812ea83f13a3396de62a19f22"
   }
 }

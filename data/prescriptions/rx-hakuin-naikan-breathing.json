@@ -15,7 +15,10 @@
     "unmappedReason": "Hakuyu's teaching describes the breath's internal path through the organs rather than giving an inhale/exhale sequence with stated route or sound."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-eastasia"
+    "status": "reviewed",
+    "collector": "collector-eastasia",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "348c52a0bcf77fa932b6a72ef2cb3a822d012411c1ab519a5e55007d5c785cf3"
   }
 }

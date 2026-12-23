@@ -30,7 +30,10 @@
     ]
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-eastasia"
+    "status": "reviewed",
+    "collector": "collector-eastasia",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "a1d7f252165835b8c9e784b0e552e0c3e5c795794ba3d09b022dddabb760e6df"
   }
 }

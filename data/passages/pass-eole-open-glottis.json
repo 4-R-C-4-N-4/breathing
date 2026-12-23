@@ -5,5 +5,11 @@
     "locator": "Open-glottis pushing arm, intervention description",
     "summary": "In the open-glottis (spontaneous) pushing arm of this trial, women are told: after inhaling deeply, exhale while pulling in the stomach, using the contraction of the abdominal muscles to help the fetus descend through the birth canal, and push for as long as possible on that one prolonged exhale, in contrast to closed-glottis Valsalva pushing, which holds the inhaled breath."
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "dc075329883df2a7e7d4dd838b3db2b1b48d345e3297e120a00d62e110799aba"
+  }
 }

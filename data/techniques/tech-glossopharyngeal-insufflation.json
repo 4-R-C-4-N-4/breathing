@@ -15,7 +15,10 @@
     "settings": []
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-holds"
+    "status": "reviewed",
+    "collector": "collector-holds",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "cf5076c9f519b6b2b9155499f808c898787e5b3de9e4b68783c5c17ef3620241"
   }
 }

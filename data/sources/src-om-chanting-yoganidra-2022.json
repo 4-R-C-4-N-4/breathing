@@ -3,7 +3,9 @@
     "id": "src-om-chanting-yoganidra-2022",
     "kind": "paper",
     "title": "Effect of om chanting and yoga nidra on blood pressure and lipid profile in hypertension - A randomized controlled trial",
-    "creators": ["International journal authors"],
+    "creators": [
+      "International journal authors"
+    ],
     "edition": "PMC9663516 (2022)",
     "doiReason": "DOI not confirmed from the page viewed; PMCID cited instead.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9663516",
@@ -11,5 +13,11 @@
     "accessed": "2026-12-23",
     "rights": "Original summary and bibliographic facts only."
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "b6bdf913121dd97cae3fd480e63fa96b84d8c297684e0adf0d70b35a707340ea"
+  }
 }

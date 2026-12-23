@@ -6,7 +6,10 @@
     "summary": "Glossopharyngeal insufflation ('lung packing' or 'buccal pumping') is used by breath-hold divers to raise lung volume above total lung capacity. After inhaling fully, the diver fills the mouth with air while the glottis stays closed, then opens the glottis and forces that air into the lungs; this gulp is repeated. In the study, five elite divers performed 15 to 30 such pumps, lasting about 30 seconds in total, and this measurably raised vital capacity but also dropped blood pressure sharply and reduced both ventricles' pumping, with lightheadedness and even loss of consciousness reported elsewhere."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-holds"
+    "status": "reviewed",
+    "collector": "collector-holds",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "94d17ad4cd68122645356bd2883ffc324b9ac3811f5919b8bb313f9edae5ff92"
   }
 }

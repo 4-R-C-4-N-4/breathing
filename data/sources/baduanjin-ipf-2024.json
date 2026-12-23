@@ -14,7 +14,10 @@
     "doi": "10.1186/s13063-023-07293-5"
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-eastasia"
+    "status": "reviewed",
+    "collector": "collector-eastasia",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "7b6b1e81d7455f035a6a3a0c78ad32219704f9323eaf16a808385090f302535c"
   }
 }

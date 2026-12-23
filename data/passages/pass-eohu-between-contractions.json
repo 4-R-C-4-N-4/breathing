@@ -5,5 +5,11 @@
     "locator": "Deep cleansing breathing",
     "summary": "At the beginning and end of each contraction, the page recommends a deep, cleansing breath: breathe in slowly through the nose, as deeply as possible, then breathe out through the mouth, releasing the same amount of air, letting the body relax on the out-breath. Between contractions, the general tip is to breathe normally and let the body rest, never holding the breath."
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "3203238b084fbe7fda912688ce44f185a6a80ed89cdf5fc6da05528400679564"
+  }
 }

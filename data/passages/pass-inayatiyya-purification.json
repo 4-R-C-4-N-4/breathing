@@ -6,7 +6,10 @@
     "summary": "Standing upright, feet slightly apart, hands at the sides, the practitioner does five breaths of five repetitions each, done each morning: Earth (in nose, out nose, visualising gold), Water (in nose, out mouth, visualising green), Fire (in mouth, out nose, visualising red), Air (in mouth, out mouth, visualising blue), and an added Ether breath (in nose, out nose, very subtle, visualising grey or transparency)."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-cultures"
+    "status": "reviewed",
+    "collector": "collector-cultures",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "20c48c48273f0e5bbaae425cc7e0ef392a7c58ffdea89462ea6a63ba66feb8d8"
   }
 }

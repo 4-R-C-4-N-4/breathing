@@ -6,7 +6,10 @@
     "summary": "Appoggio (Italian for 'support' or 'leaning') is the coordination of breath with singing taught in Italian vocal pedagogy. Francesco Lamperti (1890) described it as holding back the breath so that no more air escapes the lungs than is needed to form the note: the singer inhales, then opposes the inhaling muscles against the exhaling ones so the breath is let out slowly and evenly under command, rather than collapsing all at once, while sustaining a sung phrase."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-holds"
+    "status": "reviewed",
+    "collector": "collector-holds",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "0ae5796c2fac88b244aae0667ba88a116521a64c3ce877b9cca1f0be9af97ab3"
   }
 }

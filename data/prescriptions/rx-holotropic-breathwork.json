@@ -15,7 +15,10 @@
     "unmappedReason": "The source describes breathing faster at one's own pace with evocative music, but states no ordered sequence of inhale, exhale or hold phases."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-holds"
+    "status": "reviewed",
+    "collector": "collector-holds",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "e8bc8292d89435c58d497e80adc275b3c9973826f6139801957e220ddcf043cc"
   }
 }

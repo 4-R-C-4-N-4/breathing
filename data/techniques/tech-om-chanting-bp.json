@@ -2,10 +2,25 @@
   "record": {
     "id": "tech-om-chanting-bp",
     "names": [
-      { "text": "Om chanting for blood pressure", "lang": "en", "role": "preferred", "passageId": "pass-om-chanting-protocol" }
+      {
+        "text": "Om chanting for blood pressure",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-om-chanting-protocol"
+      }
     ],
-    "lineages": ["hatha-yoga"],
-    "settings": ["clinical"]
+    "lineages": [
+      "hatha-yoga"
+    ],
+    "settings": [
+      "clinical"
+    ]
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "4ef0562ce6433a0cea50f6915835439f464862995a1c9c6f418f119bc052004e"
+  }
 }

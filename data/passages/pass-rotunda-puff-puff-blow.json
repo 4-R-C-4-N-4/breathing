@@ -5,5 +5,11 @@
     "locator": "Directions, point 6",
     "summary": "At the peak of a contraction, 'puff, puff, blow' can help: through pursed lips, do two short puffs out, then a longer blow, as if trying to blow out a candle. As the peak passes, the leaflet says to return to deep tummy breathing."
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "65cd569065f8361679647aed8576e8c2ceeb8eeabea93fbb752fef5c1752b5f8"
+  }
 }

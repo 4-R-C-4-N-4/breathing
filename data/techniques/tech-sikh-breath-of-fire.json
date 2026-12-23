@@ -2,10 +2,23 @@
   "record": {
     "id": "tech-sikh-breath-of-fire",
     "names": [
-      { "text": "Breath of Fire", "lang": "en", "role": "preferred", "passageId": "pass-3ho-breath-of-fire" }
+      {
+        "text": "Breath of Fire",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-3ho-breath-of-fire"
+      }
     ],
-    "lineages": ["sikh"],
+    "lineages": [
+      "sikh"
+    ],
     "settings": []
   },
-  "review": { "status": "draft", "collector": "collector-world" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-world",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "9d0025cf6391681385edfc7f0e27b0b4f757b4d7d7d4c13f0a0dfa95462bb3a7"
+  }
 }

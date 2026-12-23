@@ -3,7 +3,9 @@
     "id": "src-mahaprajna-preksha",
     "kind": "text",
     "title": "Transmutation of Personality through Preksha Meditation: The Practice of Deep Breathing",
-    "creators": ["Acharya Mahaprajna"],
+    "creators": [
+      "Acharya Mahaprajna"
+    ],
     "edition": "Jain Vishva Bharati; jainworld.com transcription",
     "url": "https://jainworld.com/philosophy/others/preksha-dhayan/transmutation-of-personality-through-preksha-meditation/the-practice-of-deep-breathing",
     "language": "en",
@@ -11,5 +13,11 @@
     "rights": "Bibliographic details and original summary only. Consult jainworld.com for the full text.",
     "doiReason": "Tradition teaching text published online, not a journal article."
   },
-  "review": { "status": "draft", "collector": "collector-world" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-world",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "f7b28ad6cb7b2d984945ef058054d663e99d1880b7f1b6776bdf91b9d004fcf3"
+  }
 }

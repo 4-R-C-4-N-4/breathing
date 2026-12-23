@@ -6,7 +6,10 @@
     "summary": "Inhale slowly and steadily for 20 seconds, filling low, then mid, then high in the torso; lock the breath and hold for 20 seconds; exhale slowly, gently and steadily for 20 seconds; then reverse to the next inhale. Beginners are told to build up from 10-10-10 or 15-15-15 toward 20-20-20."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-cultures"
+    "status": "reviewed",
+    "collector": "collector-cultures",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "e31ff5d3404d83bd3188866f05fa57359d29a06d8e1ced0375e43cd4fd14f151"
   }
 }

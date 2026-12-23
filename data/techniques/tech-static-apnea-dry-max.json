@@ -2,11 +2,31 @@
   "record": {
     "id": "tech-static-apnea-dry-max",
     "names": [
-      { "text": "Static apnea with final breath", "lang": "en", "role": "preferred", "passageId": "pass-dryapnea-sex-protocol" },
-      { "text": "Dry maximal breath-hold", "lang": "en", "role": "alias", "passageId": "pass-dryapnea-sex-protocol" }
+      {
+        "text": "Static apnea with final breath",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-dryapnea-sex-protocol"
+      },
+      {
+        "text": "Dry maximal breath-hold",
+        "lang": "en",
+        "role": "alias",
+        "passageId": "pass-dryapnea-sex-protocol"
+      }
     ],
-    "lineages": ["freediving"],
-    "settings": ["clinical"]
+    "lineages": [
+      "freediving"
+    ],
+    "settings": [
+      "clinical"
+    ]
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "97a5d8806c91f2f2b512494264c97e9dfb321fb76ad188b1dd40967b79d74263"
+  }
 }

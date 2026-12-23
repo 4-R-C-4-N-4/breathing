@@ -2,10 +2,24 @@
   "record": {
     "id": "tech-slow-paced-labour-breathing",
     "names": [
-      { "text": "Slow paced breathing for first-stage labour", "lang": "en", "role": "preferred", "passageId": "pass-rotunda-slow-paced" }
+      {
+        "text": "Slow paced breathing for first-stage labour",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-rotunda-slow-paced"
+      }
     ],
-    "lineages": ["childbirth", "midwifery"],
+    "lineages": [
+      "childbirth",
+      "midwifery"
+    ],
     "settings": []
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "4177448dbee3c125f0baaee602fe84fbedcc998c586e754351c0a7613f71652a"
+  }
 }

@@ -55,7 +55,10 @@
     ]
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-birth-heart"
+    "status": "reviewed",
+    "collector": "collector-birth-heart",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "83c449222f5fa525a5c81802a31e26473d28c93eef355f165cd666927a4c9508"
   }
 }

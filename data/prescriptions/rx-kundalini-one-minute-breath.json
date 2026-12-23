@@ -24,7 +24,10 @@
     "notes": "The page tells beginners to build up gradually, for example from 10-10-10 or 15-15-15 seconds toward the full 20-20-20 one-minute cycle."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-cultures"
+    "status": "reviewed",
+    "collector": "collector-cultures",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "a0c80eae0a11bc7595c2b963593b4923ee5713c0df5d53f56490c3e515b7bc42"
   }
 }

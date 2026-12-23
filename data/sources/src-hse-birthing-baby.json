@@ -3,12 +3,20 @@
     "id": "src-hse-birthing-baby",
     "kind": "text",
     "title": "Birthing your baby",
-    "creators": ["Health Service Executive (Ireland)"],
+    "creators": [
+      "Health Service Executive (Ireland)"
+    ],
     "edition": "Web page, reviewed 2023-01-04",
     "url": "https://www2.hse.ie/pregnancy-birth/birth/giving-birth/birthing-your-baby/",
     "language": "en",
     "accessed": "2026-12-23",
     "rights": "Original summary only."
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "5ee34dd06796e00291914a5d533364e3f0c95440d527d10a3173f311b2953206"
+  }
 }

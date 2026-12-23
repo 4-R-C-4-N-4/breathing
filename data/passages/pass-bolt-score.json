@@ -6,7 +6,10 @@
     "summary": "To measure the BOLT (Body Oxygen Level Test) score, take a normal, silent breath in through the nose, then allow a normal, silent breath out through the nose, then pinch the nose closed with the fingers and count the seconds until the first distinct desire to breathe in. Best measured just after waking. A score of 10s is poor, 20s suboptimal, 30s good, and 40+ seconds excellent; many athletes reach about 40 seconds with training."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-holds"
+    "status": "reviewed",
+    "collector": "collector-holds",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "63ce1eb5a9bf241f6a7098b865524bf0e989b2e038358997bf0f95c4504c5d60"
   }
 }

@@ -44,12 +44,12 @@
       "phases": [
         {
           "do": "in",
-          "seconds": 2.0999999999999996,
+          "seconds": 2.1,
           "cue": "3 steps"
         },
         {
           "do": "out",
-          "seconds": 2.0999999999999996,
+          "seconds": 2.1,
           "cue": "3 steps"
         }
       ]
@@ -104,12 +104,12 @@
       "phases": [
         {
           "do": "in",
-          "seconds": 2.0999999999999996,
+          "seconds": 2.1,
           "cue": "3 steps"
         },
         {
           "do": "out",
-          "seconds": 2.0999999999999996,
+          "seconds": 2.1,
           "cue": "3 steps"
         }
       ]

@@ -6,7 +6,10 @@
     "summary": "Standing with hands lightly on the lower dantian and tongue on the palate, the practitioner draws the abdomen in and lifts the huiyin (perineum) on the inhale, then pushes the abdomen out and gently lowers the huiyin on the exhale -- the reverse of normal abdominal breathing. Yang notes it can create tension in the dantian and to return to normal abdominal breathing if so."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-eastasia"
+    "status": "reviewed",
+    "collector": "collector-eastasia",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "9cf3f75727a2c80eff265641c0a6f9a2cd3c0c8952ed0327b8f50fbd30fc2770"
   }
 }

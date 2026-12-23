@@ -17,7 +17,10 @@
     "rights": "Original summary of methods and results table only. No figures reproduced."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-birth-heart"
+    "status": "reviewed",
+    "collector": "collector-birth-heart",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "01746fe428debc36fc65d24d814278b8555f0af88961955f4727b96f96a3a08c"
   }
 }

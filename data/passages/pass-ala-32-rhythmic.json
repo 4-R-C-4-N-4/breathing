@@ -5,5 +5,11 @@
     "locator": "Breathing basics for runners",
     "summary": "To practice rhythmic breathing while running, use belly breathing and a 5-step pattern: three steps while inhaling and two steps while exhaling. This naturally shifts the breath so it does not always land on the same foot, reducing pressure on the diaphragm and body. At a quicker pace, the pattern can shift to two steps inhaling and one step exhaling."
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "0aecbdc6cec34a1e1b10a8c2b744534f273bdd2494c4274c0da73db1ef9d58ee"
+  }
 }

@@ -14,7 +14,10 @@
     "doiReason": "Instructional martial-arts book, not a scholarly paper; no DOI exists."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-eastasia"
+    "status": "reviewed",
+    "collector": "collector-eastasia",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "2c9e20a9aadf75328327f6aef6b64899533447e0089fe9e80271c1c15785ea9b"
   }
 }

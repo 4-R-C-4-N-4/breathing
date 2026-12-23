@@ -6,7 +6,10 @@
     "summary": "Sitting or lying comfortably, inhale deeply through the nose or mouth while pushing the belly out, then let the breath go through the mouth without force; take 30 such breaths one after another. After the final exhale, hold the breath until feeling the urge to breathe again. Then draw one giant breath, let the belly expand fully, hold for 15 seconds, and let go -- that completes one round. Repeat the full cycle 3 to 4 times. The method warns this can rarely cause loss of consciousness, so always practice sitting or lying down, never near water or while driving."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-holds"
+    "status": "reviewed",
+    "collector": "collector-holds",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "9266d9f95f7dcb140f550ff19cf783ff734d07958127e671d51b9664c3918fe7"
   }
 }

@@ -2,9 +2,23 @@
   "record": {
     "id": "pat-chant-exhale",
     "phases": [
-      { "action": "inhale", "route": "unspecified", "sound": "unspecified" },
-      { "action": "exhale", "route": "mouth", "sound": "audible" }
+      {
+        "action": "inhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      },
+      {
+        "action": "exhale",
+        "route": "mouth",
+        "sound": "audible"
+      }
     ]
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "cb5e3a8276b70793c6a8e148e25694b31033e05390ec5b66b38abf08198683fd"
+  }
 }

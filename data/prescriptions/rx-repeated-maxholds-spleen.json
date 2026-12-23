@@ -4,12 +4,31 @@
     "techniqueId": "tech-repeated-maxholds-spleen",
     "patternId": "pat-inhale-hold-exhale",
     "passageId": "pass-schagatay-repeated-holds",
-    "timing": { "kind": "unspecified" },
-    "session": { "duration": null, "repetitions": { "value": 5, "unit": "round", "passageId": "pass-schagatay-repeated-holds" } },
-    "notes": "Five maximal breath-holds, face immersed in 10\u00b0C water, two minutes of rest between holds. Hold durations were not fixed in advance (each held maximally) and varied across the series; the paper does not give per-hold seconds.",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": {
+        "value": 5,
+        "unit": "round",
+        "passageId": "pass-schagatay-repeated-holds"
+      }
+    },
+    "notes": "Five maximal breath-holds, face immersed in 10°C water, two minutes of rest between holds. Hold durations were not fixed in advance (each held maximally) and varied across the series; the paper does not give per-hold seconds.",
     "omissions": [
-      { "kind": "other", "description": "The protocol immerses the face in 10\u00b0C water during each hold, a cold-water element the phases cannot express.", "passageId": "pass-schagatay-repeated-holds" }
+      {
+        "kind": "other",
+        "description": "The protocol immerses the face in 10°C water during each hold, a cold-water element the phases cannot express.",
+        "passageId": "pass-schagatay-repeated-holds"
+      }
     ]
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "33cb46dae7280209e441b6a455909dac6f32e0229b1d584773cfff1ee3e4c835"
+  }
 }

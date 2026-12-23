@@ -14,7 +14,10 @@
     "doiReason": "Short devotional verse on an official community website, not a scholarly paper; no DOI exists."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-eastasia"
+    "status": "reviewed",
+    "collector": "collector-eastasia",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "5f8c653c6588602851d8af67752db487d4068904fe4dd09691c23f57de4a7f88"
   }
 }

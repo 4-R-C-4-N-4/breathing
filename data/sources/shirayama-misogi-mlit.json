@@ -14,7 +14,10 @@
     "doiReason": "Government visitor-guidance page, not a scholarly paper; no DOI exists."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-eastasia"
+    "status": "reviewed",
+    "collector": "collector-eastasia",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "b195176256102c2a4e9d5b00710fd14d340016f63ec9741093581c09178e6413"
   }
 }

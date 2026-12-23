@@ -14,7 +14,10 @@
     "rights": "Public-domain 1914-15 translation, digitised by Internet Archive. Original short summary only."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-cultures"
+    "status": "reviewed",
+    "collector": "collector-cultures",
+    "reviewer": "integrating-editor",
+    "date": "2026-12-23",
+    "revision": "c78c17c41b29614b3cb5e2f385b42556532de80aaa4666487561fa3d67f7af79"
   }
 }

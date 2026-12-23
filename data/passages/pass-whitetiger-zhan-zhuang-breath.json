@@ -6,7 +6,10 @@
     "summary": "Standing rooted in the \"hug a tree\" posture, breathe quietly through the nose: the belly gently expands on the inhale and softens on the exhale. Attention rests on the breath at the lower belly; when a thought arises, it is let go and attention returns to the breath. On finishing, both hands rest over the lower belly for five slow breaths to \"store the energy.\""
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-eastasia"
+    "status": "reviewed",
+    "collector": "collector-eastasia",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "a0dcdbf0b02aed4c3bacaf76e32218a9aaf82a57e6e9909dccce396e0e4e7ff7"
   }
 }

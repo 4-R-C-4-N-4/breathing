@@ -5,5 +5,11 @@
     "locator": "\"Ibuki (息吹) – the hard breathing\", brief description of the execution",
     "summary": "From an upright, stable stance, inhale calmly through the nose, deep into the lower abdomen (tanden); the chest barely rises. Exhale powerfully and audibly through the slightly open mouth or from the throat, evenly and completely, while the muscles of the abdomen, trunk and legs tense. Tension in the tanden is held through the whole breathing cycle, on the inhale as on the exhale. After the exhale is complete, the tanden tension remains while the rest of the body releases, then the next inhale follows."
   },
-  "review": { "status": "draft", "collector": "collector-world" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-world",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "76345dde2bd56fa385a98647787fa4eb9539a9dd8179bd93bd0377e8d0798c1d"
+  }
 }

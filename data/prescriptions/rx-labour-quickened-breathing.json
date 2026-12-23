@@ -4,9 +4,22 @@
     "techniqueId": "tech-labour-quickened-breathing",
     "patternId": "pat-pursed-lip-breathing",
     "passageId": "pass-rotunda-quickened",
-    "timing": { "kind": "variable", "rule": "Quicken the pace to match how strong the contraction feels, while still keeping the breath out longer than the breath in.", "passageId": "pass-rotunda-quickened" },
-    "session": { "duration": null, "repetitions": null },
+    "timing": {
+      "kind": "variable",
+      "rule": "Quicken the pace to match how strong the contraction feels, while still keeping the breath out longer than the breath in.",
+      "passageId": "pass-rotunda-quickened"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
     "notes": "This is the slow paced breathing sped up as a contraction peaks; no fixed seconds are given."
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "2339e58248aa9d863d400fbc9226995a810a637b54a423a2759f103e9cbc31a3"
+  }
 }

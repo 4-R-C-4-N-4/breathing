@@ -18,7 +18,10 @@
     "notes": "Lamperti (1890) describes holding the breath back with the inhaling muscles so the exhale releases slowly and evenly, letting out only as much air as a sung note needs rather than collapsing the breath all at once. No metronomic timing is given in the source; a sung phrase stands in place of the exhale phase here."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-holds"
+    "status": "reviewed",
+    "collector": "collector-holds",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "b7bd11ad33ed935852ea54b32600909fb2aa59bead3d120e4a5c303ed790aa92"
   }
 }

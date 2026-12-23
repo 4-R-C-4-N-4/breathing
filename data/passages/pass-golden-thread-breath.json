@@ -6,7 +6,10 @@
     "summary": "Kneeling with lips slightly parted, inhale through the nose for a count of four, then exhale slowly through the parted lips for a count of six while visualising a golden thread leaving the lips. Continue for 10 to 15 rounds."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-birth-heart"
+    "status": "reviewed",
+    "collector": "collector-birth-heart",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "23295fa40aef2ee11f2627b62b2e06e437828a052cdd656fff1efcbfb94d56b1"
   }
 }

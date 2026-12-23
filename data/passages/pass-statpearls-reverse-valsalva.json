@@ -6,7 +6,10 @@
     "summary": "Sitting, the patient is asked to inhale against resistance for 10 seconds while keeping the nose pinched and the mouth closed tightly, increasing vagal tone; if effective it resolves supraventricular tachycardia within 15 seconds."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-birth-heart"
+    "status": "reviewed",
+    "collector": "collector-birth-heart",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "a2f59b30b9a6eddfea1a7dc732d5841f83c33114a3e5b938aecc2e1195b69827"
   }
 }

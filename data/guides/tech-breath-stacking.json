@@ -1,24 +1,50 @@
 {
   "techniqueId": "tech-breath-stacking",
-  "for": ["lungs"],
+  "for": [
+    "lungs"
+  ],
   "summary": "Stack several breaths in on top of each other for a deeper lung fill.",
   "steps": [
     "Breathe out fully.",
-    "Take a full breath in, hold briefly, then take another breath on top of it without breathing out.",
+    "Take a full breath in, then another on top of it without breathing out.",
     "Repeat until you feel as full as you can.",
     "Hold for a few seconds, then breathe out slowly.",
     "Rest at least 30 seconds before the next attempt."
   ],
   "rounds": 5,
   "stages": [
-    { "phases": [
-      { "do": "out", "seconds": 3 },
-      { "do": "in", "seconds": 2 },
-      { "do": "in", "seconds": 2 },
-      { "do": "in", "seconds": 2 },
-      { "do": "hold", "seconds": 4 },
-      { "do": "out", "seconds": 5, "via": "mouth" },
-      { "do": "rest", "seconds": 30 }
-    ] }
+    {
+      "phases": [
+        {
+          "do": "out",
+          "seconds": 3
+        },
+        {
+          "do": "in",
+          "seconds": 2
+        },
+        {
+          "do": "in",
+          "seconds": 2
+        },
+        {
+          "do": "in",
+          "seconds": 2
+        },
+        {
+          "do": "hold",
+          "seconds": 4
+        },
+        {
+          "do": "out",
+          "seconds": 5,
+          "via": "mouth"
+        },
+        {
+          "do": "rest",
+          "seconds": 30
+        }
+      ]
+    }
   ]
 }

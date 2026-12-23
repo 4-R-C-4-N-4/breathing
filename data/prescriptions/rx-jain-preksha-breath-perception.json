@@ -4,9 +4,20 @@
     "techniqueId": "tech-jain-preksha-breath-perception",
     "patternId": "pat-huna-pikopiko",
     "passageId": "pass-mahaprajna-deep-breathing",
-    "timing": { "kind": "unspecified" },
-    "session": { "duration": null, "repetitions": null },
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
     "notes": "The source describes the breath qualitatively, as silent, slow, continuous and easy, with full awareness of each breath, rather than giving seconds or a count. It explicitly says pranayama retention is not required, and caps any attempted hold at five to seven seconds in the early stages."
   },
-  "review": { "status": "draft", "collector": "collector-world" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-world",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "3eb4faa23bd501610521db8088498f8824a58dd358066a77d1fcc639a56bf378"
+  }
 }

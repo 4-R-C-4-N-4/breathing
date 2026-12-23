@@ -5,5 +5,11 @@
     "locator": "The Nine Breathings of Purification, the first, second and third sets of three breaths",
     "summary": "Sitting cross-legged, the practitioner visualizes three channels meeting below the navel. First set: press the right ring finger to the right nostril and inhale through the left nostril (red channel); switch the finger to the left nostril and exhale through the right (white channel), releasing anger, three times. Second set: block the left nostril and inhale through the right (white channel); block the right and exhale through the left (red channel), releasing attachment, three times. Third set: inhale through both nostrils; exhale through both, with the subtle breath released through the crown along the central channel, releasing ignorance and doubt, three times. The sequence ends by resting in open awareness."
   },
-  "review": { "status": "draft", "collector": "collector-world" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-world",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "ba1e47ba8e91a81670e206bd620cccaf5454ec7602c0f215c6bb80cbf1242670"
+  }
 }

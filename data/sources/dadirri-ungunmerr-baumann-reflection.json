@@ -13,7 +13,10 @@
     "rights": "Publicly shared reflection by its Aboriginal author, hosted by Dadirri Disability Services. Original short summary only."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-cultures"
+    "status": "reviewed",
+    "collector": "collector-cultures",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "71321b659090bf766f642052a4d95bd26ea3e073e8ae49c308043998c7e9da1f"
   }
 }

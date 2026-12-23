@@ -15,7 +15,10 @@
     "doiReason": "Translated 18th-century Zen text, not a scholarly paper; no DOI exists."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-eastasia"
+    "status": "reviewed",
+    "collector": "collector-eastasia",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "8170a706ae87f8ebed2540e9c83a549666f6a76507dbc682d6126b898041b3c6"
   }
 }

@@ -13,7 +13,10 @@
     "rights": "Original summary only. No leaflet text reproduced."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-birth-heart"
+    "status": "reviewed",
+    "collector": "collector-birth-heart",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "16a73c5b2c9ac4a4bd2a93d4929236be69c179f38d926b6b09988b38cd667312"
   }
 }

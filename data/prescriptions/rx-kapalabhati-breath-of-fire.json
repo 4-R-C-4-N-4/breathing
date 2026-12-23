@@ -18,7 +18,10 @@
     "notes": "Verse 35 of the Pancham Sinh translation: inhalation and exhalation performed very quickly, 'like a pair of bellows of a blacksmith'. The verse gives no route (nose or mouth) and no count, so both are kept unspecified here; it is listed as one of the six cleansing duties performed before formal pranayama."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-holds"
+    "status": "reviewed",
+    "collector": "collector-holds",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "fa1f189791e7e8f437634fe3a527fa4c92afeb07f35f22a100c5f77f96383728"
   }
 }

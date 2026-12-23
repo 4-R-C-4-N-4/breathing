@@ -18,7 +18,10 @@
     "notes": "Lying down, breathe continuously with no pause between the in-breath and the out-breath, letting the breath grow from shallow toward steadily more energetic over the session, with a Rebirther's encouragement. No route, sound or exact pace is given in the source; the connectedness (no pause) is the only stated rule, so no hold phase appears."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-holds"
+    "status": "reviewed",
+    "collector": "collector-holds",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "2b6400f78684b9436eaf29378048356751e94c1e6b06eb897cd341b9c25b1f11"
   }
 }

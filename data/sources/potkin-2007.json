@@ -16,7 +16,10 @@
     "rights": "Original summary and bibliographic facts only. No paper text or figures reproduced."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-holds"
+    "status": "reviewed",
+    "collector": "collector-holds",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "0d082e458414ba60b25b09a8a3737440fb35933f921acb2a71a395bd57b5ac79"
   }
 }

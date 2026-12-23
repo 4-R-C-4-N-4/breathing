@@ -6,7 +6,10 @@
     "summary": "Conscious (patterned) breathing, especially slow breathing, is used through contractions. There is no single right way: pace, nose or mouth, and sounds like 'hee-hee' only matter if they help the individual. As labour progresses faster, shallower panting, like a dog gently panting, may feel better."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-birth-heart"
+    "status": "reviewed",
+    "collector": "collector-birth-heart",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "d955aa16f0e3f605325c9432d98e5f8a9767fef17ffaa0d3783287af7cfc49dd"
   }
 }

@@ -23,7 +23,10 @@
     ]
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-cultures"
+    "status": "reviewed",
+    "collector": "collector-cultures",
+    "reviewer": "integrating-editor",
+    "date": "2026-12-23",
+    "revision": "ccefcf913a21e13164a2488302a05caba258eccc6cc37c33549e3c62a8b13bb0"
   }
 }

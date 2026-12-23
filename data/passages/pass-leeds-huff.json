@@ -5,5 +5,11 @@
     "locator": "Forced expiratory Technique ('Huffing')",
     "summary": "To huff: start with a breath in, then squeeze air quickly from the lungs out through the open mouth and throat, as if trying to mist up a mirror or glasses, using the tummy muscles to help squeeze the air out without forcing so hard that it causes wheezing. Huffing should always be followed by a period of relaxed breathing control."
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "9a9e9b4e5e4b055ca3f79cf367510c4be10e7134b039415e71a44c6ef7a8491d"
+  }
 }

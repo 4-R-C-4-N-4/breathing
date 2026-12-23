@@ -6,7 +6,10 @@
     "summary": "\"Inhale gently and softly through your nostrils, guiding the breath... up through the central channel to the chakra being worked with. Hold your breath... and focus at that chakra. Re-inhale. This ignites the medicine.\" The movement for that exercise is performed while holding. \"At the end of the movement, exhale the breath through the nostrils while you guide the subtle lung to release through the chakra.\" Each of the five exercises repeats this breath three to five times at a different chakra, paired with its own rotation or stretch."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-eastasia"
+    "status": "reviewed",
+    "collector": "collector-eastasia",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "20d9584881912ff67c5d9f227020e150607c9d332979cc10f4f937bbcb606674"
   }
 }

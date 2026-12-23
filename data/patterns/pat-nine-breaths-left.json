@@ -2,9 +2,23 @@
   "record": {
     "id": "pat-nine-breaths-left",
     "phases": [
-      { "action": "inhale", "route": "right-nostril", "sound": "unspecified" },
-      { "action": "exhale", "route": "left-nostril", "sound": "unspecified" }
+      {
+        "action": "inhale",
+        "route": "right-nostril",
+        "sound": "unspecified"
+      },
+      {
+        "action": "exhale",
+        "route": "left-nostril",
+        "sound": "unspecified"
+      }
     ]
   },
-  "review": { "status": "draft", "collector": "collector-world" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-world",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "80105884d4578ebf12ef7012332c44dd7cab7ae955ffb10e5eba46703c7b5c00"
+  }
 }

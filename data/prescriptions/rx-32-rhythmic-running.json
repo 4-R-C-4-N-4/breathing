@@ -4,12 +4,35 @@
     "techniqueId": "tech-32-rhythmic-running",
     "patternId": "pat-hesychast-phrase-breath",
     "passageId": "pass-ala-32-rhythmic",
-    "timing": { "kind": "ratio", "values": [3, 2], "passageIds": ["pass-ala-32-rhythmic", "pass-ala-32-rhythmic"] },
-    "session": { "duration": null, "repetitions": null },
+    "timing": {
+      "kind": "ratio",
+      "values": [
+        3,
+        2
+      ],
+      "passageIds": [
+        "pass-ala-32-rhythmic",
+        "pass-ala-32-rhythmic"
+      ]
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
     "notes": "Inhale over three footstrikes and exhale over two, using belly breathing; at a quicker pace the page says the pattern can shift to two steps in and one step out.",
     "omissions": [
-      { "kind": "movement", "description": "The ratio counts footstrikes while running, a movement element the phases cannot express.", "passageId": "pass-ala-32-rhythmic" }
+      {
+        "kind": "movement",
+        "description": "The ratio counts footstrikes while running, a movement element the phases cannot express.",
+        "passageId": "pass-ala-32-rhythmic"
+      }
     ]
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "92cc8b010df8a51114e3b05a5c3ecc20a7ec9b3a8d328c18da30642b81b516fa"
+  }
 }

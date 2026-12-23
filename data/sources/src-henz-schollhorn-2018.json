@@ -3,7 +3,10 @@
     "id": "src-henz-schollhorn-2018",
     "kind": "paper",
     "title": "Temporal Courses in EEG Theta and Alpha Activity in the Dynamic Health Qigong Techniques Wu Qin Xi and Liu Zi Jue",
-    "creators": ["Diana Henz", "Wolfgang I. Schöllhorn"],
+    "creators": [
+      "Diana Henz",
+      "Wolfgang I. Schöllhorn"
+    ],
     "edition": "Frontiers in Psychology 8:2291 (2018)",
     "doi": "10.3389/fpsyg.2017.02291",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5766674/",
@@ -11,5 +14,11 @@
     "accessed": "2026-12-23",
     "rights": "Open access (CC BY). Original summary only; no figures or full text reproduced."
   },
-  "review": { "status": "draft", "collector": "collector-world" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-world",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "5c337d38eacd490b27979f405c70ab3245b67885741560694195975217c16141"
+  }
 }

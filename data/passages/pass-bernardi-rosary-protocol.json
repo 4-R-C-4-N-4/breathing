@@ -6,7 +6,10 @@
     "summary": "23 healthy adults recited the Ave Maria prayer in Latin, and separately the mantra 'om-mani-padme-om', each cycle spoken freely without an instructed pace; both slowed breathing to close to six breaths per minute. A separate six-minute sequence of breathing paced by an electronic metronome and visual signal at 6 breaths per minute was also recorded."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-birth-heart"
+    "status": "reviewed",
+    "collector": "collector-birth-heart",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "0b263f4dce6e6dcc9de3719157030591c5fb11935b7786ffb2fa7ca9fe6be5c1"
   }
 }

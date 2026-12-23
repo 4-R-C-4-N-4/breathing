@@ -6,7 +6,10 @@
     "summary": "Sudarshan Kriya Yoga has four taught components. Ujjayi ('Victorious Breath') is a slow breath of 2-4 breaths per minute where the practitioner feels the breath touch the throat, prolonging each inhale and exhale to an exact count. Bhastrika ('Bellows Breath') is rapid, forceful inhaling and exhaling at about 30 breaths per minute. Next, 'Om' is chanted three times with a very prolonged exhale. Finally, Sudarshan Kriya itself is an advanced rhythmic, cyclical breathing practice that moves through slow, medium and fast cycles; the paper does not give the exact phase-by-phase pattern of this fourth component."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-holds"
+    "status": "reviewed",
+    "collector": "collector-holds",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "47028cbaa1a67665f2559f9606d0ab8c1ee0dd71a13f8811060154ba34fd7d87"
   }
 }

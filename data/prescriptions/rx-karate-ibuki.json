@@ -4,13 +4,32 @@
     "techniqueId": "tech-karate-ibuki",
     "patternId": "pat-karate-ibuki",
     "passageId": "pass-okami-ibuki-execution",
-    "timing": { "kind": "unspecified" },
-    "session": { "duration": null, "repetitions": null },
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
     "notes": "The source paces Ibuki to a kata (Sanchin or Tenshō) rather than giving seconds or a breath count; tempo and intensity build gradually under a teacher's guidance.",
     "omissions": [
-      { "kind": "muscular", "description": "The abdomen, trunk and legs are tensed through the whole cycle, with tanden tension held between breaths; this record carries only the inhale and exhale.", "passageId": "pass-okami-ibuki-execution" },
-      { "kind": "movement", "description": "Ibuki is normally performed while moving through the stances and strikes of a kata (Sanchin or Tenshō), not seated and still.", "passageId": "pass-okami-ibuki-execution" }
+      {
+        "kind": "muscular",
+        "description": "The abdomen, trunk and legs are tensed through the whole cycle, with tanden tension held between breaths; this record carries only the inhale and exhale.",
+        "passageId": "pass-okami-ibuki-execution"
+      },
+      {
+        "kind": "movement",
+        "description": "Ibuki is normally performed while moving through the stances and strikes of a kata (Sanchin or Tenshō), not seated and still.",
+        "passageId": "pass-okami-ibuki-execution"
+      }
     ]
   },
-  "review": { "status": "draft", "collector": "collector-world" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-world",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "2a90d895ce919dfc564509607afb306c1f21ca3a88a76248c44eed9abb3fd9f7"
+  }
 }

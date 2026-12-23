@@ -5,5 +5,11 @@
     "locator": "Methods, apnea protocol",
     "summary": "Non-diver volunteers performed two dry (out-of-water) breath-holds on land, two minutes apart: the first breath-hold was capped at 60 seconds, and the second was held for as long as possible as a maximal effort. Heart rate, oxygen saturation and spleen volume were measured around both holds."
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "0f3063d67b108ef822f3e6f17182146cccaeefa887950420939348bfdd1364e3"
+  }
 }

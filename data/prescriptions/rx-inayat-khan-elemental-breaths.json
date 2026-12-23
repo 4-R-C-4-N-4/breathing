@@ -75,7 +75,10 @@
     ]
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-cultures"
+    "status": "reviewed",
+    "collector": "collector-cultures",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "c0290e4111676b8291716fe36e8a1c01369edd7f387b059667da674e31dacc3b"
   }
 }

@@ -13,7 +13,10 @@
     "rights": "Official diocesan teaching page. Original short summary only."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-cultures"
+    "status": "reviewed",
+    "collector": "collector-cultures",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "5229ae3a495502033e7fc445c363015eaf80ceed603379a036b891828e597c82"
   }
 }

@@ -4,9 +4,26 @@
     "techniqueId": "tech-breath-stacking",
     "patternId": "pat-breath-stacking",
     "passageId": "pass-breathstacking-steps",
-    "timing": { "kind": "variable", "rule": "Hold 1-2 seconds between each stacked breath in, taking 2-5 breaths to reach a full inhale, then hold the full breath for 3-5 seconds before breathing out.", "passageId": "pass-breathstacking-steps" },
-    "session": { "duration": null, "repetitions": { "value": 5, "unit": "round", "passageId": "pass-breathstacking-steps" } },
+    "timing": {
+      "kind": "variable",
+      "rule": "Hold 1-2 seconds between each stacked breath in, taking 2-5 breaths to reach a full inhale, then hold the full breath for 3-5 seconds before breathing out.",
+      "passageId": "pass-breathstacking-steps"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": {
+        "value": 5,
+        "unit": "round",
+        "passageId": "pass-breathstacking-steps"
+      }
+    },
     "notes": "Rest at least 30 seconds between attempts; up to 5 attempts in a session. The pattern shows 3 stacked inhales as a representative example; the source allows 2 to 5."
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "20662f4fe263a1a0ebd2f04b51ea5d5ed9960706f8fcdf22ffa28d7d1554c7e7"
+  }
 }

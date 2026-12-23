@@ -2,9 +2,23 @@
   "record": {
     "id": "pat-left-nostril-breathing",
     "phases": [
-      { "action": "inhale", "route": "left-nostril", "sound": "unspecified" },
-      { "action": "exhale", "route": "left-nostril", "sound": "unspecified" }
+      {
+        "action": "inhale",
+        "route": "left-nostril",
+        "sound": "unspecified"
+      },
+      {
+        "action": "exhale",
+        "route": "left-nostril",
+        "sound": "unspecified"
+      }
     ]
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "a927d8f072fd9d900febf05c6135da0a2e91305a846f5dcd85ca20ed988de1cd"
+  }
 }

@@ -2,13 +2,43 @@
   "record": {
     "id": "pat-breath-stacking",
     "phases": [
-      { "action": "exhale", "route": "unspecified", "sound": "unspecified" },
-      { "action": "inhale", "route": "unspecified", "sound": "unspecified" },
-      { "action": "inhale", "route": "unspecified", "sound": "unspecified" },
-      { "action": "inhale", "route": "unspecified", "sound": "unspecified" },
-      { "action": "hold-after-inhale", "route": "unspecified", "sound": "unspecified" },
-      { "action": "exhale", "route": "mouth", "sound": "unspecified" }
+      {
+        "action": "exhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      },
+      {
+        "action": "inhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      },
+      {
+        "action": "inhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      },
+      {
+        "action": "inhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      },
+      {
+        "action": "hold-after-inhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      },
+      {
+        "action": "exhale",
+        "route": "mouth",
+        "sound": "unspecified"
+      }
     ]
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "028649354ce1dac026937af3cf65f6cee4d9e4023a51946150cc44bae6bc963e"
+  }
 }

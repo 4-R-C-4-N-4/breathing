@@ -15,7 +15,10 @@
     "doiReason": "Encyclopedia article quoting a classical text in translation; no DOI exists."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-eastasia"
+    "status": "reviewed",
+    "collector": "collector-eastasia",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "9edeacc397f66fc652583b6433525e9a9cb951e52cb2898fdd9ba362c110ab54"
   }
 }

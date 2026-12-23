@@ -18,7 +18,10 @@
     "notes": "Taught as part of a four-step rifle checklist: breathe in, out, in, out, then let the breath settle into the natural pause that follows a normal exhale, hold there, and fire during that pause. The source itself argues this step is over-taught relative to sight alignment and trigger squeeze, but documents it as the classic sequence. No specific hold duration is given."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-holds"
+    "status": "reviewed",
+    "collector": "collector-holds",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "5dd33ac4ee6b09071d4cd49251de65deec63c9de709087d9f40e0c9983a851f7"
   }
 }

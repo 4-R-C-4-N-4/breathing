@@ -3,7 +3,9 @@
     "id": "src-ashfaq-oriens-2009",
     "kind": "paper",
     "title": "Habs-i-nafas and Pas-i anfas as Methods of Invocation",
-    "creators": ["Tariq Ashfaq"],
+    "creators": [
+      "Tariq Ashfaq"
+    ],
     "translator": "Tariq Ashfaq",
     "edition": "Oriens, Volume VI, Numbers 1-2, February 2009 (translation of two chapters of Uyun al-Ma'arif by Shah Wahhaaj al-Din Qalandar)",
     "url": "https://archive.org/stream/PasAnfas/pas%20anfas_djvu.txt",
@@ -12,5 +14,11 @@
     "rights": "Bibliographic details and original summary only. Consult the linked scan for reuse terms.",
     "doiReason": "Journal article predating routine DOI assignment; no DOI located for this issue."
   },
-  "review": { "status": "draft", "collector": "collector-world" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-world",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "328c6f4c1314e0dd33d88bd4fc11cf4af8c24038c0cde20309343ae40b5a5ac2"
+  }
 }

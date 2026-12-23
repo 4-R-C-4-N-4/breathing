@@ -2,9 +2,23 @@
   "record": {
     "id": "pat-pas-i-anfas",
     "phases": [
-      { "action": "inhale", "route": "unspecified", "sound": "silent" },
-      { "action": "exhale", "route": "unspecified", "sound": "unspecified" }
+      {
+        "action": "inhale",
+        "route": "unspecified",
+        "sound": "silent"
+      },
+      {
+        "action": "exhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      }
     ]
   },
-  "review": { "status": "draft", "collector": "collector-world" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-world",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "1dcc22a1011f3cc8ffaaa819be9d26bdc912060b40f8729312f054f8a94c6e18"
+  }
 }

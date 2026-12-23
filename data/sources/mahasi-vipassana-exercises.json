@@ -14,7 +14,10 @@
     "doiReason": "Traditional meditation manual freely distributed for Dhamma teaching; no DOI exists."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-eastasia"
+    "status": "reviewed",
+    "collector": "collector-eastasia",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "9b8437dee7093d5142d554015814f1c5d85b8a465267e71e0a3767bca66ac9ac"
   }
 }

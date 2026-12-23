@@ -2,10 +2,24 @@
   "record": {
     "id": "tech-labour-quickened-breathing",
     "names": [
-      { "text": "Light accelerated breathing for labour", "lang": "en", "role": "preferred", "passageId": "pass-rotunda-quickened" }
+      {
+        "text": "Light accelerated breathing for labour",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-rotunda-quickened"
+      }
     ],
-    "lineages": ["childbirth", "midwifery"],
+    "lineages": [
+      "childbirth",
+      "midwifery"
+    ],
     "settings": []
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "38b0803b1d25287bc2b8cb00c22b9925fb71056fbb4a118118a171251acf9d41"
+  }
 }

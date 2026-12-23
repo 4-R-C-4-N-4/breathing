@@ -4,21 +4,71 @@
     "techniqueId": "tech-bon-nine-purification-breaths",
     "patternId": null,
     "passageId": "pass-wangyal-nine-breathings",
-    "timing": { "kind": "unspecified" },
+    "timing": {
+      "kind": "unspecified"
+    },
     "session": {
       "duration": null,
-      "repetitions": { "value": 9, "unit": "breath", "passageId": "pass-wangyal-nine-breathings" }
+      "repetitions": {
+        "value": 9,
+        "unit": "breath",
+        "passageId": "pass-wangyal-nine-breathings"
+      }
     },
     "notes": "The source orders three sets of three breaths, each with its own nostril pattern, followed by resting in open awareness; no durations are given.",
     "stages": [
-      { "patternId": "pat-nine-breaths-right", "timing": { "kind": "unspecified" }, "repetitions": { "value": 3, "unit": "breath", "passageId": "pass-wangyal-nine-breathings" } },
-      { "patternId": "pat-nine-breaths-left", "timing": { "kind": "unspecified" }, "repetitions": { "value": 3, "unit": "breath", "passageId": "pass-wangyal-nine-breathings" } },
-      { "patternId": "pat-coherent-breathing", "timing": { "kind": "unspecified" }, "repetitions": { "value": 3, "unit": "breath", "passageId": "pass-wangyal-nine-breathings" } }
+      {
+        "patternId": "pat-nine-breaths-right",
+        "timing": {
+          "kind": "unspecified"
+        },
+        "repetitions": {
+          "value": 3,
+          "unit": "breath",
+          "passageId": "pass-wangyal-nine-breathings"
+        }
+      },
+      {
+        "patternId": "pat-nine-breaths-left",
+        "timing": {
+          "kind": "unspecified"
+        },
+        "repetitions": {
+          "value": 3,
+          "unit": "breath",
+          "passageId": "pass-wangyal-nine-breathings"
+        }
+      },
+      {
+        "patternId": "pat-coherent-breathing",
+        "timing": {
+          "kind": "unspecified"
+        },
+        "repetitions": {
+          "value": 3,
+          "unit": "breath",
+          "passageId": "pass-wangyal-nine-breathings"
+        }
+      }
     ],
     "omissions": [
-      { "kind": "movement", "description": "A ring finger alternately presses one nostril closed while the other breathes; this record carries only the nostril used for inhale and exhale.", "passageId": "pass-wangyal-nine-breathings" },
-      { "kind": "visualisation", "description": "Each set visualizes light-filled channels (white, red, central) and the dissolving of anger, attachment or doubt; not encoded here.", "passageId": "pass-wangyal-nine-breathings" }
+      {
+        "kind": "movement",
+        "description": "A ring finger alternately presses one nostril closed while the other breathes; this record carries only the nostril used for inhale and exhale.",
+        "passageId": "pass-wangyal-nine-breathings"
+      },
+      {
+        "kind": "visualisation",
+        "description": "Each set visualizes light-filled channels (white, red, central) and the dissolving of anger, attachment or doubt; not encoded here.",
+        "passageId": "pass-wangyal-nine-breathings"
+      }
     ]
   },
-  "review": { "status": "draft", "collector": "collector-world" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-world",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "d47398e6e11b3c5aaed338214c6856dd2556a5cf66ced15275d0ce099c919dd4"
+  }
 }

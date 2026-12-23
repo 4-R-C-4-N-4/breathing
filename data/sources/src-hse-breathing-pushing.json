@@ -3,12 +3,20 @@
     "id": "src-hse-breathing-pushing",
     "kind": "text",
     "title": "Breathing out and pushing during childbirth",
-    "creators": ["Health Service Executive (Ireland)"],
+    "creators": [
+      "Health Service Executive (Ireland)"
+    ],
     "edition": "Web page, reviewed 2023-01-04",
     "url": "https://www2.hse.ie/pregnancy-birth/birth/giving-birth/breathing-out-pushing/",
     "language": "en",
     "accessed": "2026-12-23",
     "rights": "Original summary only."
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "da0febe7b7cef77c56c2270388c212a0a37eb5cf3083a41262355621bc3ba2e4"
+  }
 }

@@ -14,7 +14,10 @@
     "rights": "Original summary only."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-holds"
+    "status": "reviewed",
+    "collector": "collector-holds",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "c91e88a9735c660f769180db5ef0958ef51815fa54786e443004f688f0a987ff"
   }
 }

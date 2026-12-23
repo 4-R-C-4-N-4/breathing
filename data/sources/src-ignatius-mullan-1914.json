@@ -3,7 +3,9 @@
     "id": "src-ignatius-mullan-1914",
     "kind": "text",
     "title": "The Spiritual Exercises of St. Ignatius of Loyola",
-    "creators": ["Ignatius of Loyola"],
+    "creators": [
+      "Ignatius of Loyola"
+    ],
     "translator": "Elder Mullan, S.J.",
     "edition": "Elder Mullan (trans.), 1914, P.J. Kenedy & Sons; sacred-texts.com transcription",
     "url": "https://sacred-texts.com/chr/seil/seil38.htm",
@@ -11,5 +13,11 @@
     "accessed": "2026-12-23",
     "rights": "Bibliographic details and original summary only. Consult the linked edition for reuse terms."
   },
-  "review": { "status": "draft", "collector": "collector-world" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-world",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "dbc9557adf7aec1d5895f5c5c5b4338743bec4a3db24852057b1af2113958aeb"
+  }
 }

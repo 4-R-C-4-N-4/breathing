@@ -2,9 +2,23 @@
   "record": {
     "id": "pat-panting-mouth",
     "phases": [
-      { "action": "inhale", "route": "mouth", "sound": "unspecified" },
-      { "action": "exhale", "route": "mouth", "sound": "audible" }
+      {
+        "action": "inhale",
+        "route": "mouth",
+        "sound": "unspecified"
+      },
+      {
+        "action": "exhale",
+        "route": "mouth",
+        "sound": "audible"
+      }
     ]
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "35a0290d5974e6ee3d81ea8d30447ce32f05a4ed9017ccdf164bc069fe9a3eda"
+  }
 }

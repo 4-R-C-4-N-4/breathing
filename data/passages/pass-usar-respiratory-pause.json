@@ -6,7 +6,10 @@
     "summary": "The classic Army rifle marksmanship checklist teaches breath control as part of the sequence: breathe in, out, in, out, then let the breath settle into its own natural pause after a normal exhale, hold it there, and only then squeeze the trigger and shoot. The article itself argues this breath-control step is overemphasized relative to sight alignment and trigger squeeze, but confirms this is the taught sequence: find the natural respiratory pause after a normal exhale and fire during it."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-holds"
+    "status": "reviewed",
+    "collector": "collector-holds",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "356b58f81d67f8afb9618fb8405ba1bd2d389c024513c0eaa252cdce8112dc66"
   }
 }

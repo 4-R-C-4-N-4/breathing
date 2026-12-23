@@ -6,7 +6,10 @@
     "summary": "Rebirthing is built around lying down and breathing continuously, with no pause between the in-breath and the out-breath, letting the breath grow from shallow to steadily more energetic over the course of a session (the described session runs about 40 minutes) with a Rebirther's encouragement. The connected breathing is said to bring old body memories and feelings to the surface for the breather to notice and integrate, without separate, deliberate holds."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-holds"
+    "status": "reviewed",
+    "collector": "collector-holds",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "1ecd1843d3e94a4a797eaf2bce5baf453944406482a57301f6941efda6fa664b"
   }
 }

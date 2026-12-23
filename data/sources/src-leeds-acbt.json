@@ -3,12 +3,20 @@
     "id": "src-leeds-acbt",
     "kind": "text",
     "title": "ACBT (Active Cycle of Breathing Techniques)",
-    "creators": ["Leeds Teaching Hospitals NHS Trust"],
+    "creators": [
+      "Leeds Teaching Hospitals NHS Trust"
+    ],
     "edition": "Web page, accessed 2026",
     "url": "https://www.leedsth.nhs.uk/patients/resources/acbt-active-cycle-of-breathing-techniques/",
     "language": "en",
     "accessed": "2026-12-23",
     "rights": "Original summary only."
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "cdf7b05682f155132caf23c2c9d57fd65ca1b2c542ed5cfaae2c3e29eb2565fe"
+  }
 }

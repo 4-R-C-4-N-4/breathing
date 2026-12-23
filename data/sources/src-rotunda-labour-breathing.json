@@ -3,12 +3,20 @@
     "id": "src-rotunda-labour-breathing",
     "kind": "text",
     "title": "Breathing Techniques for 1st Stage of Labour",
-    "creators": ["Rotunda Hospital"],
+    "creators": [
+      "Rotunda Hospital"
+    ],
     "edition": "Patient information leaflet, accessed 2026",
     "url": "https://rotunda.ie/rotunda-pdfs/PIL/Breathing%20Techniques%20for%201st%20stage%20of%20Labour.pdf",
     "language": "en",
     "accessed": "2026-12-23",
     "rights": "Original summary only. No leaflet text reproduced verbatim beyond short quoted cues."
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "065ece4a98644e30ace50d086d69d3fb919fd73d53818675182b82c2df77041d"
+  }
 }

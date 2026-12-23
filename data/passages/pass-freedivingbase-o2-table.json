@@ -6,7 +6,10 @@
     "summary": "An illustrative 8-round O2 table for a diver with a 3:00 max static hold: rest stays fixed at 2:00 every round while the hold grows from 1:00 to 1:15, 1:30, 1:45, 2:00, 2:15, 2:30 and 2:45. Starting holds are set around 33% of a recent max, rising toward about 90% by the final round. O2 tables carry more risk than CO2 tables and should only be done on dry land or supervised in a pool, never alone in open water."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-holds"
+    "status": "reviewed",
+    "collector": "collector-holds",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "7ee8eba30fd799b1c4696355afae3af765be0fccd4923e8c887ca7e9f6550b7b"
   }
 }

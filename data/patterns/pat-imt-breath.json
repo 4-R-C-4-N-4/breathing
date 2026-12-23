@@ -2,10 +2,28 @@
   "record": {
     "id": "pat-imt-breath",
     "phases": [
-      { "action": "inhale", "route": "mouth", "sound": "audible" },
-      { "action": "exhale", "route": "mouth", "sound": "unspecified" },
-      { "action": "hold-after-exhale", "route": "unspecified", "sound": "unspecified" }
+      {
+        "action": "inhale",
+        "route": "mouth",
+        "sound": "audible"
+      },
+      {
+        "action": "exhale",
+        "route": "mouth",
+        "sound": "unspecified"
+      },
+      {
+        "action": "hold-after-exhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      }
     ]
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "4d97969fcd13669ec0f29f160e402696d7d279a3e1a0870a0bf6806823fd5e79"
+  }
 }

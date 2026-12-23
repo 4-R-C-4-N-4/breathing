@@ -6,7 +6,10 @@
     "summary": "A Grof/holotropic breathwork session is led in pairs, with a 'breather' and a 'sitter', accompanied by evocative music and supportive bodywork, after a body relaxation exercise. The facilitator starts the music and suggests the breathers increase the rhythm of their breath; from there each person continues breathing faster than usual, at their own pace, for the length of the session, following the music until the experience quiets into a meditative mood. No specific inhale, exhale or hold pattern is prescribed beyond breathing faster and more freely than usual."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-holds"
+    "status": "reviewed",
+    "collector": "collector-holds",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "3fe80ff37b15411d95d8aa76ad359088d40020988c36de3faf5e6f6d1babd7c3"
   }
 }

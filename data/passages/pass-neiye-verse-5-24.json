@@ -6,7 +6,10 @@
     "summary": "\"When the mind is tranquil and the vital breath (qi) is regular, the Way can thereby be halted\" (verse 5). Verse 24 has the adept \"maintain the One\" and \"revolve the vital breath\" by enlarging the mind, relaxing and expanding the breath, and keeping the body calm and unmoving, discarding the myriad disturbances; this is called \"revolving the vital breath.\""
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-eastasia"
+    "status": "reviewed",
+    "collector": "collector-eastasia",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "1fe10beb7f0a1fa0d160b4077904c6613853b0ad33a95c6afb2d71ea0b6c17ed"
   }
 }

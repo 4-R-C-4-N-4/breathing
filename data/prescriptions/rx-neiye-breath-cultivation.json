@@ -15,7 +15,10 @@
     "unmappedReason": "Neiye states an effect -- breath becomes regular and relaxed as the mind stills -- not a stepped sequence with airway or sound; the source gives no mechanics."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-eastasia"
+    "status": "reviewed",
+    "collector": "collector-eastasia",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "1baac0f7aa539273810682b3ac866ab7bed73a729ec72d9b97f5eb261e84289b"
   }
 }

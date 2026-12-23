@@ -4,12 +4,27 @@
     "techniqueId": "tech-labour-exhale-pushing",
     "patternId": "pat-hesychast-phrase-breath",
     "passageId": "pass-hse-exhale-pushing",
-    "timing": { "kind": "unspecified" },
-    "session": { "duration": null, "repetitions": null },
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
     "notes": "Coached pushing guided live by the midwife once the cervix is fully dilated: breathe in, push on the breath out, take another breath when needed and push again, then rest between contractions.",
     "omissions": [
-      { "kind": "muscular", "description": "Pushing down 'into the bottom as if trying to pass a bowel movement' is a muscular cue the phases cannot express.", "passageId": "pass-hse-exhale-pushing" }
+      {
+        "kind": "muscular",
+        "description": "Pushing down 'into the bottom as if trying to pass a bowel movement' is a muscular cue the phases cannot express.",
+        "passageId": "pass-hse-exhale-pushing"
+      }
     ]
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "a1528e0eea47b41aa70f2bc02c2784f6fccf80345807500031433a10c45bb3b8"
+  }
 }

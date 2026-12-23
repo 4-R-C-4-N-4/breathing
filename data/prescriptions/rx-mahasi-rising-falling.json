@@ -15,7 +15,10 @@
     "unmappedReason": "The source has the meditator watch the breath's natural rise and fall rather than follow an instructed inhale/exhale sequence; no route or sound is stated to map."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-eastasia"
+    "status": "reviewed",
+    "collector": "collector-eastasia",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "5f5156458d8a41805323ef2dfb89c1e907edc9783319f8950575ddf1d54a7e6c"
   }
 }

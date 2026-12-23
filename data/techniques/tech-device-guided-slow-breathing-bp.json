@@ -2,10 +2,25 @@
   "record": {
     "id": "tech-device-guided-slow-breathing-bp",
     "names": [
-      { "text": "Device-guided slow breathing for blood pressure", "lang": "en", "role": "preferred", "passageId": "pass-resperate-protocol" }
+      {
+        "text": "Device-guided slow breathing for blood pressure",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-resperate-protocol"
+      }
     ],
-    "lineages": ["respiratory-therapy"],
-    "settings": ["clinical"]
+    "lineages": [
+      "respiratory-therapy"
+    ],
+    "settings": [
+      "clinical"
+    ]
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "89c694acd8176558714c368ac0115714bec9a0d27e5173f7830da39bc3d6eba9"
+  }
 }

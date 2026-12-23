@@ -11,7 +11,7 @@
     "web:fixture": "node apps/web/build.mjs --fixture",
     "web:build": "node apps/web/build.mjs",
     "test:web": "node --test apps/web/tests/reader.spec.mjs",
-    "verify": "npm run test:format && npm run data:check && npm run data:export -- --edition pilot-2 && npm run test:portable && npm run web:fixture && npm run web:build -- --bundle dist/breathmark.json && npm run test:web && node --test tests/catalog.test.mjs"
+    "verify": "npm run test:format && npm run data:check && npm run data:export -- --edition pilot-3 && npm run test:portable && npm run web:fixture && npm run web:build -- --bundle dist/breathmark.json && npm run test:web && node --test tests/catalog.test.mjs"
   },
   "devDependencies": {
     "@types/node": "^22",

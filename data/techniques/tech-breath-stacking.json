@@ -2,11 +2,30 @@
   "record": {
     "id": "tech-breath-stacking",
     "names": [
-      { "text": "Breath stacking", "lang": "en", "role": "preferred", "passageId": "pass-breathstacking-steps" },
-      { "text": "Air stacking", "lang": "en", "role": "alias", "passageId": "pass-breathstacking-steps" }
+      {
+        "text": "Breath stacking",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-breathstacking-steps"
+      },
+      {
+        "text": "Air stacking",
+        "lang": "en",
+        "role": "alias",
+        "passageId": "pass-breathstacking-steps"
+      }
     ],
-    "lineages": ["physiotherapy", "respiratory-therapy"],
+    "lineages": [
+      "physiotherapy",
+      "respiratory-therapy"
+    ],
     "settings": []
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "ace620069f6ff66c008dc16580ddf3b453603fade3f6715b0a98694eb9363839"
+  }
 }

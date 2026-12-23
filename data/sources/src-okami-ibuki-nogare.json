@@ -3,7 +3,9 @@
     "id": "src-okami-ibuki-nogare",
     "kind": "text",
     "title": "Breathing in Gōjū-Ryū: Ibuki and Nogare",
-    "creators": ["Ōkami Dō Karate Leipzig"],
+    "creators": [
+      "Ōkami Dō Karate Leipzig"
+    ],
     "edition": "Ōkami Dō Karate Leipzig dojo library (web page)",
     "url": "https://okami-dojo.de/en/library/philosophy/breathing-ibuki-and-nogare/",
     "language": "en",
@@ -11,5 +13,11 @@
     "rights": "Bibliographic details and original summary only. Consult the linked page for reuse terms.",
     "doiReason": "Dojo instructional web page, not a journal article."
   },
-  "review": { "status": "draft", "collector": "collector-world" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-world",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "9888e0c3427cde1f6cb96a1f6ef677a341c7650030078b5172a1720a51297ca5"
+  }
 }

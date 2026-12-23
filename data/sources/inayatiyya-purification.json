@@ -13,7 +13,10 @@
     "rights": "Official public teaching page of the Inayatiyya. Original short summary only."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-cultures"
+    "status": "reviewed",
+    "collector": "collector-cultures",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "cfaeb39ced720550728e74f3c6a1a580abe41797db49ba75b06f6265a9846e05"
   }
 }

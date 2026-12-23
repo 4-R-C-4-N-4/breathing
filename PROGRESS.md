@@ -1,3 +1,8 @@
+# Practice collection 2 (ready on dev, not published)
+
+- 123 practices, 122 guided, 102 sources. New goals: pregnancy and birth, slow your heart, breath holds, sport and voice, lungs. Details and the remaining wish list are in [research/pilot-3.md](research/pilot-3.md).
+- The player supports open-ended holds: it counts up until the person taps Breathe and reports the longest hold.
+
 # Phase 2 · a practice app (live)
 
 - Published 2026-12-23 at `80ae5ee` ([Actions](https://github.com/4-R-C-4-N-4/breathing/actions/runs/51450551135)). The live catalog test passed and the hosted guides match the repo.

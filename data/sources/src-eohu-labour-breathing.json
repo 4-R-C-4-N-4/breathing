@@ -3,12 +3,20 @@
     "id": "src-eohu-labour-breathing",
     "kind": "text",
     "title": "Breathing Techniques for Labour and Delivery",
-    "creators": ["Eastern Ontario Health Unit"],
+    "creators": [
+      "Eastern Ontario Health Unit"
+    ],
     "edition": "Web page, accessed 2026",
     "url": "https://eohu.ca/en/my-health/breathing-techniques-for-labour-and-delivery",
     "language": "en",
     "accessed": "2026-12-23",
     "rights": "Original summary only."
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "6953fbf6668de19aaef2fd194d7ca57ade984ecfd78fc61cbb9b781696b5a5c1"
+  }
 }

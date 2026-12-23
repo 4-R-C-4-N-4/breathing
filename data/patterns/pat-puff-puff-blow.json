@@ -2,13 +2,43 @@
   "record": {
     "id": "pat-puff-puff-blow",
     "phases": [
-      { "action": "inhale", "route": "unspecified", "sound": "unspecified" },
-      { "action": "exhale", "route": "mouth", "sound": "audible" },
-      { "action": "inhale", "route": "unspecified", "sound": "unspecified" },
-      { "action": "exhale", "route": "mouth", "sound": "audible" },
-      { "action": "inhale", "route": "unspecified", "sound": "unspecified" },
-      { "action": "exhale", "route": "mouth", "sound": "audible" }
+      {
+        "action": "inhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      },
+      {
+        "action": "exhale",
+        "route": "mouth",
+        "sound": "audible"
+      },
+      {
+        "action": "inhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      },
+      {
+        "action": "exhale",
+        "route": "mouth",
+        "sound": "audible"
+      },
+      {
+        "action": "inhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      },
+      {
+        "action": "exhale",
+        "route": "mouth",
+        "sound": "audible"
+      }
     ]
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "4861272d6d8faf5e5e5c4564e6a88fdf675cd547b08de02a5aff44fe3e1171bc"
+  }
 }

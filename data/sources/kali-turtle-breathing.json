@@ -14,7 +14,10 @@
     "doiReason": "Instructional handout, not a scholarly paper; no DOI exists."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-eastasia"
+    "status": "reviewed",
+    "collector": "collector-eastasia",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "06b2222d2c6d15b8c72455a395eee375ef26411664d2b9872205a7b9fa8f90ae"
   }
 }

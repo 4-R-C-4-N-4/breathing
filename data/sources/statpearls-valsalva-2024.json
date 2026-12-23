@@ -16,7 +16,10 @@
     "rights": "Original summary only. No article text reproduced."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-birth-heart"
+    "status": "reviewed",
+    "collector": "collector-birth-heart",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "cef8c2fd2a67a181eb2957799c5b4cb1daa6100c2112fc27e0a71db6ab3a9868"
   }
 }

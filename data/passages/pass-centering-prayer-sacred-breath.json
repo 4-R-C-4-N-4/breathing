@@ -6,7 +6,10 @@
     "summary": "Sitting comfortably with eyes closed, the person settles and introduces a sacred word (or, as the guidelines note, instead a sacred breath may be used) as the symbol of consent to God's presence; whenever caught up in thoughts, they return ever-so-gently to that word or breath, as gently as laying a feather on cotton, for a minimum of twenty minutes, then sit in silence for a further two minutes."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-cultures"
+    "status": "reviewed",
+    "collector": "collector-cultures",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "3e8fc2539852163c5ee17cad48f06a7ab08e60c4b87229ab57e7babad0a8745c"
   }
 }

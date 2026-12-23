@@ -12,7 +12,10 @@
     "limitations": "Treating clinicians were not masked to allocation; outcome assessment was confirmed by a masked investigator from ECG."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-birth-heart"
+    "status": "reviewed",
+    "collector": "collector-birth-heart",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "89346b617686740bd4f16050a955b1827cd55fde9cf0c5c2bd645c16e50365fb"
   }
 }

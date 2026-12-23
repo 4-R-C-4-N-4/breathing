@@ -3,7 +3,9 @@
     "id": "src-imt-osa-feasibility-2021",
     "kind": "paper",
     "title": "Inspiratory Muscle Training for Obstructive Sleep Apnea: Protocol Development and Feasibility of Home Practice by Sedentary Adults",
-    "creators": ["Frontiers in Physiology authors"],
+    "creators": [
+      "Frontiers in Physiology authors"
+    ],
     "edition": "Frontiers in Physiology 12, 737493 (2021)",
     "doi": "10.3389/fphys.2021.737493",
     "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2021.737493/full",
@@ -11,5 +13,11 @@
     "accessed": "2026-12-23",
     "rights": "Original summary only; quotes the basic instructions given to participants."
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "ae3055f14f72752daea3823a45a7fd3a32d9965a9b185945fb243626cc439bb9"
+  }
 }

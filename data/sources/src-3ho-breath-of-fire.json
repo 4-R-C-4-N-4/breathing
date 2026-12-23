@@ -3,7 +3,9 @@
     "id": "src-3ho-breath-of-fire",
     "kind": "text",
     "title": "Breath of Fire",
-    "creators": ["3HO International"],
+    "creators": [
+      "3HO International"
+    ],
     "edition": "3HO International, official Kundalini Yoga teachings (web page)",
     "url": "https://3ho.org/kundalini-yoga/breath-of-fire",
     "language": "en",
@@ -11,5 +13,11 @@
     "rights": "Bibliographic details and original summary only. Consult the linked page for reuse terms.",
     "doiReason": "Official tradition organization web page, not a journal article."
   },
-  "review": { "status": "draft", "collector": "collector-world" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-world",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "00de84cd954cbe64e372915e2f8a766524aa4774dc17b18385ca5f1a816b569e"
+  }
 }

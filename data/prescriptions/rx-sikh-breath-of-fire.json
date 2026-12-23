@@ -4,15 +4,39 @@
     "techniqueId": "tech-sikh-breath-of-fire",
     "patternId": "pat-ghs-bhastrika",
     "passageId": "pass-3ho-breath-of-fire",
-    "timing": { "kind": "ratio", "values": [1, 1], "passageIds": ["pass-3ho-breath-of-fire", "pass-3ho-breath-of-fire"] },
+    "timing": {
+      "kind": "ratio",
+      "values": [
+        1,
+        1
+      ],
+      "passageIds": [
+        "pass-3ho-breath-of-fire",
+        "pass-3ho-breath-of-fire"
+      ]
+    },
     "session": {
-      "duration": { "value": 1, "unit": "minute", "passageId": "pass-3ho-breath-of-fire" },
+      "duration": {
+        "value": 1,
+        "unit": "minute",
+        "passageId": "pass-3ho-breath-of-fire"
+      },
       "repetitions": null
     },
     "notes": "The source gives pace (roughly 2-3 cycles per second) rather than seconds per breath, and a beginner duration of 1-3 minutes, building toward up to 31 minutes with practice.",
     "omissions": [
-      { "kind": "muscular", "description": "The navel point and solar plexus actively drive the exhale; the chest stays relaxed and slightly lifted throughout. Not encoded here beyond the breath itself.", "passageId": "pass-3ho-breath-of-fire" }
+      {
+        "kind": "muscular",
+        "description": "The navel point and solar plexus actively drive the exhale; the chest stays relaxed and slightly lifted throughout. Not encoded here beyond the breath itself.",
+        "passageId": "pass-3ho-breath-of-fire"
+      }
     ]
   },
-  "review": { "status": "draft", "collector": "collector-world" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-world",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "1b9611dade5d62f44c4f2ca0b12a251dce050549e3a4c6d9f88512f6550ac7d8"
+  }
 }

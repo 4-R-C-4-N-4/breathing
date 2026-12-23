@@ -13,7 +13,10 @@
     "rights": "Public Domain Mark edition on Internet Archive. Original short summary only."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-cultures"
+    "status": "reviewed",
+    "collector": "collector-cultures",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "a7e97d9ce238fc83dcad539c94461759adc29758f2bb1c57cf7ce08b8f9c9f1d"
   }
 }

@@ -3,7 +3,10 @@
     "id": "src-logtenberg-resperate-2009",
     "kind": "paper",
     "title": "Effect of device-guided breathing exercises on blood pressure in patients with hypertension: a randomized controlled trial",
-    "creators": ["S.J. Logtenberg", "et al."],
+    "creators": [
+      "S.J. Logtenberg",
+      "et al."
+    ],
     "edition": "Blood Pressure 17(5-6) (2009)",
     "doiReason": "DOI not confirmed from the page viewed; PubMed record cited instead.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/19919399",
@@ -11,5 +14,11 @@
     "accessed": "2026-12-23",
     "rights": "Original summary and bibliographic facts only."
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "2db574929472fddd7fa156c43a9d302ece8fcd2e9a197236dc06d41bce74b44d"
+  }
 }

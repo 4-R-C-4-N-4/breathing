@@ -4,9 +4,20 @@
     "techniqueId": "tech-labour-panting-crowning",
     "patternId": "pat-panting-mouth",
     "passageId": "pass-hse-panting-crowning",
-    "timing": { "kind": "unspecified" },
-    "session": { "duration": null, "repetitions": null },
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
     "notes": "The page describes 'a few short, quick breaths' of panting or blowing, with no seconds given; it is used only for the short time the head is crowning, guided live by the midwife."
   },
-  "review": { "status": "draft", "collector": "collector-gaps" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-gaps",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "94e349d950183d0c4e84e09dda91719dcb31c24b0f31eaef8eaa8e0d2e0c79b0"
+  }
 }

@@ -6,7 +6,10 @@
     "summary": "After each participant's personal resonance frequency was identified between 4.5 and 7.0 breaths per minute (most commonly 5.5/min) using a breathing pacer, the resonance-frequency group breathed at that paced rate, guided by the pacer, for 15 minutes."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-birth-heart"
+    "status": "reviewed",
+    "collector": "collector-birth-heart",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "e968e31fafe8ecff83c51811cf13723c510c1dea3102c226ec2d096c292d3015"
   }
 }

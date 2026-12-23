@@ -14,7 +14,10 @@
     "doiReason": "Instructional lineage handout, not a scholarly paper; no DOI exists."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-eastasia"
+    "status": "reviewed",
+    "collector": "collector-eastasia",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "149a524213a7bc52381532d401fc912b009d87843489a7410f7fad89ea734d35"
   }
 }

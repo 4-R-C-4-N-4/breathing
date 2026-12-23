@@ -13,7 +13,10 @@
     "rights": "Publicly distributed professional handout on the Alexander Technique. Original short summary only."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-cultures"
+    "status": "reviewed",
+    "collector": "collector-cultures",
+    "reviewer": "integrating-editor",
+    "date": "2026-12-23",
+    "revision": "2704a26c462928741a1ef4e05eb37086b02c117c3ecf1eae3e714e21bf2ba6b5"
   }
 }

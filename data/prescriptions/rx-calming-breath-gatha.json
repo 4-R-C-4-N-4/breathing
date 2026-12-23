@@ -19,7 +19,10 @@
     "regulation": "observed"
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-eastasia"
+    "status": "reviewed",
+    "collector": "collector-eastasia",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "7ebf32e1779aff5e1dd4640a9c895e519caa41b251358cfe5c8d60e8857ef858"
   }
 }

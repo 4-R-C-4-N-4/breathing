@@ -2,10 +2,23 @@
   "record": {
     "id": "tech-sufi-pas-i-anfas",
     "names": [
-      { "text": "Pas-i anfas", "lang": "en", "role": "preferred", "passageId": "pass-ashfaq-pas-i-anfas" }
+      {
+        "text": "Pas-i anfas",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-ashfaq-pas-i-anfas"
+      }
     ],
-    "lineages": ["sufi"],
+    "lineages": [
+      "sufi"
+    ],
     "settings": []
   },
-  "review": { "status": "draft", "collector": "collector-world" }
+  "review": {
+    "status": "reviewed",
+    "collector": "collector-world",
+    "reviewer": "editorial-ai-practice-2",
+    "date": "2026-12-23",
+    "revision": "778e5ef8cd2fba78a1427e197c44c2d24f8f6f97d39b744765691d3d350e95bd"
+  }
 }

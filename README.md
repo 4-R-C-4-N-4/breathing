@@ -26,7 +26,7 @@ Node 22.23.4 and npm. From the root:
 npm ci
 npm run test:format
 npm run data:check
-npm run data:export -- --edition pilot-2
+npm run data:export -- --edition pilot-3
 npm run test:portable
 npm run web:build -- --bundle dist/breathmark.json
 python3 -m http.server 8000 --bind 127.0.0.1 --directory dist

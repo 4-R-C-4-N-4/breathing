@@ -14,7 +14,10 @@
     "rights": "Public domain 1915 translation; short passage quoted."
   },
   "review": {
-    "status": "draft",
-    "collector": "collector-holds"
+    "status": "reviewed",
+    "collector": "collector-holds",
+    "reviewer": "editorial-ai-practice-1",
+    "date": "2026-12-23",
+    "revision": "00ad1a3ce0c7aa2f0a26faf38a7d64c8b56ec06e351ebdaa38f9d6da81dd6809"
   }
 }
