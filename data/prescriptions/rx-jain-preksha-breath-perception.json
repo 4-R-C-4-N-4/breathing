@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "rx-jain-preksha-breath-perception",
+    "techniqueId": "tech-jain-preksha-breath-perception",
+    "patternId": "pat-ignatius-third-method",
+    "passageId": "pass-mahaprajna-deep-breathing",
+    "timing": { "kind": "unspecified" },
+    "session": { "duration": null, "repetitions": null },
+    "notes": "The source describes the breath qualitatively, as silent, slow, continuous and easy, with full awareness of each breath, rather than giving seconds or a count. It explicitly says pranayama retention is not required, and caps any attempted hold at five to seven seconds in the early stages."
+  },
+  "review": { "status": "draft", "collector": "collector-world" }
+}

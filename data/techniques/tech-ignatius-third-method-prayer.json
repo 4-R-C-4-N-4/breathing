@@ -1,0 +1,11 @@
+{
+  "record": {
+    "id": "tech-ignatius-third-method-prayer",
+    "names": [
+      { "text": "Third Method of Prayer", "lang": "en", "role": "preferred", "passageId": "pass-ignatius-third-method" }
+    ],
+    "lineages": ["catholic"],
+    "settings": []
+  },
+  "review": { "status": "draft", "collector": "collector-world" }
+}

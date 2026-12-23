@@ -1,0 +1,11 @@
+{
+  "record": {
+    "id": "tech-bon-nine-purification-breaths",
+    "names": [
+      { "text": "Nine Breathings of Purification", "lang": "en", "role": "preferred", "passageId": "pass-wangyal-nine-breathings" }
+    ],
+    "lineages": ["bon", "tibetan-buddhist"],
+    "settings": []
+  },
+  "review": { "status": "draft", "collector": "collector-world" }
+}

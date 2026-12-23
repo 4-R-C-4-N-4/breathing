@@ -1,0 +1,11 @@
+{
+  "record": {
+    "id": "tech-karate-ibuki",
+    "names": [
+      { "text": "Ibuki breathing", "lang": "en", "role": "preferred", "passageId": "pass-okami-ibuki-execution" }
+    ],
+    "lineages": ["karate", "martial-arts"],
+    "settings": []
+  },
+  "review": { "status": "draft", "collector": "collector-world" }
+}

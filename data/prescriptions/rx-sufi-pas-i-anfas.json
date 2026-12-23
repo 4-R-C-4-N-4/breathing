@@ -1,0 +1,13 @@
+{
+  "record": {
+    "id": "rx-sufi-pas-i-anfas",
+    "techniqueId": "tech-sufi-pas-i-anfas",
+    "patternId": "pat-pas-i-anfas",
+    "passageId": "pass-ashfaq-pas-i-anfas",
+    "timing": { "kind": "unspecified" },
+    "session": { "duration": null, "repetitions": null },
+    "notes": "The source does not force or count the breath; it has the aspirant watch the breath's own regular alternation while laying silent dhikr onto it. No durations or counts are given.",
+    "regulation": "observed"
+  },
+  "review": { "status": "draft", "collector": "collector-world" }
+}

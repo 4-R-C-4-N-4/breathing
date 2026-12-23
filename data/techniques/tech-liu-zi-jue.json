@@ -1,0 +1,11 @@
+{
+  "record": {
+    "id": "tech-liu-zi-jue",
+    "names": [
+      { "text": "Six Healing Sounds", "lang": "en", "role": "preferred", "passageId": "pass-henz-liuzijue-method" }
+    ],
+    "lineages": ["qigong", "taoist"],
+    "settings": []
+  },
+  "review": { "status": "draft", "collector": "collector-world" }
+}

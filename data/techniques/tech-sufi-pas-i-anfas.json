@@ -1,0 +1,11 @@
+{
+  "record": {
+    "id": "tech-sufi-pas-i-anfas",
+    "names": [
+      { "text": "Pas-i anfas", "lang": "en", "role": "preferred", "passageId": "pass-ashfaq-pas-i-anfas" }
+    ],
+    "lineages": ["sufi"],
+    "settings": []
+  },
+  "review": { "status": "draft", "collector": "collector-world" }
+}

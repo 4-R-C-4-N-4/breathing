@@ -1,0 +1,10 @@
+{
+  "record": {
+    "id": "pat-pas-i-anfas",
+    "phases": [
+      { "action": "inhale", "route": "unspecified", "sound": "silent" },
+      { "action": "exhale", "route": "unspecified", "sound": "unspecified" }
+    ]
+  },
+  "review": { "status": "draft", "collector": "collector-world" }
+}

@@ -1,0 +1,20 @@
+{
+  "techniqueId": "tech-liu-zi-jue",
+  "for": ["calm", "lungs"],
+  "summary": "Six soft sounds, one per slow exhale, each repeated six times to settle breath and body.",
+  "steps": [
+    "Sit or stand tall with shoulders relaxed.",
+    "Breathe in quietly through your nose, letting your belly rise.",
+    "Breathe out through your mouth while softly shaping one sound.",
+    "Repeat the same sound six times, then move to the next."
+  ],
+  "minutes": 5,
+  "stages": [
+    { "repeat": 6, "phases": [ { "do": "in", "seconds": 3, "via": "nose" }, { "do": "out", "seconds": 5, "via": "mouth", "cue": "Xu" } ] },
+    { "repeat": 6, "phases": [ { "do": "in", "seconds": 3, "via": "nose" }, { "do": "out", "seconds": 5, "via": "mouth", "cue": "He" } ] },
+    { "repeat": 6, "phases": [ { "do": "in", "seconds": 3, "via": "nose" }, { "do": "out", "seconds": 5, "via": "mouth", "cue": "Hu" } ] },
+    { "repeat": 6, "phases": [ { "do": "in", "seconds": 3, "via": "nose" }, { "do": "out", "seconds": 5, "via": "mouth", "cue": "Si" } ] },
+    { "repeat": 6, "phases": [ { "do": "in", "seconds": 3, "via": "nose" }, { "do": "out", "seconds": 5, "via": "mouth", "cue": "Chui" } ] },
+    { "repeat": 6, "phases": [ { "do": "in", "seconds": 3, "via": "nose" }, { "do": "out", "seconds": 5, "via": "mouth", "cue": "Xi" } ] }
+  ]
+}

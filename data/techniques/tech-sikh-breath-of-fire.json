@@ -1,0 +1,11 @@
+{
+  "record": {
+    "id": "tech-sikh-breath-of-fire",
+    "names": [
+      { "text": "Breath of Fire", "lang": "en", "role": "preferred", "passageId": "pass-3ho-breath-of-fire" }
+    ],
+    "lineages": ["sikh"],
+    "settings": []
+  },
+  "review": { "status": "draft", "collector": "collector-world" }
+}

@@ -1,0 +1,13 @@
+{
+  "record": {
+    "id": "rx-ignatius-third-method-prayer",
+    "techniqueId": "tech-ignatius-third-method-prayer",
+    "patternId": "pat-ignatius-third-method",
+    "passageId": "pass-ignatius-third-method",
+    "timing": { "kind": "unspecified" },
+    "session": { "duration": null, "repetitions": null },
+    "notes": "The breath is not forced into a shape; rather one silent word of a chosen prayer rides each breath, in or out, and attention rests on it until the next breath. Word count and so session length vary with the prayer chosen (Our Father, Hail Mary, Soul of Christ, Creed or Hail Holy Queen).",
+    "regulation": "observed"
+  },
+  "review": { "status": "draft", "collector": "collector-world" }
+}

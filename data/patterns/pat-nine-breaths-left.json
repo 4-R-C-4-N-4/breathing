@@ -1,0 +1,10 @@
+{
+  "record": {
+    "id": "pat-nine-breaths-left",
+    "phases": [
+      { "action": "inhale", "route": "right-nostril", "sound": "unspecified" },
+      { "action": "exhale", "route": "left-nostril", "sound": "unspecified" }
+    ]
+  },
+  "review": { "status": "draft", "collector": "collector-world" }
+}

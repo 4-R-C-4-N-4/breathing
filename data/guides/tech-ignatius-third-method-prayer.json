@@ -1,0 +1,21 @@
+{
+  "techniqueId": "tech-ignatius-third-method-prayer",
+  "for": ["meditation", "calm"],
+  "summary": "Pray one word of the Our Father on each breath, resting on its meaning until the next.",
+  "steps": [
+    "Sit quietly and let your breath settle into its own pace.",
+    "On one breath in or out, say one word of the Our Father to yourself.",
+    "Rest your attention on that word's meaning until your next breath.",
+    "Move to the next word on the next breath, through the whole prayer."
+  ],
+  "minutes": 5,
+  "natural": true,
+  "stages": [
+    {
+      "phases": [
+        { "do": "in", "seconds": 4, "cue": "One word" },
+        { "do": "out", "seconds": 4, "cue": "One word" }
+      ]
+    }
+  ]
+}

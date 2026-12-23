@@ -1,0 +1,21 @@
+{
+  "techniqueId": "tech-jain-preksha-breath-perception",
+  "for": ["calm", "meditation"],
+  "summary": "Breathe slowly, silently and continuously, with full awareness of each breath.",
+  "steps": [
+    "Sit comfortably with your spine upright.",
+    "Breathe in slowly and silently through your nose.",
+    "Breathe out just as slowly and silently.",
+    "Stay aware of each breath arriving and leaving, without holding it."
+  ],
+  "minutes": 5,
+  "stages": [
+    {
+      "phases": [
+        { "do": "in", "seconds": 6, "via": "nose" },
+        { "do": "out", "seconds": 6, "via": "nose" }
+      ]
+    }
+  ],
+  "note": "This is deep, aware breathing, not retention; do not hold the breath."
+}

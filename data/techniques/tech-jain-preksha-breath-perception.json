@@ -1,0 +1,11 @@
+{
+  "record": {
+    "id": "tech-jain-preksha-breath-perception",
+    "names": [
+      { "text": "Breath Perception", "lang": "en", "role": "preferred", "passageId": "pass-mahaprajna-deep-breathing" }
+    ],
+    "lineages": ["jain"],
+    "settings": []
+  },
+  "review": { "status": "draft", "collector": "collector-world" }
+}
