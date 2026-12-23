@@ -278,6 +278,7 @@ export function figureOf(idx, rx) {
     values: proportions(u.timing),
     unit: u.timing.kind === 'fixed-ms' ? 'ms' : 'part',
     repeat: u.repetitions,
+    rule: u.timing.kind === 'variable' ? u.timing.rule : null,
   }));
   const mode = rx.stages ? 'staged' : rx.regulation === 'observed' ? 'observed' : parts[0].values ? 'scaled' : 'order';
   return { mode, parts, notShown, reason: null };

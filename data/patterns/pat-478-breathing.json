@@ -4,8 +4,8 @@
     "phases": [
       {
         "action": "inhale",
-        "route": "unspecified",
-        "sound": "unspecified"
+        "route": "nose",
+        "sound": "silent"
       },
       {
         "action": "hold-after-inhale",
@@ -14,8 +14,8 @@
       },
       {
         "action": "exhale",
-        "route": "unspecified",
-        "sound": "unspecified"
+        "route": "mouth",
+        "sound": "audible"
       }
     ]
   },

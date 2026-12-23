@@ -5,7 +5,9 @@
     "patternId": "pat-bhramari-humming-exhale",
     "passageId": "pass-kuppusamy-protocol",
     "timing": {
-      "kind": "unspecified"
+      "kind": "variable",
+      "rule": "About 5 seconds in and about 15 seconds out, at 3–4 breaths a minute. Both lengths are approximate in the source.",
+      "passageId": "pass-kuppusamy-protocol"
     },
     "session": {
       "duration": {
@@ -19,7 +21,7 @@
         "passageId": "pass-kuppusamy-protocol"
       }
     },
-    "notes": "A single session of 5 cycles over 45 minutes; the paper names the exhale as a humming sound but gives no seconds-based count for either phase."
+    "notes": "Up to five cycles in 45 minutes. A cycle here is a spell of repeated breaths plus one minute of rest, not one breath. The thumbs cover the ears and the exhale carries a chant."
   },
   "review": {
     "status": "draft",

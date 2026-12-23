@@ -2,8 +2,8 @@
   "record": {
     "id": "pass-ceyhan-result",
     "sourceId": "ceyhan-2022",
-    "locator": "Results",
-    "summary": "CAT and mMRC scores improved significantly within both the pursed-lip-breathing-plus-inhaler group and the inhaler-only group (p<0.005), and quality-of-life scores improved significantly in both groups (p<0.001), but neither group was superior to the other on any of these outcomes (p>0.05)."
+    "locator": "Results · Tables 4 and 5",
+    "summary": "Both groups improved on every scale. The change was larger with pursed-lip breathing for overall COPD impact (CAT, p = 0.002) and breathlessness (mMRC, p = 0.040). Quality of life (SGRQ) did not differ between the groups (group × time p = 0.154 for the total score)."
   },
   "review": {
     "status": "draft",

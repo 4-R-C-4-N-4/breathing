@@ -24,6 +24,10 @@ Every 0.1 record is valid in 0.2. To migrate a 0.1 bundle, change `formatVersion
 
 Use `stages` only when the source orders the blocks. Use `omissions` only when the remaining sequence is itself stated. If the source gives no sequence, use `unmappedReason`; never borrow one from another text.
 
+## Findings
+
+One record per outcome. `sampleSize` counts everyone in the reported comparison, across all the groups compared, and `population` says whether they were randomized, analysed or completers. Give the between-group result when the study has a comparison group. Check abstracts against the results tables; when they disagree, follow the table and say so in `limitations`.
+
 ## Contributing
 
 Follow the [collection protocol](../../docs/spec.md#collection-round). Store each record under `data/<collection>/<id>.json` alongside its review metadata, e.g. `{ "record": { … }, "review": { "status": "draft", "collector": "…" } }`. Never check in restricted source material. Independent review checks the actual passage and the mapping. Do not self-approve. An edit requires new review. The workflow is editorial, not medical certification or a digital signature.

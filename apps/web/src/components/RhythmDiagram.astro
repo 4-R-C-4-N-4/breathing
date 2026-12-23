@@ -18,6 +18,7 @@ const amount = (part: any, i: number) => !part.values ? '' : part.unit === 'ms' 
         <ol class="phase-words">
           {part.phases.map((phase: any, i: number) => <li>{phaseWord(phase.action)}, {routeWord(phase.route)}, {soundWord(phase.sound)}{amount(part, i)}</li>)}
         </ol>
+        {figure.mode === 'staged' && part.rule && <p class="scale-note">{part.rule}</p>}
       </>
     ))}
   </figcaption>

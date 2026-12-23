@@ -19,10 +19,10 @@
     "timing": {
       "kind": "unspecified"
     },
-    "notes": "The paper specifies a five-minute timer and three rounds, each with 30 breaths and a 15-second retention after exhalation. It gives no fixed cadence. This is a study description, not a practice guide.",
+    "notes": "Three rounds within a five-minute timer. Each round is 30 deep breaths with a passive exhale, then one exhale that empties the lungs and a 15-second hold. Breathing in through the nose was preferred, with the mouth allowed. No pace is given for the 30 breaths. This describes a study; it is not a practice guide.",
     "stages": [
       {
-        "patternId": "pat-hesychast-phrase-breath",
+        "patternId": "pat-pursed-lip-breathing",
         "timing": {
           "kind": "unspecified"
         },
@@ -33,15 +33,11 @@
         }
       },
       {
-        "patternId": "pat-rest-after-exhale",
+        "patternId": "pat-exhale-mouth-then-hold",
         "timing": {
-          "kind": "fixed-ms",
-          "values": [
-            15000
-          ],
-          "passageIds": [
-            "pass-cyclic-hyperventilation"
-          ]
+          "kind": "variable",
+          "rule": "One full exhale of unstated length, then 15 seconds with the lungs empty.",
+          "passageId": "pass-cyclic-hyperventilation"
         },
         "repetitions": null
       }

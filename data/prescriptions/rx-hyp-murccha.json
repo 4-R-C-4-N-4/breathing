@@ -2,7 +2,7 @@
   "record": {
     "id": "rx-hyp-murccha",
     "techniqueId": "tech-hyp-murccha",
-    "patternId": "pat-478-breathing",
+    "patternId": "pat-inhale-hold-exhale",
     "passageId": "pass-hyp-ii-69",
     "timing": {
       "kind": "unspecified"

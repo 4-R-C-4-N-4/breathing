@@ -1,7 +1,12 @@
 {
   "record": {
-    "id": "pat-rest-after-exhale",
+    "id": "pat-exhale-mouth-then-hold",
     "phases": [
+      {
+        "action": "exhale",
+        "route": "mouth",
+        "sound": "unspecified"
+      },
       {
         "action": "hold-after-exhale",
         "route": "unspecified",

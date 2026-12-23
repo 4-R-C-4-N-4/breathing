@@ -25,7 +25,14 @@
         "passageId": "pass-vierra-478-protocol"
       }
     },
-    "notes": "Six cycles per set across three sets, with one minute of normal breathing between sets. The source gives the 4-7-8 counts without a time unit."
+    "notes": "Six cycles in each of three sets, with a minute of normal breathing between sets. The source gives seconds only for the hold; the in and out breaths are mental counts, so the timing is kept as a ratio.",
+    "omissions": [
+      {
+        "kind": "other",
+        "description": "Each cycle opens with a full, audible exhale through the mouth, outside the 4-7-8 count.",
+        "passageId": "pass-vierra-478-protocol"
+      }
+    ]
   },
   "review": {
     "status": "draft",
