@@ -2,7 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import RhythmDiagram from '../../components/RhythmDiagram.astro';
 import bundle from '../../data/bundle.json';
-import { indexBundle, namesForPattern, rhythmKey, timingSummary, phaseWord, routeWord, soundWord } from '../../lib/model.mjs';
+import { indexBundle, namesForPattern, rhythmKey, sameRhythm, timingSummary, phaseWord, routeWord, soundWord } from '../../lib/model.mjs';
 
 export function getStaticPaths() {
   return bundle.patterns.map((p) => ({ params: { id: p.id } }));
@@ -49,6 +49,7 @@ for (const entry of names) {
         {entries.map((e) => (
           <li>
             <a href={`../../techniques/${e.technique.id}/`}>{e.displayName.text}</a>
+            {e.technique.names.filter(n=>n!==e.displayName && (!n.prescriptionId||n.prescriptionId===e.prescription.id)).map(n=><span> · {n.text}</span>)}
             <span class="role">{timingSummary(e.prescription.timing)}</span>
           </li>
         ))}
@@ -80,7 +81,7 @@ for (const entry of names) {
       const t=idx.techniques.get(r.techniqueId);
       const common=pattern.phases.filter(p=>other.phases.some(o=>o.action===p.action));
       const exact=common.length===pattern.phases.length && other.phases.length===common.length && common.every((p,i)=>other.phases[i].action===p.action);
-      const match=exact && rhythmKey(r) && names.some(n=>rhythmKey(n.prescription)===rhythmKey(r));
+      const match=names.some(n=>sameRhythm(n.prescription,r,idx.patterns));
       const shared=common.find(p=>p.action.startsWith('hold'))||common[0];
       if(!shared)return null;
       return <li><a href={`../../techniques/${t.id}/`}>{t.names.find(n=>n.role==='preferred').text}</a>

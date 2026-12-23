@@ -1,4 +1,13 @@
-# Phase 1 · dev
+# Phase 1 · pilot-1
+
+## Release candidate
+
+- The independent source checks and editor corrections are recorded in [research](research/README.md). The pilot exports 14 named techniques, 14 prescriptions, 12 patterns, 15 passages, seven sources and one finding. Two descriptions are intentionally unmapped. No playback or approval for practice.
+- Code review: enforce timing vector length against phase count. Preserve the explicit spec rule rejecting a reviewed record linked to a draft, rather than silently dropping names. Schema minimum 1 excludes zero-duration values. Validate the input before static rendering.
+- Local QA: tested standalone CLI with no dependencies, checked every route and citation against the catalog, inspected phone and desktop layouts, checked search for Fincham and confirmed the two Guru targets. Release checks use `npm run verify`. For the deployed build use `BM_URL=https://4-r-c-4-n-4.github.io/breathing/ node --test tests/catalog.test.mjs` and check the Actions run for the exact release commit.
+- Remaining research: direct patristic sources, additional primary editions and study outcomes. No efficacy claim inferred from a rhythm.
+
+## Implementation history
 
 Spec committed first (73ed260). Authorized release: tested dev → main → GitHub Actions Pages, replacing the placeholder only after checks.
 

@@ -111,7 +111,8 @@ test('reader: fixture preview behaves per spec', async (t) => {
       const text = await page.textContent('body');
       assert.match(text, /Timing not specified in the source/);
       const svgCount = await page.$$eval('svg', (nodes) => nodes.length);
-      assert(svgCount >= 2, 'both the mapped and unmapped-timing diagram variants render');
+      assert.equal(svgCount, 1, 'only the version with known proportions has a diagram');
+      assert.equal(await page.locator('#rx-c-text li').count(),4);
     });
 
     await t.test('citation navigation: follow a pattern link to another name, then Back', async () => {

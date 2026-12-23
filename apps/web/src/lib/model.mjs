@@ -52,17 +52,17 @@ export function rhythmKey(prescription) {
   return reduced.join(':');
 }
 
-export function sameRhythm(a, b) {
+// Ratios alone cannot establish a match across different ordered actions.
+export function sameRhythm(a, b, patterns) {
   const ka = rhythmKey(a);
-  const kb = rhythmKey(b);
-  return ka !== null && kb !== null && ka === kb;
+  const left=patterns.get(a.patternId), right=patterns.get(b.patternId);
+  return Boolean(left && right && ka && ka===rhythmKey(b) &&
+    left.phases.every((p,i)=>p.action===right.phases[i]?.action));
 }
 
-export function samePace(a, b) {
-  if (a.timing?.kind !== 'fixed-ms' || b.timing?.kind !== 'fixed-ms') return false;
-  if (!a.timing.values || !b.timing.values) return false;
-  if (a.timing.values.length !== b.timing.values.length) return false;
-  return a.timing.values.every((v, i) => v === b.timing.values[i]);
+export function samePace(a, b, patterns) {
+  return a.timing.kind==='fixed-ms' && b.timing.kind==='fixed-ms' &&
+    sameRhythm(a,b,patterns) && a.timing.values.every((v,i)=>v===b.timing.values[i]);
 }
 
 export function timingSummary(timing) {
@@ -70,7 +70,7 @@ export function timingSummary(timing) {
   if (timing.kind === 'unspecified') return 'Timing not specified in the source.';
   if (timing.kind === 'ratio') return `Ratio ${timing.values.join(':')} (relative parts, not seconds).`;
   if (timing.kind === 'fixed-ms') {
-    return `Fixed timing: ${timing.values.map((v) => `${(v / 1000).toFixed(1)}s`).join(' · ')}.`;
+    return `Fixed timing: ${timing.values.map((v) => `${v / 1000}s`).join(' · ')}.`;
   }
   if (timing.kind === 'variable') return `Variable: ${timing.rule}`;
   return 'Unspecified timing.';

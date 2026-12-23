@@ -22,8 +22,8 @@ const base = import.meta.env.BASE_URL;
       <p class="sample-banner">Sample data · fixture edition, not a reviewed catalog</p>
     )}
     <header class="masthead wrap" style="padding-bottom:1rem;border-bottom:none;margin-bottom:0;">
-      <p class="wordmark"><a href={base}>Breathmark</a></p>
-      <p class="kicker">A field guide to breathing</p>
+      <p class="wordmark"><a href={base}>{title==='Index'?'Field guide':'Breathmark'}</a></p>
+      <p class="kicker">{sampleData?'Sample data':<a href={`${base}breathmark.json`} download>Download JSON ↓</a>}</p>
     </header>
     <main class="wrap" style="padding-top:1rem;">
       <slot />

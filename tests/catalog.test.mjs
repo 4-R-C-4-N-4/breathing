@@ -50,7 +50,7 @@ test('published edition, routes and sources agree with portable data',async t=>{
  }
  for(const pat of bundle.patterns) await check(`patterns/${pat.id}/`);
  await page.setViewportSize({width:1440,height:960});await check('');
- const link=page.locator('a[href*="/techniques/"]').first();await link.click({timeout:4000});
+ const link=page.locator('a.card-title').first();await link.click({timeout:4000});
  assert(page.url().includes('/techniques/'));await page.goBack();assert.equal(page.url(),base);
  assert.deepEqual(errors,[]);
 });
