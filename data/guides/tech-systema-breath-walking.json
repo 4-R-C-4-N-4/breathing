@@ -4,110 +4,143 @@
   "steps": [
     "Walk at a relaxed pace.",
     "Breathe in for one step and out for one step.",
-    "Stretch to two steps, then three, then four.",
-    "Work back down again."
+    "Add a step each time, up to five.",
+    "Work back down to one."
   ],
-  "minutes": 5,
+  "minutes": 6,
   "stages": [
     {
-      "repeat": 4,
+      "repeat": 3,
       "phases": [
         {
           "do": "in",
           "seconds": 0.7,
-          "via": "nose",
           "cue": "1 step"
         },
         {
           "do": "out",
           "seconds": 0.7,
-          "via": "mouth",
           "cue": "1 step"
         }
       ]
     },
     {
-      "repeat": 4,
+      "repeat": 3,
       "phases": [
         {
           "do": "in",
           "seconds": 1.4,
-          "via": "nose",
           "cue": "2 steps"
         },
         {
           "do": "out",
           "seconds": 1.4,
-          "via": "mouth",
           "cue": "2 steps"
         }
       ]
     },
     {
-      "repeat": 4,
+      "repeat": 3,
       "phases": [
         {
           "do": "in",
           "seconds": 2.0999999999999996,
-          "via": "nose",
           "cue": "3 steps"
         },
         {
           "do": "out",
           "seconds": 2.0999999999999996,
-          "via": "mouth",
           "cue": "3 steps"
         }
       ]
     },
     {
-      "repeat": 4,
+      "repeat": 3,
       "phases": [
         {
           "do": "in",
           "seconds": 2.8,
-          "via": "nose",
           "cue": "4 steps"
         },
         {
           "do": "out",
           "seconds": 2.8,
-          "via": "mouth",
           "cue": "4 steps"
         }
       ]
     },
     {
-      "repeat": 4,
+      "repeat": 3,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 3.5,
+          "cue": "5 steps"
+        },
+        {
+          "do": "out",
+          "seconds": 3.5,
+          "cue": "5 steps"
+        }
+      ]
+    },
+    {
+      "repeat": 3,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 2.8,
+          "cue": "4 steps"
+        },
+        {
+          "do": "out",
+          "seconds": 2.8,
+          "cue": "4 steps"
+        }
+      ]
+    },
+    {
+      "repeat": 3,
       "phases": [
         {
           "do": "in",
           "seconds": 2.0999999999999996,
-          "via": "nose",
           "cue": "3 steps"
         },
         {
           "do": "out",
           "seconds": 2.0999999999999996,
-          "via": "mouth",
           "cue": "3 steps"
         }
       ]
     },
     {
-      "repeat": 4,
+      "repeat": 3,
       "phases": [
         {
           "do": "in",
           "seconds": 1.4,
-          "via": "nose",
           "cue": "2 steps"
         },
         {
           "do": "out",
           "seconds": 1.4,
-          "via": "mouth",
           "cue": "2 steps"
+        }
+      ]
+    },
+    {
+      "repeat": 3,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 0.7,
+          "cue": "1 step"
+        },
+        {
+          "do": "out",
+          "seconds": 0.7,
+          "cue": "1 step"
         }
       ]
     }

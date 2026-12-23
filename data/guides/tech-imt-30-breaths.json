@@ -5,10 +5,10 @@
   ],
   "summary": "30 fast, deep breaths against a resistance device to train breathing muscles.",
   "steps": [
-    "Breathe out fully, then breathe in fast, deep and noisy against the device.",
+    "Breathe in fast and deep against the device.",
     "Breathe out slowly and quietly.",
-    "Pause until you feel the urge to breathe in again.",
-    "Repeat for 30 breaths."
+    "Pause until you want to breathe in again. This stops you getting light-headed.",
+    "Do 30 breaths."
   ],
   "rounds": 1,
   "stages": [
@@ -26,6 +26,11 @@
           "seconds": 4,
           "via": "mouth",
           "cue": "Slow, quiet"
+        },
+        {
+          "do": "rest",
+          "seconds": 2,
+          "cue": "Wait for the urge"
         }
       ]
     }

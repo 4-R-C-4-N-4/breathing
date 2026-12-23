@@ -34,8 +34,9 @@
           "cue": "Fill quietly"
         },
         {
-          "do": "hold",
-          "seconds": 3
+          "do": "rest",
+          "seconds": 3,
+          "cue": "Rest low"
         }
       ]
     }

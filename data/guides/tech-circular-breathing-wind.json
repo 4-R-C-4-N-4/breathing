@@ -6,27 +6,42 @@
   ],
   "summary": "Keep a tone going forever by puffing your cheeks and sneaking a breath through your nose.",
   "steps": [
-    "Puff your cheeks out and seal your lips, breathing only through your nose for now.",
-    "Push air out through pursed lips using your puffed cheeks while you take a quick breath in through your nose.",
-    "Refill your cheeks with a strong 'HA' breath from your belly.",
-    "Repeat the cycle until it feels like one unbroken stream."
+    "Fill your cheeks with air and seal your lips around a small gap.",
+    "Blow a steady stream from your lungs.",
+    "Squeeze your cheeks to keep the air flowing out while you sip air in through your nose at the same moment.",
+    "Switch back to your lungs with a HA from your belly. Aim for one unbroken stream."
   ],
   "minutes": 5,
   "stages": [
     {
-      "repeat": 10,
+      "repeat": 4,
       "phases": [
         {
           "do": "out",
-          "seconds": 3,
+          "seconds": 4,
           "via": "mouth",
-          "cue": "Squeeze cheeks out"
+          "cue": "Steady stream"
         },
         {
           "do": "in",
           "seconds": 1,
           "via": "nose",
-          "cue": "Sneak a breath"
+          "cue": "Cheeks push, nose sips"
+        }
+      ]
+    },
+    {
+      "phases": [
+        {
+          "do": "out",
+          "seconds": 3,
+          "via": "mouth",
+          "cue": "Strong HA"
+        },
+        {
+          "do": "rest",
+          "seconds": 6,
+          "cue": "Relax"
         }
       ]
     }

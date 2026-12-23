@@ -1,6 +1,9 @@
 {
   "techniqueId": "tech-bon-nine-purification-breaths",
-  "for": ["calm", "meditation"],
+  "for": [
+    "calm",
+    "meditation"
+  ],
   "summary": "Three sets of three nostril breaths from the Bon tradition, each releasing a different obstacle.",
   "steps": [
     "Sit cross-legged with your spine straight.",
@@ -11,8 +14,53 @@
   ],
   "minutes": 2,
   "stages": [
-    { "repeat": 3, "phases": [ { "do": "in", "seconds": 4, "via": "left nostril" }, { "do": "out", "seconds": 4, "via": "right nostril", "cue": "Release anger" } ] },
-    { "repeat": 3, "phases": [ { "do": "in", "seconds": 4, "via": "right nostril" }, { "do": "out", "seconds": 4, "via": "left nostril", "cue": "Release attachment" } ] },
-    { "repeat": 3, "phases": [ { "do": "in", "seconds": 4, "via": "nose" }, { "do": "out", "seconds": 4, "via": "nose", "cue": "Release doubt" } ] }
+    {
+      "repeat": 3,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 4,
+          "via": "left nostril"
+        },
+        {
+          "do": "out",
+          "seconds": 4,
+          "via": "right nostril",
+          "cue": "Release anger"
+        }
+      ]
+    },
+    {
+      "repeat": 3,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 4,
+          "via": "right nostril"
+        },
+        {
+          "do": "out",
+          "seconds": 4,
+          "via": "left nostril",
+          "cue": "Release attachment"
+        }
+      ]
+    },
+    {
+      "repeat": 3,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 4,
+          "via": "nose"
+        },
+        {
+          "do": "out",
+          "seconds": 4,
+          "via": "nose",
+          "cue": "Release doubt, confusion"
+        }
+      ]
+    }
   ]
 }

@@ -13,7 +13,7 @@
   "minutes": 10,
   "stages": [
     {
-      "repeat": 6,
+      "repeat": 12,
       "phases": [
         {
           "do": "in",

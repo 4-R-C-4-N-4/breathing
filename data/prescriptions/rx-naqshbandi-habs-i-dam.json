@@ -11,13 +11,9 @@
     },
     "session": {
       "duration": null,
-      "repetitions": {
-        "value": 5,
-        "unit": "round",
-        "passageId": "pass-sezer-habs-i-dam-steps"
-      }
+      "repetitions": null
     },
-    "notes": "The source caps practice at 3 to 5 times a day and states it should only be learned under a murshid's guidance.",
+    "notes": "Practised three to five separate times a day, one retention at a time.",
     "omissions": [
       {
         "kind": "visualisation",

@@ -1,19 +1,39 @@
 {
   "techniqueId": "tech-om-chanting-bp",
-  "for": ["heart", "calm", "meditation"],
+  "for": [
+    "heart",
+    "calm",
+    "meditation"
+  ],
   "summary": "Chant 'Om' slowly on each out-breath to settle your heart rate.",
   "steps": [
     "Sit comfortably and breathe in through your nose.",
     "Chant a short 'O' sound, then let it settle into a longer, humming 'M'.",
-    "Let the whole chant last about 20 seconds.",
+    "Let each breath and chant take about 20 seconds.",
     "Breathe in again and repeat for about 5 minutes."
   ],
   "minutes": 5,
   "stages": [
-    { "phases": [
-      { "do": "in", "seconds": 3 },
-      { "do": "out", "seconds": 7, "via": "mouth", "cue": "O" },
-      { "do": "out", "seconds": 13, "via": "mouth", "cue": "Mmm" }
-    ] }
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 3,
+          "via": "nose"
+        },
+        {
+          "do": "out",
+          "seconds": 5.5,
+          "via": "mouth",
+          "cue": "O"
+        },
+        {
+          "do": "out",
+          "seconds": 11.5,
+          "via": "mouth",
+          "cue": "Mmm"
+        }
+      ]
+    }
   ]
 }

@@ -6,20 +6,19 @@
   "summary": "Quiet breaths at different depths to move mucus without coughing.",
   "steps": [
     "Sit upright or lie on your side.",
-    "Breathe in gently through your nose and hold for 3 seconds.",
-    "Breathe out through your mouth like a forceful sigh, lips in an O shape.",
-    "Repeat, taking slightly bigger breaths as you feel or hear crackling, then huff and cough."
+    "Take small breaths in through your nose. Hold each for 3 seconds, then sigh out through your mouth.",
+    "Do the same with medium breaths, then with big ones.",
+    "Huff and cough to clear what has moved up."
   ],
-  "rounds": 10,
   "stages": [
     {
-      "repeat": 10,
+      "repeat": 4,
       "phases": [
         {
           "do": "in",
           "seconds": 2,
           "via": "nose",
-          "cue": "Gentle breath in"
+          "cue": "Small breath in"
         },
         {
           "do": "hold",
@@ -29,10 +28,72 @@
           "do": "out",
           "seconds": 3,
           "via": "mouth",
-          "cue": "Forceful sigh"
+          "cue": "Sigh out"
+        }
+      ]
+    },
+    {
+      "repeat": 4,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 3,
+          "via": "nose",
+          "cue": "Medium breath in"
+        },
+        {
+          "do": "hold",
+          "seconds": 3
+        },
+        {
+          "do": "out",
+          "seconds": 4,
+          "via": "mouth",
+          "cue": "Sigh out"
+        }
+      ]
+    },
+    {
+      "repeat": 4,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 4,
+          "via": "nose",
+          "cue": "Big breath in"
+        },
+        {
+          "do": "hold",
+          "seconds": 3
+        },
+        {
+          "do": "out",
+          "seconds": 5,
+          "via": "mouth",
+          "cue": "Sigh out"
+        }
+      ]
+    },
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 2
+        },
+        {
+          "do": "out",
+          "seconds": 1.5,
+          "via": "mouth",
+          "cue": "Huff, then cough"
+        },
+        {
+          "do": "rest",
+          "seconds": 15,
+          "cue": "Breathe normally"
         }
       ]
     }
   ],
-  "note": "Try not to cough until secretions feel high in your chest."
+  "note": "Try not to cough until secretions feel high in your chest.",
+  "minutes": 8
 }

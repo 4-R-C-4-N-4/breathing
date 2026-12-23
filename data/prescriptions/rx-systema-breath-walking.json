@@ -2,7 +2,7 @@
   "record": {
     "id": "rx-systema-breath-walking",
     "techniqueId": "tech-systema-breath-walking",
-    "patternId": "pat-pursed-lip-breathing",
+    "patternId": "pat-hesychast-phrase-breath",
     "passageId": "pass-systema-breath-walking",
     "timing": {
       "kind": "variable",
