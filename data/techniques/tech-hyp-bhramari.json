@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-hyp-bhramari",
+    "names": [
+      {
+        "text": "Bhrāmarī",
+        "lang": "sa-Latn",
+        "role": "preferred",
+        "passageId": "pass-hyp-ii-68"
+      }
+    ],
+    "settings": [],
+    "lineages": [
+      "hatha-yoga"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector"
+  }
+}

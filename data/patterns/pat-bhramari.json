@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "pat-bhramari",
+    "phases": [
+      {
+        "action": "inhale",
+        "route": "unspecified",
+        "sound": "audible"
+      },
+      {
+        "action": "exhale",
+        "route": "unspecified",
+        "sound": "audible"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector"
+  }
+}

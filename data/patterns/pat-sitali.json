@@ -1,0 +1,26 @@
+{
+  "record": {
+    "id": "pat-sitali",
+    "phases": [
+      {
+        "action": "inhale",
+        "route": "mouth",
+        "sound": "unspecified"
+      },
+      {
+        "action": "hold-after-inhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      },
+      {
+        "action": "exhale",
+        "route": "nose",
+        "sound": "unspecified"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "record": {
+    "id": "rx-hyp-bhramari",
+    "techniqueId": "tech-hyp-bhramari",
+    "patternId": "pat-bhramari",
+    "passageId": "pass-hyp-ii-68",
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "timing": {
+      "kind": "unspecified"
+    },
+    "notes": "The difference between the two phases is qualitative. No ratio or airway route is supplied here."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector"
+  }
+}

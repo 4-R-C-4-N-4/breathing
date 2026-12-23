@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-hyp-sitali",
+    "names": [
+      {
+        "text": "Śītalī",
+        "lang": "sa-Latn",
+        "role": "preferred",
+        "passageId": "pass-hyp-ii-57"
+      }
+    ],
+    "settings": [],
+    "lineages": [
+      "hatha-yoga"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector"
+  }
+}

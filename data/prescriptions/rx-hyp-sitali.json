@@ -1,0 +1,20 @@
+{
+  "record": {
+    "id": "rx-hyp-sitali",
+    "techniqueId": "tech-hyp-sitali",
+    "patternId": "pat-sitali",
+    "passageId": "pass-hyp-ii-57",
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "timing": {
+      "kind": "unspecified"
+    },
+    "notes": "The text refers back to an earlier retention. No phase lengths are specified here. The English rendering does not require a rolled tongue."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector"
+  }
+}
