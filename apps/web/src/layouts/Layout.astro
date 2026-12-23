@@ -22,18 +22,14 @@ const base = import.meta.env.BASE_URL;
       <p class="sample-banner">Sample data · fixture edition, not a reviewed catalog</p>
     )}
     <header class="masthead wrap" style="padding-bottom:1rem;border-bottom:none;margin-bottom:0;">
-      <p class="wordmark"><a href={base}>{title==='Index'?'Field guide':'Breathmark'}</a></p>
-      <p class="kicker">{sampleData?'Sample data':<a href={`${base}breathmark.json`} download>Download JSON ↓</a>}</p>
+      <p class="wordmark" hidden={title==='Index'}><a href={base}>Breathmark</a></p>
+      <p class="kicker">{sampleData?'Sample data':<a href={`${base}breathmark.json`} download>Data ↓</a>}</p>
     </header>
     <main class="wrap" style="padding-top:1rem;">
       <slot />
       <footer class="site">
         {!sampleData && <a download href={`${base}breathmark.json`}>Download the dataset · BDF 0.2 ↓</a>}
-        <p>
-          Breathmark is a research library, not medical advice. Every claim here traces to a
-          cited passage. Read the <a href={`${base}`}>index</a> to begin, or inspect any
-          citation to see exactly what a source says.
-        </p>
+        <p>Breathe comfortably. If you feel dizzy, stop and breathe normally.</p>
       </footer>
     </main>
   </body>

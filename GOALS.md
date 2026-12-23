@@ -1,16 +1,14 @@
-# Breathmark · A field guide to breathing
+# Goals
 
-A reader compares box breathing with the Fourfold Breath. The diagrams look alike. Did one come from the other? If the sources only establish a shared rhythm, say so. Let the reader inspect each source, discover what each practice meant to its practitioners and, where appropriate, try a reviewed adaptation.
+**Breathmark helps people do breathing practices.** Open it, pick what you need, press Begin and follow along.
 
-Someone else just wants five quiet minutes. They should be able to start in three taps, close their eyes and stop whenever they like.
+- Two taps from the home page to a running session: choose a practice, press Begin.
+- Every technique has plain steps and a timer, with length, pace, tones, voice and vibration.
+- Practices are organised by what they are for: calm, sleep, focus, energy, meditation.
+- Usable with eyes closed, one-handed, on a phone.
+- Curious readers can see where each practice comes from, below the guide.
+- Guides and source records are plain JSON (`guides.json`, `breathmark.json`), so a phone app can use the same content.
 
-## What success looks like
+Next: offline install, favourites and recent sessions, multi-practice routines, phone apps.
 
-- A reader can distinguish a text's instructions, a community's interpretation, a study's findings and our editorial choices without leaving the page.
-- A practice can be worth studying even when we never offer a player for it. No tradition needs a wellness claim to earn a place here.
-- The library and approved sessions work without a connection after download. Further reading in Guru enriches the library without becoming a requirement.
-- The same source notes, safeguards and rhythms survive the move from a browser to a phone app.
-
-We do not diagnose, prescribe, sense breathing, rank performance or reward endurance. No accounts, social feeds, streaks or user-submitted protocols.
-
-[Product design and release criteria](docs/design.md)
+Not planned: accounts, streaks, leaderboards.

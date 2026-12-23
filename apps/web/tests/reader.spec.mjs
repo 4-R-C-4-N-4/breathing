@@ -146,6 +146,22 @@ test('reader: fixture preview behaves per spec', async (t) => {
       assert.match(await page.innerText('main'), /does not state a breathing sequence[\s\S]*Synthetic: sequence not stated/);
     });
 
+    await t.test('a session plays, pauses, resumes and stops', async () => {
+      await page.goto(`${base}techniques/tech-fourfold/`, { waitUntil: 'load' });
+      await page.click('#begin');
+      assert.equal(await page.textContent('#p-word'), 'Get ready');
+      await page.waitForFunction(() => document.querySelector('#p-word').textContent === 'Breathe in', null, { timeout: 6000 });
+      assert.match(await page.textContent('#p-cue'), /left nostril/i);
+      await page.click('#p-pause');
+      const frozen = await page.textContent('#p-left');
+      await page.waitForTimeout(1300);
+      assert.equal(await page.textContent('#p-left'), frozen, 'time stands still while paused');
+      await page.click('#p-pause');
+      await page.waitForFunction((was) => document.querySelector('#p-left').textContent !== was, frozen, { timeout: 3000 });
+      await page.click('#p-stop');
+      assert.equal(await page.evaluate(() => document.querySelector('#player').open), false);
+    });
+
     await t.test('filters combine, survive Back, and clear', async () => {
       await page.goto(base, { waitUntil: 'load' });
       const titles = () => page.$$eval('#card-list .card:not([hidden]) .card-title', (n) => n.map((x) => x.textContent.trim()));
@@ -164,6 +180,8 @@ test('reader: fixture preview behaves per spec', async (t) => {
       await page.goto(base + '?tradition=nonsense&group=shape', { waitUntil: 'load' });
       assert.equal((await titles()).length, 5, 'unknown values are ignored');
       assert.equal(await page.textContent('#card-list h3'), 'No hold described');
+      await page.goto(base, { waitUntil: 'load' });
+      assert.equal(await page.textContent('#card-list h3'), 'Focus');
     });
 
     await t.test('no horizontal overflow at 360 CSS pixels, with search active', async () => {

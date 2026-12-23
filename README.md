@@ -1,5 +1,7 @@
 # Breathmark
 
+Guided breathing practices for calm, sleep, focus, energy and meditation. Pick one, press Begin and follow the circle.
+
 A field guide to breathing practices. Follow a name to a documented version, or start with a pattern and discover the names associated with it. A shared rhythm is not evidence of a shared origin. This is a reference collection, not a breathing coach or medical advice.
 
 [Browse](https://4-r-c-4-n-4.github.io/breathing/) · [Download JSON](https://4-r-c-4-n-4.github.io/breathing/breathmark.json) · [BDF 0.2](format/0.2/README.md) · [Research](research/leads/) · [Status](PROGRESS.md)
@@ -35,3 +37,7 @@ Open http://127.0.0.1:8000/breathing/. To test everything, install Chromium with
 The data files and schema are the source of truth. Use a new edition for changed catalog content. Editorial checks by independent AI agents verify the cited passages, not safety or clinical suitability. External texts remain subject to their own rights; this pilot makes no blanket redistribution grant.
 
 [Goals](GOALS.md) · [Design](docs/design.md) · [Phase 1 specification](docs/spec.md)
+
+## Guides
+
+`data/guides.json` holds the instructions and default timing for each practice; `apps/web/src/lib/player-core.mjs` turns a guide into a timed session with no browser dependency. Default timings are ours, set to be comfortable. What each source says stays in the source records.

@@ -6,6 +6,8 @@
 
 A breath mark in a score tells a musician where to pause. In this library, each practice leaves a small mark of its own: a diagram you can recognize across different texts and traditions. **Breathmark** is a working title. The repository and web address stay `breathing`.
 
+> **Direction, 2026-12-23:** guided practice comes first for every technique. This replaces the reference-only default, approval gates and restricted modes below. See [GOALS](../GOALS.md).
+
 ## Scope
 
 Build a mobile-first comparative library with an optional player. Ship an installable, offline-capable website first. Plan for iOS and Android editions without making the website depend on them. Today the repository serves a placeholder from `main`; everything below is proposed.

@@ -72,6 +72,8 @@ if(!isFixtureBuild && !bundle.prescriptions.length) throw Error('Empty productio
 const dataDir = path.join(webDir, 'src', 'data');
 mkdirSync(dataDir, { recursive: true });
 writeFileSync(path.join(dataDir, 'bundle.json'), JSON.stringify(bundle));
+const guidesPath = path.join(repoRoot, isFixtureBuild ? 'fixtures' : 'data', 'guides.json');
+cpSync(guidesPath, path.join(dataDir, 'guides.json'));
 
 // Clean and build.
 if (existsSync(outDir)) rmSync(outDir, { recursive: true, force: true });
@@ -101,7 +103,10 @@ if (result.status !== 0) {
 }
 
 cpSync(astroOutDir, outDir, { recursive: true });
-if (!isFixtureBuild) cpSync(bundlePath,path.join(outDir,'breathmark.json'));
+if (!isFixtureBuild) {
+  cpSync(bundlePath,path.join(outDir,'breathmark.json'));
+  cpSync(guidesPath,path.join(outDir,'guides.json'));
+}
 rmSync(astroOutDir, { recursive: true, force: true });
 
 console.log(`Built ${isFixtureBuild ? 'fixture preview' : 'production edition'} -> ${outDir}`);

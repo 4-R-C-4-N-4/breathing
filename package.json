@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "test:contract": "node --test tests/contract.test.mjs",
-    "test:format": "npm run test:contract && tsx --test tests/format.test.ts",
+    "test:format": "npm run test:contract && node --test tests/guides.test.mjs && tsx --test tests/format.test.ts",
     "data:check": "tsx tools/validate.ts",
     "data:export": "tsx tools/export.ts",
     "test:portable": "node --test tests/portable.test.mjs",

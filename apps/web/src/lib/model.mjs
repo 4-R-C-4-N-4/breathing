@@ -184,7 +184,16 @@ const SHAPES = [
   { id: 'unmapped', label: 'Sequence not stated' },
 ];
 
+export const GOALS = [
+  { id: 'calm', label: 'Calm down' },
+  { id: 'sleep', label: 'Sleep' },
+  { id: 'focus', label: 'Focus' },
+  { id: 'energy', label: 'Energy' },
+  { id: 'meditation', label: 'Meditate' },
+];
+
 const FACETS = [
+  { id: 'goal', label: 'Good for', options: [...GOALS, { id: 'reading', label: 'To read about' }] },
   { id: 'tradition', label: 'Tradition', options: FAMILIES },
   { id: 'shape', label: 'Breath shape', options: SHAPES },
   { id: 'route', label: 'Airway', options: [
@@ -231,13 +240,14 @@ export function shapeOf(phases) {
 }
 
 /** Facet values for a technique: the union over all of its recorded versions. */
-export function facetsOf(idx, technique) {
+export function facetsOf(idx, technique, guide) {
   const versions = idx.bundle.prescriptions.filter((r) => r.techniqueId === technique.id);
   const uses = versions.flatMap(usesOf);
   const patterns = uses.map((u) => idx.patterns.get(u.patternId));
   const phases = patterns.flatMap((p) => p?.phases ?? []);
   const uniq = (values) => [...new Set(values.filter(Boolean))];
   return {
+    goal: guide?.for ?? ['reading'],
     tradition: [familyOf(technique)],
     shape: uniq(versions.map((r) => shapeOf(usesOf(r).flatMap((u) => idx.patterns.get(u.patternId).phases)))),
     route: uniq(phases.map((p) => (p.route.endsWith('-nostril') ? 'one-nostril' : p.route === 'unspecified' ? null : p.route))),
@@ -289,6 +299,32 @@ export function figureOfPattern(pattern, timing) {
   const values = proportions(timing);
   return { mode: values ? 'scaled' : 'order', notShown: [], reason: null,
     parts: [{ phases: pattern.phases, values, unit: timing?.kind === 'fixed-ms' ? 'ms' : 'part', repeat: null }] };
+}
+
+/** The figure for a guide: always timed, because the guide sets the pace. */
+export function figureOfGuide(guide) {
+  const action = (phases, i) => {
+    const { do: what } = phases[i];
+    if (what === 'in') return 'inhale';
+    if (what === 'out') return 'exhale';
+    for (let j = i - 1 + phases.length; j > i - 1; j -= 1) {
+      const before = phases[j % phases.length].do;
+      if (before === 'in') return 'hold-after-inhale';
+      if (before === 'out') return 'hold-after-exhale';
+    }
+    return 'hold-after-exhale';
+  };
+  const all = guide.stages.flatMap((s) => s.phases);
+  let offset = 0;
+  const parts = guide.stages.map((s) => {
+    const phases = s.phases.map((p, i) => ({ action: action(all, offset + i), rest: p.do === 'rest', sound: 'unspecified',
+      route: { 'left nostril': 'left-nostril', 'right nostril': 'right-nostril', nose: 'nose', mouth: 'mouth' }[p.via] ?? 'unspecified' }));
+    offset += s.phases.length;
+    return { phases, values: s.phases.map((p) => p.seconds * 1000), unit: 'ms', repeat: s.repeat > 1 ? { value: s.repeat, unit: 'breath' } : null, rule: null };
+  });
+  const long = guide.stages.some((s) => s.repeat > 1);
+  const merged = [{ ...parts[0], phases: parts.flatMap((p) => p.phases), values: parts.flatMap((p) => p.values) }];
+  return { mode: long ? 'staged' : guide.natural ? 'observed' : 'scaled', parts: long ? parts : guide.natural ? parts : merged, notShown: [], reason: null, guided: true };
 }
 
 /** Rank for choosing the picture on a card: the version that tells you most. */

@@ -1,0 +1,1354 @@
+{
+ "formatVersion": "guides-0.1",
+ "guides": [
+  {
+   "techniqueId": "tech-cyclic-sighing",
+   "for": [
+    "calm"
+   ],
+   "summary": "Two breaths in, one long breath out. The quickest way here to settle down.",
+   "steps": [
+    "Breathe in through your nose until your lungs feel almost full.",
+    "Take a second, short sip of air to top them up.",
+    "Let it all go slowly through your mouth."
+   ],
+   "minutes": 5,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 3,
+       "via": "nose"
+      },
+      {
+       "do": "in",
+       "seconds": 1,
+       "via": "nose",
+       "cue": "Sip in more"
+      },
+      {
+       "do": "out",
+       "seconds": 7,
+       "via": "mouth",
+       "cue": "Long, slow out"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-box-breathing",
+   "for": [
+    "focus",
+    "calm"
+   ],
+   "summary": "Four equal sides: in, hold, out, hold. Steady and easy to remember.",
+   "steps": [
+    "Sit upright and empty your lungs.",
+    "Breathe in, hold, breathe out and hold, each for the same count.",
+    "Keep the holds soft. Shorten the count if you feel strained."
+   ],
+   "minutes": 5,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 4,
+       "via": "nose"
+      },
+      {
+       "do": "hold",
+       "seconds": 4
+      },
+      {
+       "do": "out",
+       "seconds": 4,
+       "via": "nose"
+      },
+      {
+       "do": "hold",
+       "seconds": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-478-breathing",
+   "for": [
+    "sleep",
+    "calm"
+   ],
+   "summary": "In for 4, hold for 7, out for 8. A classic for winding down in bed.",
+   "steps": [
+    "Lie down and close your eyes.",
+    "Breathe in quietly through your nose.",
+    "Hold, then breathe out through your mouth with a soft whoosh."
+   ],
+   "minutes": 3,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 4,
+       "via": "nose"
+      },
+      {
+       "do": "hold",
+       "seconds": 7
+      },
+      {
+       "do": "out",
+       "seconds": 8,
+       "via": "mouth",
+       "cue": "Whoosh it out"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-coherent-breathing",
+   "for": [
+    "calm",
+    "focus"
+   ],
+   "summary": "Slow, even breaths at about five and a half a minute.",
+   "steps": [
+    "Sit or lie comfortably.",
+    "Breathe in and out through your nose for the same length.",
+    "Keep it smooth, with no pause at either end."
+   ],
+   "minutes": 10,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 5.5,
+       "via": "nose"
+      },
+      {
+       "do": "out",
+       "seconds": 5.5,
+       "via": "nose"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-resonance-breathing",
+   "for": [
+    "calm"
+   ],
+   "summary": "About six breaths a minute, the pace where heart and breath tend to fall into step.",
+   "steps": [
+    "Relax your belly and shoulders.",
+    "Follow the circle in and out without forcing depth.",
+    "Adjust the pace until it feels effortless."
+   ],
+   "minutes": 10,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 4.5
+      },
+      {
+       "do": "out",
+       "seconds": 5.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-prolonged-exhalation",
+   "for": [
+    "calm"
+   ],
+   "summary": "A short breath in and an out breath twice as long.",
+   "steps": [
+    "Breathe in through your nose.",
+    "Purse your lips and breathe out slowly.",
+    "Breathe normally until the next prompt."
+   ],
+   "minutes": 5,
+   "stages": [
+    {
+     "repeat": 1,
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 3,
+       "via": "nose"
+      },
+      {
+       "do": "out",
+       "seconds": 6,
+       "via": "mouth",
+       "cue": "Out through pursed lips"
+      }
+     ]
+    },
+    {
+     "repeat": 1,
+     "phases": [
+      {
+       "do": "rest",
+       "seconds": 21,
+       "cue": "Breathe normally"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-pursed-lip-breathing",
+   "for": [
+    "calm"
+   ],
+   "summary": "In through the nose, out through pursed lips. Good when you feel short of breath.",
+   "steps": [
+    "Relax your neck and shoulders.",
+    "Breathe in through your nose, as if smelling flowers.",
+    "Purse your lips and breathe out as if making a candle flicker."
+   ],
+   "minutes": 5,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 2.5,
+       "via": "nose"
+      },
+      {
+       "do": "out",
+       "seconds": 5,
+       "via": "mouth",
+       "cue": "Out through pursed lips"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-buteyko-breathing",
+   "for": [
+    "calm"
+   ],
+   "summary": "Light, quiet breathing with a gentle pause after the out breath.",
+   "steps": [
+    "Breathe softly through your nose, a little less than you want to.",
+    "After a normal out breath, pinch your nose and pause.",
+    "Let go at the first urge to breathe, then return to light breathing."
+   ],
+   "minutes": 5,
+   "stages": [
+    {
+     "repeat": 6,
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 3,
+       "via": "nose",
+       "cue": "Light in"
+      },
+      {
+       "do": "out",
+       "seconds": 4,
+       "via": "nose",
+       "cue": "Soft out"
+      }
+     ]
+    },
+    {
+     "repeat": 1,
+     "phases": [
+      {
+       "do": "hold",
+       "seconds": 10,
+       "cue": "Pause, nose closed"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-cyclic-hyperventilation",
+   "for": [
+    "energy"
+   ],
+   "summary": "Thirty big breaths, then a hold with empty lungs. Three rounds.",
+   "steps": [
+    "Sit or lie down somewhere safe. Never do this in water or while driving.",
+    "Take 30 deep breaths: full in, relaxed out.",
+    "Empty your lungs and hold for 15 seconds, then start the next round."
+   ],
+   "rounds": 3,
+   "stages": [
+    {
+     "repeat": 30,
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 1.6,
+       "via": "nose",
+       "cue": "Deep in"
+      },
+      {
+       "do": "out",
+       "seconds": 1.4,
+       "via": "mouth",
+       "cue": "Let go"
+      }
+     ]
+    },
+    {
+     "repeat": 1,
+     "phases": [
+      {
+       "do": "out",
+       "seconds": 4,
+       "via": "mouth",
+       "cue": "Empty your lungs"
+      },
+      {
+       "do": "hold",
+       "seconds": 15,
+       "cue": "Hold empty"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-anb-clinical",
+   "for": [
+    "calm",
+    "focus"
+   ],
+   "summary": "Alternate nostrils with no holds. A gentle daily version.",
+   "steps": [
+    "Use your thumb to close the right nostril and your ring finger to close the left.",
+    "Breathe in on one side and out on the other, then swap.",
+    "Keep the breath quiet and even."
+   ],
+   "minutes": 5,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 4,
+       "via": "left nostril"
+      },
+      {
+       "do": "out",
+       "seconds": 6,
+       "via": "right nostril"
+      },
+      {
+       "do": "in",
+       "seconds": 4,
+       "via": "right nostril"
+      },
+      {
+       "do": "out",
+       "seconds": 6,
+       "via": "left nostril"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-bhramari-clinical",
+   "for": [
+    "calm",
+    "sleep"
+   ],
+   "summary": "A slow breath in and a long hum out.",
+   "steps": [
+    "Sit with your eyes closed and thumbs gently over your ears.",
+    "Breathe in slowly through your nose.",
+    "Hum all the way out and feel the vibration."
+   ],
+   "minutes": 5,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 5,
+       "via": "nose"
+      },
+      {
+       "do": "out",
+       "seconds": 15,
+       "via": "nose",
+       "cue": "Hum"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-hyp-nadi-shodhana",
+   "for": [
+    "calm",
+    "meditation"
+   ],
+   "summary": "Alternate-nostril breathing with a hold between sides.",
+   "steps": [
+    "Use your thumb to close the right nostril and your ring finger to close the left.",
+    "In through the left, hold, out through the right.",
+    "In through the right, hold, out through the left. That is one round."
+   ],
+   "minutes": 5,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 4,
+       "via": "left nostril"
+      },
+      {
+       "do": "hold",
+       "seconds": 4
+      },
+      {
+       "do": "out",
+       "seconds": 8,
+       "via": "right nostril"
+      },
+      {
+       "do": "in",
+       "seconds": 4,
+       "via": "right nostril"
+      },
+      {
+       "do": "hold",
+       "seconds": 4
+      },
+      {
+       "do": "out",
+       "seconds": 8,
+       "via": "left nostril"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-vivekananda-nerve-purification",
+   "for": [
+    "calm"
+   ],
+   "summary": "Alternate nostrils with no pause between in and out.",
+   "steps": [
+    "Use your thumb to close the right nostril and your ring finger to close the left.",
+    "Fill through the left, then straight out through the right.",
+    "Fill through the right, then straight out through the left."
+   ],
+   "minutes": 3,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 5,
+       "via": "left nostril"
+      },
+      {
+       "do": "out",
+       "seconds": 5,
+       "via": "right nostril"
+      },
+      {
+       "do": "in",
+       "seconds": 5,
+       "via": "right nostril"
+      },
+      {
+       "do": "out",
+       "seconds": 5,
+       "via": "left nostril"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-ghs-sahita",
+   "for": [
+    "meditation",
+    "focus"
+   ],
+   "summary": "Alternate nostrils in the traditional 1 : 4 : 2 proportion.",
+   "steps": [
+    "Use your thumb to close the right nostril and your ring finger to close the left.",
+    "The hold is four times the breath in, and the breath out is twice as long.",
+    "Start with this short count and lengthen it with the pace control."
+   ],
+   "minutes": 5,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 3,
+       "via": "left nostril"
+      },
+      {
+       "do": "hold",
+       "seconds": 12
+      },
+      {
+       "do": "out",
+       "seconds": 6,
+       "via": "right nostril"
+      },
+      {
+       "do": "in",
+       "seconds": 3,
+       "via": "right nostril"
+      },
+      {
+       "do": "hold",
+       "seconds": 12
+      },
+      {
+       "do": "out",
+       "seconds": 6,
+       "via": "left nostril"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-hyp-surya-bhedana",
+   "for": [
+    "energy"
+   ],
+   "summary": "In through the right, out through the left. The \"sun\" breath.",
+   "steps": [
+    "Use your thumb to close the right nostril and your ring finger to close the left.",
+    "Always breathe in through the right nostril.",
+    "Hold comfortably, then breathe out through the left."
+   ],
+   "minutes": 5,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 4,
+       "via": "right nostril"
+      },
+      {
+       "do": "hold",
+       "seconds": 6
+      },
+      {
+       "do": "out",
+       "seconds": 6,
+       "via": "left nostril"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-hyp-ujjayi",
+   "for": [
+    "focus",
+    "calm"
+   ],
+   "summary": "A soft ocean sound in the throat.",
+   "steps": [
+    "Narrow the back of your throat slightly, as if fogging a mirror with your mouth closed.",
+    "Breathe in with that sound and hold briefly.",
+    "Breathe out through the left nostril."
+   ],
+   "minutes": 5,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 5,
+       "cue": "In with a soft sound"
+      },
+      {
+       "do": "hold",
+       "seconds": 4
+      },
+      {
+       "do": "out",
+       "seconds": 7,
+       "via": "left nostril"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-hyp-sitali",
+   "for": [
+    "calm"
+   ],
+   "summary": "Draw cool air in over the tongue.",
+   "steps": [
+    "Stick your tongue out a little past your lips. Curl it if you can.",
+    "Breathe in over it and feel the coolness.",
+    "Close your mouth, hold, and breathe out through your nose."
+   ],
+   "minutes": 3,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 4,
+       "via": "mouth",
+       "cue": "Sip cool air"
+      },
+      {
+       "do": "hold",
+       "seconds": 4
+      },
+      {
+       "do": "out",
+       "seconds": 6,
+       "via": "nose"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-hyp-sitkari",
+   "for": [
+    "calm"
+   ],
+   "summary": "Breathe in with a hiss, out through the nose.",
+   "steps": [
+    "Place your tongue lightly between your lips or teeth.",
+    "Draw air in through your mouth with a gentle hiss.",
+    "Close your mouth and breathe out through your nose."
+   ],
+   "minutes": 3,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 4,
+       "via": "mouth",
+       "cue": "Hiss in"
+      },
+      {
+       "do": "out",
+       "seconds": 6,
+       "via": "nose"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-hyp-bhramari",
+   "for": [
+    "calm",
+    "sleep"
+   ],
+   "summary": "The bee breath: a buzzing sound in and out.",
+   "steps": [
+    "Sit upright with your eyes closed.",
+    "Breathe in briskly with a light buzzing sound.",
+    "Breathe out slowly, humming like a bee."
+   ],
+   "minutes": 5,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 3,
+       "cue": "Buzz in"
+      },
+      {
+       "do": "out",
+       "seconds": 9,
+       "cue": "Hum out"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-hyp-bhastrika",
+   "for": [
+    "energy"
+   ],
+   "summary": "Fast bellows breathing, then a full breath and a hold.",
+   "steps": [
+    "Sit tall with your mouth closed.",
+    "Pump the breath out and in through your nose, evenly and with force.",
+    "After 20 pumps, take a full breath, hold, and let it go. Rest if you get light-headed."
+   ],
+   "rounds": 3,
+   "stages": [
+    {
+     "repeat": 20,
+     "phases": [
+      {
+       "do": "out",
+       "seconds": 0.7,
+       "via": "nose"
+      },
+      {
+       "do": "in",
+       "seconds": 0.7,
+       "via": "nose"
+      }
+     ]
+    },
+    {
+     "repeat": 1,
+     "phases": [
+      {
+       "do": "out",
+       "seconds": 3,
+       "via": "nose"
+      },
+      {
+       "do": "in",
+       "seconds": 4,
+       "via": "nose",
+       "cue": "Full breath"
+      },
+      {
+       "do": "hold",
+       "seconds": 8
+      },
+      {
+       "do": "out",
+       "seconds": 7,
+       "via": "nose"
+      }
+     ]
+    },
+    {
+     "repeat": 1,
+     "phases": [
+      {
+       "do": "rest",
+       "seconds": 15,
+       "cue": "Breathe normally"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-hyp-murccha",
+   "for": [
+    "meditation"
+   ],
+   "summary": "A full breath, chin to chest, then a very slow release.",
+   "steps": [
+    "Breathe in fully.",
+    "Lower your chin to your chest and hold.",
+    "Lift your chin a little and breathe out very slowly."
+   ],
+   "minutes": 3,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 5
+      },
+      {
+       "do": "hold",
+       "seconds": 8,
+       "cue": "Chin down, hold"
+      },
+      {
+       "do": "out",
+       "seconds": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-ghs-kevali",
+   "for": [
+    "meditation"
+   ],
+   "summary": "One breath in, then rest in the stillness.",
+   "steps": [
+    "Breathe in through both nostrils.",
+    "Hold with no strain and let your mind go quiet.",
+    "Release and breathe normally before the next one."
+   ],
+   "minutes": 5,
+   "stages": [
+    {
+     "repeat": 1,
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 5,
+       "via": "nose"
+      },
+      {
+       "do": "hold",
+       "seconds": 15,
+       "cue": "Rest in the hold"
+      },
+      {
+       "do": "out",
+       "seconds": 7
+      }
+     ]
+    },
+    {
+     "repeat": 1,
+     "phases": [
+      {
+       "do": "rest",
+       "seconds": 10,
+       "cue": "Breathe normally"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-yoga-sutras-vrtti-pranayama",
+   "for": [
+    "meditation",
+    "focus"
+   ],
+   "summary": "Let the breath rest at the top, then at the bottom.",
+   "steps": [
+    "Breathe in and pause with full lungs.",
+    "Breathe out and pause with empty lungs.",
+    "Let the pauses grow longer and finer as you settle."
+   ],
+   "minutes": 5,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 4
+      },
+      {
+       "do": "hold",
+       "seconds": 6,
+       "cue": "Still, full"
+      },
+      {
+       "do": "out",
+       "seconds": 6
+      },
+      {
+       "do": "hold",
+       "seconds": 4,
+       "cue": "Still, empty"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-anapanasati-sixteen-steps",
+   "for": [
+    "meditation"
+   ],
+   "summary": "Mindfulness of breathing. Know each breath as it comes and goes.",
+   "steps": [
+    "Sit upright and let the breath move by itself.",
+    "Notice whether each breath is long or short.",
+    "Feel the whole body as you breathe, then let it settle."
+   ],
+   "minutes": 10,
+   "natural": true,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 4,
+       "cue": "Know the breath in"
+      },
+      {
+       "do": "out",
+       "seconds": 5,
+       "cue": "Know the breath out"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-zen-breath-counting",
+   "for": [
+    "meditation",
+    "focus"
+   ],
+   "summary": "Count each breath. When you lose count, begin again.",
+   "steps": [
+    "Sit upright with your eyes open and lowered.",
+    "Silently count each breath in and each breath out.",
+    "Let thoughts pass. If you lose the count, start again at one."
+   ],
+   "minutes": 10,
+   "natural": true,
+   "count": 10,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 4
+      },
+      {
+       "do": "out",
+       "seconds": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-taoist-tuning-breath",
+   "for": [
+    "meditation"
+   ],
+   "summary": "Rest your attention on the breath until both grow quiet.",
+   "steps": [
+    "Sit comfortably and half-close your eyes.",
+    "Let your mind rest on the breath and the breath rest on your mind.",
+    "Listen for the breath becoming soundless."
+   ],
+   "minutes": 10,
+   "natural": true,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 5
+      },
+      {
+       "do": "out",
+       "seconds": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-hesychast-jesus-prayer-breath",
+   "for": [
+    "meditation"
+   ],
+   "summary": "A short prayer carried on the breath.",
+   "steps": [
+    "Sit quietly and bring your attention to your heart.",
+    "Breathing in: \"Lord Jesus Christ\".",
+    "Breathing out: \"have mercy on me\"."
+   ],
+   "minutes": 10,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 5,
+       "cue": "Lord Jesus Christ"
+      },
+      {
+       "do": "out",
+       "seconds": 6,
+       "cue": "have mercy on me"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-vase-breathing",
+   "for": [
+    "energy",
+    "meditation"
+   ],
+   "summary": "Hold the breath low in the belly, like a filled vase.",
+   "steps": [
+    "Breathe in deeply and send the breath down into your belly.",
+    "Swallow, then gently tighten your belly and pelvic floor.",
+    "Hold, picturing warmth below your navel, then release."
+   ],
+   "minutes": 5,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 5
+      },
+      {
+       "do": "hold",
+       "seconds": 10,
+       "cue": "Hold low, tighten gently"
+      },
+      {
+       "do": "out",
+       "seconds": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-fourfold-breath",
+   "for": [
+    "focus",
+    "meditation"
+   ],
+   "summary": "The Golden Dawn count: start empty, then in, full and out on a count of four.",
+   "steps": [
+    "Empty your lungs and hold for four.",
+    "Breathe in, hold full and breathe out, four each.",
+    "Find a counting speed that feels calm and keep it."
+   ],
+   "minutes": 3,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "hold",
+       "seconds": 4,
+       "cue": "Hold empty"
+      },
+      {
+       "do": "in",
+       "seconds": 4
+      },
+      {
+       "do": "hold",
+       "seconds": 4,
+       "cue": "Hold full"
+      },
+      {
+       "do": "out",
+       "seconds": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-liber-e-pranayama",
+   "for": [
+    "focus"
+   ],
+   "summary": "A long breath out and a shorter one in, one nostril at a time.",
+   "steps": [
+    "Use your thumb to close the right nostril and your ring finger to close the left.",
+    "Breathe out for 20 and in for 10 on the left.",
+    "Switch hands and do the same on the right. Speed up the pace if this is too long."
+   ],
+   "minutes": 10,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "out",
+       "seconds": 20,
+       "via": "left nostril"
+      },
+      {
+       "do": "in",
+       "seconds": 10,
+       "via": "left nostril"
+      },
+      {
+       "do": "out",
+       "seconds": 20,
+       "via": "right nostril"
+      },
+      {
+       "do": "in",
+       "seconds": 10,
+       "via": "right nostril"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-crowley-walking-pranayama",
+   "for": [
+    "focus",
+    "energy"
+   ],
+   "summary": "Breathe in step with your walking.",
+   "steps": [
+    "Walk at an easy, regular pace.",
+    "Breathe in for 4 steps and out for 4 steps.",
+    "Once that is easy, stretch the out breath to 8 steps."
+   ],
+   "minutes": 10,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 4,
+       "cue": "In for 4 steps"
+      },
+      {
+       "do": "out",
+       "seconds": 4,
+       "cue": "Out for 4 steps"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-ramacharaka-complete-breath",
+   "for": [
+    "energy",
+    "calm"
+   ],
+   "summary": "One smooth breath that fills the lungs from the bottom up.",
+   "steps": [
+    "Fill your belly, then your ribs, then your upper chest.",
+    "Hold for a few seconds.",
+    "Breathe out slowly, drawing your belly in at the end."
+   ],
+   "minutes": 5,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 5,
+       "via": "nose",
+       "cue": "Belly, ribs, chest"
+      },
+      {
+       "do": "hold",
+       "seconds": 3
+      },
+      {
+       "do": "out",
+       "seconds": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-ramacharaka-cleansing-breath",
+   "for": [
+    "energy"
+   ],
+   "summary": "A full breath blown out in short puffs. Good to finish a session.",
+   "steps": [
+    "Take a full breath and hold it briefly.",
+    "Purse your lips and keep your cheeks relaxed.",
+    "Blow the air out in short, strong puffs until you are empty."
+   ],
+   "minutes": 1,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 5,
+       "via": "nose"
+      },
+      {
+       "do": "hold",
+       "seconds": 3
+      },
+      {
+       "do": "out",
+       "seconds": 5,
+       "via": "mouth",
+       "cue": "Puff, puff, puff"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-ramacharaka-nerve-vitalizing-breath",
+   "for": [
+    "energy"
+   ],
+   "summary": "Breath and tensed arms together for a quick lift.",
+   "steps": [
+    "Stand up, breathe in fully and hold.",
+    "Stretch your arms forward, clench your fists and pull them slowly to your shoulders. Push out and pull back a few times.",
+    "Breathe out hard through your mouth and relax."
+   ],
+   "minutes": 2,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 5,
+       "via": "nose"
+      },
+      {
+       "do": "hold",
+       "seconds": 8,
+       "cue": "Pull fists in and out"
+      },
+      {
+       "do": "out",
+       "seconds": 4,
+       "via": "mouth",
+       "cue": "Out hard"
+      },
+      {
+       "do": "rest",
+       "seconds": 8,
+       "cue": "Relax"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-ramacharaka-vocal-breath",
+   "for": [
+    "energy"
+   ],
+   "summary": "A slow breath in and one big burst out.",
+   "steps": [
+    "Breathe in through your nose as slowly as you can.",
+    "Hold for a few seconds.",
+    "Open your mouth wide and let it all out in one great breath."
+   ],
+   "minutes": 2,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 8,
+       "via": "nose"
+      },
+      {
+       "do": "hold",
+       "seconds": 3
+      },
+      {
+       "do": "out",
+       "seconds": 2,
+       "via": "mouth",
+       "cue": "All at once"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-ramacharaka-retained-breath",
+   "for": [
+    "energy",
+    "focus"
+   ],
+   "summary": "A full breath held as long as is comfortable.",
+   "steps": [
+    "Stand tall and breathe in fully.",
+    "Hold for as long as it stays comfortable.",
+    "Breathe out strongly through your open mouth."
+   ],
+   "minutes": 3,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 5,
+       "via": "nose"
+      },
+      {
+       "do": "hold",
+       "seconds": 15
+      },
+      {
+       "do": "out",
+       "seconds": 3,
+       "via": "mouth"
+      },
+      {
+       "do": "rest",
+       "seconds": 8,
+       "cue": "Breathe normally"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "techniqueId": "tech-ramacharaka-rhythmic-breathing",
+   "for": [
+    "calm",
+    "focus"
+   ],
+   "summary": "Breathe in time with your pulse: six in, three held, six out, three empty.",
+   "steps": [
+    "Find your pulse and count along until you feel the beat.",
+    "Breathe in for six beats and hold for three.",
+    "Breathe out for six beats and wait for three. Match the pace control to your pulse."
+   ],
+   "minutes": 5,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "in",
+       "seconds": 6,
+       "via": "nose"
+      },
+      {
+       "do": "hold",
+       "seconds": 3
+      },
+      {
+       "do": "out",
+       "seconds": 6,
+       "via": "nose"
+      },
+      {
+       "do": "hold",
+       "seconds": 3
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

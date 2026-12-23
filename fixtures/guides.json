@@ -1,0 +1,41 @@
+{
+ "formatVersion": "guides-0.1",
+ "guides": [
+  {
+   "techniqueId": "tech-fourfold",
+   "for": [
+    "focus"
+   ],
+   "summary": "Fixture guide.",
+   "steps": [
+    "Step one.",
+    "Step two."
+   ],
+   "minutes": 1,
+   "stages": [
+    {
+     "phases": [
+      {
+       "do": "hold",
+       "seconds": 0.4,
+       "cue": "Hold empty"
+      },
+      {
+       "do": "in",
+       "seconds": 0.4,
+       "via": "left nostril"
+      },
+      {
+       "do": "hold",
+       "seconds": 0.4
+      },
+      {
+       "do": "out",
+       "seconds": 0.4
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

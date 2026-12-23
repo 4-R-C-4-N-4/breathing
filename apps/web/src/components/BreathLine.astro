@@ -19,11 +19,12 @@ const area = segments.length ? `M ${px(0)} ${floor} ` + segments.map((s) => curv
 const words = figure.mode === 'staged'
   ? figure.parts.map((p: any) => p.phases.map((x: any) => WORD[x.action].toLowerCase()).join(', ') + (p.repeat ? ` times ${p.repeat.value}` : '')).join('; then ')
   : figure.parts[0]?.phases.map((x: any) => WORD[x.action].toLowerCase()).join(', ');
-const tail = { scaled: 'drawn to the recorded proportions', order: 'order only, no proportions recorded', staged: 'stages in order, not to scale', observed: 'a natural breath, observed' }[figure.mode];
+const tail = { scaled: figure.guided ? 'timed' : 'drawn to the recorded proportions', order: 'order only, no proportions recorded', staged: 'stages in order, not to scale', observed: 'a natural breath, observed' }[figure.mode];
 const name = figure.mode === 'blank' ? `${title}: sequence not stated in the source` : `${title}: ${words}; ${tail}${figure.notShown.length ? '; partial drawing' : ''}`;
+const label = (s: any) => (s.phase.rest ? 'Rest' : WORD[s.phase.action]);
 const texts = large && !observed ? segments.filter((s) => s.x2 - s.x1 > 24 && !(stages[s.stage]?.label)) : [];
 ---
-<svg class:list={['breath-line', figure.mode, { large }]} data-figure={figure.mode} data-partial={figure.notShown.length ? '' : undefined} role="img"
+<svg class:list={['breath-line', figure.mode, { large, guided: figure.guided }]} data-figure={figure.mode} data-partial={figure.notShown.length ? '' : undefined} role="img"
   viewBox={`0 0 ${W} ${large ? H + 40 : H}`} aria-label={name}>
   {figure.mode === 'blank' ? (
     <>
@@ -42,7 +43,7 @@ const texts = large && !observed ? segments.filter((s) => s.x2 - s.x1 > 24 && !(
       {large && stages.filter((s) => s.label).map((s) => <text x={px((s.x1 + s.x2) / 2)} y={H + 14} text-anchor="middle">{s.label}</text>)}
       {texts.map((s) => (
         <text x={px((s.x1 + s.x2) / 2)} y={H + 14} text-anchor="middle">
-          {WORD[s.phase.action]}{amount(s)}
+          {label(s)}{amount(s)}
           {side(s.phase.route) && <tspan class="side" x={px((s.x1 + s.x2) / 2)} dy="14">{side(s.phase.route)}</tspan>}
         </text>
       ))}

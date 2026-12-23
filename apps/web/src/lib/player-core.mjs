@@ -1,0 +1,60 @@
+// Pure session engine: no DOM, clock or audio. Any client can run a guide with this.
+
+/** Lung level (0 empty, 1 full) at both ends of each phase. Neighbouring in or out phases share the change. */
+function withLevels(phases, startLevel) {
+  let level = startLevel;
+  return phases.map((p, i) => {
+    let to = level;
+    if (p.do === 'in' || p.do === 'out') {
+      const target = p.do === 'in' ? 1 : 0;
+      let left = 0, own = p.seconds;
+      for (let j = i; phases[j]?.do === p.do; j += 1) left += phases[j].seconds;
+      to = level + (target - level) * (own / left);
+    }
+    if (p.do === 'rest') to = 0.35;
+    const step = { ...p, from: level, to };
+    level = to;
+    return step;
+  });
+}
+
+/** One full pass through every stage. */
+export function expandCycle(guide) {
+  return guide.stages.flatMap((stage) => Array.from({ length: stage.repeat ?? 1 }, (_, n) =>
+    stage.phases.map((p, i) => ({ ...p, ...(stage.repeat > 1 && { breath: n + 1, of: stage.repeat }), start: i === 0 }))).flat());
+}
+
+/**
+ * Whole session. `pace` stretches time: 1.25 is slower. Time-based sessions always end on a complete cycle.
+ */
+export function buildSession(guide, { minutes = guide.minutes, rounds = guide.rounds, pace = 1 } = {}) {
+  const cycle = expandCycle(guide);
+  const cycleSeconds = cycle.reduce((a, p) => a + p.seconds, 0) * pace;
+  const times = guide.rounds ? rounds : Math.max(1, Math.round((minutes * 60) / cycleSeconds));
+  const first = cycle[0].do === 'out' ? 1 : 0;
+  const flat = Array.from({ length: times }, (_, r) => cycle.map((p) => ({ ...p, round: r + 1 }))).flat();
+  let at = 0;
+  const steps = withLevels(flat, first).map((p) => {
+    const step = { ...p, seconds: p.seconds * pace, at };
+    at += step.seconds;
+    return step;
+  });
+  return { steps, total: at, rounds: times };
+}
+
+/** What to show at `t` seconds. Computed from elapsed time, so a late frame never drifts. */
+export function stateAt(session, t) {
+  if (t >= session.total) return { done: true, index: session.steps.length, level: 0, remaining: 0 };
+  let lo = 0, hi = session.steps.length - 1;
+  while (lo < hi) {
+    const mid = (lo + hi + 1) >> 1;
+    if (session.steps[mid].at <= t) lo = mid; else hi = mid - 1;
+  }
+  const step = session.steps[lo];
+  const progress = Math.min(1, Math.max(0, (t - step.at) / step.seconds));
+  const eased = 0.5 - Math.cos(progress * Math.PI) / 2;
+  return { done: false, index: lo, step, next: session.steps[lo + 1] ?? null, progress,
+    left: Math.max(1, Math.ceil(step.seconds - (t - step.at) - 1e-6)), level: step.from + (step.to - step.from) * eased, remaining: session.total - t };
+}
+
+export const WORD = { in: 'Breathe in', out: 'Breathe out', hold: 'Hold', rest: 'Rest' };

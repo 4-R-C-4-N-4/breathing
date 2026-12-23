@@ -1,0 +1,184 @@
+---
+interface Props { guide: any; name: string; }
+const { guide, name } = Astro.props as Props;
+const minuteOptions = [...new Set([1, 3, 5, 10, 20, guide.minutes])].filter(Boolean).sort((a, b) => a - b);
+---
+<div class="setup" data-guide={JSON.stringify(guide)} data-name={name}>
+  <div class="setup-row">
+    {guide.rounds
+      ? <label>Rounds <select id="p-length">{[1, 2, 3, 4, 5].map((n) => <option value={n} selected={n === guide.rounds}>{n}</option>)}</select></label>
+      : <label>Length <select id="p-length">{minuteOptions.map((n) => <option value={n} selected={n === guide.minutes}>{n} min</option>)}</select></label>}
+    <label>Pace <select id="p-pace"><option value="0.75">Faster</option><option value="1" selected>Standard</option><option value="1.25">Slower</option><option value="1.5">Slowest</option></select></label>
+    <label>Sound <select id="p-sound"><option value="tones">Tones</option><option value="voice">Voice</option><option value="off">Off</option></select></label>
+  </div>
+  <button type="button" class="begin" id="begin">Begin</button>
+  <noscript><p>The guided session needs JavaScript. You can still follow the steps above.</p></noscript>
+</div>
+
+<dialog class="player" id="player" aria-label={`${name} session`}>
+  <div class="p-top"><span class="p-name">{name}</span><span id="p-left"></span></div>
+  <div class="p-stage">
+    <svg viewBox="-150 -150 300 300" aria-hidden="true">
+      <circle class="p-limit" r="120" />
+      <circle class="p-ring" id="p-ring" r="138" pathLength="1" />
+      <circle class="p-orb" id="p-orb" r="120" />
+    </svg>
+    <div class="p-words">
+      <p id="p-word" aria-live="assertive"></p>
+      <p id="p-count" aria-hidden="true"></p>
+    </div>
+  </div>
+  <p class="p-cue" id="p-cue"></p>
+  <p class="p-next" id="p-next"></p>
+  <div class="p-actions"><button type="button" id="p-pause">Pause</button><button type="button" id="p-stop">Stop</button></div>
+</dialog>
+
+<script>
+  import { buildSession, stateAt, WORD } from '../lib/player-core.mjs';
+  const $ = (id) => document.getElementById(id);
+  const setup = document.querySelector('.setup');
+  const guide = JSON.parse(setup.dataset.guide);
+  const dialog = $('player');
+  const store = { get: (k) => { try { return localStorage.getItem(`breathing:${k}`); } catch { return null; } },
+    set: (k, v) => { try { localStorage.setItem(`breathing:${k}`, v); } catch { /* private mode */ } } };
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  const READY = 3;
+  let session, elapsed, last, frame, playing = false, shown, audio, lock;
+
+  $('p-sound').value = store.get('sound') || 'tones';
+  $('p-sound').addEventListener('change', (e) => store.set('sound', e.target.value));
+
+  function tone(step) {
+    if (!audio) return;
+    const now = audio.currentTime;
+    const [a, b] = { in: [262, 392], out: [392, 262], hold: [330, 330], rest: [220, 220] }[step.do];
+    const len = step.do === 'hold' || step.do === 'rest' ? 0.35 : Math.min(step.seconds * 0.9, 6);
+    const osc = audio.createOscillator(), gain = audio.createGain();
+    osc.frequency.setValueAtTime(a, now);
+    osc.frequency.linearRampToValueAtTime(b, now + len);
+    gain.gain.setValueAtTime(0.0001, now);
+    gain.gain.exponentialRampToValueAtTime(0.09, now + Math.min(0.15, len / 3));
+    gain.gain.exponentialRampToValueAtTime(0.0001, now + len);
+    osc.connect(gain).connect(audio.destination);
+    osc.start(now);
+    osc.stop(now + len + 0.05);
+    playingTones.add(osc);
+    osc.onended = () => playingTones.delete(osc);
+  }
+  const playingTones = new Set();
+  function hush() {
+    for (const o of playingTones) o.stop();
+    playingTones.clear();
+    window.speechSynthesis?.cancel();
+  }
+  function say(step) {
+    if (!window.speechSynthesis) return;
+    speechSynthesis.cancel();
+    const side = step.via?.includes('nostril') ? `, ${step.via.split(' ')[0]}` : '';
+    const words = { in: 'In', out: 'Out', hold: 'Hold', rest: 'Rest' }[step.do] + side;
+    speechSynthesis.speak(new SpeechSynthesisUtterance(words));
+  }
+  async function stayAwake() {
+    try { lock = await navigator.wakeLock?.request('screen'); if (!playing) release(); } catch { /* not supported */ }
+  }
+  function release() { lock?.release?.().catch(() => {}); lock = null; }
+  const clock = (s) => `${Math.floor(s / 60)}:${String(Math.ceil(s) % 60).padStart(2, '0')}`;
+
+  function enter(state) {
+    const { step, next } = state;
+    $('p-word').textContent = step.do === 'rest' ? 'Rest' : WORD[step.do];
+    const side = { 'left nostril': '← Left nostril', 'right nostril': 'Right nostril →' }[step.via] ?? (step.via ? `through your ${step.via}` : '');
+    $('p-cue').textContent = [step.cue, side].filter(Boolean).join(' · ');
+    $('p-next').textContent = next && next.seconds >= 2 ? `Next: ${WORD[next.do].toLowerCase()}${next.via?.includes('nostril') ? `, ${next.via}` : ''}` : '';
+    dialog.dataset.do = step.do;
+    dialog.dataset.side = step.via?.includes('nostril') ? step.via.split(' ')[0] : '';
+    const mode = $('p-sound').value;
+    if (mode === 'tones') tone(step);
+    if (mode === 'voice' && step.seconds >= 1.2) say(step);
+    if (step.seconds >= 1.2) navigator.vibrate?.(step.do === 'in' ? 60 : step.do === 'out' ? [40, 60, 40] : 25);
+  }
+
+  function draw() {
+    if (elapsed < 0) {
+      $('p-word').textContent = 'Get ready';
+      $('p-count').textContent = Math.ceil(-elapsed);
+      $('p-orb').style.transform = `scale(${0.35 + 0.65 * session.steps[0].from})`;
+      return;
+    }
+    const s = stateAt(session, elapsed);
+    if (s.done) return finish();
+    if (s.index !== shown) { shown = s.index; enter(s); }
+    const { step } = s;
+    // Fast breaths show a breath number, since changing seconds would be unreadable.
+    const n = guide.count ? ((step.round - 1) % guide.count) + 1 : null;
+    $('p-count').textContent = step.of ? `${step.breath} / ${step.of}` : n ?? (guide.natural ? '' : s.left);
+    $('p-orb').style.transform = `scale(${still.matches ? 0.75 : 0.35 + 0.65 * s.level})`;
+    $('p-ring').style.strokeDashoffset = String(1 - s.progress);
+    $('p-left').textContent = guide.rounds ? `Round ${step.round} of ${session.rounds}` : clock(s.remaining);
+  }
+
+  function tick(now) {
+    if (!playing) return;
+    elapsed += (now - last) / 1000;
+    last = now;
+    draw();
+    if (playing) frame = requestAnimationFrame(tick);
+  }
+  function play() {
+    playing = true;
+    last = performance.now();
+    $('p-pause').textContent = 'Pause';
+    dialog.classList.remove('paused');
+    audio?.resume();
+    stayAwake();
+    frame = requestAnimationFrame(tick);
+  }
+  function pause() {
+    if (!playing) return;
+    playing = false;
+    cancelAnimationFrame(frame);
+    hush();
+    release();
+    $('p-pause').textContent = 'Resume';
+    dialog.classList.add('paused');
+  }
+  function start() {
+    const length = Number($('p-length').value);
+    session = buildSession(guide, { minutes: length, rounds: length, pace: Number($('p-pace').value) });
+    elapsed = -READY;
+    shown = -1;
+    dialog.classList.remove('finished');
+    dialog.dataset.do = '';
+    dialog.dataset.side = '';
+    $('p-cue').textContent = $('p-next').textContent = '';
+    $('p-left').textContent = guide.rounds ? `${session.rounds} rounds` : clock(session.total);
+    $('p-ring').style.strokeDashoffset = '1';
+    $('p-stop').textContent = 'Stop';
+    if ($('p-sound').value === 'tones') audio ??= new (window.AudioContext || window.webkitAudioContext)();
+    if (!dialog.open) dialog.showModal();
+    draw();
+    play();
+    $('p-pause').focus();
+  }
+  function finish() {
+    pause();
+    dialog.classList.add('finished');
+    dialog.classList.remove('paused');
+    $('p-word').textContent = 'Done';
+    $('p-count').textContent = '';
+    $('p-cue').textContent = 'Let your breath return to normal and notice how you feel.';
+    $('p-next').textContent = '';
+    $('p-left').textContent = '';
+    $('p-pause').textContent = 'Again';
+    $('p-stop').textContent = 'Close';
+  }
+
+  $('begin').addEventListener('click', start);
+  $('p-pause').addEventListener('click', () => (dialog.classList.contains('finished') ? start() : playing ? pause() : play()));
+  $('p-stop').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('close', () => { pause(); $('begin').focus(); });
+  dialog.addEventListener('keydown', (e) => {
+    if (e.key === ' ' && e.target.tagName !== 'BUTTON') { e.preventDefault(); $('p-pause').click(); }
+  });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) pause(); });
+</script>

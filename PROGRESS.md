@@ -1,4 +1,7 @@
-# Phase 2 · corpus and browsing (pilot-2 ready, not published)
+# Phase 2 · a practice app (ready on dev, not published)
+
+- Direction from Ivy: this is an app for actively doing breathing practices, not a reference library. The guided player supersedes the earlier "no Begin button" and guidance-approval rules in the spec and design.
+- 37 of 38 techniques have a guide and timed session. Plāvinī is reading only.
 
 - pilot-2: 38 techniques, 50 versions, 22 sources, 43 findings from 10 papers. Review rounds, corrections and gaps are in [research/pilot-2.md](research/pilot-2.md). The live site is still pilot-1 until Ivy approves the release.
 

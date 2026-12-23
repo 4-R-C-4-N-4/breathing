@@ -4,5 +4,5 @@ dist/
 preview/
 test-results/
 .env*
-apps/web/src/data/bundle.json
+apps/web/src/data/
 apps/web/dist-astro-tmp/
