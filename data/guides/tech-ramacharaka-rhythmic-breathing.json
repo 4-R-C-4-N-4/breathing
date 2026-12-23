@@ -1,0 +1,38 @@
+{
+  "techniqueId": "tech-ramacharaka-rhythmic-breathing",
+  "for": [
+    "calm",
+    "focus"
+  ],
+  "summary": "Breathe in time with your pulse: six in, three held, six out, three empty.",
+  "steps": [
+    "Find your pulse and count along until you feel the beat.",
+    "Breathe in for six beats and hold for three.",
+    "Breathe out for six beats and wait for three. Match the pace control to your pulse."
+  ],
+  "minutes": 5,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 6,
+          "via": "nose"
+        },
+        {
+          "do": "hold",
+          "seconds": 3
+        },
+        {
+          "do": "out",
+          "seconds": 6,
+          "via": "nose"
+        },
+        {
+          "do": "hold",
+          "seconds": 3
+        }
+      ]
+    }
+  ]
+}

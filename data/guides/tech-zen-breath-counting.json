@@ -1,0 +1,30 @@
+{
+  "techniqueId": "tech-zen-breath-counting",
+  "for": [
+    "meditation",
+    "focus"
+  ],
+  "summary": "Count each breath. When you lose count, begin again.",
+  "steps": [
+    "Sit upright with your eyes open and lowered.",
+    "Silently count each breath in and each breath out.",
+    "Let thoughts pass. If you lose the count, start again at one."
+  ],
+  "minutes": 10,
+  "natural": true,
+  "count": 10,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 4
+        },
+        {
+          "do": "out",
+          "seconds": 5
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "techniqueId": "tech-yoga-sutras-vrtti-pranayama",
+  "for": [
+    "meditation",
+    "focus"
+  ],
+  "summary": "Let the breath rest at the top, then at the bottom.",
+  "steps": [
+    "Breathe in and pause with full lungs.",
+    "Breathe out and pause with empty lungs.",
+    "Let the pauses grow longer and finer as you settle."
+  ],
+  "minutes": 5,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 4
+        },
+        {
+          "do": "hold",
+          "seconds": 6,
+          "cue": "Still, full"
+        },
+        {
+          "do": "out",
+          "seconds": 6
+        },
+        {
+          "do": "hold",
+          "seconds": 4,
+          "cue": "Still, empty"
+        }
+      ]
+    }
+  ]
+}

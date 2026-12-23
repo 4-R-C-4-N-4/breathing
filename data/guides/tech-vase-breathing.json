@@ -1,0 +1,33 @@
+{
+  "techniqueId": "tech-vase-breathing",
+  "for": [
+    "energy",
+    "meditation"
+  ],
+  "summary": "Hold the breath low in the belly, like a filled vase.",
+  "steps": [
+    "Breathe in deeply and send the breath down into your belly.",
+    "Swallow, then gently tighten your belly and pelvic floor.",
+    "Hold, picturing warmth below your navel, then release."
+  ],
+  "minutes": 5,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 5
+        },
+        {
+          "do": "hold",
+          "seconds": 10,
+          "cue": "Hold low, tighten gently"
+        },
+        {
+          "do": "out",
+          "seconds": 6
+        }
+      ]
+    }
+  ]
+}

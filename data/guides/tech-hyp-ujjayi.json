@@ -1,0 +1,34 @@
+{
+  "techniqueId": "tech-hyp-ujjayi",
+  "for": [
+    "focus",
+    "calm"
+  ],
+  "summary": "A soft ocean sound in the throat.",
+  "steps": [
+    "Narrow the back of your throat slightly, as if fogging a mirror with your mouth closed.",
+    "Breathe in with that sound and hold briefly.",
+    "Breathe out through the left nostril."
+  ],
+  "minutes": 5,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 5,
+          "cue": "In with a soft sound"
+        },
+        {
+          "do": "hold",
+          "seconds": 4
+        },
+        {
+          "do": "out",
+          "seconds": 7,
+          "via": "left nostril"
+        }
+      ]
+    }
+  ]
+}

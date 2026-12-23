@@ -1,0 +1,32 @@
+{
+  "techniqueId": "tech-hyp-murccha",
+  "for": [
+    "meditation"
+  ],
+  "summary": "A full breath, chin to chest, then a very slow release.",
+  "steps": [
+    "Breathe in fully.",
+    "Lower your chin to your chest and hold.",
+    "Lift your chin a little and breathe out very slowly."
+  ],
+  "minutes": 3,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 5
+        },
+        {
+          "do": "hold",
+          "seconds": 8,
+          "cue": "Chin down, hold"
+        },
+        {
+          "do": "out",
+          "seconds": 10
+        }
+      ]
+    }
+  ]
+}

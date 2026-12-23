@@ -1,0 +1,34 @@
+{
+  "techniqueId": "tech-hyp-sitali",
+  "for": [
+    "calm"
+  ],
+  "summary": "Draw cool air in over the tongue.",
+  "steps": [
+    "Stick your tongue out a little past your lips. Curl it if you can.",
+    "Breathe in over it and feel the coolness.",
+    "Close your mouth, hold, and breathe out through your nose."
+  ],
+  "minutes": 3,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 4,
+          "via": "mouth",
+          "cue": "Sip cool air"
+        },
+        {
+          "do": "hold",
+          "seconds": 4
+        },
+        {
+          "do": "out",
+          "seconds": 6,
+          "via": "nose"
+        }
+      ]
+    }
+  ]
+}

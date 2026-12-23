@@ -1,0 +1,40 @@
+{
+  "techniqueId": "tech-ramacharaka-nerve-vitalizing-breath",
+  "for": [
+    "energy"
+  ],
+  "summary": "Breath and tensed arms together for a quick lift.",
+  "steps": [
+    "Stand up, breathe in fully and hold.",
+    "Stretch your arms forward, clench your fists and pull them slowly to your shoulders. Push out and pull back a few times.",
+    "Breathe out hard through your mouth and relax."
+  ],
+  "minutes": 2,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 5,
+          "via": "nose"
+        },
+        {
+          "do": "hold",
+          "seconds": 8,
+          "cue": "Pull fists in and out"
+        },
+        {
+          "do": "out",
+          "seconds": 4,
+          "via": "mouth",
+          "cue": "Out hard"
+        },
+        {
+          "do": "rest",
+          "seconds": 8,
+          "cue": "Relax"
+        }
+      ]
+    }
+  ]
+}

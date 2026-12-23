@@ -1,0 +1,30 @@
+{
+  "techniqueId": "tech-hyp-sitkari",
+  "for": [
+    "calm"
+  ],
+  "summary": "Breathe in with a hiss, out through the nose.",
+  "steps": [
+    "Place your tongue lightly between your lips or teeth.",
+    "Draw air in through your mouth with a gentle hiss.",
+    "Close your mouth and breathe out through your nose."
+  ],
+  "minutes": 3,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 4,
+          "via": "mouth",
+          "cue": "Hiss in"
+        },
+        {
+          "do": "out",
+          "seconds": 6,
+          "via": "nose"
+        }
+      ]
+    }
+  ]
+}

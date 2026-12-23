@@ -40,4 +40,4 @@ The data files and schema are the source of truth. Use a new edition for changed
 
 ## Guides
 
-`data/guides.json` holds the instructions and default timing for each practice; `apps/web/src/lib/player-core.mjs` turns a guide into a timed session with no browser dependency. Default timings are ours, set to be comfortable. What each source says stays in the source records.
+`data/guides/<techniqueId>.json` holds the instructions and default timing for each practice, published together as `guides.json`; `apps/web/src/lib/player-core.mjs` turns a guide into a timed session with no browser dependency. Default timings are ours, set to be comfortable. What each source says stays in the source records.

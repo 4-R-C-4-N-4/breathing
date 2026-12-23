@@ -72,8 +72,11 @@ if(!isFixtureBuild && !bundle.prescriptions.length) throw Error('Empty productio
 const dataDir = path.join(webDir, 'src', 'data');
 mkdirSync(dataDir, { recursive: true });
 writeFileSync(path.join(dataDir, 'bundle.json'), JSON.stringify(bundle));
-const guidesPath = path.join(repoRoot, isFixtureBuild ? 'fixtures' : 'data', 'guides.json');
-cpSync(guidesPath, path.join(dataDir, 'guides.json'));
+const { loadGuides } = await import('../../tools/guides.mjs');
+const known = new Set(bundle.techniques.map((t) => t.id));
+const guideFile = isFixtureBuild ? JSON.parse(readFileSync(path.join(repoRoot, 'fixtures', 'guides.json'), 'utf8')) : loadGuides();
+guideFile.guides = guideFile.guides.filter((g) => known.has(g.techniqueId));
+writeFileSync(path.join(dataDir, 'guides.json'), JSON.stringify(guideFile));
 
 // Clean and build.
 if (existsSync(outDir)) rmSync(outDir, { recursive: true, force: true });
@@ -105,7 +108,7 @@ if (result.status !== 0) {
 cpSync(astroOutDir, outDir, { recursive: true });
 if (!isFixtureBuild) {
   cpSync(bundlePath,path.join(outDir,'breathmark.json'));
-  cpSync(guidesPath,path.join(outDir,'guides.json'));
+  writeFileSync(path.join(outDir, 'guides.json'), JSON.stringify(guideFile, null, 1) + '\n');
 }
 rmSync(astroOutDir, { recursive: true, force: true });
 

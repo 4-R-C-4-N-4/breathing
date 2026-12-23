@@ -1,0 +1,31 @@
+{
+  "techniqueId": "tech-bhramari-clinical",
+  "for": [
+    "calm",
+    "sleep"
+  ],
+  "summary": "A slow breath in and a long hum out.",
+  "steps": [
+    "Sit with your eyes closed and thumbs gently over your ears.",
+    "Breathe in slowly through your nose.",
+    "Hum all the way out and feel the vibration."
+  ],
+  "minutes": 5,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 5,
+          "via": "nose"
+        },
+        {
+          "do": "out",
+          "seconds": 15,
+          "via": "nose",
+          "cue": "Hum"
+        }
+      ]
+    }
+  ]
+}

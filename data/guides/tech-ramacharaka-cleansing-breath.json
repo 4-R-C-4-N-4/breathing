@@ -1,0 +1,34 @@
+{
+  "techniqueId": "tech-ramacharaka-cleansing-breath",
+  "for": [
+    "energy"
+  ],
+  "summary": "A full breath blown out in short puffs. Good to finish a session.",
+  "steps": [
+    "Take a full breath and hold it briefly.",
+    "Purse your lips and keep your cheeks relaxed.",
+    "Blow the air out in short, strong puffs until you are empty."
+  ],
+  "minutes": 1,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 5,
+          "via": "nose"
+        },
+        {
+          "do": "hold",
+          "seconds": 3
+        },
+        {
+          "do": "out",
+          "seconds": 5,
+          "via": "mouth",
+          "cue": "Puff, puff, puff"
+        }
+      ]
+    }
+  ]
+}

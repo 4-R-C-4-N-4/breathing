@@ -1,0 +1,34 @@
+{
+  "techniqueId": "tech-ramacharaka-vocal-breath",
+  "for": [
+    "energy"
+  ],
+  "summary": "A slow breath in and one big burst out.",
+  "steps": [
+    "Breathe in through your nose as slowly as you can.",
+    "Hold for a few seconds.",
+    "Open your mouth wide and let it all out in one great breath."
+  ],
+  "minutes": 2,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 8,
+          "via": "nose"
+        },
+        {
+          "do": "hold",
+          "seconds": 3
+        },
+        {
+          "do": "out",
+          "seconds": 2,
+          "via": "mouth",
+          "cue": "All at once"
+        }
+      ]
+    }
+  ]
+}

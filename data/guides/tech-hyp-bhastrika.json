@@ -1,0 +1,65 @@
+{
+  "techniqueId": "tech-hyp-bhastrika",
+  "for": [
+    "energy"
+  ],
+  "summary": "Fast bellows breathing, then a full breath and a hold.",
+  "steps": [
+    "Sit tall with your mouth closed.",
+    "Pump the breath out and in through your nose, evenly and with force.",
+    "After 20 pumps, take a full breath, hold, and let it go. Rest if you get light-headed."
+  ],
+  "rounds": 3,
+  "stages": [
+    {
+      "repeat": 20,
+      "phases": [
+        {
+          "do": "out",
+          "seconds": 0.7,
+          "via": "nose"
+        },
+        {
+          "do": "in",
+          "seconds": 0.7,
+          "via": "nose"
+        }
+      ]
+    },
+    {
+      "repeat": 1,
+      "phases": [
+        {
+          "do": "out",
+          "seconds": 3,
+          "via": "nose"
+        },
+        {
+          "do": "in",
+          "seconds": 4,
+          "via": "nose",
+          "cue": "Full breath"
+        },
+        {
+          "do": "hold",
+          "seconds": 8
+        },
+        {
+          "do": "out",
+          "seconds": 7,
+          "via": "nose"
+        }
+      ]
+    },
+    {
+      "repeat": 1,
+      "phases": [
+        {
+          "do": "rest",
+          "seconds": 15,
+          "cue": "Breathe normally"
+        }
+      ]
+    }
+  ]
+}

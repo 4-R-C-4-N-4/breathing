@@ -1,0 +1,41 @@
+{
+  "techniqueId": "tech-prolonged-exhalation",
+  "for": [
+    "calm"
+  ],
+  "summary": "A short breath in and an out breath twice as long.",
+  "steps": [
+    "Breathe in through your nose.",
+    "Purse your lips and breathe out slowly.",
+    "Breathe normally until the next prompt."
+  ],
+  "minutes": 5,
+  "stages": [
+    {
+      "repeat": 1,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 3,
+          "via": "nose"
+        },
+        {
+          "do": "out",
+          "seconds": 6,
+          "via": "mouth",
+          "cue": "Out through pursed lips"
+        }
+      ]
+    },
+    {
+      "repeat": 1,
+      "phases": [
+        {
+          "do": "rest",
+          "seconds": 21,
+          "cue": "Breathe normally"
+        }
+      ]
+    }
+  ]
+}

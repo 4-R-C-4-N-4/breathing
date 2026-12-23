@@ -1,0 +1,48 @@
+{
+  "techniqueId": "tech-cyclic-hyperventilation",
+  "for": [
+    "energy"
+  ],
+  "summary": "Thirty big breaths, then a hold with empty lungs. Three rounds.",
+  "steps": [
+    "Sit or lie down somewhere safe. Never do this in water or while driving.",
+    "Take 30 deep breaths: full in, relaxed out.",
+    "Empty your lungs and hold for 15 seconds, then start the next round."
+  ],
+  "rounds": 3,
+  "stages": [
+    {
+      "repeat": 30,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 1.6,
+          "via": "nose",
+          "cue": "Deep in"
+        },
+        {
+          "do": "out",
+          "seconds": 1.4,
+          "via": "mouth",
+          "cue": "Let go"
+        }
+      ]
+    },
+    {
+      "repeat": 1,
+      "phases": [
+        {
+          "do": "out",
+          "seconds": 4,
+          "via": "mouth",
+          "cue": "Empty your lungs"
+        },
+        {
+          "do": "hold",
+          "seconds": 15,
+          "cue": "Hold empty"
+        }
+      ]
+    }
+  ]
+}

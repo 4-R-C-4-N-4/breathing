@@ -1,0 +1,35 @@
+{
+  "techniqueId": "tech-478-breathing",
+  "for": [
+    "sleep",
+    "calm"
+  ],
+  "summary": "In for 4, hold for 7, out for 8. A classic for winding down in bed.",
+  "steps": [
+    "Lie down and close your eyes.",
+    "Breathe in quietly through your nose.",
+    "Hold, then breathe out through your mouth with a soft whoosh."
+  ],
+  "minutes": 3,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 4,
+          "via": "nose"
+        },
+        {
+          "do": "hold",
+          "seconds": 7
+        },
+        {
+          "do": "out",
+          "seconds": 8,
+          "via": "mouth",
+          "cue": "Whoosh it out"
+        }
+      ]
+    }
+  ]
+}

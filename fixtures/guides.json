@@ -36,6 +36,7 @@
      ]
     }
    ]
-  }
+  } ,
+  {"techniqueId":"tech-watch","for":["breath-hold"],"summary":"Fixture open hold.","steps":["One.","Two."],"note":"Fixture note.","rounds":1,"stages":[{"phases":[{"do":"in","seconds":0.3},{"do":"hold","seconds":5,"open":true},{"do":"out","seconds":0.3}]}]}
  ]
 }

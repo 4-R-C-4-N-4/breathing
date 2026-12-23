@@ -428,3 +428,13 @@ html:has(dialog[open]) { overflow: hidden; }
   .starters a { padding: .8rem; }
   .folio { border-top: 0; padding-top: 0; }
 }
+
+[data-family='birth'] { --fam: #b03a75; }
+[data-family='freediving'] { --fam: #17618f; }
+[data-family='martial'] { --fam: #8c3b2a; }
+[data-family='performance'] { --fam: #5b4db3; }
+[data-family='therapy'] { --fam: #2b7a78; }
+[data-family='breathwork'] { --fam: #8a4a12; }
+[data-family='world'] { --fam: #4f6b2a; }
+.note { font: 600 .95rem var(--sans); border-left: 4px solid var(--accent); padding: .2rem 0 .2rem .8rem; }
+.p-release { font: 600 1.3rem var(--sans); width: 100%; max-width: 24rem; min-height: 4.2rem; margin-bottom: .8rem; border: 0; border-radius: 999px; background: #d98a5b; color: #0c211f; cursor: pointer; }

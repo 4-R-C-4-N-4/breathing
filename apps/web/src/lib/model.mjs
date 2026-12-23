@@ -168,8 +168,15 @@ export function namesForPattern(idx, patternId) {
 const FAMILIES = [
   { id: 'clinical', label: 'Clinical studies', slugs: ['clinical'] },
   { id: 'hatha', label: 'Haṭha & classical yoga', slugs: ['hatha-yoga', 'yoga-darshana'] },
-  { id: 'buddhist', label: 'Buddhist', slugs: ['tibetan-buddhist', 'theravada-buddhist', 'zen-buddhist', 'buddhist'] },
-  { id: 'taoist', label: 'Taoist', slugs: ['taoist'] },
+  { id: 'buddhist', label: 'Buddhist', slugs: ['tibetan-buddhist', 'theravada-buddhist', 'zen-buddhist', 'chinese-buddhist', 'buddhist', 'bon'] },
+  { id: 'taoist', label: 'Taoist & qigong', slugs: ['taoist', 'qigong'] },
+  { id: 'birth', label: 'Pregnancy & birth', slugs: ['childbirth', 'midwifery'] },
+  { id: 'freediving', label: 'Freediving & breath holding', slugs: ['freediving', 'ama-diving', 'sea-nomad'] },
+  { id: 'martial', label: 'Martial arts', slugs: ['martial-arts', 'karate', 'aikido', 'systema'] },
+  { id: 'performance', label: 'Voice, music & sport', slugs: ['singing', 'wind-music', 'throat-singing', 'sport', 'military'] },
+  { id: 'therapy', label: 'Respiratory therapy', slugs: ['physiotherapy', 'respiratory-therapy'] },
+  { id: 'breathwork', label: 'Modern breathwork', slugs: ['breathwork'] },
+  { id: 'world', label: 'World traditions', slugs: ['jewish', 'shinto', 'aboriginal-australian', 'inuit', 'hawaiian', 'andean', 'west-african', 'siberian', 'native-american', 'maori'] },
   { id: 'christian', label: 'Eastern Christian', slugs: ['eastern-christian', 'hesychasm'] },
   { id: 'sufi', label: 'Sufi', slugs: ['sufi'] },
   { id: 'occult', label: 'Western occult', slugs: ['western-occult', 'thelema', 'golden-dawn'] },
@@ -190,6 +197,11 @@ export const GOALS = [
   { id: 'focus', label: 'Focus' },
   { id: 'energy', label: 'Energy' },
   { id: 'meditation', label: 'Meditate' },
+  { id: 'pregnancy', label: 'Pregnancy and birth' },
+  { id: 'heart', label: 'Slow your heart' },
+  { id: 'breath-hold', label: 'Breath holds' },
+  { id: 'performance', label: 'Sport and voice' },
+  { id: 'lungs', label: 'Lung strength and care' },
 ];
 
 const FACETS = [

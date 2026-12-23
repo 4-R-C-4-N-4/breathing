@@ -1,0 +1,28 @@
+{
+  "techniqueId": "tech-taoist-tuning-breath",
+  "for": [
+    "meditation"
+  ],
+  "summary": "Rest your attention on the breath until both grow quiet.",
+  "steps": [
+    "Sit comfortably and half-close your eyes.",
+    "Let your mind rest on the breath and the breath rest on your mind.",
+    "Listen for the breath becoming soundless."
+  ],
+  "minutes": 10,
+  "natural": true,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 5
+        },
+        {
+          "do": "out",
+          "seconds": 6
+        }
+      ]
+    }
+  ]
+}

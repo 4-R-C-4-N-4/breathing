@@ -4,6 +4,7 @@ const { guide, name } = Astro.props as Props;
 const minuteOptions = [...new Set([1, 3, 5, 10, 20, guide.minutes])].filter(Boolean).sort((a, b) => a - b);
 ---
 <div class="setup" data-guide={JSON.stringify(guide)} data-name={name}>
+  {guide.note && <p class="note">{guide.note}</p>}
   <div class="setup-row">
     {guide.rounds
       ? <label>Rounds <select id="p-length">{[1, 2, 3, 4, 5].map((n) => <option value={n} selected={n === guide.rounds}>{n}</option>)}</select></label>
@@ -30,11 +31,12 @@ const minuteOptions = [...new Set([1, 3, 5, 10, 20, guide.minutes])].filter(Bool
   </div>
   <p class="p-cue" id="p-cue"></p>
   <p class="p-next" id="p-next"></p>
+  <button type="button" class="p-release" id="p-release" hidden>Breathe</button>
   <div class="p-actions"><button type="button" id="p-pause">Pause</button><button type="button" id="p-stop">Stop</button></div>
 </dialog>
 
 <script>
-  import { buildSession, stateAt, WORD } from '../lib/player-core.mjs';
+  import { buildSession, endOpenHold, stateAt, WORD } from '../lib/player-core.mjs';
   const $ = (id) => document.getElementById(id);
   const setup = document.querySelector('.setup');
   const guide = JSON.parse(setup.dataset.guide);
@@ -43,7 +45,7 @@ const minuteOptions = [...new Set([1, 3, 5, 10, 20, guide.minutes])].filter(Bool
     set: (k, v) => { try { localStorage.setItem(`breathing:${k}`, v); } catch { /* private mode */ } } };
   const still = matchMedia('(prefers-reduced-motion: reduce)');
   const READY = 3;
-  let session, elapsed, last, frame, playing = false, shown, audio, lock;
+  let session, elapsed, last, frame, playing = false, shown, openAt = -1, best = 0, audio, lock;
 
   $('p-sound').value = store.get('sound') || 'tones';
   $('p-sound').addEventListener('change', (e) => store.set('sound', e.target.value));
@@ -91,6 +93,8 @@ const minuteOptions = [...new Set([1, 3, 5, 10, 20, guide.minutes])].filter(Bool
     $('p-cue').textContent = [step.cue, side].filter(Boolean).join(' · ');
     $('p-next').textContent = next && next.seconds >= 2 ? `Next: ${WORD[next.do].toLowerCase()}${next.via?.includes('nostril') ? `, ${next.via}` : ''}` : '';
     dialog.dataset.do = step.do;
+    $('p-release').hidden = !step.open;
+    if (step.open) { $('p-next').textContent = 'Tap Breathe when you are ready to let go'; $('p-release').focus(); }
     dialog.dataset.side = step.via?.includes('nostril') ? step.via.split(' ')[0] : '';
     const mode = $('p-sound').value;
     if (mode === 'tones') tone(step);
@@ -105,13 +109,14 @@ const minuteOptions = [...new Set([1, 3, 5, 10, 20, guide.minutes])].filter(Bool
       $('p-orb').style.transform = `scale(${0.35 + 0.65 * session.steps[0].from})`;
       return;
     }
-    const s = stateAt(session, elapsed);
+    let s = stateAt(session, elapsed, openAt);
+    if (openAt < 0 && s.step?.open) { openAt = s.index; s = stateAt(session, elapsed, openAt); }
     if (s.done) return finish();
     if (s.index !== shown) { shown = s.index; enter(s); }
     const { step } = s;
     // Fast breaths show a breath number, since changing seconds would be unreadable.
     const n = guide.count ? ((step.round - 1) % guide.count) + 1 : null;
-    $('p-count').textContent = step.of ? `${step.breath} / ${step.of}` : n ?? (guide.natural ? '' : s.left);
+    $('p-count').textContent = s.held !== undefined ? clock(Math.floor(s.held)) : step.of ? `${step.breath} / ${step.of}` : n ?? (guide.natural ? '' : s.left);
     $('p-orb').style.transform = `scale(${still.matches ? 0.75 : 0.35 + 0.65 * s.level})`;
     $('p-ring').style.strokeDashoffset = String(1 - s.progress);
     $('p-left').textContent = guide.rounds ? `Round ${step.round} of ${session.rounds}` : clock(s.remaining);
@@ -146,7 +151,9 @@ const minuteOptions = [...new Set([1, 3, 5, 10, 20, guide.minutes])].filter(Bool
     const length = Number($('p-length').value);
     session = buildSession(guide, { minutes: length, rounds: length, pace: Number($('p-pace').value) });
     elapsed = -READY;
-    shown = -1;
+    shown = openAt = -1;
+    best = 0;
+    $('p-release').hidden = true;
     dialog.classList.remove('finished');
     dialog.dataset.do = '';
     dialog.dataset.side = '';
@@ -166,7 +173,7 @@ const minuteOptions = [...new Set([1, 3, 5, 10, 20, guide.minutes])].filter(Bool
     dialog.classList.remove('paused');
     $('p-word').textContent = 'Done';
     $('p-count').textContent = '';
-    $('p-cue').textContent = 'Let your breath return to normal and notice how you feel.';
+    $('p-cue').textContent = best ? `Longest hold: ${clock(best)}` : 'Let your breath return to normal and notice how you feel.';
     $('p-next').textContent = '';
     $('p-left').textContent = '';
     $('p-pause').textContent = 'Again';
@@ -174,6 +181,14 @@ const minuteOptions = [...new Set([1, 3, 5, 10, 20, guide.minutes])].filter(Bool
   }
 
   $('begin').addEventListener('click', start);
+  $('p-release').addEventListener('click', () => {
+    if (openAt < 0 || !playing) return;
+    best = Math.max(best, Math.floor(elapsed - session.steps[openAt].at));
+    endOpenHold(session, openAt, elapsed);
+    openAt = -1;
+    $('p-release').hidden = true;
+    $('p-pause').focus();
+  });
   $('p-pause').addEventListener('click', () => (dialog.classList.contains('finished') ? start() : playing ? pause() : play()));
   $('p-stop').addEventListener('click', () => dialog.close());
   dialog.addEventListener('close', () => { pause(); $('begin').focus(); });

@@ -136,7 +136,7 @@ test('reader: fixture preview behaves per spec', async (t) => {
     await t.test('every version has a figure that says what it is', async () => {
       await page.goto(base, { waitUntil: 'load' });
       const modes = await page.$$eval('.card', (cards) => Object.fromEntries(cards.map((c) => [c.dataset.name, c.querySelector('svg').dataset.figure])));
-      assert.deepEqual(modes, { 'Box breathing': 'scaled', 'Fourfold Breath': 'scaled', 'Rounds demo': 'staged', 'Watching demo': 'observed', 'Blank demo': 'blank' });
+      assert.deepEqual(modes, { 'Box breathing': 'scaled', 'Fourfold Breath': 'scaled', 'Rounds demo': 'staged', 'Watching demo': 'scaled', 'Blank demo': 'blank' });
       await page.goto(`${base}techniques/tech-rounds/`, { waitUntil: 'load' });
       const text = await page.innerText('.version-block');
       for (const expected of [/not to scale/, /Not shown: Synthetic arm movement/, /Stage 1 · 30 breaths/, /15 seconds/, /3 rounds/]) assert.match(text, expected);
@@ -160,6 +160,16 @@ test('reader: fixture preview behaves per spec', async (t) => {
       await page.waitForFunction((was) => document.querySelector('#p-left').textContent !== was, frozen, { timeout: 3000 });
       await page.click('#p-stop');
       assert.equal(await page.evaluate(() => document.querySelector('#player').open), false);
+    });
+
+    await t.test('an open breath hold waits for Breathe and reports the time', async () => {
+      await page.goto(`${base}techniques/tech-watch/`, { waitUntil: 'load' });
+      await page.click('#begin');
+      await page.waitForSelector('#p-release:not([hidden])', { timeout: 6000 });
+      await page.waitForTimeout(1200);
+      await page.click('#p-release');
+      await page.waitForFunction(() => document.querySelector('#p-word').textContent === 'Done', null, { timeout: 3000 });
+      assert.match(await page.textContent('#p-cue'), /Longest hold: 0:01/);
     });
 
     await t.test('filters combine, survive Back, and clear', async () => {

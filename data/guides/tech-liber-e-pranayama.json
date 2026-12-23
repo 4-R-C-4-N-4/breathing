@@ -1,0 +1,39 @@
+{
+  "techniqueId": "tech-liber-e-pranayama",
+  "for": [
+    "focus"
+  ],
+  "summary": "A long breath out and a shorter one in, one nostril at a time.",
+  "steps": [
+    "Use your thumb to close the right nostril and your ring finger to close the left.",
+    "Breathe out for 20 and in for 10 on the left.",
+    "Switch hands and do the same on the right. Speed up the pace if this is too long."
+  ],
+  "minutes": 10,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "out",
+          "seconds": 20,
+          "via": "left nostril"
+        },
+        {
+          "do": "in",
+          "seconds": 10,
+          "via": "left nostril"
+        },
+        {
+          "do": "out",
+          "seconds": 20,
+          "via": "right nostril"
+        },
+        {
+          "do": "in",
+          "seconds": 10,
+          "via": "right nostril"
+        }
+      ]
+    }
+  ]
+}

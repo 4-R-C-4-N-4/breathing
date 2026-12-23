@@ -29,21 +29,40 @@ export function expandCycle(guide) {
  */
 export function buildSession(guide, { minutes = guide.minutes, rounds = guide.rounds, pace = 1 } = {}) {
   const cycle = expandCycle(guide);
-  const cycleSeconds = cycle.reduce((a, p) => a + p.seconds, 0) * pace;
+  const stretch = (p) => p.seconds * (p.open ? 1 : pace);
+  const cycleSeconds = cycle.reduce((a, p) => a + stretch(p), 0);
   const times = guide.rounds ? rounds : Math.max(1, Math.round((minutes * 60) / cycleSeconds));
   const first = cycle[0].do === 'out' ? 1 : 0;
   const flat = Array.from({ length: times }, (_, r) => cycle.map((p) => ({ ...p, round: r + 1 }))).flat();
   let at = 0;
   const steps = withLevels(flat, first).map((p) => {
-    const step = { ...p, seconds: p.seconds * pace, at };
+    const step = { ...p, seconds: stretch(p), at };
     at += step.seconds;
     return step;
   });
   return { steps, total: at, rounds: times };
 }
 
-/** What to show at `t` seconds. Computed from elapsed time, so a late frame never drifts. */
-export function stateAt(session, t) {
+/** The person let go of an open-ended hold at `t`: shift everything after it. */
+export function endOpenHold(session, index, t) {
+  const step = session.steps[index];
+  const shift = t - (step.at + step.seconds);
+  step.seconds += shift;
+  for (const later of session.steps.slice(index + 1)) later.at += shift;
+  session.total += shift;
+}
+
+/**
+ * What to show at `t` seconds. Computed from elapsed time, so a late frame never drifts.
+ * `openAt` is the index of an open hold in progress; it lasts until endOpenHold is called.
+ */
+export function stateAt(session, t, openAt = -1) {
+  if (openAt >= 0) {
+    const step = session.steps[openAt];
+    const held = t - step.at;
+    return { done: false, index: openAt, step, next: session.steps[openAt + 1] ?? null, held,
+      progress: Math.min(1, held / step.seconds), left: 0, level: step.to, remaining: session.total - Math.min(t, step.at + step.seconds) };
+  }
   if (t >= session.total) return { done: true, index: session.steps.length, level: 0, remaining: 0 };
   let lo = 0, hi = session.steps.length - 1;
   while (lo < hi) {

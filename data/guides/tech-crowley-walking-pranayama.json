@@ -1,0 +1,30 @@
+{
+  "techniqueId": "tech-crowley-walking-pranayama",
+  "for": [
+    "focus",
+    "energy"
+  ],
+  "summary": "Breathe in step with your walking.",
+  "steps": [
+    "Walk at an easy, regular pace.",
+    "Breathe in for 4 steps and out for 4 steps.",
+    "Once that is easy, stretch the out breath to 8 steps."
+  ],
+  "minutes": 10,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 4,
+          "cue": "In for 4 steps"
+        },
+        {
+          "do": "out",
+          "seconds": 4,
+          "cue": "Out for 4 steps"
+        }
+      ]
+    }
+  ]
+}

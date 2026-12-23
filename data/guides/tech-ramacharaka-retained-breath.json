@@ -1,0 +1,39 @@
+{
+  "techniqueId": "tech-ramacharaka-retained-breath",
+  "for": [
+    "energy",
+    "focus"
+  ],
+  "summary": "A full breath held as long as is comfortable.",
+  "steps": [
+    "Stand tall and breathe in fully.",
+    "Hold for as long as it stays comfortable.",
+    "Breathe out strongly through your open mouth."
+  ],
+  "minutes": 3,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 5,
+          "via": "nose"
+        },
+        {
+          "do": "hold",
+          "seconds": 15
+        },
+        {
+          "do": "out",
+          "seconds": 3,
+          "via": "mouth"
+        },
+        {
+          "do": "rest",
+          "seconds": 8,
+          "cue": "Breathe normally"
+        }
+      ]
+    }
+  ]
+}
