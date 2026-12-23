@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-cyclic-hyperventilation",
+    "names": [
+      {
+        "text": "Cyclic hyperventilation with retention",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-cyclic-hyperventilation"
+      }
+    ],
+    "lineages": [],
+    "settings": [
+      "clinical"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector"
+  }
+}

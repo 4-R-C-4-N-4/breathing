@@ -1,0 +1,29 @@
+{
+  "record": {
+    "id": "balban-2023",
+    "kind": "paper",
+    "title": "Brief structured respiration practices enhance mood and reduce physiological arousal",
+    "creators": [
+      "Melis Yilmaz Balban",
+      "Eric Neri",
+      "Manuela M Kogon",
+      "Lara Weed",
+      "Bita Nouriani",
+      "Booil Jo",
+      "Gary Holl",
+      "Jamie M Zeitzer",
+      "David Spiegel",
+      "Andrew D Huberman"
+    ],
+    "edition": "Cell Reports Medicine 4(1), 100895 (2023)",
+    "doi": "10.1016/j.xcrm.2022.100895",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947/",
+    "language": "en",
+    "accessed": "2026-12-23",
+    "rights": "Original summary and bibliographic facts only. No paper text or figures reproduced."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector"
+  }
+}

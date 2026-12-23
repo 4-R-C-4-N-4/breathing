@@ -1,0 +1,29 @@
+{
+  "record": {
+    "id": "rx-cyclic-hyperventilation",
+    "techniqueId": "tech-cyclic-hyperventilation",
+    "patternId": null,
+    "passageId": "pass-cyclic-hyperventilation",
+    "session": {
+      "duration": {
+        "value": 5,
+        "unit": "minute",
+        "passageId": "pass-cyclic-hyperventilation"
+      },
+      "repetitions": {
+        "value": 3,
+        "unit": "round",
+        "passageId": "pass-cyclic-hyperventilation"
+      }
+    },
+    "timing": {
+      "kind": "unspecified"
+    },
+    "notes": "The paper specifies a five-minute timer and three rounds, each with 30 breaths and a 15-second retention after exhalation. It gives no fixed cadence. This is a study description, not a practice guide.",
+    "unmappedReason": "A repeated block followed by a separate retention cannot be described as a single repeating breath in BDF 0.1."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector"
+  }
+}

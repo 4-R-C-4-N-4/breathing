@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "pass-stress",
+    "sourceId": "fincham-2023",
+    "locator": "Abstract; Results · Primary outcome: stress, Table 2",
+    "summary": "Stress scores improved over time across the groups. The difference in change between them was not statistically significant."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector"
+  }
+}

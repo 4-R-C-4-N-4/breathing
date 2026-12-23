@@ -1,0 +1,26 @@
+{
+  "record": {
+    "id": "pat-cyclic-sighing",
+    "phases": [
+      {
+        "action": "inhale",
+        "route": "nose",
+        "sound": "unspecified"
+      },
+      {
+        "action": "inhale",
+        "route": "nose",
+        "sound": "unspecified"
+      },
+      {
+        "action": "exhale",
+        "route": "mouth",
+        "sound": "unspecified"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector"
+  }
+}

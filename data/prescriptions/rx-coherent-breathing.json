@@ -1,0 +1,28 @@
+{
+  "record": {
+    "id": "rx-coherent-breathing",
+    "techniqueId": "tech-coherent-breathing",
+    "patternId": "pat-coherent-breathing",
+    "passageId": "pass-coherent-breathing",
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "timing": {
+      "kind": "ratio",
+      "values": [
+        1,
+        1
+      ],
+      "passageIds": [
+        "pass-coherent-breathing",
+        "pass-coherent-breathing"
+      ]
+    },
+    "notes": "The paced portion followed a preparation. Each phase lasted about 5.5 seconds, not an exact fixed deadline. Sessions lasted about ten minutes daily for four weeks. Only the equal proportion is encoded."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector"
+  }
+}

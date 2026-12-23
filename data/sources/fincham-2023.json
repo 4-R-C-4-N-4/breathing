@@ -1,0 +1,22 @@
+{
+  "record": {
+    "id": "fincham-2023",
+    "kind": "paper",
+    "title": "Effect of coherent breathing on mental health and wellbeing: a randomised placebo-controlled trial",
+    "creators": [
+      "Guy W. Fincham",
+      "Clara Strauss",
+      "Kate Cavanagh"
+    ],
+    "edition": "Scientific Reports 13, 22141 (2023)",
+    "doi": "10.1038/s41598-023-49279-8",
+    "url": "https://www.nature.com/articles/s41598-023-49279-8",
+    "language": "en",
+    "accessed": "2026-12-23",
+    "rights": "Original summary and bibliographic facts only. No paper text or figures reproduced."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector"
+  }
+}

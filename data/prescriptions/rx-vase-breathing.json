@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "rx-vase-breathing",
+    "techniqueId": "tech-vase-breathing",
+    "patternId": null,
+    "passageId": "pass-vase-breathing",
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "timing": {
+      "kind": "unspecified"
+    },
+    "notes": "The vase is one component of a contemplative practice. This account is from a physiology paper, not a lineage manual or a standardized timing prescription.",
+    "unmappedReason": "Muscular engagement and visualization are material to the account and outside the phase vocabulary."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector"
+  }
+}

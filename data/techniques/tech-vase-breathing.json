@@ -1,0 +1,23 @@
+{
+  "record": {
+    "id": "tech-vase-breathing",
+    "names": [
+      {
+        "text": "G-tummo vase breathing",
+        "lang": "en",
+        "role": "preferred",
+        "editorialReason": "Combines the name of the practice with the authors’ term for its somatic component."
+      }
+    ],
+    "lineages": [
+      "tibetan-buddhist"
+    ],
+    "settings": [
+      "physiology-research"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector"
+  }
+}

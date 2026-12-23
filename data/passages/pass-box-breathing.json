@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "pass-box-breathing",
+    "sourceId": "balban-2023",
+    "locator": "STAR Methods · Description of breathing protocols · C, steps 1–5 and following instructions",
+    "summary": "The four sides represent an intake, a pause, an outward breath and a second pause. Each side was assigned the same length."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector"
+  }
+}

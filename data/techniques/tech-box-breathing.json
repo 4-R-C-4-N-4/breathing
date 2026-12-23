@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-box-breathing",
+    "names": [
+      {
+        "text": "Box breathing",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-box-breathing"
+      }
+    ],
+    "lineages": [],
+    "settings": [
+      "clinical"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector"
+  }
+}

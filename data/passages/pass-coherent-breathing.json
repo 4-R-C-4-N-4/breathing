@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "pass-coherent-breathing",
+    "sourceId": "fincham-2023",
+    "locator": "Methods · Intervention and Abstract",
+    "summary": "The study used audio to pace equal inward and outward breaths through the nose. The comparison group followed a faster rhythm with the same proportions."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector"
+  }
+}

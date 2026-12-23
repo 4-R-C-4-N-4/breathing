@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "pat-coherent-breathing",
+    "phases": [
+      {
+        "action": "inhale",
+        "route": "nose",
+        "sound": "unspecified"
+      },
+      {
+        "action": "exhale",
+        "route": "nose",
+        "sound": "unspecified"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector"
+  }
+}

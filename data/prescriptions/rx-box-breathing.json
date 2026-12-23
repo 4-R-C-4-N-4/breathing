@@ -1,0 +1,26 @@
+{
+  "record": {
+    "id": "rx-box-breathing",
+    "techniqueId": "tech-box-breathing",
+    "patternId": "pat-box-breathing",
+    "passageId": "pass-box-breathing",
+    "session": {
+      "duration": {
+        "value": 5,
+        "unit": "minute",
+        "passageId": "pass-box-breathing"
+      },
+      "repetitions": null
+    },
+    "timing": {
+      "kind": "variable",
+      "passageId": "pass-box-breathing",
+      "rule": "Equal parts (1:1:1:1). Exhalation-test bands in seconds: 0–20 corresponded to 3–4 seconds per side, 25–45 to 5–6, and 50–75+ to 8–10. No interpolation."
+    },
+    "notes": "Five minutes. Nasal breathing was preferred but not required. The protocol allowed a shorter count to avoid strain. The published lookup leaves gaps between bands."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector"
+  }
+}

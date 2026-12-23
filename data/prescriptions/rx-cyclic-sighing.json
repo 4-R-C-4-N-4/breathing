@@ -1,0 +1,24 @@
+{
+  "record": {
+    "id": "rx-cyclic-sighing",
+    "techniqueId": "tech-cyclic-sighing",
+    "patternId": "pat-cyclic-sighing",
+    "passageId": "pass-cyclic-sighing",
+    "session": {
+      "duration": {
+        "value": 5,
+        "unit": "minute",
+        "passageId": "pass-cyclic-sighing"
+      },
+      "repetitions": null
+    },
+    "timing": {
+      "kind": "unspecified"
+    },
+    "notes": "The five-minute protocol preferred two nasal intakes and a mouth exhalation. An all-nasal alternative was allowed. No fixed phase lengths were prescribed."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector"
+  }
+}

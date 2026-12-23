@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-cyclic-sighing",
+    "names": [
+      {
+        "text": "Cyclic sighing",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-cyclic-sighing"
+      }
+    ],
+    "lineages": [],
+    "settings": [
+      "clinical"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector"
+  }
+}
