@@ -1,6 +1,13 @@
 {
   "record": {
     "id": "pass-box-breathing",
+    "guruLinks": [
+      {
+        "url": "https://guru-ai.org/read/hinduism/yoga-sutras-book-02/050",
+        "label": "Yoga Sūtras II.50 · Charles Johnston on time and number (a parallel, not a source for this study)",
+        "relationship": "related"
+      }
+    ],
     "sourceId": "balban-2023",
     "locator": "STAR Methods · Description of breathing protocols · C, steps 1–5 and following instructions",
     "summary": "The four sides represent an intake, a pause, an outward breath and a second pause. Each side was assigned the same length."
