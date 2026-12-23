@@ -1,6 +1,8 @@
 {
   "techniqueId": "tech-labour-panting-crowning",
-  "for": ["pregnancy"],
+  "for": [
+    "pregnancy"
+  ],
   "summary": "Short, light pants to slow the birth as the baby's head crowns.",
   "steps": [
     "When told to stop pushing, open your mouth.",
@@ -8,12 +10,23 @@
     "Keep your breaths quick and shallow, not deep.",
     "Follow your midwife's pace until told to push again."
   ],
-  "rounds": 6,
   "stages": [
-    { "phases": [
-      { "do": "in", "seconds": 1, "via": "mouth" },
-      { "do": "out", "seconds": 1, "via": "mouth", "cue": "Pant" }
-    ] }
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 0.7,
+          "via": "mouth"
+        },
+        {
+          "do": "out",
+          "seconds": 0.7,
+          "via": "mouth",
+          "cue": "Pant"
+        }
+      ]
+    }
   ],
-  "note": "Your midwife will guide the exact pace of this live."
+  "note": "Follow your midwife’s pace on the day.",
+  "minutes": 1
 }

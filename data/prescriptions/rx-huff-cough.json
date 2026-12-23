@@ -2,7 +2,7 @@
   "record": {
     "id": "rx-huff-cough",
     "techniqueId": "tech-huff-cough",
-    "patternId": "pat-nose-in-audible-mouth-out",
+    "patternId": "pat-mantra-exhale",
     "passageId": "pass-leeds-huff",
     "timing": { "kind": "unspecified" },
     "session": { "duration": null, "repetitions": null },

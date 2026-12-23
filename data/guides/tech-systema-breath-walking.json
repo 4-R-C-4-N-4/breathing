@@ -2,26 +2,112 @@
   "techniqueId": "tech-systema-breath-walking",
   "summary": "Match your steps to your breath while walking, then slowly lengthen each breath. A Russian Systema drill.",
   "steps": [
-    "Walk at a normal, relaxed pace.",
-    "Breathe in fully over one step, then out fully over one step.",
-    "After a few rounds, stretch the in-breath and out-breath to two steps each, then three, building up gradually.",
-    "When you reach a comfortable peak, work back down to one step per breath."
+    "Walk at a relaxed pace.",
+    "Breathe in for one step and out for one step.",
+    "Stretch to two steps, then three, then four.",
+    "Work back down again."
   ],
-  "minutes": 6,
+  "minutes": 5,
   "stages": [
     {
+      "repeat": 4,
       "phases": [
         {
           "do": "in",
-          "seconds": 2,
+          "seconds": 0.7,
           "via": "nose",
-          "cue": "One step"
+          "cue": "1 step"
         },
         {
           "do": "out",
-          "seconds": 2,
+          "seconds": 0.7,
           "via": "mouth",
-          "cue": "One step"
+          "cue": "1 step"
+        }
+      ]
+    },
+    {
+      "repeat": 4,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 1.4,
+          "via": "nose",
+          "cue": "2 steps"
+        },
+        {
+          "do": "out",
+          "seconds": 1.4,
+          "via": "mouth",
+          "cue": "2 steps"
+        }
+      ]
+    },
+    {
+      "repeat": 4,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 2.0999999999999996,
+          "via": "nose",
+          "cue": "3 steps"
+        },
+        {
+          "do": "out",
+          "seconds": 2.0999999999999996,
+          "via": "mouth",
+          "cue": "3 steps"
+        }
+      ]
+    },
+    {
+      "repeat": 4,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 2.8,
+          "via": "nose",
+          "cue": "4 steps"
+        },
+        {
+          "do": "out",
+          "seconds": 2.8,
+          "via": "mouth",
+          "cue": "4 steps"
+        }
+      ]
+    },
+    {
+      "repeat": 4,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 2.0999999999999996,
+          "via": "nose",
+          "cue": "3 steps"
+        },
+        {
+          "do": "out",
+          "seconds": 2.0999999999999996,
+          "via": "mouth",
+          "cue": "3 steps"
+        }
+      ]
+    },
+    {
+      "repeat": 4,
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 1.4,
+          "via": "nose",
+          "cue": "2 steps"
+        },
+        {
+          "do": "out",
+          "seconds": 1.4,
+          "via": "mouth",
+          "cue": "2 steps"
         }
       ]
     }

@@ -1,7 +1,10 @@
 {
   "techniqueId": "tech-labour-breathing-between-contractions",
-  "for": ["pregnancy", "calm"],
-  "summary": "A deep cleansing breath to open and close each contraction, then rest.",
+  "for": [
+    "pregnancy",
+    "calm"
+  ],
+  "summary": "One deep cleansing breath, then let your body rest until the next contraction.",
   "steps": [
     "As a contraction starts, breathe in slowly and deeply through your nose.",
     "Breathe out fully through your mouth, letting your body relax.",
@@ -10,10 +13,23 @@
   ],
   "minutes": 5,
   "stages": [
-    { "phases": [
-      { "do": "in", "seconds": 4, "via": "nose" },
-      { "do": "out", "seconds": 4, "via": "mouth" },
-      { "do": "rest", "seconds": 30 }
-    ] }
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 4,
+          "via": "nose"
+        },
+        {
+          "do": "out",
+          "seconds": 4,
+          "via": "mouth"
+        },
+        {
+          "do": "rest",
+          "seconds": 30
+        }
+      ]
+    }
   ]
 }

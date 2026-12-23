@@ -1,12 +1,11 @@
 {
   "techniqueId": "tech-kundalini-one-minute-breath",
-  "summary": "One full breath a minute: 20 seconds in, 20 held, 20 out. Build up slowly.",
+  "summary": "A slow three-part breath you build up until one breath lasts a minute.",
   "steps": [
-    "Sit tall and get very comfortable.",
-    "Breathe in slowly for a count of 20, filling low then high.",
-    "Hold gently for a count of 20.",
-    "Breathe out slowly and evenly for a count of 20.",
-    "If 20 feels too long, start at 10 or 15 and build up over days."
+    "Sit tall and get comfortable.",
+    "Breathe in slowly for 10, filling low then high.",
+    "Hold gently for 10.",
+    "Breathe out evenly for 10."
   ],
   "minutes": 5,
   "stages": [
@@ -14,22 +13,22 @@
       "phases": [
         {
           "do": "in",
-          "seconds": 20,
+          "seconds": 10,
           "via": "nose"
         },
         {
           "do": "hold",
-          "seconds": 20
+          "seconds": 10
         },
         {
           "do": "out",
-          "seconds": 20,
+          "seconds": 10,
           "via": "nose"
         }
       ]
     }
   ],
-  "note": "Work up gradually from 10-10-10 or 15-15-15 toward the full 20-20-20 count.",
+  "note": "When this is easy, build up to 20 seconds for each part.",
   "for": [
     "calm",
     "focus"

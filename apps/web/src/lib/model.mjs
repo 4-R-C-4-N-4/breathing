@@ -167,7 +167,7 @@ export function namesForPattern(idx, patternId) {
 
 const FAMILIES = [
   { id: 'clinical', label: 'Clinical studies', slugs: ['clinical'] },
-  { id: 'hatha', label: 'Haṭha & classical yoga', slugs: ['hatha-yoga', 'yoga-darshana'] },
+  { id: 'hatha', label: 'Yoga & Indian traditions', slugs: ['hatha-yoga', 'yoga-darshana', 'tantra', 'sikh', 'jain'] },
   { id: 'buddhist', label: 'Buddhist', slugs: ['tibetan-buddhist', 'theravada-buddhist', 'zen-buddhist', 'chinese-buddhist', 'buddhist', 'bon'] },
   { id: 'taoist', label: 'Taoist & qigong', slugs: ['taoist', 'qigong'] },
   { id: 'birth', label: 'Pregnancy & birth', slugs: ['childbirth', 'midwifery'] },
@@ -175,9 +175,9 @@ const FAMILIES = [
   { id: 'martial', label: 'Martial arts', slugs: ['martial-arts', 'karate', 'aikido', 'systema'] },
   { id: 'performance', label: 'Voice, music & sport', slugs: ['singing', 'wind-music', 'throat-singing', 'sport', 'military'] },
   { id: 'therapy', label: 'Respiratory therapy', slugs: ['physiotherapy', 'respiratory-therapy'] },
-  { id: 'breathwork', label: 'Modern breathwork', slugs: ['breathwork'] },
+  { id: 'breathwork', label: 'Modern breathwork', slugs: ['breathwork', 'somatic-education'] },
   { id: 'world', label: 'World traditions', slugs: ['jewish', 'shinto', 'aboriginal-australian', 'inuit', 'hawaiian', 'andean', 'west-african', 'siberian', 'native-american', 'maori'] },
-  { id: 'christian', label: 'Eastern Christian', slugs: ['eastern-christian', 'hesychasm'] },
+  { id: 'christian', label: 'Christian', slugs: ['eastern-christian', 'hesychasm', 'catholic'] },
   { id: 'sufi', label: 'Sufi', slugs: ['sufi'] },
   { id: 'occult', label: 'Western occult', slugs: ['western-occult', 'thelema', 'golden-dawn'] },
   { id: 'modern', label: 'Modern yoga & New Thought', slugs: ['new-thought', 'modern-yoga'] },

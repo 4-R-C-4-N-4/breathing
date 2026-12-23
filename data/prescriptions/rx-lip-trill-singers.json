@@ -2,7 +2,7 @@
   "record": {
     "id": "rx-lip-trill-singers",
     "techniqueId": "tech-lip-trill-singers",
-    "patternId": "pat-nose-in-audible-mouth-out",
+    "patternId": "pat-mantra-exhale",
     "passageId": "pass-cuh-lip-trill-steps",
     "timing": { "kind": "variable", "rule": "Hold the lip trill on the out-breath for as long as it feels relaxed, stopping before running out of breath.", "passageId": "pass-cuh-lip-trill-steps" },
     "session": { "duration": null, "repetitions": { "value": 10, "unit": "round", "passageId": "pass-cuh-lip-trill-steps" } },

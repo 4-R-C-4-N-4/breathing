@@ -7,7 +7,7 @@
     "When you need to breathe, relax and inhale gently.",
     "Rest a few normal breaths, then repeat."
   ],
-  "rounds": 5,
+  "rounds": 4,
   "stages": [
     {
       "phases": [
@@ -23,6 +23,11 @@
         {
           "do": "in",
           "seconds": 4
+        },
+        {
+          "do": "rest",
+          "seconds": 15,
+          "cue": "Breathe normally"
         }
       ]
     }

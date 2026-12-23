@@ -2,7 +2,7 @@
   "record": {
     "id": "rx-straw-phonation",
     "techniqueId": "tech-straw-phonation",
-    "patternId": "pat-straw-phonation-exhale",
+    "patternId": "pat-chant-exhale",
     "passageId": "pass-titze-straw-method",
     "timing": {
       "kind": "unspecified"

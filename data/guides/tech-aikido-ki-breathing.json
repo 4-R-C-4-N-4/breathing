@@ -18,28 +18,27 @@
       "phases": [
         {
           "do": "out",
-          "seconds": 20,
+          "seconds": 10,
           "via": "mouth",
-          "cue": "Soft haaaa sound"
+          "cue": "Soft haaaa"
         },
         {
           "do": "rest",
-          "seconds": 5,
-          "cue": "Rest at One-Point"
+          "seconds": 3,
+          "cue": "Rest low"
         },
         {
           "do": "in",
-          "seconds": 20,
+          "seconds": 10,
           "via": "nose",
           "cue": "Fill quietly"
         },
         {
-          "do": "rest",
-          "seconds": 5,
-          "cue": "Rest at One-Point"
+          "do": "hold",
+          "seconds": 3
         }
       ]
     }
   ],
-  "note": "The 20-second lengths are a guideline, not a strict count; let your own breath set the pace."
+  "note": "When this is easy, build up to 20 seconds each way."
 }
