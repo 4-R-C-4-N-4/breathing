@@ -35,6 +35,8 @@ dist/breathmark.json        generated portable edition; never edited by hand
 
 ## Breathmark Data Format 0.1
 
+> The current format is [BDF 0.2](../format/0.2/README.md), which extends the model below. 0.1 stays frozen for existing editions.
+
 ### Identity and joins
 
 ```text
