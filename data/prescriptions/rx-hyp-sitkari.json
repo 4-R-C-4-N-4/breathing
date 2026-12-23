@@ -1,0 +1,20 @@
+{
+  "record": {
+    "id": "rx-hyp-sitkari",
+    "techniqueId": "tech-hyp-sitkari",
+    "patternId": "pat-hyp-sitkari",
+    "passageId": "pass-hyp-ii-54-56",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "The translation states the intake is not released through the mouth but does not name the release channel explicitly, so exhale route is left unspecified rather than inferred as nasal."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-2"
+  }
+}

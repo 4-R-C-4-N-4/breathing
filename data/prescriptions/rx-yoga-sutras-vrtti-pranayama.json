@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "rx-yoga-sutras-vrtti-pranayama",
+    "techniqueId": "tech-yoga-sutras-vrtti-pranayama",
+    "patternId": null,
+    "unmappedReason": "The sutras classify pranayama by where stillness occurs (external/after exhalation, internal/after inhalation, suppressed) and say it is regulated by place, time and number without ever stating what those values are, so no concrete inhale/exhale/retention sequence can be populated without inventing figures.",
+    "passageId": "pass-ys-ii-49-51",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "Sutra II.52 (not included here) states only that practice makes the covering of inner light dwindle; no numeric values appear anywhere in this group of sutras."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-2"
+  }
+}

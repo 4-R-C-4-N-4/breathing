@@ -1,0 +1,22 @@
+{
+  "record": {
+    "id": "rx-ghs-ujjayi",
+    "techniqueId": "tech-hyp-ujjayi",
+    "patternId": "pat-ghs-ujjayi-mouth-release",
+    "passageId": "pass-ghs-v-69-72",
+    "timing": {
+      "kind": "variable",
+      "rule": "Kumbhaka is held 'with all his might... unhindered'; no numeric duration or ratio is given.",
+      "passageId": "pass-ghs-v-69-72"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "Additional source account of the existing Ujjayi technique, recorded with its own new pattern because the Gheranda description (both-nostril intake, a partial release through the mouth, then Jalandhara and a sustained hold) differs materially from the existing pat-ujjayi sequence drawn from Hatha Yoga Pradipika II.51-53, which ends with a left-nostril exhale."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-2"
+  }
+}

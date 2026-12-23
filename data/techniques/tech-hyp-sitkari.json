@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-hyp-sitkari",
+    "names": [
+      {
+        "text": "Sītkārī",
+        "lang": "sa-Latn",
+        "role": "preferred",
+        "passageId": "pass-hyp-ii-54-56"
+      }
+    ],
+    "lineages": [
+      "hatha-yoga"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-2"
+  }
+}

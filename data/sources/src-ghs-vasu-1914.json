@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "src-ghs-vasu-1914",
+    "kind": "text",
+    "title": "The Gheranda Samhita",
+    "creators": [
+      "Gheranda"
+    ],
+    "translator": "Srisa Chandra Vasu",
+    "edition": "Srisa Chandra Vasu (trans.), 1914-15, Sri Satguru Publications (1979 reprint); archive.org scan transcription",
+    "language": "en",
+    "url": "https://archive.org/stream/Gheranda_Samhita/Gheranda%20samhita_djvu.txt",
+    "accessed": "2026-12-23",
+    "rights": "Bibliographic details and original summary only. Consult the linked scan for reuse terms.",
+    "doiReason": "Pre-modern translated text with no assigned DOI."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-2"
+  }
+}

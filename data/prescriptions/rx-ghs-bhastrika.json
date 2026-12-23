@@ -1,0 +1,24 @@
+{
+  "record": {
+    "id": "rx-ghs-bhastrika",
+    "techniqueId": "tech-hyp-bhastrika",
+    "patternId": "pat-ghs-bhastrika",
+    "passageId": "pass-ghs-v-75-77",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": {
+        "value": 3,
+        "unit": "round",
+        "passageId": "pass-ghs-v-75-77"
+      }
+    },
+    "notes": "Additional source account of the existing Bhastrika technique, recorded with its own new pattern because the Gheranda Samhita states a slow both-nostril intake followed by a quick, audible release, the reverse order and sound placement of the existing pat-bhastrika-bellows pattern drawn from Hatha Yoga Pradipika II.59-62. Each round is twenty rapid in-and-out cycles (recorded in this note, not as a second repetitions value, since the schema allows only one); the whole sequence of rounds followed by Kumbhaka is to be repeated three times."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-2"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-ghs-sahita",
+    "names": [
+      {
+        "text": "Sahita Kumbhaka",
+        "lang": "sa-Latn",
+        "role": "preferred",
+        "passageId": "pass-ghs-v-46-57"
+      }
+    ],
+    "lineages": [
+      "hatha-yoga"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-2"
+  }
+}

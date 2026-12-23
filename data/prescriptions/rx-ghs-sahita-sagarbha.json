@@ -1,0 +1,22 @@
+{
+  "record": {
+    "id": "rx-ghs-sahita-sagarbha",
+    "techniqueId": "tech-ghs-sahita",
+    "patternId": "pat-nadi-shodhana-full-round",
+    "passageId": "pass-ghs-v-46-57",
+    "timing": {
+      "kind": "ratio",
+      "values": [16, 64, 32, 16, 64, 32],
+      "passageIds": ["pass-ghs-v-46-57", "pass-ghs-v-46-57", "pass-ghs-v-46-57", "pass-ghs-v-46-57", "pass-ghs-v-46-57", "pass-ghs-v-46-57"]
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "Reuses the existing alternate-nostril full-round pattern: the Sagarbha method counts mantra repetitions (16/64/32) rather than seconds, but the stated proportion (1:4:2) matches that mechanical sequence exactly. The Nirgarbha variant uses the same proportion without the mantra, in three graded matra counts (12:48:24, 16:64:32 or 20:80:40, the last glossed by the translator as roughly seconds); not separately recorded here."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-2"
+  }
+}

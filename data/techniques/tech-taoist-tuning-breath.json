@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-taoist-tuning-breath",
+    "names": [
+      {
+        "text": "Turning the Light Around and Tuning the Breathing",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-golden-flower-ch4"
+      }
+    ],
+    "lineages": [
+      "taoist"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-2"
+  }
+}

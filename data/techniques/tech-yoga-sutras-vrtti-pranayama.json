@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-yoga-sutras-vrtti-pranayama",
+    "names": [
+      {
+        "text": "Prāṇāyāma (bāhya/ābhyantara/stambha-vṛtti)",
+        "lang": "sa-Latn",
+        "role": "preferred",
+        "passageId": "pass-ys-ii-49-51"
+      }
+    ],
+    "lineages": [
+      "yoga-darshana"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-2"
+  }
+}

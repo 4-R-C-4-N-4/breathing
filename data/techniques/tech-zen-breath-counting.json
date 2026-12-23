@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-zen-breath-counting",
+    "names": [
+      {
+        "text": "Counting the breath (sūsokukan)",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-three-pillars-counting"
+      }
+    ],
+    "lineages": [
+      "zen-buddhist"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-2"
+  }
+}

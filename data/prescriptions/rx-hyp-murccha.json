@@ -1,0 +1,20 @@
+{
+  "record": {
+    "id": "rx-hyp-murccha",
+    "techniqueId": "tech-hyp-murccha",
+    "patternId": "pat-hyp-murccha-swoon",
+    "passageId": "pass-hyp-ii-69",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "The verse names Jalandhara Bandha at the end of the intake and a slow release but gives no numeric hold length."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-2"
+  }
+}

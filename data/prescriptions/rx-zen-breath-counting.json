@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "rx-zen-breath-counting",
+    "techniqueId": "tech-zen-breath-counting",
+    "patternId": null,
+    "unmappedReason": "The instruction is to count the breath as it naturally occurs, with no route, ratio, sound or alteration of the breathing cycle described; this is an attentional practice on unmanipulated breath, not a mechanical sequence this vocabulary can represent.",
+    "passageId": "pass-three-pillars-counting",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "This passage covers the sitting (zazen) and walking (kinhin) forms together; Yasutani-roshi elsewhere assigns this practice specifically to students in the first of four classes of aspiration, contrasted with silently following the breath without counting."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-2"
+  }
+}

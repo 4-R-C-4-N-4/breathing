@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "rx-hyp-plavini",
+    "techniqueId": "tech-hyp-plavini",
+    "patternId": null,
+    "unmappedReason": "The verse describes a resulting buoyant, air-filled body rather than any inhale/exhale/retention sequence; there is no breath phase to place in this vocabulary.",
+    "passageId": "pass-hyp-ii-70",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "No mechanics beyond the resulting state are given in this translation."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-2"
+  }
+}

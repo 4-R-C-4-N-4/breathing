@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "rx-ghs-murccha",
+    "techniqueId": "tech-hyp-murccha",
+    "patternId": null,
+    "unmappedReason": "The passage says only that Kumbhaka is performed 'with comfort' before the gaze is fixed between the eyebrows; it does not independently describe an inhale, exhale or hold beyond referencing a Kumbhaka already established elsewhere in the text.",
+    "passageId": "pass-ghs-v-83",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "Additional source account of the existing Murccha technique (introduced in this round from Hatha Yoga Pradipika II.69). The Gheranda Samhita's verse 83 is far sparser than the HYP description and is left unmapped rather than borrowing the HYP mechanics."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-2"
+  }
+}

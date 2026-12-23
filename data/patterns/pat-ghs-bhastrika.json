@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "pat-ghs-bhastrika",
+    "phases": [
+      {
+        "action": "inhale",
+        "route": "nose",
+        "sound": "unspecified"
+      },
+      {
+        "action": "exhale",
+        "route": "nose",
+        "sound": "audible"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-2"
+  }
+}

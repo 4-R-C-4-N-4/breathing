@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-hyp-plavini",
+    "names": [
+      {
+        "text": "Plāvinī",
+        "lang": "sa-Latn",
+        "role": "preferred",
+        "passageId": "pass-hyp-ii-70"
+      }
+    ],
+    "lineages": [
+      "hatha-yoga"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-2"
+  }
+}

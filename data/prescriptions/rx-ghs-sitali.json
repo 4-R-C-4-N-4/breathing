@@ -1,0 +1,22 @@
+{
+  "record": {
+    "id": "rx-ghs-sitali",
+    "techniqueId": "tech-hyp-sitali",
+    "patternId": "pat-sitali",
+    "passageId": "pass-ghs-v-73-74",
+    "timing": {
+      "kind": "variable",
+      "rule": "Retained 'for a short time' after the intake; no numeric duration or ratio is given.",
+      "passageId": "pass-ghs-v-73-74"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "Additional source account of the existing Sitali technique: the Gheranda Samhita's mechanics (mouth intake, brief retention, release through both nostrils) match the existing pat-sitali pattern exactly, so no new pattern was created."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-2"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-anapanasati-sixteen-steps",
+    "names": [
+      {
+        "text": "Ānāpānasati (sixteen trainings)",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-mn118-steps"
+      }
+    ],
+    "lineages": [
+      "theravada-buddhist"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-2"
+  }
+}

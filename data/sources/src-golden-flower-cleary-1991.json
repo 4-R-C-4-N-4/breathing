@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "src-golden-flower-cleary-1991",
+    "kind": "text",
+    "title": "The Secret of the Golden Flower: The Classic Chinese Book of Life",
+    "creators": [
+      "Lu Dongbin (attributed)"
+    ],
+    "translator": "Thomas Cleary",
+    "edition": "Thomas Cleary (trans.), 1991, HarperOne (HarperCollins), 1st ed.",
+    "language": "en",
+    "url": "https://dn720005.ca.archive.org/0/items/the-secret-of-the-golden-flower/The%20Secret%20of%20the%20Golden%20Flower.pdf",
+    "accessed": "2026-12-23",
+    "rights": "Bibliographic details and original summary only. Consult the linked edition for reuse terms.",
+    "doiReason": "Modern trade translation of a pre-modern text; publisher assigns no DOI."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-2"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "src-mn118-thanissaro",
+    "kind": "text",
+    "title": "Anapanasati Sutta: Mindfulness of Breathing (Majjhima Nikaya 118)",
+    "creators": [
+      "Gautama Buddha (attributed, Pali Canon)"
+    ],
+    "translator": "Thanissaro Bhikkhu",
+    "edition": "Thanissaro Bhikkhu (trans.), 2006 revision, Access to Insight / dhammatalks.net transcription",
+    "language": "en",
+    "url": "https://www.dhammatalks.net/accesstoinsight/html/tipitaka/mn/mn.118.than.html",
+    "accessed": "2026-12-23",
+    "rights": "Bibliographic details and original summary only. Consult the linked edition for reuse terms (the translator releases many Access to Insight translations for free non-commercial redistribution).",
+    "doiReason": "Pre-modern translated canonical text with no assigned DOI."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-2"
+  }
+}

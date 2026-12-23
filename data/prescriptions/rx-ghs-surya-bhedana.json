@@ -1,0 +1,22 @@
+{
+  "record": {
+    "id": "rx-ghs-surya-bhedana",
+    "techniqueId": "tech-hyp-surya-bhedana",
+    "patternId": "pat-surya-bhedana",
+    "passageId": "pass-ghs-v-58-59-66-67",
+    "timing": {
+      "kind": "variable",
+      "rule": "Retention is held until perspiration appears at the nail tips and hair roots; no numeric duration or ratio is given.",
+      "passageId": "pass-ghs-v-58-59-66-67"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "Additional source account of the existing Surya Bhedana technique: the Gheranda Samhita's mechanics (inhale right nostril, retain, exhale left nostril, then repeat with intake always through the right) match the existing pat-surya-bhedana pattern exactly, so no new pattern was created."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-2"
+  }
+}

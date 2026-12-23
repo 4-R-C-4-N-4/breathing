@@ -1,0 +1,27 @@
+{
+  "record": {
+    "id": "tech-ghs-kevali",
+    "names": [
+      {
+        "text": "Kevalī Kumbhaka",
+        "lang": "sa-Latn",
+        "role": "preferred",
+        "passageId": "pass-ghs-v-84-96"
+      },
+      {
+        "text": "Kevala Kumbhaka",
+        "lang": "sa-Latn",
+        "role": "alias",
+        "passageId": "pass-ghs-v-84-96"
+      }
+    ],
+    "lineages": [
+      "hatha-yoga"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-2"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "src-ys-woods-1914",
+    "kind": "text",
+    "title": "The Yoga-System of Patanjali",
+    "creators": [
+      "Patanjali"
+    ],
+    "translator": "James Haughton Woods",
+    "edition": "James Haughton Woods (trans.), 1914, Harvard Oriental Series vol. 17, Harvard University Press; archive.org scan transcription",
+    "language": "en",
+    "url": "https://archive.org/stream/yogasystemofpata00wooduoft/yogasystemofpata00wooduoft_djvu.txt",
+    "accessed": "2026-12-23",
+    "rights": "Bibliographic details and original summary only. Consult the linked scan for reuse terms.",
+    "doiReason": "Pre-modern translated text with no assigned DOI."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-2"
+  }
+}

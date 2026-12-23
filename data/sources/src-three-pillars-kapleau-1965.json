@@ -1,0 +1,22 @@
+{
+  "record": {
+    "id": "src-three-pillars-kapleau-1965",
+    "kind": "text",
+    "title": "The Three Pillars of Zen: Teaching, Practice, and Enlightenment",
+    "creators": [
+      "Philip Kapleau (compiler/translator)",
+      "Hakuun Yasutani"
+    ],
+    "translator": "Philip Kapleau",
+    "edition": "Philip Kapleau (compiler, trans.), 1st ed., June 1965, John Weatherhill, Inc. (Weathermark edition)",
+    "language": "en",
+    "url": "https://merton.bellarmine.edu/files/original/2211dcbf232208e120f6a7e9faa768346bd4ed0c.pdf",
+    "accessed": "2026-12-23",
+    "rights": "Bibliographic details and original summary only. Consult the linked edition for reuse terms.",
+    "doiReason": "Mid-20th-century trade translation/compilation; publisher assigns no DOI."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-2"
+  }
+}

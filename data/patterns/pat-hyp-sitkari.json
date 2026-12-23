@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "pat-hyp-sitkari",
+    "phases": [
+      {
+        "action": "inhale",
+        "route": "mouth",
+        "sound": "audible"
+      },
+      {
+        "action": "exhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector-2"
+  }
+}
