@@ -1,0 +1,33 @@
+{
+  "record": {
+    "id": "tech-misogi-ibuki-breathing",
+    "names": [
+      {
+        "text": "Ibuki breathing",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-shirayama-ibuki"
+      },
+      {
+        "text": "息吹",
+        "lang": "en",
+        "role": "source-term",
+        "passageId": "pass-shirayama-ibuki"
+      },
+      {
+        "text": "Misogi ibuki",
+        "lang": "en",
+        "role": "alias",
+        "passageId": "pass-shirayama-ibuki"
+      }
+    ],
+    "lineages": [
+      "shinto"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

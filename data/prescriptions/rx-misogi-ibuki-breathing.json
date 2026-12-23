@@ -1,0 +1,31 @@
+{
+  "record": {
+    "id": "rx-misogi-ibuki-breathing",
+    "techniqueId": "tech-misogi-ibuki-breathing",
+    "patternId": "pat-ramacharaka-vocal-breath",
+    "passageId": "pass-shirayama-ibuki",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": {
+        "value": 3,
+        "unit": "cycle",
+        "passageId": "pass-shirayama-ibuki"
+      }
+    },
+    "notes": "No seconds are given for any phase; the hold lasts as long as it takes to lower the hands to the navel.",
+    "omissions": [
+      {
+        "kind": "movement",
+        "description": "Hands lower toward the knees, then rise overhead on the inhale, and lower again to the navel during the held breath and exhale.",
+        "passageId": "pass-shirayama-ibuki"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

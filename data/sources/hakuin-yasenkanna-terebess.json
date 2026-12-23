@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "hakuin-yasenkanna-terebess",
+    "kind": "text",
+    "title": "Yasenkanna (Idle Talk on a Night Boat) -- two translations compared",
+    "creators": [
+      "Hakuin Ekaku"
+    ],
+    "edition": "Terebess Asia Online, compiled PDF of translations by Norman Waddell and Trevor Leggett",
+    "language": "en",
+    "url": "https://terebess.hu/zen/Yasenkanna2.pdf",
+    "accessed": "2026-12-23",
+    "rights": "Freely hosted comparative PDF for study. Original summary only, with short identified quotations.",
+    "translator": "Norman Waddell and Trevor Leggett",
+    "doiReason": "Translated 18th-century Zen text, not a scholarly paper; no DOI exists."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

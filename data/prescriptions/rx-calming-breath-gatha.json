@@ -1,0 +1,25 @@
+{
+  "record": {
+    "id": "rx-calming-breath-gatha",
+    "techniqueId": "tech-calming-breath-gatha",
+    "patternId": "pat-hesychast-phrase-breath",
+    "passageId": "pass-plum-village-calming-gatha",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": {
+        "value": 4,
+        "unit": "breath",
+        "passageId": "pass-plum-village-calming-gatha"
+      }
+    },
+    "notes": "The breath is not given a route, sound or seconds; each of the four lines of the verse is matched to one natural inhale or exhale.",
+    "regulation": "observed"
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

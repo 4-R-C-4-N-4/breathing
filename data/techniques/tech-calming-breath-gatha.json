@@ -1,0 +1,27 @@
+{
+  "record": {
+    "id": "tech-calming-breath-gatha",
+    "names": [
+      {
+        "text": "Calming the breath gatha",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-plum-village-calming-gatha"
+      },
+      {
+        "text": "Kệ an trú hơi thở",
+        "lang": "en",
+        "role": "source-term",
+        "passageId": "pass-plum-village-calming-gatha"
+      }
+    ],
+    "lineages": [
+      "zen-buddhist"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "techniqueId": "tech-reverse-abdominal-breathing",
+  "for": [
+    "energy",
+    "focus"
+  ],
+  "summary": "Draw the belly in as you inhale, let it out as you exhale -- the Daoist reverse of normal breathing.",
+  "steps": [
+    "Stand or sit with hands resting lightly on your lower belly.",
+    "Breathe in through your nose while gently drawing your belly inward.",
+    "Breathe out through your nose while letting your belly push softly outward.",
+    "If this feels tense, pause and return to normal belly breathing for a while."
+  ],
+  "minutes": 5,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 4,
+          "via": "nose",
+          "cue": "Belly draws in"
+        },
+        {
+          "do": "out",
+          "seconds": 4,
+          "via": "nose",
+          "cue": "Belly pushes out"
+        }
+      ]
+    }
+  ],
+  "note": "Learn normal belly breathing first; stop if the lower belly feels tight and relax it with gentle massage."
+}

@@ -1,0 +1,43 @@
+{
+  "techniqueId": "tech-calming-breath-gatha",
+  "for": [
+    "calm",
+    "meditation"
+  ],
+  "summary": "Breathe in calming your body, breathe out smiling -- a short verse to say with the breath.",
+  "steps": [
+    "Sit or lie down comfortably.",
+    "Breathing in, silently say: 'I calm my body.'",
+    "Breathing out, silently say: 'I smile.'",
+    "Breathing in again, silently say: 'Dwelling in the present moment.'",
+    "Breathing out, silently say: 'I know this is a wonderful moment.'"
+  ],
+  "minutes": 5,
+  "natural": true,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 4,
+          "cue": "I calm my body"
+        },
+        {
+          "do": "out",
+          "seconds": 4,
+          "cue": "I smile"
+        },
+        {
+          "do": "in",
+          "seconds": 4,
+          "cue": "In this moment"
+        },
+        {
+          "do": "out",
+          "seconds": 4,
+          "cue": "Wonderful moment"
+        }
+      ]
+    }
+  ]
+}

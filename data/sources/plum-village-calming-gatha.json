@@ -1,0 +1,20 @@
+{
+  "record": {
+    "id": "plum-village-calming-gatha",
+    "kind": "text",
+    "title": "Calming the Breath Gatha",
+    "creators": [
+      "Thich Nhat Hanh"
+    ],
+    "edition": "Plum Village official practice app/website, Poetry section",
+    "language": "en",
+    "url": "https://web.plumvillage.app/item/calming-the-breath-gatha",
+    "accessed": "2026-12-23",
+    "rights": "Published by Plum Village, the monastic community founded by Thich Nhat Hanh. Verse quoted in full, as it is a short public teaching verse.",
+    "doiReason": "Short devotional verse on an official community website, not a scholarly paper; no DOI exists."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

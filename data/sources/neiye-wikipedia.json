@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "neiye-wikipedia",
+    "kind": "text",
+    "title": "Neiye",
+    "creators": [
+      "Harold D. Roth (translator, quoted)",
+      "Wikipedia contributors"
+    ],
+    "edition": "Wikipedia article, consulted 2026-12-23",
+    "language": "en",
+    "url": "https://en.wikipedia.org/wiki/Neiye",
+    "accessed": "2026-12-23",
+    "rights": "Original summary; quoted verse lines are Roth's published translation as cited by the article, used here only for locating the passage.",
+    "doiReason": "Encyclopedia article quoting a classical text in translation; no DOI exists."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

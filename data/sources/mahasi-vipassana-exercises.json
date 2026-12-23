@@ -1,0 +1,20 @@
+{
+  "record": {
+    "id": "mahasi-vipassana-exercises",
+    "kind": "text",
+    "title": "Practical Vipassana Meditation Exercises",
+    "creators": [
+      "Mahasi Sayadaw"
+    ],
+    "edition": "Buddhanet.net digital library edition",
+    "language": "en",
+    "url": "https://buddhanet.net/m_part3.htm",
+    "accessed": "2026-12-23",
+    "rights": "Published by Buddhanet, a nonprofit Buddhist education site, as a freely distributed Dhamma teaching. Short identified quotations only.",
+    "doiReason": "Traditional meditation manual freely distributed for Dhamma teaching; no DOI exists."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

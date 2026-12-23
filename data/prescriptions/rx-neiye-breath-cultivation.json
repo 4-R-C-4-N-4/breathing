@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "rx-neiye-breath-cultivation",
+    "techniqueId": "tech-neiye-breath-cultivation",
+    "patternId": null,
+    "passageId": "pass-neiye-verse-5-24",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "The verses describe a quality the breath settles into (regular, relaxed, expanded) rather than an instructed inhale/exhale sequence, so no pattern is mapped and no session length is given.",
+    "unmappedReason": "Neiye states an effect -- breath becomes regular and relaxed as the mind stills -- not a stepped sequence with airway or sound; the source gives no mechanics."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

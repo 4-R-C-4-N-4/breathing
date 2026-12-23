@@ -1,0 +1,28 @@
+{
+  "record": {
+    "id": "tech-tiantai-six-gates",
+    "names": [
+      {
+        "text": "Six gates to the sublime",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-zhiyi-six-gates-sequence"
+      },
+      {
+        "text": "Liu Miao Fa Men",
+        "lang": "en",
+        "role": "transliteration",
+        "passageId": "pass-zhiyi-six-gates-sequence"
+      }
+    ],
+    "lineages": [
+      "chinese-buddhist",
+      "taoist"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

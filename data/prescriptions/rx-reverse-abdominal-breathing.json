@@ -1,0 +1,27 @@
+{
+  "record": {
+    "id": "rx-reverse-abdominal-breathing",
+    "techniqueId": "tech-reverse-abdominal-breathing",
+    "patternId": "pat-coherent-breathing",
+    "passageId": "pass-yang-reverse-abdominal",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "The source gives no counts or seconds, only the directions of the abdomen and huiyin; practiced for as long as it stays comfortable.",
+    "omissions": [
+      {
+        "kind": "muscular",
+        "description": "Abdomen draws in and the huiyin (perineum) lifts on the inhale; abdomen pushes out and huiyin gently lowers on the exhale -- the reverse of normal abdominal breathing.",
+        "passageId": "pass-yang-reverse-abdominal"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

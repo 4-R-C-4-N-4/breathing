@@ -1,0 +1,29 @@
+{
+  "record": {
+    "id": "rx-aikido-ki-breathing",
+    "techniqueId": "tech-aikido-ki-breathing",
+    "patternId": "pat-ki-breathing",
+    "passageId": "pass-shifflett-ki-breathing-cycle",
+    "timing": {
+      "kind": "variable",
+      "rule": "Exhale about 20 seconds or more, rest 5 seconds, inhale about 20 seconds, rest 5 seconds, then repeat.",
+      "passageId": "pass-shifflett-ki-breathing-cycle"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "The 20-second figures are given as a guideline (\"or more\"), not a fixed count, so the timing is kept variable rather than converted to fixed seconds.",
+    "omissions": [
+      {
+        "kind": "other",
+        "description": "Attention stays fixed at the One-Point in the lower abdomen throughout both the breath and the two rests.",
+        "passageId": "pass-shifflett-ki-breathing-cycle"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

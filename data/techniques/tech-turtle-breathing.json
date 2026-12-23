@@ -1,0 +1,28 @@
+{
+  "record": {
+    "id": "tech-turtle-breathing",
+    "names": [
+      {
+        "text": "Turtle breathing",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-kali-turtle-breathing"
+      },
+      {
+        "text": "Gui Xi",
+        "lang": "en",
+        "role": "transliteration",
+        "passageId": "pass-kali-turtle-breathing"
+      }
+    ],
+    "lineages": [
+      "taoist",
+      "qigong"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

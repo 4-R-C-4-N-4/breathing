@@ -1,0 +1,31 @@
+{
+  "record": {
+    "id": "rx-zhan-zhuang-standing-breath",
+    "techniqueId": "tech-zhan-zhuang-standing-breath",
+    "patternId": "pat-coherent-breathing",
+    "passageId": "pass-whitetiger-zhan-zhuang-breath",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": {
+        "value": 5,
+        "unit": "minute",
+        "passageId": "pass-whitetiger-zhan-zhuang-breath"
+      },
+      "repetitions": null
+    },
+    "notes": "The source gives no seconds for inhale or exhale, only that the breath through the nose should be quiet and the belly should move with it; five slow breaths close the session, build time is suggested elsewhere in the article as minutes standing.",
+    "omissions": [
+      {
+        "kind": "muscular",
+        "description": "Belly gently expands on the inhale and softens on the exhale while standing in the rounded-arm posture.",
+        "passageId": "pass-whitetiger-zhan-zhuang-breath"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

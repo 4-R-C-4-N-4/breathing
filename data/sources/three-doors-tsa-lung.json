@@ -1,0 +1,20 @@
+{
+  "record": {
+    "id": "three-doors-tsa-lung",
+    "kind": "text",
+    "title": "Tsa Lung -- The Basics: The Five Tsa Lung Exercises, Brief Instructions",
+    "creators": [
+      "The Three Doors Academy (teachings of Tenzin Wangyal Rinpoche)"
+    ],
+    "edition": "The Three Doors Academy, handout, rev. 10/28/2019",
+    "language": "en",
+    "url": "https://the3doors.org/wp-content/uploads/2019/10/Tsa-Lung-brief-instructions-FINAL-10.28.2019.pdf",
+    "accessed": "2026-12-23",
+    "rights": "Published by The Three Doors Academy (Bon lineage) as a student handout. Original summary only, with short identified quotations.",
+    "doiReason": "Instructional lineage handout, not a scholarly paper; no DOI exists."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

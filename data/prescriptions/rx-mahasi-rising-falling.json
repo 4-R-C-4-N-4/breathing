@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "rx-mahasi-rising-falling",
+    "techniqueId": "tech-mahasi-rising-falling",
+    "patternId": null,
+    "passageId": "pass-mahasi-rising-falling",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "The breath is watched exactly as it happens, with no instructed airway, sound or count; only the mental label 'rising'/'falling' is added.",
+    "unmappedReason": "The source has the meditator watch the breath's natural rise and fall rather than follow an instructed inhale/exhale sequence; no route or sound is stated to map."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

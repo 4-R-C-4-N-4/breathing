@@ -1,0 +1,31 @@
+{
+  "techniqueId": "tech-hakuin-naikan-breathing",
+  "for": [
+    "calm",
+    "sleep"
+  ],
+  "summary": "Lie down and let the breath settle low into the belly, gathering warmth at the tanden.",
+  "steps": [
+    "Lie on your back with your legs stretched out comfortably.",
+    "Let your breath sink low into your belly without forcing it.",
+    "Rest your attention at your lower belly, your tanden, as your true centre.",
+    "Simply stay with the breath there as the body quiets."
+  ],
+  "minutes": 10,
+  "natural": true,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 4
+        },
+        {
+          "do": "out",
+          "seconds": 4
+        }
+      ]
+    }
+  ],
+  "note": "Hakuin's own account pairs this with imagining warmth gathering at the tanden; let that image arise gently rather than forcing it."
+}

@@ -1,0 +1,20 @@
+{
+  "record": {
+    "id": "shirayama-misogi-mlit",
+    "kind": "text",
+    "title": "Shirayama-Hime Shrine: Misogi Experience Etiquette (multilingual tourism content)",
+    "creators": [
+      "Ministry of Land, Infrastructure, Transport and Tourism, Japan"
+    ],
+    "edition": "Multilingual Regional Tourism Resource Database, content ID 086-015, English translation",
+    "language": "en",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02340.html",
+    "accessed": "2026-12-23",
+    "rights": "Published by a Japanese government multilingual tourism database for public visitor use. Original summary only.",
+    "doiReason": "Government visitor-guidance page, not a scholarly paper; no DOI exists."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

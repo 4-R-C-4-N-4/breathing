@@ -1,0 +1,33 @@
+{
+  "record": {
+    "id": "tech-neiye-breath-cultivation",
+    "names": [
+      {
+        "text": "Neiye breath cultivation",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-neiye-verse-5-24"
+      },
+      {
+        "text": "Neiye",
+        "lang": "en",
+        "role": "transliteration",
+        "passageId": "pass-neiye-verse-5-24"
+      },
+      {
+        "text": "Inward Training",
+        "lang": "en",
+        "role": "translation",
+        "passageId": "pass-neiye-verse-5-24"
+      }
+    ],
+    "lineages": [
+      "taoist"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

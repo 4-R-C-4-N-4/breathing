@@ -1,0 +1,20 @@
+{
+  "record": {
+    "id": "kali-turtle-breathing",
+    "kind": "text",
+    "title": "Turtle Breathing Qigong",
+    "creators": [
+      "Rebecca Kali"
+    ],
+    "edition": "Dao of Well Being, PDF handout (c. 2011)",
+    "language": "en",
+    "url": "https://www.qigongchinatrip.com/Turtle_Breathing_Qigong.pdf",
+    "accessed": "2026-12-23",
+    "rights": "Copyright Rebecca Kali / Dao of Well Being. Original summary only, no text reproduced.",
+    "doiReason": "Instructional handout, not a scholarly paper; no DOI exists."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

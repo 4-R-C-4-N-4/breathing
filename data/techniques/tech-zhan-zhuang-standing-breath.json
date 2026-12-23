@@ -1,0 +1,34 @@
+{
+  "record": {
+    "id": "tech-zhan-zhuang-standing-breath",
+    "names": [
+      {
+        "text": "Zhan zhuang standing breath",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-whitetiger-zhan-zhuang-breath"
+      },
+      {
+        "text": "Zhan Zhuang",
+        "lang": "en",
+        "role": "transliteration",
+        "passageId": "pass-whitetiger-zhan-zhuang-breath"
+      },
+      {
+        "text": "Standing like a tree",
+        "lang": "en",
+        "role": "alias",
+        "passageId": "pass-whitetiger-zhan-zhuang-breath"
+      }
+    ],
+    "lineages": [
+      "qigong",
+      "taoist"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

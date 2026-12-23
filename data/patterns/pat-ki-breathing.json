@@ -1,0 +1,31 @@
+{
+  "record": {
+    "id": "pat-ki-breathing",
+    "phases": [
+      {
+        "action": "exhale",
+        "route": "mouth",
+        "sound": "audible"
+      },
+      {
+        "action": "hold-after-exhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      },
+      {
+        "action": "inhale",
+        "route": "nose",
+        "sound": "silent"
+      },
+      {
+        "action": "hold-after-inhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

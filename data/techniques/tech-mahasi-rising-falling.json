@@ -1,0 +1,27 @@
+{
+  "record": {
+    "id": "tech-mahasi-rising-falling",
+    "names": [
+      {
+        "text": "Rising and falling of the abdomen",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-mahasi-rising-falling"
+      },
+      {
+        "text": "Anapanasati (abdomen-based)",
+        "lang": "en",
+        "role": "alias",
+        "passageId": "pass-mahasi-rising-falling"
+      }
+    ],
+    "lineages": [
+      "theravada-buddhist"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

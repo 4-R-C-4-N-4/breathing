@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "rx-hakuin-naikan-breathing",
+    "techniqueId": "tech-hakuin-naikan-breathing",
+    "patternId": null,
+    "passageId": "pass-hakuin-naikan-breath",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "The text describes where the breath is felt to originate and travel internally, not an airway, sound or count, so no pattern is mapped.",
+    "unmappedReason": "Hakuyu's teaching describes the breath's internal path through the organs rather than giving an inhale/exhale sequence with stated route or sound."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

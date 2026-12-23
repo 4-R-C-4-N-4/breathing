@@ -1,0 +1,20 @@
+{
+  "record": {
+    "id": "yang-breathing-tai-chi",
+    "kind": "text",
+    "title": "Breathing Exercises for Tai Chi",
+    "creators": [
+      "Yang Jwing-Ming"
+    ],
+    "edition": "YMAA Qigong Articles, article page",
+    "language": "en",
+    "url": "https://ymaa.com/articles/breathing-exercises-for-tai-chi",
+    "accessed": "2026-12-23",
+    "rights": "YMAA official article. Short original summary only, no text reproduced.",
+    "doiReason": "Instructional web article, not a scholarly paper; no DOI exists."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

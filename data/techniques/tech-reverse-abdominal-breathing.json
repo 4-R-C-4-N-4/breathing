@@ -1,0 +1,34 @@
+{
+  "record": {
+    "id": "tech-reverse-abdominal-breathing",
+    "names": [
+      {
+        "text": "Reverse abdominal breathing",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-yang-reverse-abdominal"
+      },
+      {
+        "text": "Fan Fu Hu Xi",
+        "lang": "en",
+        "role": "transliteration",
+        "passageId": "pass-yang-reverse-abdominal"
+      },
+      {
+        "text": "Daoist breathing",
+        "lang": "en",
+        "role": "alias",
+        "passageId": "pass-yang-reverse-abdominal"
+      }
+    ],
+    "lineages": [
+      "taoist",
+      "qigong"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "record": {
+    "id": "tech-tsa-lung-five-breaths",
+    "names": [
+      {
+        "text": "Tsa lung breathing",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-three-doors-tsa-lung-breath"
+      },
+      {
+        "text": "རྩ་རླུང་",
+        "lang": "en",
+        "role": "source-term",
+        "passageId": "pass-three-doors-tsa-lung-breath"
+      },
+      {
+        "text": "Tsa lung trul khor",
+        "lang": "en",
+        "role": "alias",
+        "passageId": "pass-three-doors-tsa-lung-breath"
+      }
+    ],
+    "lineages": [
+      "tibetan-buddhist",
+      "bon"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

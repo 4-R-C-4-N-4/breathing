@@ -1,0 +1,27 @@
+{
+  "record": {
+    "id": "tech-hakuin-naikan-breathing",
+    "names": [
+      {
+        "text": "Naikan introspective breathing",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-hakuin-naikan-breath"
+      },
+      {
+        "text": "内観",
+        "lang": "en",
+        "role": "source-term",
+        "passageId": "pass-hakuin-naikan-breath"
+      }
+    ],
+    "lineages": [
+      "zen-buddhist"
+    ],
+    "settings": []
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

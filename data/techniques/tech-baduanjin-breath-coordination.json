@@ -1,0 +1,35 @@
+{
+  "record": {
+    "id": "tech-baduanjin-breath-coordination",
+    "names": [
+      {
+        "text": "Baduanjin breath coordination",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-baduanjin-breath-coordination"
+      },
+      {
+        "text": "Ba Duan Jin",
+        "lang": "en",
+        "role": "transliteration",
+        "passageId": "pass-baduanjin-breath-coordination"
+      },
+      {
+        "text": "Eight Pieces of Brocade",
+        "lang": "en",
+        "role": "translation",
+        "passageId": "pass-baduanjin-breath-coordination"
+      }
+    ],
+    "lineages": [
+      "qigong"
+    ],
+    "settings": [
+      "clinical"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

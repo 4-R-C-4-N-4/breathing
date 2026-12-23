@@ -1,0 +1,31 @@
+{
+  "record": {
+    "id": "rx-turtle-breathing",
+    "techniqueId": "tech-turtle-breathing",
+    "patternId": "pat-hesychast-phrase-breath",
+    "passageId": "pass-kali-turtle-breathing",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": null,
+      "repetitions": {
+        "value": 3,
+        "unit": "cycle",
+        "passageId": "pass-kali-turtle-breathing"
+      }
+    },
+    "notes": "No seconds are given; the source only asks for the breath to be slow enough that it is silent, matched to the curl of the spine.",
+    "omissions": [
+      {
+        "kind": "movement",
+        "description": "Exhale while curling the spine forward one vertebra at a time, chin tucked first; inhale while uncurling back to upright.",
+        "passageId": "pass-kali-turtle-breathing"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "collector-eastasia"
+  }
+}

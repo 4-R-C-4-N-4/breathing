@@ -1,0 +1,39 @@
+{
+  "techniqueId": "tech-misogi-ibuki-breathing",
+  "for": [
+    "energy",
+    "focus"
+  ],
+  "summary": "Three rounds of in through the nose, hold, and out through the mouth -- a Shinto purification breath.",
+  "steps": [
+    "Stand with your feet apart, hands lowered near your knees.",
+    "Breathe in through your nose as you raise your arms overhead.",
+    "Hold the breath briefly as you lower your hands toward your navel.",
+    "Breathe out through your mouth, slowly and deliberately, as your hands finish lowering.",
+    "Repeat three times."
+  ],
+  "rounds": 3,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 4,
+          "via": "nose",
+          "cue": "Raise arms overhead"
+        },
+        {
+          "do": "hold",
+          "seconds": 2,
+          "cue": "Lower hands slowly"
+        },
+        {
+          "do": "out",
+          "seconds": 6,
+          "via": "mouth",
+          "cue": "Breathe out, settle"
+        }
+      ]
+    }
+  ]
+}

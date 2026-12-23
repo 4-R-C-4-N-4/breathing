@@ -1,0 +1,32 @@
+{
+  "techniqueId": "tech-tiantai-six-gates",
+  "for": [
+    "meditation",
+    "focus"
+  ],
+  "summary": "Count ten breaths, then simply follow them -- the first two of Zhiyi's six gates.",
+  "steps": [
+    "Sit comfortably and let the breath settle into an easy rhythm.",
+    "Silently count each full breath from one up to ten, then start again at one.",
+    "When counting feels unnecessary, drop it and just follow the breath coming and going.",
+    "If the mind wanders, come back to counting for a while."
+  ],
+  "minutes": 10,
+  "natural": true,
+  "count": 10,
+  "stages": [
+    {
+      "phases": [
+        {
+          "do": "in",
+          "seconds": 4
+        },
+        {
+          "do": "out",
+          "seconds": 4
+        }
+      ]
+    }
+  ],
+  "note": "This is the first two of Zhiyi's six gates; later stages (stilling, contemplating, turning, purifying) build on this once counting feels effortless."
+}
