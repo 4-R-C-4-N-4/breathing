@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "pass-vierra-478-protocol",
+    "sourceId": "vierra-2022",
+    "locator": "Methods · 2.2 Study protocol",
+    "summary": "Participants practiced 4-7-8 breathing control for six cycles per set across three sets, each set separated by one minute of normal breathing. The source names each phase's inhale, hold and exhale counts as 4, 7 and 8 but states no unit of time for the count."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

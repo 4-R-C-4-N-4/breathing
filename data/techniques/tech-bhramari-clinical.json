@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-bhramari-clinical",
+    "names": [
+      {
+        "text": "Bhramari pranayama",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-kuppusamy-protocol"
+      }
+    ],
+    "lineages": [],
+    "settings": [
+      "clinical"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

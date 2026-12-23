@@ -1,0 +1,18 @@
+{
+  "record": {
+    "id": "find-come-migraine-frequency",
+    "prescriptionId": "rx-anb-clinical",
+    "passageId": "pass-come-result",
+    "population": "Adults aged 18-50 with diagnosed migraine, intervention group (randomized)",
+    "sampleSize": 43,
+    "comparator": "Usual care, no breathing instruction",
+    "outcome": "Migraine attack frequency and MIDAS disability score",
+    "timepoint": "Three months after starting the intervention",
+    "result": "Median migraine attack frequency was lower in the intervention group than control after three months (12 vs 17, p=0.002) and MIDAS score was lower (27.34 vs 33.96, p=0.003); attack severity fell in both groups with no significant between-group difference (p=0.074).",
+    "limitations": "Open-label design with no sham or blinding; self-reported diary-based outcomes; the exact breathing mechanics taught to participants are not described in the available text."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

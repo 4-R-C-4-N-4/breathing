@@ -1,0 +1,18 @@
+{
+  "record": {
+    "id": "find-hyperventilation-positive-affect-ns",
+    "prescriptionId": "rx-cyclic-hyperventilation",
+    "passageId": "pass-balban-sighing-affect",
+    "population": "Adults recruited remotely during COVID-19, randomized online (per-arm n given in Figure 4 legend: cyclic hyperventilation with retention n=32)",
+    "sampleSize": 32,
+    "comparator": "Mindfulness meditation (equivalent daily duration)",
+    "outcome": "Daily positive affect (PANAS)",
+    "timepoint": "Across 28 days of daily practice",
+    "result": "Cyclic hyperventilation with retention had a numerically higher daily increase in positive affect than mindfulness meditation, but the mixed-effects comparison was not statistically significant.",
+    "limitations": "Small per-arm sample limits power to detect an arm-specific difference; a non-significant result is not evidence of equivalence."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "record": {
+    "id": "tech-resonance-breathing",
+    "names": [
+      {
+        "text": "Resonance breathing",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-chaitanya-protocol"
+      }
+    ],
+    "lineages": [],
+    "settings": [
+      "clinical",
+      "physiology-research"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

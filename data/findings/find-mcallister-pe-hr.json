@@ -1,0 +1,18 @@
+{
+  "record": {
+    "id": "find-mcallister-pe-hr",
+    "prescriptionId": "rx-prolonged-exhalation",
+    "passageId": "pass-mcallister-result",
+    "population": "Healthy adults completing a virtual Trier Social Stress Test, prolonged-exhalation group (randomized)",
+    "sampleSize": 22,
+    "comparator": "Normal breathing before the stress test",
+    "outcome": "Post-stressor heart rate, state anxiety and salivary alpha-amylase",
+    "timepoint": "Immediately after the virtual stress test",
+    "result": "Prolonged exhalation attenuated the post-stressor rise in heart rate, state anxiety and salivary alpha-amylase compared with normal breathing; heart rate variability, cortisol and cognitive performance did not differ significantly across conditions.",
+    "limitations": "Single acute-stress exposure in a laboratory/virtual setting, not a sustained-practice trial; the paper reports box breathing produced a similarly sized effect, so this result does not show prolonged exhalation is superior to box breathing."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

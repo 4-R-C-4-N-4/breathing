@@ -1,0 +1,28 @@
+{
+  "record": {
+    "id": "rx-bhramari-clinical",
+    "techniqueId": "tech-bhramari-clinical",
+    "patternId": "pat-bhramari-humming-exhale",
+    "passageId": "pass-kuppusamy-protocol",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "session": {
+      "duration": {
+        "value": 45,
+        "unit": "minute",
+        "passageId": "pass-kuppusamy-protocol"
+      },
+      "repetitions": {
+        "value": 5,
+        "unit": "cycle",
+        "passageId": "pass-kuppusamy-protocol"
+      }
+    },
+    "notes": "A single session of 5 cycles over 45 minutes; the paper names the exhale as a humming sound but gives no seconds-based count for either phase."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

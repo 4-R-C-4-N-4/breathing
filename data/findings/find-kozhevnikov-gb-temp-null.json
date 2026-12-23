@@ -1,0 +1,18 @@
+{
+  "record": {
+    "id": "find-kozhevnikov-gb-temp-null",
+    "prescriptionId": "rx-vase-breathing",
+    "passageId": "pass-kozhevnikov-gb-temp",
+    "population": "Experienced g-tummo meditators recruited from Tibetan monasteries (Study 1)",
+    "sampleSize": 4,
+    "comparator": null,
+    "outcome": "Core (axillary) body temperature at end of practice vs. start of day",
+    "timepoint": "End of Baseline and Meditation Gentle Breath",
+    "result": "No elevation in core body temperature was observed for either the Gentle Breath baseline or the Gentle Breath meditation; final average temperature was 36.42 degrees C (SD 0.14), within the normal range.",
+    "limitations": "Uncontrolled within-subject observation with no comparison group; consistent with practitioners' own account that Gentle Breath maintains rather than raises heat, but the sample is only four meditators."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

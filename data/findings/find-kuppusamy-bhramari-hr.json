@@ -1,0 +1,18 @@
+{
+  "record": {
+    "id": "find-kuppusamy-bhramari-hr",
+    "prescriptionId": "rx-bhramari-clinical",
+    "passageId": "pass-kuppusamy-result",
+    "population": "Healthy adolescents, Bhramari Pranayama group (randomized)",
+    "sampleSize": 30,
+    "comparator": "Normal breathing, no pranayama (control group)",
+    "outcome": "Heart rate and derived blood-pressure indices (pulse pressure, mean arterial pressure, rate pressure product, double product)",
+    "timepoint": "Immediately after the single practice session",
+    "result": "Heart rate fell significantly after Bhramari practice (p=0.001) compared with its own pre-practice value and with the control group; pulse pressure, mean arterial pressure, rate pressure product and double product also fell significantly in the Bhramari group.",
+    "limitations": "Single immediate-effect session in adolescents, not a sustained-practice trial; sex ratio in the sample (38 males, 22 females) was not balanced; no blinding was possible for a breathing exercise."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

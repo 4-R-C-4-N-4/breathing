@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "pass-vagedes-protocol",
+    "sourceId": "vagedes-2024",
+    "locator": "Methods · Buteyko Group (BG) intervention",
+    "summary": "The Buteyko course taught deliberate hypoventilation exercises and extended breath-holds after a normal exhalation (the control pause), repeated during a five-day group course and twice daily at home for 20 minutes over three months. The paper describes a breath-hold maneuver and reduced-volume breathing, not a timed inhale-exhale cycle."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-pursed-lip-breathing",
+    "names": [
+      {
+        "text": "Pursed-lip breathing",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-ceyhan-protocol"
+      }
+    ],
+    "lineages": [],
+    "settings": [
+      "clinical"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

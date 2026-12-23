@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-anb-clinical",
+    "names": [
+      {
+        "text": "Alternate nostril breathing",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-come-protocol"
+      }
+    ],
+    "lineages": [],
+    "settings": [
+      "clinical"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-478-breathing",
+    "names": [
+      {
+        "text": "4-7-8 breathing",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-vierra-478-protocol"
+      }
+    ],
+    "lineages": [],
+    "settings": [
+      "clinical"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "record": {
+    "id": "find-kozhevnikov-mfb-temp",
+    "prescriptionId": "rx-vase-breathing",
+    "passageId": "pass-kozhevnikov-mfb-temp",
+    "population": "Experienced g-tummo meditators recruited from Tibetan monasteries (Study 1)",
+    "sampleSize": 6,
+    "comparator": null,
+    "outcome": "Core (axillary) body temperature at end of practice vs. start of day",
+    "timepoint": "End of Meditation Forceful Breath (with visualization)",
+    "result": "Average core temperature reached 37.6 degrees C (SD 0.52), significantly above normal axillary temperature (one-sample t(5)=4.77, p=.005); maximum individual increase was 2.2 degrees C.",
+    "limitations": "Uncontrolled within-subject observation with no comparison group; very small sample of six meditators who completed this condition; improvement from baseline is not evidence against a comparator."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

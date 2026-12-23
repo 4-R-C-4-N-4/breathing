@@ -1,0 +1,22 @@
+{
+  "record": {
+    "id": "vierra-2022",
+    "kind": "paper",
+    "title": "Effects of sleep deprivation and 4-7-8 breathing control on heart rate variability, blood pressure, blood glucose, and endothelial function in healthy young adults",
+    "creators": [
+      "Jaruwan Vierra",
+      "Orachorn Boonla",
+      "Piyapong Prasertsri"
+    ],
+    "edition": "Physiological Reports 10(13), e15389 (2022)",
+    "doi": "10.14814/phy2.15389",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9277512/",
+    "language": "en",
+    "accessed": "2026-12-23",
+    "rights": "Original summary and bibliographic facts only. No paper text or figures reproduced."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

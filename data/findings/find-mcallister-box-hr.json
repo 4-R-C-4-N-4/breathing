@@ -1,0 +1,18 @@
+{
+  "record": {
+    "id": "find-mcallister-box-hr",
+    "prescriptionId": "rx-box-breathing-tsst",
+    "passageId": "pass-mcallister-result",
+    "population": "Healthy adults completing a virtual Trier Social Stress Test, box-breathing group (randomized)",
+    "sampleSize": 22,
+    "comparator": "Normal breathing before the stress test",
+    "outcome": "Post-stressor heart rate, state anxiety and salivary alpha-amylase",
+    "timepoint": "Immediately after the virtual stress test",
+    "result": "Box breathing (4-second phases) attenuated the post-stressor rise in heart rate, state anxiety and salivary alpha-amylase compared with normal breathing; heart rate variability, cortisol and cognitive performance did not differ significantly across conditions.",
+    "limitations": "Single acute-stress exposure in a laboratory/virtual setting, not a sustained-practice trial; comparable in effect size to the prolonged-exhalation arm in the same study, so this does not show box breathing is superior."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

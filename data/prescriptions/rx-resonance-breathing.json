@@ -1,0 +1,26 @@
+{
+  "record": {
+    "id": "rx-resonance-breathing",
+    "techniqueId": "tech-resonance-breathing",
+    "patternId": "pat-hesychast-phrase-breath",
+    "passageId": "pass-chaitanya-protocol",
+    "timing": {
+      "kind": "variable",
+      "rule": "Paced to each participant's individually determined resonance frequency, found to be 6 to 6.5 breaths per minute in this sample; no inhale:exhale split is reported.",
+      "passageId": "pass-chaitanya-protocol"
+    },
+    "session": {
+      "duration": {
+        "value": 20,
+        "unit": "minute",
+        "passageId": "pass-chaitanya-protocol"
+      },
+      "repetitions": null
+    },
+    "notes": "Daily supervised and home practice for four weeks after four weeks of training sessions. Reuses the existing two-phase unspecified-route pattern; this says nothing about a shared lineage with the Hesychast practice."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

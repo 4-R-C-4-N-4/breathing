@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "pat-bhramari-humming-exhale",
+    "phases": [
+      {
+        "action": "inhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      },
+      {
+        "action": "exhale",
+        "route": "unspecified",
+        "sound": "hum"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

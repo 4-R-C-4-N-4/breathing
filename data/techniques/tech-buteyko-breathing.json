@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-buteyko-breathing",
+    "names": [
+      {
+        "text": "Buteyko breathing technique",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-vagedes-protocol"
+      }
+    ],
+    "lineages": [],
+    "settings": [
+      "clinical"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

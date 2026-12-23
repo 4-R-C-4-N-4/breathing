@@ -1,0 +1,18 @@
+{
+  "record": {
+    "id": "find-sighing-resprate",
+    "prescriptionId": "rx-cyclic-sighing",
+    "passageId": "pass-balban-resprate",
+    "population": "Adults recruited remotely during COVID-19, randomized online (per-arm n given in Figure 4 legend: cyclic sighing n=27)",
+    "sampleSize": 27,
+    "comparator": "Mindfulness meditation (equivalent daily duration)",
+    "outcome": "Slope of daily respiratory rate (wearable-derived)",
+    "timepoint": "Across 28 days of daily practice",
+    "result": "Cyclic sighing's respiratory-rate slope fell significantly more than mindfulness meditation's (p<0.05, Mann-Whitney U); this was the only breathwork arm to differ significantly from mindfulness meditation on this measure.",
+    "limitations": "Respiratory rate is from a consumer wearable strap, not a laboratory-grade sensor; remote delivery limited control over how precisely participants followed instructions."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

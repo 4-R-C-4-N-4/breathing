@@ -1,0 +1,32 @@
+{
+  "record": {
+    "id": "rx-prolonged-exhalation",
+    "techniqueId": "tech-prolonged-exhalation",
+    "patternId": "pat-pursed-lip-breathing",
+    "passageId": "pass-mcallister-pe-protocol",
+    "timing": {
+      "kind": "fixed-ms",
+      "values": [
+        3000,
+        6000
+      ],
+      "passageIds": [
+        "pass-mcallister-pe-protocol",
+        "pass-mcallister-pe-protocol"
+      ]
+    },
+    "session": {
+      "duration": {
+        "value": 5,
+        "unit": "minute",
+        "passageId": "pass-mcallister-pe-protocol"
+      },
+      "repetitions": null
+    },
+    "notes": "A single prompted breath repeated once every 30 seconds for 5 minutes, with normal breathing in between prompts."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

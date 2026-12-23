@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "tech-prolonged-exhalation",
+    "names": [
+      {
+        "text": "Prolonged exhalation breath",
+        "lang": "en",
+        "role": "preferred",
+        "passageId": "pass-mcallister-pe-protocol"
+      }
+    ],
+    "lineages": [],
+    "settings": [
+      "clinical"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

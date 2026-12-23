@@ -1,0 +1,18 @@
+{
+  "record": {
+    "id": "find-chaitanya-hrv",
+    "prescriptionId": "rx-resonance-breathing",
+    "passageId": "pass-chaitanya-result",
+    "population": "Young adult men aged 18-30 (resonance-breathing group, randomized)",
+    "sampleSize": 25,
+    "comparator": "No-intervention control group (normal breathing)",
+    "outcome": "Heart rate variability (SDNN, pNN50, total power)",
+    "timepoint": "After four weeks of daily practice",
+    "result": "SDNN, pNN50 and total power increased significantly in the resonance-breathing group compared with both its own baseline and the control group (p<0.05); the control group showed no change over the same interval.",
+    "limitations": "Randomized sample size is the number allocated per arm; exclusion criteria limited the population to healthy men without regular exercise, yoga or meditation practice, limiting generalizability."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

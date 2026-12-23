@@ -1,0 +1,18 @@
+{
+  "record": {
+    "id": "find-sighing-positive-affect",
+    "prescriptionId": "rx-cyclic-sighing",
+    "passageId": "pass-balban-sighing-affect",
+    "population": "Adults recruited remotely during COVID-19, randomized online (per-arm n given in Figure 4 legend: cyclic sighing n=27)",
+    "sampleSize": 27,
+    "comparator": "Mindfulness meditation (equivalent daily duration)",
+    "outcome": "Daily positive affect (PANAS)",
+    "timepoint": "Across 28 days of daily practice",
+    "result": "Cyclic sighing showed a significantly larger daily increase in positive affect than mindfulness meditation, with the gap widening over more days on protocol (mixed-effects model, p<0.05).",
+    "limitations": "Comparison is of randomized participants retained in the daily mixed-effects model, not strict completers; self-report measure; the other two breathwork arms moved in the same direction but did not reach significance."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

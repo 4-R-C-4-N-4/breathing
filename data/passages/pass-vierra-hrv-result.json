@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "pass-vierra-hrv-result",
+    "sourceId": "vierra-2022",
+    "locator": "Results · Table 5 and surrounding text",
+    "summary": "In the group without sleep deprivation, low- and very-low-frequency HRV power decreased and high-frequency power increased after the breathing control; the sleep-deprived group showed falls in time-domain and very-low-frequency measures instead. Heart rate and systolic blood pressure fell significantly in both groups."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

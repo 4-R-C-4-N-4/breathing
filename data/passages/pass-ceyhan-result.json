@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "pass-ceyhan-result",
+    "sourceId": "ceyhan-2022",
+    "locator": "Results",
+    "summary": "CAT and mMRC scores improved significantly within both the pursed-lip-breathing-plus-inhaler group and the inhaler-only group (p<0.005), and quality-of-life scores improved significantly in both groups (p<0.001), but neither group was superior to the other on any of these outcomes (p>0.05)."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

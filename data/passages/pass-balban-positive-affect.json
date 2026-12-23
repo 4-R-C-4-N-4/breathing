@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "pass-balban-positive-affect",
+    "sourceId": "balban-2023",
+    "locator": "Results · Breathwork, specifically cyclic sighing, is more effective in increasing positive affect than is mindfulness meditation",
+    "summary": "A linear mixed-effects model found the combined breathwork group had a significantly larger daily increase in positive affect than the mindfulness meditation group, with the benefit growing over more days of adherence."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

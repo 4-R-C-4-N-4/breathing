@@ -1,0 +1,36 @@
+{
+  "record": {
+    "id": "rx-box-breathing-tsst",
+    "techniqueId": "tech-box-breathing",
+    "patternId": "pat-box-breathing",
+    "passageId": "pass-mcallister-box-protocol",
+    "timing": {
+      "kind": "fixed-ms",
+      "values": [
+        4000,
+        4000,
+        4000,
+        4000
+      ],
+      "passageIds": [
+        "pass-mcallister-box-protocol",
+        "pass-mcallister-box-protocol",
+        "pass-mcallister-box-protocol",
+        "pass-mcallister-box-protocol"
+      ]
+    },
+    "session": {
+      "duration": {
+        "value": 5,
+        "unit": "minute",
+        "passageId": "pass-mcallister-box-protocol"
+      },
+      "repetitions": null
+    },
+    "notes": "A distinct, fixed-second version of box breathing (4-4-4-4 seconds) paced by a visual timer, used immediately before an acute stress task; a separate prescription from the five-minute self-paced version in Balban et al. 2023."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}

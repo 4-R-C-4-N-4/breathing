@@ -1,0 +1,21 @@
+{
+  "record": {
+    "id": "ceyhan-2022",
+    "kind": "paper",
+    "title": "The effects of breathing exercises and inhaler training in patients with COPD on the severity of dyspnea and life quality: a randomized controlled trial",
+    "creators": [
+      "Yasemin Ceyhan",
+      "Pınar Tekinsoy Kartin"
+    ],
+    "edition": "Trials 23, 707 (2022)",
+    "doi": "10.1186/s13063-022-06603-3",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9419340/",
+    "language": "en",
+    "accessed": "2026-12-23",
+    "rights": "Original summary and bibliographic facts only. No paper text or figures reproduced."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "clinical-collector-2"
+  }
+}
