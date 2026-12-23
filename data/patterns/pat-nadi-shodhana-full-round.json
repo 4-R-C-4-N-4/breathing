@@ -37,7 +37,7 @@
   "review": {
     "status": "reviewed",
     "collector": "traditional-collector",
-    "reviewer": "editorial-ai-texts",
+    "reviewer": "editorial-ai-texts-2",
     "date": "2026-12-23",
     "revision": "817efabf878206086904510974094c1fcc62cede13a28e937ff437d24c6b9ccd"
   }

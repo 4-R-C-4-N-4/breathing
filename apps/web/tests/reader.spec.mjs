@@ -157,6 +157,9 @@ test('reader: fixture preview behaves per spec', async (t) => {
 
 test('reader: public download matches catalog, not the sample', async () => {
   const file = path.join(repoRoot,'dist','breathing','breathmark.json');
+  assert(existsSync(file),'no production build: run data:export and web:build first (npm run verify does both)');
+  const html=await readFile(path.join(repoRoot,'dist','breathing','index.html'),'utf8');
+  assert.doesNotMatch(html,/Sample data|sample-banner/,'production index must not carry the sample banner');
   const body=await readFile(file,'utf8');
   assert.equal(body,await readFile(path.join(repoRoot,'dist','breathmark.json'),'utf8'));
   assert.equal(JSON.parse(body).mode,'catalog');

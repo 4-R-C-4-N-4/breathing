@@ -4,6 +4,10 @@
 
 [Pages](https://4-r-c-4-n-4.github.io/breathing/) deployed `487a51d` via [Actions](https://github.com/4-R-C-4-N-4/breathing/actions/runs/51431195183). All 32 local tests passed. The live catalog test passed and mobile search → Box breathing → pattern worked at 375px. The [download](https://4-r-c-4-n-4.github.io/breathing/breathmark.json), Actions artifact and repeated local export matched byte-for-byte.
 
+## Post-release review correction · 2026-12-23
+
+The first release went out before the edited traditional records and the later code changes had an independent second reading. Both were reviewed afterwards against `487a51d`: no record errors requiring a change, no critical code defects. Reviewer attributions are corrected, and the production download test now fails clearly without a build and checks for the sample banner. Details in [research](research/README.md).
+
 ## Release checks
 
 - The independent source checks and editor corrections are recorded in [research](research/README.md). The pilot exports 14 named techniques, 14 prescriptions, 12 patterns, 15 passages, seven sources and one finding. Two descriptions are intentionally unmapped. No playback or approval for practice.

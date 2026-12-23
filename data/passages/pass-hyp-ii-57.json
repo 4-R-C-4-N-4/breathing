@@ -8,7 +8,7 @@
   "review": {
     "status": "reviewed",
     "collector": "clinical-collector",
-    "reviewer": "editorial-ai-texts",
+    "reviewer": "editorial-ai-texts-2",
     "date": "2026-12-23",
     "revision": "9353bf57a1fd3c58fab6322e53543dccc0e243a325f3c2569cb20cd20cff7e5a"
   }

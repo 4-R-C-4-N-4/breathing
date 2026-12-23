@@ -25,7 +25,7 @@
   "review": {
     "status": "reviewed",
     "collector": "clinical-collector",
-    "reviewer": "editorial-ai-texts",
+    "reviewer": "editorial-ai-studies",
     "date": "2026-12-23",
     "revision": "5f251bdc3f02949f284fe8e7b9b21a8e35e7d43cfaad31891d70675ed2efa539"
   }
