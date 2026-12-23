@@ -34,6 +34,9 @@ const texts = large && !observed ? segments.filter((s) => s.x2 - s.x1 > 24 && !(
     <>
       <path class="area" d={area} />
       {segments.map((s) => <path class="seg" d={curve(s, `M ${px(s.x1)} ${px(s.y1)}`)} data-phase={s.phase.action} />)}
+      {segments.slice(1).filter((s, i) => s.phase.action === segments[i].phase.action).map((s) => (
+        <circle class="join" cx={px(s.x1)} cy={px(s.y1)} r={large ? 5 : 3.6} data-join />
+      ))}
       {stages.slice(1).map((s) => <line class="divider" x1={px(s.x1)} x2={px(s.x1)} y1="0" y2={H} />)}
       {!large && stages.filter((s) => s.label).map((s) => <text class="repeat" x={px((s.x1 + s.x2) / 2)} y={H / 2 + 4} text-anchor="middle">{s.label.split(' ').slice(0, 2).join(' ')}</text>)}
       {large && stages.filter((s) => s.label).map((s) => <text x={px((s.x1 + s.x2) / 2)} y={H + 14} text-anchor="middle">{s.label}</text>)}

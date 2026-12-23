@@ -46,6 +46,8 @@ test('published edition, routes and sources agree with portable data',async t=>{
     assert((await page.locator('body').textContent()).includes(p.locator),p.locator);
     for(const link of p.guruLinks||[]) assert(links.includes(link.url),link.url);
     for(const id of rx.stages?rx.stages.map(x=>x.patternId):rx.patternId?[rx.patternId]:[])assert(links.includes(`${base}patterns/${id}/`),rx.id);
+   const phases=bundle.patterns.find(x=>x.id===rx.patternId)?.phases||[];
+   if(phases.some((q,i)=>i&&q.action===phases[i-1].action))assert(await page.locator('.version-block [data-join]').count()>0,`${rx.id}: repeated action must stay visible`);
    }
  }
  for(const pat of bundle.patterns) await check(`patterns/${pat.id}/`);

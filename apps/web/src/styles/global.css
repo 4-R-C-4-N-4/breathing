@@ -274,7 +274,7 @@ body {overflow-wrap:anywhere; border-top:4px solid var(--ink)}
 /* Browsing: families, breath lines, overview, filters */
 :root {
   --max: 68rem;
-  --clinical: #2f6db0; --hatha: #c2581c; --buddhist: #a8791a; --taoist: #3c7f5d;
+  --clinical: #2f6db0; --hatha: #a8480f; --buddhist: #7d5a0f; --taoist: #3c7f5d;
   --christian: #7a4b9c; --sufi: #16808a; --occult: #a3324f; --modern: #6a7436;
 }
 [data-family] { --fam: #6b6454; }
@@ -302,6 +302,7 @@ main > p, main .lede, main .fine, .name-list, .version-block dd, .citation { max
 .breath-line.blank .seg { stroke: var(--rule); stroke-dasharray: 1 5; }
 .breath-line .blank-label { fill: var(--muted); font-weight: 500; paint-order: stroke; stroke: #fff; stroke-width: 9px; }
 .version-block .breath-line .blank-label { stroke: var(--paper-raised); }
+.breath-line .join { fill: #fff; stroke: currentColor; stroke-width: 2; }
 .breath-line .divider { stroke: var(--muted); stroke-width: 1; opacity: .5; }
 .breath-line .repeat { font-size: 12px; font-weight: 700; paint-order: stroke; stroke: #fff; stroke-width: 4px; }
 .stage-label { font: 600 .85rem var(--sans); margin: .6rem 0 0; }
