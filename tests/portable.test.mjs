@@ -18,13 +18,16 @@ function sandbox(t,path){
  return {cwd,invoke,query};
 }
 test('offline CLI: both directions, context and version scoping',t=>{
- const {invoke,query,cwd}=sandbox(t,'fixtures/0.1/example.json');
+ const {invoke,query,cwd}=sandbox(t,'fixtures/0.2/example.json');
  assert.deepEqual(query('--pattern','pat-four').map(r=>r.id),['rx-a','rx-b','rx-c']);
  assert.equal(query('--name','prana demo').length,3);
  assert.deepEqual(query('--name','Variant C').map(r=>r.id),['rx-c']);
+ assert.deepEqual(query('--pattern','pat-rest').map(r=>[r.id,r.staged,r.notShown.length]),[['rx-rounds',true,1]]);
+ assert.equal(query('--name','Watching demo')[0].observed,true);
+ assert.deepEqual(query('--name','Blank demo')[0].patternIds,[]);
  assert.equal(invoke().status,2);
  assert.equal(invoke('data.json','--pattern','absent').status,2);
- writeFileSync(join(cwd,'data.json'),'{"formatVersion":"0.2"}');
+ writeFileSync(join(cwd,'data.json'),'{"formatVersion":"9.9"}');
  assert.equal(invoke('data.json','list').status,1);
 });
 test('catalog: all records round trip with original locators',t=>{
@@ -36,6 +39,11 @@ test('catalog: all records round trip with original locators',t=>{
   const name=tech.names.find(n=>n.role==='preferred').text;
   const row=query('--name',name).find(x=>x.id===rx.id);
   assert.equal(row.locator,data.passages.find(p=>p.id===rx.passageId).locator);
-  if(rx.patternId) assert.deepEqual(query('--pattern',rx.patternId).find(x=>x.id===rx.id),row);
+  for(const id of rx.stages?rx.stages.map(s=>s.patternId):rx.patternId?[rx.patternId]:[]) assert.deepEqual(query('--pattern',id).find(x=>x.id===rx.id),row);
  }
+});
+
+test('the CLI still reads a 0.1 edition',t=>{
+ const {query}=sandbox(t,'fixtures/0.1/example.json');
+ assert.deepEqual(query('--pattern','pat-four').map(r=>r.id),['rx-a','rx-b','rx-c']);
 });

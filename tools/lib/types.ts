@@ -55,7 +55,7 @@ export class ValidationFailure extends Error {
 }
 
 export interface Bundle {
-  formatVersion: '0.1';
+  formatVersion: '0.2';
   edition: string;
   mode: 'fixture' | 'catalog';
   sources: Record<string, unknown>[];

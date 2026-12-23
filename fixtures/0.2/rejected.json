@@ -1,0 +1,285 @@
+[
+  {
+    "id": "rx-a",
+    "techniqueId": "tech-box",
+    "patternId": "pat-four",
+    "timing": {
+      "kind": "ratio",
+      "values": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "passageIds": [
+        "pass-a",
+        "pass-a",
+        "pass-a",
+        "pass-a"
+      ]
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "Synthetic A"
+  },
+  {
+    "id": "rx-a",
+    "techniqueId": "tech-box",
+    "patternId": "pat-four",
+    "passageId": "pass-a",
+    "timing": {
+      "kind": "unspecified",
+      "values": [
+        1
+      ]
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "Synthetic A"
+  },
+  {
+    "id": "rx-rounds",
+    "techniqueId": "tech-rounds",
+    "patternId": null,
+    "passageId": "pass-a",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "stages": [
+      {
+        "patternId": "pat-flow",
+        "timing": {
+          "kind": "unspecified"
+        },
+        "repetitions": {
+          "value": 30,
+          "unit": "breath",
+          "passageId": "pass-a"
+        }
+      }
+    ],
+    "omissions": [
+      {
+        "kind": "movement",
+        "description": "Synthetic arm movement.",
+        "passageId": "pass-a"
+      }
+    ],
+    "session": {
+      "duration": null,
+      "repetitions": {
+        "value": 3,
+        "unit": "round",
+        "passageId": "pass-a"
+      }
+    },
+    "notes": "Synthetic staged version"
+  },
+  {
+    "id": "rx-rounds",
+    "techniqueId": "tech-rounds",
+    "patternId": null,
+    "passageId": "pass-a",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "stages": [
+      {
+        "patternId": null,
+        "timing": {
+          "kind": "unspecified"
+        },
+        "repetitions": {
+          "value": 30,
+          "unit": "breath",
+          "passageId": "pass-a"
+        }
+      },
+      {
+        "patternId": "pat-rest",
+        "timing": {
+          "kind": "fixed-ms",
+          "values": [
+            15000
+          ],
+          "passageIds": [
+            "pass-a"
+          ]
+        },
+        "repetitions": null
+      }
+    ],
+    "omissions": [
+      {
+        "kind": "movement",
+        "description": "Synthetic arm movement.",
+        "passageId": "pass-a"
+      }
+    ],
+    "session": {
+      "duration": null,
+      "repetitions": {
+        "value": 3,
+        "unit": "round",
+        "passageId": "pass-a"
+      }
+    },
+    "notes": "Synthetic staged version"
+  },
+  {
+    "id": "rx-rounds",
+    "techniqueId": "tech-rounds",
+    "patternId": null,
+    "passageId": "pass-a",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "stages": [
+      {
+        "patternId": "pat-flow",
+        "timing": {
+          "kind": "unspecified"
+        },
+        "repetitions": {
+          "value": 30,
+          "unit": "breath",
+          "passageId": "pass-a"
+        }
+      },
+      {
+        "patternId": "pat-rest",
+        "timing": {
+          "kind": "fixed-ms",
+          "values": [
+            15000
+          ],
+          "passageIds": [
+            "pass-a"
+          ]
+        },
+        "repetitions": null
+      }
+    ],
+    "omissions": [
+      {
+        "kind": "movement",
+        "description": "Synthetic arm movement."
+      }
+    ],
+    "session": {
+      "duration": null,
+      "repetitions": {
+        "value": 3,
+        "unit": "round",
+        "passageId": "pass-a"
+      }
+    },
+    "notes": "Synthetic staged version"
+  },
+  {
+    "id": "rx-rounds",
+    "techniqueId": "tech-rounds",
+    "patternId": null,
+    "passageId": "pass-a",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "stages": [
+      {
+        "patternId": "pat-flow",
+        "timing": {
+          "kind": "unspecified"
+        },
+        "repetitions": {
+          "value": 30,
+          "unit": "breath",
+          "passageId": "pass-a"
+        }
+      },
+      {
+        "patternId": "pat-rest",
+        "timing": {
+          "kind": "fixed-ms",
+          "values": [
+            15000
+          ],
+          "passageIds": [
+            "pass-a"
+          ]
+        },
+        "repetitions": null
+      }
+    ],
+    "omissions": [
+      {
+        "kind": "movement",
+        "description": "Synthetic arm movement.",
+        "passageId": "pass-a"
+      }
+    ],
+    "session": {
+      "duration": null,
+      "repetitions": {
+        "value": 3,
+        "unit": "round",
+        "passageId": "pass-a"
+      }
+    },
+    "notes": "Synthetic staged version",
+    "regulation": "controlled"
+  },
+  {
+    "id": "rx-rounds",
+    "techniqueId": "tech-rounds",
+    "patternId": null,
+    "passageId": "pass-a",
+    "timing": {
+      "kind": "unspecified"
+    },
+    "stages": [
+      {
+        "patternId": "pat-flow",
+        "timing": {
+          "kind": "unspecified"
+        },
+        "repetitions": {
+          "value": 30,
+          "unit": "breath",
+          "passageId": "pass-a"
+        }
+      },
+      {
+        "patternId": "pat-rest",
+        "timing": {
+          "kind": "fixed-ms",
+          "values": [
+            15000
+          ],
+          "passageIds": [
+            "pass-a"
+          ]
+        }
+      }
+    ],
+    "omissions": [
+      {
+        "kind": "movement",
+        "description": "Synthetic arm movement.",
+        "passageId": "pass-a"
+      }
+    ],
+    "session": {
+      "duration": null,
+      "repetitions": {
+        "value": 3,
+        "unit": "round",
+        "passageId": "pass-a"
+      }
+    },
+    "notes": "Synthetic staged version"
+  }
+]

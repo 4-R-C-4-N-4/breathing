@@ -1,5 +1,6 @@
 import { getBundleValidator } from './lib/schema.js';
 import { checkGraph } from './lib/graph.js';
+import { prescriptionRefs } from './lib/refs.js';
 import type { Bundle, ValidationIssue, AuthoredRecord, Review } from './lib/types.js';
 import { ValidationFailure, RECORD_KINDS } from './lib/types.js';
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
@@ -56,7 +57,7 @@ export function readAuthoredRecords(dataDir: string): AuthoredRecord[] {
 
 const FIXTURES_PATH = path.resolve(
   path.dirname(fileURLToPath(import.meta.url)),
-  '../fixtures/0.1/example.json'
+  '../fixtures/0.2/example.json'
 );
 
 /** IDs reserved by the frozen fixture; authored records must never reuse them. */
@@ -144,14 +145,7 @@ export function checkAuthoredRecords(records: AuthoredRecord[]): ValidationIssue
         if (n.prescriptionId) deps.push(n.prescriptionId as string);
       }
     }
-    if (r.kind === 'prescriptions') {
-      deps.push(rec.techniqueId as string, rec.passageId as string);
-      if (rec.patternId) deps.push(rec.patternId as string);
-      const {timing,session}=rec as {timing:{passageId?:string,passageIds?:string[]},session:Record<string,{passageId:string}|null>};
-      for(const ref of [timing?.passageId,...(timing?.passageIds??[]), session?.duration?.passageId,session?.repetitions?.passageId]){
-        if(ref) deps.push(ref);
-      }
-    }
+    if (r.kind === 'prescriptions') deps.push(...prescriptionRefs(rec).map((ref) => ref.id));
     if (r.kind === 'findings') {
       deps.push(rec.prescriptionId as string, rec.passageId as string);
     }
@@ -179,7 +173,7 @@ export function checkAuthoredRecords(records: AuthoredRecord[]): ValidationIssue
 /** Builds a catalog-mode bundle (all authored records) for whole-dataset checks. */
 export function toCatalogBundle(records: AuthoredRecord[], edition = 'dev'): Bundle {
   const bundle: Bundle = {
-    formatVersion: '0.1',
+    formatVersion: '0.2',
     edition,
     mode: 'catalog',
     sources: [],

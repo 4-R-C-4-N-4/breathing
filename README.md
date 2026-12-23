@@ -2,7 +2,7 @@
 
 A field guide to breathing practices. Follow a name to a documented version, or start with a pattern and discover the names associated with it. A shared rhythm is not evidence of a shared origin. This is a reference collection, not a breathing coach or medical advice.
 
-[Browse](https://4-r-c-4-n-4.github.io/breathing/) · [Download JSON](https://4-r-c-4-n-4.github.io/breathing/breathmark.json) · [BDF 0.1](format/0.1/README.md) · [Research](research/leads/) · [Status](PROGRESS.md)
+[Browse](https://4-r-c-4-n-4.github.io/breathing/) · [Download JSON](https://4-r-c-4-n-4.github.io/breathing/breathmark.json) · [BDF 0.2](format/0.2/README.md) · [Research](research/leads/) · [Status](PROGRESS.md)
 
 ## Read without the website
 
@@ -24,7 +24,7 @@ Node 22.23.4 and npm. From the root:
 npm ci
 npm run test:format
 npm run data:check
-npm run data:export -- --edition pilot-1
+npm run data:export -- --edition pilot-2
 npm run test:portable
 npm run web:build -- --bundle dist/breathmark.json
 python3 -m http.server 8000 --bind 127.0.0.1 --directory dist

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, mkdirSync, writeFileSync, rmSync } from 'node:fs';
+import { mkdtempSync, mkdirSync, writeFileSync, rmSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import {
@@ -39,7 +39,7 @@ test('rejects repeated mechanics, invalid phase counts and missing primary label
 
 function emptyBundle(overrides: Partial<TestBundle> = {}): TestBundle {
   return {
-    formatVersion: '0.1',
+    formatVersion: '0.2',
     edition: 'test-edition',
     mode: 'catalog',
     sources: [],
@@ -109,7 +109,7 @@ test('validateBundle: accepts a minimal well-formed bundle', () => {
 
 test('validateBundle: rejects unsupported formatVersion', () => {
   const bundle = fullValidBundle();
-  (bundle as { formatVersion: string }).formatVersion = '0.2';
+  (bundle as { formatVersion: string }).formatVersion = '9.9';
   assert.throws(() => validateBundle(bundle), ValidationFailure);
 });
 
@@ -395,6 +395,53 @@ test('buildPortableEdition: refuses when the authoring set itself is invalid', (
       JSON.stringify({ record: pattern('pat-h'), review: { status: 'draft' } }) // missing collector
     );
     assert.throws(() => buildPortableEdition(readAuthoredRecords(dir), 'pilot-1'), ValidationFailure);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+const example = () => JSON.parse(readFileSync('fixtures/0.2/example.json', 'utf8'));
+
+test('0.2: the example passes, and a 0.1 bundle migrates by version number alone', () => {
+  assert.doesNotThrow(() => validateBundle(example()));
+  const old = JSON.parse(readFileSync('fixtures/0.1/example.json', 'utf8'));
+  assert.throws(() => validateBundle(old), ValidationFailure);
+  assert.doesNotThrow(() => validateBundle({ ...old, formatVersion: '0.2' }));
+});
+
+test('0.2: stages, partial drawings, ratios and observed breath are checked', () => {
+  const broken: Record<string, (rx: (id: string) => any) => void> = {
+    'stage points nowhere': (rx) => { rx('rx-rounds').stages[0].patternId = 'pat-missing'; },
+    'stage timing length': (rx) => { rx('rx-rounds').stages[1].timing.values = [1, 2]; },
+    'stages plus patternId': (rx) => { rx('rx-rounds').patternId = 'pat-flow'; },
+    'stages plus unmappedReason': (rx) => { rx('rx-rounds').unmappedReason = 'x'; },
+    'omission cites nothing real': (rx) => { rx('rx-rounds').omissions[0].passageId = 'pass-missing'; },
+    'omission without a drawing': (rx) => { rx('rx-blank').omissions = rx('rx-rounds').omissions; },
+    'ratio length': (rx) => { rx('rx-a').timing.ratio.values = [1, 1]; },
+    'observed but timed': (rx) => { rx('rx-watch').timing = { kind: 'ratio', values: [1, 1], passageIds: ['pass-b', 'pass-b'] }; },
+  };
+  for (const [name, breakIt] of Object.entries(broken)) {
+    const b = example();
+    breakIt((id) => b.prescriptions.find((r: any) => r.id === id));
+    assert.throws(() => validateBundle(b), ValidationFailure, name);
+  }
+});
+
+test('0.2: a draft pattern inside a stage blocks the export', () => {
+  const dir = mkdtempSync(path.join(tmpdir(), 'bdf-'));
+  try {
+    const rx: any = { ...prescription('rx-s', 'tech-s', 'x', 'pass-s'), patternId: null,
+      stages: ['pat-s', 'pat-t'].map((patternId) => ({ patternId, timing: { kind: 'unspecified' }, repetitions: null })) };
+    const second = { id: 'pat-t', phases: [{ action: 'exhale', route: 'unspecified', sound: 'unspecified' }] };
+    writeRecord(dir, 'sources', 'src-s', source('src-s'), true);
+    writeRecord(dir, 'passages', 'pass-s', passage('pass-s', 'src-s'), true);
+    writeRecord(dir, 'techniques', 'tech-s', technique('tech-s', 'pass-s'), true);
+    writeRecord(dir, 'patterns', 'pat-s', pattern('pat-s'), true);
+    writeRecord(dir, 'patterns', 'pat-t', second, false);
+    writeRecord(dir, 'prescriptions', 'rx-s', rx, true);
+    assert.throws(() => buildPortableEdition(readAuthoredRecords(dir), 'e'), /depends on draft/);
+    writeRecord(dir, 'patterns', 'pat-t', second, true);
+    assert.equal(buildPortableEdition(readAuthoredRecords(dir), 'e').patterns.length, 2);
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }

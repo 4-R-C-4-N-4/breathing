@@ -2,7 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import BreathLine from '../components/BreathLine.astro';
 import bundle from '../data/bundle.json';
-import { indexBundle, foldName, facetsOf, facetIndex, traditionLabel, slugLabel } from '../lib/model.mjs';
+import { indexBundle, foldName, facetsOf, facetIndex, figureOf, figureRank, traditionLabel, slugLabel } from '../lib/model.mjs';
 
 const idx = indexBundle(bundle);
 const sampleData = bundle.mode === 'fixture';
@@ -12,12 +12,11 @@ const cards = bundle.techniques.map((t) => {
   const aliases = t.names.filter((n) => n !== preferred).map((n) => n.text);
   const versions = bundle.prescriptions.filter((r) => r.techniqueId === t.id);
   const works = versions.map((r) => idx.sources.get(idx.passages.get(r.passageId).sourceId));
-  // Prefer a counted version for the picture; any mapped version otherwise.
-  const shown = versions.find((r) => r.patternId && r.timing.values) || versions.find((r) => r.patternId);
+  // Every technique gets the figure of the version that tells you most.
+  const figure = versions.map((r) => figureOf(idx, r)).sort((a, b) => figureRank(a) - figureRank(b))[0];
   const facets = facetsOf(idx, t);
   return {
-    id: t.id, preferred: preferred.text, aliases, facets, shown, versions: versions.length,
-    pattern: shown && idx.patterns.get(shown.patternId),
+    id: t.id, preferred: preferred.text, aliases, facets, figure, versions: versions.length,
     source: works[0],
     folded: [preferred.text, ...aliases, traditionLabel(facets.tradition[0]), ...[...t.lineages, ...t.settings].map(slugLabel),
       ...works.flatMap((w) => [w.title, ...w.creators, w.translator || ''])].map(foldName).join(' '),
@@ -93,6 +92,7 @@ const byline = (s) => (s.kind === 'paper' ? `${s.creators[0].split(' ').at(-1)}$
     <p class="key" aria-hidden="true">
       <span><svg viewBox="0 0 34 12"><path class="solid" d="M1 11 L12 1 H22 L33 11" /></svg> to scale</span>
       <span><svg viewBox="0 0 34 12"><path class="dash" d="M1 11 L12 1 H22 L33 11" /></svg> order only</span>
+      <span><svg viewBox="0 0 34 12"><path class="thin" d="M1 11 C6 11 6 1 11 1 S17 11 22 11 28 1 33 1" /></svg> observed</span>
       <span>up = in · level = hold · down = out</span>
     </p>
     <p id="no-results" class="no-results" hidden>Nothing matches. <button type="button" id="clear-inline">Clear search and filters</button></p>
@@ -106,9 +106,7 @@ const byline = (s) => (s.kind === 'paper' ? `${s.creators[0].split(' ').at(-1)}$
               <li class="card" data-family={t.id} data-folded={c.folded} data-name={c.preferred}
                 {...Object.fromEntries(Object.entries(c.facets).map(([k, v]) => [`data-f-${k}`, v.join(' ')]))}>
                 <div class="figure">
-                  {c.pattern
-                    ? <BreathLine phases={c.pattern.phases} values={c.shown.timing.values} unit={c.shown.timing.kind} title={c.preferred} />
-                    : <span class="no-shape">No single shape</span>}
+                  <BreathLine figure={c.figure} title={c.preferred} />
                 </div>
                 <a class="card-title" href={`techniques/${c.id}/`}>{c.preferred}</a>
                 {c.aliases.length > 0 && <p class="aliases">{c.aliases.join(' · ')}</p>}
@@ -117,6 +115,8 @@ const byline = (s) => (s.kind === 'paper' ? `${s.creators[0].split(' ').at(-1)}$
                   {c.facets.shape.filter((s) => s !== 'unmapped').map((s) => <span class="tag">{labelOf('shape', s)}</span>)}
                   {c.facets.route.filter((r) => r !== 'nose').map((r) => <span class="tag">{labelOf('route', r)}</span>)}
                   {c.facets.sound.map((s) => <span class="tag">{labelOf('sound', s)}</span>)}
+                  {c.figure.mode === 'observed' && <span class="tag">Observed, not controlled</span>}
+                  {c.figure.notShown.length > 0 && <span class="tag">Partial drawing</span>}
                   {c.facets.evidence.length > 0 && <span class="tag study">Study result</span>}
                 </p>
                 <p class="from">{byline(c.source)}{c.versions > 1 && ` · ${c.versions} versions`}</p>

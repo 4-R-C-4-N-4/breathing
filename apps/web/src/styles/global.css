@@ -173,11 +173,9 @@ h3 {
 }
 .name-list .role {
   font-family: var(--sans);
-  font-size: 0.68rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
+  font-size: 0.8rem;
   color: var(--muted);
-  margin-left: 0.4rem;
+  margin-left: 0.5rem;
 }
 
 .version-block {
@@ -298,7 +296,18 @@ main > p, main .lede, main .fine, .name-list, .version-block dd, .citation { max
 .breath-line { display: block; width: 100%; height: auto; color: var(--fam, var(--ink)); }
 .breath-line .area { fill: currentColor; opacity: .09; }
 .breath-line .seg { stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; }
-.breath-line:not(.known) .seg { stroke-dasharray: 1 5; }
+.breath-line .seg { fill: none; }
+.breath-line.order .seg, .breath-line.staged .seg { stroke-dasharray: 1 5; }
+.breath-line.observed .seg { stroke-width: 1.3; }
+.breath-line.blank .seg { stroke: var(--rule); stroke-dasharray: 1 5; }
+.breath-line .blank-label { fill: var(--muted); font-weight: 500; paint-order: stroke; stroke: #fff; stroke-width: 9px; }
+.version-block .breath-line .blank-label { stroke: var(--paper-raised); }
+.breath-line .divider { stroke: var(--muted); stroke-width: 1; opacity: .5; }
+.breath-line .repeat { font-size: 12px; font-weight: 700; paint-order: stroke; stroke: #fff; stroke-width: 4px; }
+.stage-label { font: 600 .85rem var(--sans); margin: .6rem 0 0; }
+.not-shown { font: .88rem var(--sans); border-left: 3px solid var(--fam, var(--accent)); padding-left: .6rem; }
+.pattern-link { display: block; }
+.key .thin { stroke-width: 1.1; }
 .breath-line text { font: 600 10.5px var(--sans); fill: var(--ink); }
 .breath-line .side { font-weight: 400; fill: var(--muted); }
 .rhythm-diagram { margin: 0; }

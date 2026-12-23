@@ -1,0 +1,744 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "sources": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "kind": {
+          "enum": [
+            "text",
+            "paper"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "creators": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "minItems": 1
+        },
+        "edition": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "translator": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "language": {
+          "type": "string",
+          "pattern": "^[A-Za-z]{2,8}(-[A-Za-z0-9]{1,8})*$"
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https://",
+          "format": "uri"
+        },
+        "accessed": {
+          "type": "string",
+          "format": "date"
+        },
+        "rights": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "doi": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "doiReason": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "title",
+        "creators",
+        "edition",
+        "language",
+        "url",
+        "accessed",
+        "rights"
+      ]
+    },
+    "passages": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "sourceId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "locator": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "summary": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "guruLinks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "url": {
+                "type": "string",
+                "pattern": "^https://guru-ai\\.org/read/[a-z0-9_-]+/[a-z0-9_-]+/[0-9]{3}$",
+                "format": "uri"
+              },
+              "label": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "relationship": {
+                "enum": [
+                  "related",
+                  "same-edition"
+                ]
+              }
+            },
+            "required": [
+              "url",
+              "label",
+              "relationship"
+            ]
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "id",
+        "sourceId",
+        "locator",
+        "summary"
+      ]
+    },
+    "techniques": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "names": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "text": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "lang": {
+                "type": "string",
+                "pattern": "^[A-Za-z]{2,8}(-[A-Za-z0-9]{1,8})*$"
+              },
+              "role": {
+                "enum": [
+                  "preferred",
+                  "alias",
+                  "translation",
+                  "transliteration",
+                  "source-term"
+                ]
+              },
+              "passageId": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9-]*$"
+              },
+              "editorialReason": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "prescriptionId": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9-]*$"
+              }
+            },
+            "required": [
+              "text",
+              "lang",
+              "role"
+            ],
+            "oneOf": [
+              {
+                "required": [
+                  "passageId"
+                ],
+                "properties": {
+                  "passageId": {}
+                }
+              },
+              {
+                "required": [
+                  "editorialReason"
+                ],
+                "properties": {
+                  "editorialReason": {}
+                }
+              }
+            ]
+          },
+          "minItems": 1
+        },
+        "lineages": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "minItems": 0
+        },
+        "settings": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "id",
+        "names",
+        "lineages",
+        "settings"
+      ]
+    },
+    "patterns": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "phases": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "action": {
+                "enum": [
+                  "inhale",
+                  "exhale",
+                  "hold-after-inhale",
+                  "hold-after-exhale"
+                ]
+              },
+              "route": {
+                "enum": [
+                  "nose",
+                  "left-nostril",
+                  "right-nostril",
+                  "mouth",
+                  "unspecified"
+                ]
+              },
+              "sound": {
+                "enum": [
+                  "hum",
+                  "audible",
+                  "silent",
+                  "unspecified"
+                ]
+              }
+            },
+            "required": [
+              "action",
+              "route",
+              "sound"
+            ]
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "id",
+        "phases"
+      ]
+    },
+    "prescriptions": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "techniqueId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "patternId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9-]*$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "unmappedReason": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "passageId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "timing": {
+          "$ref": "#/$defs/timing"
+        },
+        "session": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "duration": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "value": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 9007199254740991
+                    },
+                    "unit": {
+                      "enum": [
+                        "ms",
+                        "second",
+                        "minute",
+                        "hour"
+                      ]
+                    },
+                    "passageId": {
+                      "type": "string",
+                      "pattern": "^[a-z][a-z0-9-]*$"
+                    }
+                  },
+                  "required": [
+                    "value",
+                    "unit",
+                    "passageId"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "repetitions": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "value": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 9007199254740991
+                    },
+                    "unit": {
+                      "enum": [
+                        "round",
+                        "cycle",
+                        "breath"
+                      ]
+                    },
+                    "passageId": {
+                      "type": "string",
+                      "pattern": "^[a-z][a-z0-9-]*$"
+                    }
+                  },
+                  "required": [
+                    "value",
+                    "unit",
+                    "passageId"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "duration",
+            "repetitions"
+          ]
+        },
+        "notes": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "stages": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "patternId": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9-]*$"
+              },
+              "timing": {
+                "$ref": "#/$defs/timing"
+              },
+              "repetitions": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "value": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 9007199254740991
+                      },
+                      "unit": {
+                        "enum": [
+                          "round",
+                          "cycle",
+                          "breath"
+                        ]
+                      },
+                      "passageId": {
+                        "type": "string",
+                        "pattern": "^[a-z][a-z0-9-]*$"
+                      }
+                    },
+                    "required": [
+                      "value",
+                      "unit",
+                      "passageId"
+                    ]
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "patternId",
+              "timing",
+              "repetitions"
+            ]
+          }
+        },
+        "omissions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "kind": {
+                "enum": [
+                  "movement",
+                  "muscular",
+                  "visualisation",
+                  "articulation",
+                  "breath-volume",
+                  "other"
+                ]
+              },
+              "description": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "passageId": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9-]*$"
+              }
+            },
+            "required": [
+              "kind",
+              "description",
+              "passageId"
+            ]
+          }
+        },
+        "regulation": {
+          "enum": [
+            "observed"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "techniqueId",
+        "patternId",
+        "passageId",
+        "timing",
+        "session",
+        "notes"
+      ]
+    },
+    "findings": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "prescriptionId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "passageId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "population": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "sampleSize": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "comparator": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "outcome": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "timepoint": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "result": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "limitations": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "id",
+        "prescriptionId",
+        "passageId",
+        "population",
+        "sampleSize",
+        "comparator",
+        "outcome",
+        "timepoint",
+        "result",
+        "limitations"
+      ]
+    },
+    "timing": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "enum": [
+                "fixed-ms",
+                "ratio"
+              ]
+            },
+            "values": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 9007199254740991
+              },
+              "minItems": 1
+            },
+            "passageIds": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9-]*$"
+              },
+              "minItems": 1
+            }
+          },
+          "required": [
+            "kind",
+            "values",
+            "passageIds"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "enum": [
+                "variable"
+              ]
+            },
+            "rule": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "passageId": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9-]*$"
+            },
+            "ratio": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "values": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 9007199254740991
+                  },
+                  "minItems": 1
+                },
+                "passageIds": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[a-z][a-z0-9-]*$"
+                  },
+                  "minItems": 1
+                }
+              },
+              "required": [
+                "values",
+                "passageIds"
+              ]
+            }
+          },
+          "required": [
+            "kind",
+            "rule",
+            "passageId"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "enum": [
+                "unspecified"
+              ]
+            }
+          },
+          "required": [
+            "kind"
+          ]
+        }
+      ]
+    }
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "formatVersion": {
+      "const": "0.2"
+    },
+    "edition": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*$"
+    },
+    "mode": {
+      "enum": [
+        "catalog",
+        "fixture"
+      ]
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/sources"
+      },
+      "minItems": 0
+    },
+    "passages": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/passages"
+      },
+      "minItems": 0
+    },
+    "techniques": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/techniques"
+      },
+      "minItems": 0
+    },
+    "patterns": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/patterns"
+      },
+      "minItems": 0
+    },
+    "prescriptions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/prescriptions"
+      },
+      "minItems": 0
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/findings"
+      },
+      "minItems": 0
+    }
+  },
+  "required": [
+    "formatVersion",
+    "edition",
+    "mode",
+    "sources",
+    "passages",
+    "techniques",
+    "patterns",
+    "prescriptions",
+    "findings"
+  ]
+}

@@ -11,13 +11,9 @@
     },
     "session": {
       "duration": null,
-      "repetitions": {
-        "value": 8,
-        "unit": "round",
-        "passageId": "pass-ghs-v-84-96"
-      }
+      "repetitions": null
     },
-    "notes": "The text also allows five or three sessions a day at named hours as an alternative to eight; only the eight-times figure is recorded in session.repetitions."
+    "notes": "The text gives eight sessions a day, one every three hours, or alternatively five or three at named hours. That is a daily schedule, not a repetition count."
   },
   "review": {
     "status": "draft",

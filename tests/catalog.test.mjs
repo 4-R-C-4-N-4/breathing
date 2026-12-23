@@ -45,11 +45,12 @@ test('published edition, routes and sources agree with portable data',async t=>{
     assert(links.includes(new URL(s.url).href),s.url);
     assert((await page.locator('body').textContent()).includes(p.locator),p.locator);
     for(const link of p.guruLinks||[]) assert(links.includes(link.url),link.url);
-    if(rx.patternId)assert(links.includes(`${base}patterns/${rx.patternId}/`),rx.id);
+    for(const id of rx.stages?rx.stages.map(x=>x.patternId):rx.patternId?[rx.patternId]:[])assert(links.includes(`${base}patterns/${id}/`),rx.id);
    }
  }
  for(const pat of bundle.patterns) await check(`patterns/${pat.id}/`);
  await page.setViewportSize({width:1440,height:960});await check('');
+ assert.equal(await page.locator('.card svg.breath-line').count(),bundle.techniques.length,'every technique has a figure');
  const link=page.locator('a.card-title').first();await link.click({timeout:4000});
  assert(page.url().includes('/techniques/'));await page.goBack();assert.equal(page.url(),base);
  assert.deepEqual(errors,[]);

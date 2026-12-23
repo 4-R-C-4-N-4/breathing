@@ -1,4 +1,5 @@
 import type { Bundle, ValidationIssue } from './types.js';
+import { prescriptionRefs } from './refs.js';
 
 type Kind = keyof Pick<
   Bundle,
@@ -87,47 +88,37 @@ export function checkGraph(bundle: Bundle): ValidationIssue[] {
     }
   }
 
+  function checkTiming(file: string, field: string, timing: any, patternId: unknown) {
+    const phases = byKindById.get('patterns')?.get(patternId as string)?.phases as unknown[] | undefined;
+    const vectors = [[field, timing?.values ? timing : null], [`${field}.ratio`, timing?.ratio]] as const;
+    for (const [at, vector] of vectors) {
+      if (!vector) continue;
+      const { values, passageIds } = vector;
+      if (values.length !== passageIds.length || values.length !== phases?.length) {
+        issues.push({ file, field: at, reason: `values (${values.length}) and passageIds (${passageIds.length}) must match the pattern's phases (${phases?.length ?? 0})` });
+      }
+    }
+  }
+
   for (const rx of bundle.prescriptions ?? []) {
     const file = `prescriptions/${rx.id}`;
-    checkRef(file, 'techniqueId', rx.techniqueId, 'techniques');
-    checkRef(file, 'passageId', rx.passageId, 'passages');
-    if (rx.patternId === null) {
-      if (typeof rx.unmappedReason !== 'string' || rx.unmappedReason.trim() === '') {
-        issues.push({
-          file,
-          field: 'unmappedReason',
-          reason: 'patternId is null and requires a non-empty unmappedReason',
-        });
-      }
-    } else {
-      checkRef(file, 'patternId', rx.patternId, 'patterns');
+    const fail = (field: string, reason: string) => issues.push({ file, field, reason });
+    for (const ref of prescriptionRefs(rx)) checkRef(file, ref.field, ref.id, ref.kind);
+    const timing = rx.timing as Record<string, unknown>;
+    const stages = rx.stages as Record<string, any>[] | undefined;
+    if (stages) {
+      if (rx.patternId !== null) fail('patternId', 'a staged version keeps its patterns in stages; patternId must be null');
+      for (const [i, s] of stages.entries()) checkTiming(file, `stages[${i}].timing`, s.timing, s.patternId);
     }
-    const timing = rx.timing as Record<string, unknown> | undefined;
-    const pattern=byKindById.get('patterns')?.get(rx.patternId as string);
-    if(rx.patternId===null && timing?.kind!=='unspecified') issues.push({file,field:'timing',reason:'unmapped timing must be unspecified'});
-    if (timing && (timing.kind === 'fixed-ms' || timing.kind === 'ratio')) {
-      const values = (timing.values as unknown[]) ?? [];
-      const passageIds = (timing.passageIds as unknown[]) ?? [];
-      if (values.length !== passageIds.length || values.length !== (pattern?.phases as unknown[])?.length) {
-        issues.push({
-          file,
-          field: 'timing',
-          reason: `timing.values (${values.length}) and timing.passageIds (${passageIds.length}) must align one-to-one`,
-        });
-      }
-      for (const [i, pid] of passageIds.entries()) {
-        checkRef(file, `timing.passageIds[${i}]`, pid, 'passages');
-      }
-    } else if (timing && timing.kind === 'variable') {
-      checkRef(file, 'timing.passageId', timing.passageId, 'passages');
+    const drawn = rx.patternId !== null || !!stages;
+    if (!drawn && !rx.unmappedReason) fail('unmappedReason', 'no pattern or stages: requires a non-empty unmappedReason');
+    if (drawn && rx.unmappedReason) fail('unmappedReason', 'only for versions with no pattern and no stages');
+    if (!drawn && rx.omissions) fail('omissions', 'only for a version with a pattern or stages');
+    if (rx.patternId === null && timing.kind !== 'unspecified') fail('timing', 'without a single pattern, timing must be unspecified');
+    if (rx.regulation === 'observed' && (!drawn || timing.kind !== 'unspecified' || stages)) {
+      fail('regulation', 'an observed breath needs one pattern and unspecified timing');
     }
-    const session = rx.session as Record<string, unknown> | undefined;
-    for (const part of ['duration', 'repetitions'] as const) {
-      const value = session?.[part] as Record<string, unknown> | null | undefined;
-      if (value && value.passageId !== undefined) {
-        checkRef(file, `session.${part}.passageId`, value.passageId, 'passages');
-      }
-    }
+    if (rx.patternId !== null) checkTiming(file, 'timing', timing, rx.patternId);
   }
 
   for (const finding of bundle.findings ?? []) {

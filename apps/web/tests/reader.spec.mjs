@@ -110,8 +110,8 @@ test('reader: fixture preview behaves per spec', async (t) => {
       await page.goto(`${base}techniques/tech-box/`, { waitUntil: 'load' });
       const text = await page.textContent('body');
       assert.match(text, /Timing not specified in the source/);
-      assert.equal(await page.locator('svg[data-timing="counted"]').count(), 1, 'only the version with known proportions is drawn to scale');
-      assert.equal(await page.locator('svg[data-timing="order-only"]').count(), 1);
+      assert.equal(await page.locator('svg[data-figure="scaled"]').count(), 1, 'a known ratio is drawn to scale even at a personal pace');
+      assert.equal(await page.locator('svg[data-figure="order"]').count(), 1);
       assert.match(await page.textContent('#rx-c-text'), /Order only..*widths carry no meaning/s);
       assert.equal(await page.locator('#rx-c-text li').count(), 4);
     });
@@ -133,6 +133,19 @@ test('reader: fixture preview behaves per spec', async (t) => {
       await page.waitForSelector('h1:has-text("Box breathing")');
     });
 
+    await t.test('every version has a figure that says what it is', async () => {
+      await page.goto(base, { waitUntil: 'load' });
+      const modes = await page.$$eval('.card', (cards) => Object.fromEntries(cards.map((c) => [c.dataset.name, c.querySelector('svg').dataset.figure])));
+      assert.deepEqual(modes, { 'Box breathing': 'scaled', 'Fourfold Breath': 'scaled', 'Rounds demo': 'staged', 'Watching demo': 'observed', 'Blank demo': 'blank' });
+      await page.goto(`${base}techniques/tech-rounds/`, { waitUntil: 'load' });
+      const text = await page.innerText('.version-block');
+      for (const expected of [/not to scale/, /Not shown: Synthetic arm movement/, /Stage 1 · 30 breaths/, /15 seconds/, /3 rounds/]) assert.match(text, expected);
+      await page.goto(`${base}patterns/pat-rest/`, { waitUntil: 'load' });
+      assert.match(await page.innerText('main'), /Rounds demo[\s\S]*Stage 2 of 2/);
+      await page.goto(`${base}techniques/tech-blank/`, { waitUntil: 'load' });
+      assert.match(await page.innerText('main'), /does not state a breathing sequence[\s\S]*Synthetic: sequence not stated/);
+    });
+
     await t.test('filters combine, survive Back, and clear', async () => {
       await page.goto(base, { waitUntil: 'load' });
       const titles = () => page.$$eval('#card-list .card:not([hidden]) .card-title', (n) => n.map((x) => x.textContent.trim()));
@@ -149,8 +162,8 @@ test('reader: fixture preview behaves per spec', async (t) => {
       await page.click('#clear-btn');
       assert.equal(page.url(), base);
       await page.goto(base + '?tradition=nonsense&group=shape', { waitUntil: 'load' });
-      assert.equal((await titles()).length, 2, 'unknown values are ignored');
-      assert.equal(await page.textContent('#card-list h3'), 'Holds on both sides');
+      assert.equal((await titles()).length, 5, 'unknown values are ignored');
+      assert.equal(await page.textContent('#card-list h3'), 'No hold described');
     });
 
     await t.test('no horizontal overflow at 360 CSS pixels, with search active', async () => {
@@ -192,7 +205,7 @@ test('reader: a fixture-mode bundle is refused for production build', async () =
   try {
     execFileSync(
       process.execPath,
-      [path.join(webDir, 'build.mjs'), '--bundle', 'fixtures/0.1/example.json'],
+      [path.join(webDir, 'build.mjs'), '--bundle', 'fixtures/0.2/example.json'],
       { cwd: repoRoot, stdio: 'pipe' },
     );
   } catch (err) {

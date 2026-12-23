@@ -33,7 +33,7 @@ let outDir;
 let isFixtureBuild;
 
 if (args.fixture) {
-  bundlePath = path.join(repoRoot, 'fixtures', '0.1', 'example.json');
+  bundlePath = path.join(repoRoot, 'fixtures', '0.2', 'example.json');
   outDir = path.join(repoRoot, 'preview', 'breathing');
   isFixtureBuild = true;
 } else if (args.bundle) {

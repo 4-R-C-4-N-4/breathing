@@ -2,8 +2,7 @@
   "record": {
     "id": "rx-anapanasati-sixteen-steps",
     "techniqueId": "tech-anapanasati-sixteen-steps",
-    "patternId": null,
-    "unmappedReason": "The training observes long/short breathing and progressively calms bodily and mental fabrication without altering inhale/exhale route, ratio or sound; the breath is explicitly left as it naturally occurs, which this vocabulary (built for manipulated sequences) cannot faithfully represent.",
+    "patternId": "pat-hesychast-phrase-breath",
     "passageId": "pass-mn118-steps",
     "timing": {
       "kind": "unspecified"
@@ -12,7 +11,8 @@
       "duration": null,
       "repetitions": null
     },
-    "notes": "Covers the sixteen trainings grouped under the four frames of reference (body, feelings, mind, mental qualities); no phase-level mechanics are prescribed in any of them."
+    "notes": "Covers the sixteen trainings grouped under the four frames of reference (body, feelings, mind, mental qualities); no phase-level mechanics are prescribed in any of them.",
+    "regulation": "observed"
   },
   "review": {
     "status": "draft",

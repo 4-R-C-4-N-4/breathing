@@ -2,7 +2,7 @@
   "record": {
     "id": "rx-buteyko-breathing",
     "techniqueId": "tech-buteyko-breathing",
-    "patternId": null,
+    "patternId": "pat-exhale-then-hold",
     "passageId": "pass-vagedes-protocol",
     "timing": {
       "kind": "unspecified"
@@ -16,7 +16,13 @@
       "repetitions": null
     },
     "notes": "Describes deliberate reduced-volume breathing and an extended breath-hold maneuver (the control pause) taught over a five-day course and practiced twice daily at home for three months; this is sustained hypoventilation and breath-holding, not a single timed inhale-exhale-hold cycle, so it is left unmapped.",
-    "unmappedReason": "The technique is described as deliberate reduced-volume breathing combined with an extended breath-hold (the control pause), not a single timed inhale-exhale-hold cycle; the current vocabulary cannot faithfully represent sustained hypoventilation."
+    "omissions": [
+      {
+        "kind": "breath-volume",
+        "description": "Exercises in deliberately reduced breathing. Only the control pause, a hold after a normal exhale, is drawn.",
+        "passageId": "pass-vagedes-protocol"
+      }
+    ]
   },
   "review": {
     "status": "draft",

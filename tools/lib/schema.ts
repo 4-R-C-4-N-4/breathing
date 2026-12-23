@@ -10,7 +10,7 @@ const Ajv2020 = Ajv2020Ctor as unknown as new (opts?: object) => import('ajv').d
 const addFormats = addFormatsFn as unknown as (ajv: import('ajv').default) => void;
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const SCHEMA_PATH = path.resolve(__dirname, '../../format/0.1/bundle.schema.json');
+const SCHEMA_PATH = path.resolve(__dirname, '../../format/0.2/bundle.schema.json');
 
 let bundleValidatorCache: ((data: unknown) => boolean) & { errors?: unknown } | null = null;
 let ajvInstance: InstanceType<typeof Ajv2020> | null = null;
@@ -37,7 +37,7 @@ export function getBundleValidator() {
 }
 
 const recordValidatorCache = new Map<string, (data: unknown) => boolean>();
-const BUNDLE_URI = 'urn:breathmark:0.1:bundle';
+const BUNDLE_URI = 'urn:breathmark:0.2:bundle';
 
 /** Compiles (once, lazily) and returns a validator for a single record of the given kind. */
 export function getRecordValidator(kind: string) {

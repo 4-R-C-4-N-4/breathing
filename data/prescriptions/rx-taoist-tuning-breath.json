@@ -2,8 +2,7 @@
   "record": {
     "id": "rx-taoist-tuning-breath",
     "techniqueId": "tech-taoist-tuning-breath",
-    "patternId": null,
-    "unmappedReason": "The text asks the practitioner to rest mind and breath on each other as a device against distraction while the breath proceeds naturally; it gives no inhale/exhale route, ratio, sound or retention to populate a pattern.",
+    "patternId": "pat-hesychast-phrase-breath",
     "passageId": "pass-golden-flower-ch4",
     "timing": {
       "kind": "unspecified"
@@ -12,7 +11,8 @@
       "duration": null,
       "repetitions": null
     },
-    "notes": "Chapter IV frames this breath-mind pairing as a correction for oblivion and distraction during the larger practice of turning the light around, not as an independent exercise with its own count."
+    "notes": "Chapter IV frames this breath-mind pairing as a correction for oblivion and distraction during the larger practice of turning the light around, not as an independent exercise with its own count.",
+    "regulation": "observed"
   },
   "review": {
     "status": "draft",

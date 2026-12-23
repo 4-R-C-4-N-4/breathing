@@ -20,13 +20,35 @@
       "kind": "unspecified"
     },
     "notes": "The paper specifies a five-minute timer and three rounds, each with 30 breaths and a 15-second retention after exhalation. It gives no fixed cadence. This is a study description, not a practice guide.",
-    "unmappedReason": "A repeated block followed by a separate retention cannot be described as a single repeating breath in BDF 0.1."
+    "stages": [
+      {
+        "patternId": "pat-hesychast-phrase-breath",
+        "timing": {
+          "kind": "unspecified"
+        },
+        "repetitions": {
+          "value": 30,
+          "unit": "breath",
+          "passageId": "pass-cyclic-hyperventilation"
+        }
+      },
+      {
+        "patternId": "pat-rest-after-exhale",
+        "timing": {
+          "kind": "fixed-ms",
+          "values": [
+            15000
+          ],
+          "passageIds": [
+            "pass-cyclic-hyperventilation"
+          ]
+        },
+        "repetitions": null
+      }
+    ]
   },
   "review": {
-    "status": "reviewed",
-    "collector": "clinical-collector",
-    "reviewer": "editorial-ai-studies",
-    "date": "2026-12-23",
-    "revision": "5f251bdc3f02949f284fe8e7b9b21a8e35e7d43cfaad31891d70675ed2efa539"
+    "status": "draft",
+    "collector": "clinical-collector"
   }
 }

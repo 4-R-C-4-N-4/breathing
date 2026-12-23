@@ -1,20 +1,24 @@
 ---
 // Large breath line with its full text equivalent.
 import BreathLine from './BreathLine.astro';
-import { phaseWord, routeWord, soundWord } from '../lib/model.mjs';
-interface Phase { action: string; route: string; sound: string; }
-interface Props { phases: Phase[]; values?: number[] | null; id: string; title: string; unit?: string; }
-const { phases, values, id, title, unit } = Astro.props as Props;
-const known = Array.isArray(values) && values.length === phases.length;
+import { FIGURE_NOTE, phaseWord, routeWord, soundWord } from '../lib/model.mjs';
+interface Props { figure: any; id: string; title: string; }
+const { figure, id, title } = Astro.props as Props;
+const amount = (part: any, i: number) => !part.values ? '' : part.unit === 'ms' ? ` — ${part.values[i] / 1000} seconds` : ` — ${part.values[i]} ${part.values[i] === 1 ? 'part' : 'parts'}`;
 ---
 <figure class="rhythm-diagram">
-  <BreathLine phases={phases} values={values} title={title} unit={unit} large />
+  <BreathLine figure={figure} title={title} large />
   <figcaption id={`${id}-text`}>
-    <p class="scale-note">{known ? 'Drawn to the proportions in the source.' : 'Order only. No fixed proportions are recorded here, so the widths carry no meaning.'}</p>
-    <ol class="phase-words">
-      {phases.map((phase, i) => (
-        <li>{phaseWord(phase.action)}, {routeWord(phase.route)}, {soundWord(phase.sound)}{known ? ` — ${unit === 'fixed-ms' ? `${values![i] / 1000} seconds` : `${values![i]} ${values![i] === 1 ? 'part' : 'parts'}`}` : ''}</li>
-      ))}
-    </ol>
+    <p class="scale-note">{FIGURE_NOTE[figure.mode]}</p>
+    {figure.notShown.length > 0 && <p class="not-shown"><strong>Not shown:</strong> {figure.notShown.join(' ')}</p>}
+    {figure.reason && <p>{figure.reason}</p>}
+    {figure.parts.map((part: any, n: number) => (
+      <>
+        {figure.mode === 'staged' && <p class="stage-label">Stage {n + 1}{part.repeat && ` · ${part.repeat.value} ${part.repeat.unit}s`}</p>}
+        <ol class="phase-words">
+          {part.phases.map((phase: any, i: number) => <li>{phaseWord(phase.action)}, {routeWord(phase.route)}, {soundWord(phase.sound)}{amount(part, i)}</li>)}
+        </ol>
+      </>
+    ))}
   </figcaption>
 </figure>

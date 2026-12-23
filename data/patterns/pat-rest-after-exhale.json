@@ -1,0 +1,16 @@
+{
+  "record": {
+    "id": "pat-rest-after-exhale",
+    "phases": [
+      {
+        "action": "hold-after-exhale",
+        "route": "unspecified",
+        "sound": "unspecified"
+      }
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "collector": "integrating-editor"
+  }
+}

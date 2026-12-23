@@ -1,6 +1,7 @@
 import { readAuthoredRecords, checkAuthoredRecords, validateBundle, ValidationFailure } from './validate.js';
 import type { AuthoredRecord, Bundle } from './lib/types.js';
 import { RECORD_KINDS } from './lib/types.js';
+import { prescriptionRefs } from './lib/refs.js';
 import { writeFileSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -41,19 +42,10 @@ export function buildPortableEdition(records: AuthoredRecord[], edition: string)
   // dependencies (technique, pattern, passage) are also reviewed.
   for (const r of records) {
     if (r.kind !== 'prescriptions' || r.review.status !== 'reviewed') continue;
-    const rec = r.record as Record<string, unknown>;
-    const techOk = reviewed(rec.techniqueId as string);
-    const patternOk = rec.patternId === null || reviewed(rec.patternId as string);
-    const passageOk = reviewed(rec.passageId as string);
-    if (!techOk || !patternOk || !passageOk) continue;
+    const refs = prescriptionRefs(r.record).map((ref) => ref.id);
+    if (!refs.every(reviewed)) continue;
     keep.add(r.id);
-    keep.add(rec.techniqueId as string);
-    if (rec.patternId) keep.add(rec.patternId as string);
-    const {timing,session}=rec as {timing:{passageId?:string,passageIds?:string[]},session:Record<string,{passageId:string}|null>};
-    for(const ref of [timing?.passageId,...(timing?.passageIds??[]), session?.duration?.passageId,session?.repetitions?.passageId]){
-      if(ref) keep.add(ref);
-    }
-    keep.add(rec.passageId as string);
+    for (const id of refs) keep.add(id);
   }
 
   // Techniques bring in every passage/prescription their kept names cite.
@@ -86,7 +78,7 @@ export function buildPortableEdition(records: AuthoredRecord[], edition: string)
   }
 
   const bundle: Bundle = {
-    formatVersion: '0.1',
+    formatVersion: '0.2',
     edition,
     mode: 'catalog',
     sources: [],

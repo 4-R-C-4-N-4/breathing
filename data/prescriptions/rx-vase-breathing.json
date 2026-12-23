@@ -2,7 +2,7 @@
   "record": {
     "id": "rx-vase-breathing",
     "techniqueId": "tech-vase-breathing",
-    "patternId": null,
+    "patternId": "pat-ghs-bhramari-internal-sound",
     "passageId": "pass-vase-breathing",
     "session": {
       "duration": null,
@@ -12,13 +12,21 @@
       "kind": "unspecified"
     },
     "notes": "The vase is one component of a contemplative practice. This account is from a physiology paper, not a lineage manual or a standardized timing prescription.",
-    "unmappedReason": "Muscular engagement and visualization are material to the account and outside the phase vocabulary."
+    "omissions": [
+      {
+        "kind": "muscular",
+        "description": "Abdominal and pelvic muscle contractions during the held breath.",
+        "passageId": "pass-vase-breathing"
+      },
+      {
+        "kind": "visualisation",
+        "description": "Visualisation, which differs between the forceful and gentle forms.",
+        "passageId": "pass-vase-breathing"
+      }
+    ]
   },
   "review": {
-    "status": "reviewed",
-    "collector": "clinical-collector",
-    "reviewer": "editorial-ai-studies",
-    "date": "2026-12-23",
-    "revision": "545f167102363bf7d20e38bc9743236ea881acbd2cb8b24fb7836266a1038728"
+    "status": "draft",
+    "collector": "clinical-collector"
   }
 }

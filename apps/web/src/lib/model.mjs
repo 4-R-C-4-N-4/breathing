@@ -1,5 +1,5 @@
 // Pure data helpers for the Breathmark reader. No DOM, no network.
-// Operates only on an already-validated portable bundle (see format/0.1).
+// Operates only on an already-validated portable bundle (see format/0.2).
 
 export function gcd(a, b) {
   a = Math.abs(a); b = Math.abs(b);
@@ -39,16 +39,26 @@ export function patternKey(pattern) {
   return pattern.phases.map((p) => `${p.action}|${p.route}|${p.sound}`).join('>');
 }
 
+/** Recorded proportions: counted values, or the ratio that accompanies a variable pace. */
+export function proportions(timing) {
+  return timing?.values ?? timing?.ratio?.values ?? null;
+}
+
+/** The patterns a version uses: one, or one per stage. Each use has its own timing. */
+export function usesOf(rx) {
+  if (rx.stages) return rx.stages.map((s, i) => ({ ...s, stage: i + 1, rx }));
+  return rx.patternId ? [{ patternId: rx.patternId, timing: rx.timing, repetitions: null, stage: null, rx }] : [];
+}
+
 /**
  * rhythmKey: ordered actions + values divided by their gcd.
  * Only defined for fixed-ms or ratio timing; otherwise null (unknown never matches unknown).
  */
 export function rhythmKey(prescription) {
-  const timing = prescription.timing;
-  if (!timing || (timing.kind !== 'ratio' && timing.kind !== 'fixed-ms')) return null;
-  if (!timing.values || timing.values.length === 0) return null;
-  const divisor = gcdAll(timing.values);
-  const reduced = timing.values.map((v) => v / divisor);
+  const values = proportions(prescription.timing);
+  if (!values) return null;
+  const divisor = gcdAll(values);
+  const reduced = values.map((v) => v / divisor);
   return reduced.join(':');
 }
 
@@ -141,22 +151,14 @@ export function prescriptionsByPassage(idx, technique) {
   return groups;
 }
 
-/** Every name attached to a pattern through a prescription, with its technique context. */
+/** Every use of a pattern, with its technique context. A staged version can use it for one stage only. */
 export function namesForPattern(idx, patternId) {
-  const results = [];
-  for (const rx of idx.bundle.prescriptions) {
-    if (rx.patternId !== patternId) continue;
-    const technique = idx.techniques.get(rx.techniqueId);
-    if (!technique) continue;
-    const scopedName = technique.names.find((n) => n.prescriptionId === rx.id);
+  return idx.bundle.prescriptions.flatMap(usesOf).filter((u) => u.patternId === patternId).map((use) => {
+    const technique = idx.techniques.get(use.rx.techniqueId);
+    const scopedName = technique.names.find((n) => n.prescriptionId === use.rx.id);
     const preferredName = technique.names.find((n) => n.role === 'preferred') || technique.names[0];
-    results.push({
-      prescription: rx,
-      technique,
-      displayName: scopedName || preferredName,
-    });
-  }
-  return results;
+    return { use, prescription: use.rx, technique, displayName: scopedName || preferredName };
+  });
 }
 
 // ---------------------------------------------------------------------------
@@ -179,7 +181,7 @@ const SHAPES = [
   { id: 'full', label: 'Hold after inhale' },
   { id: 'empty', label: 'Hold after exhale' },
   { id: 'both', label: 'Holds on both sides' },
-  { id: 'unmapped', label: 'Not mapped' },
+  { id: 'unmapped', label: 'Sequence not stated' },
 ];
 
 const FACETS = [
@@ -195,7 +197,7 @@ const FACETS = [
     { id: 'audible', label: 'Audible breath' },
   ] },
   { id: 'timing', label: 'Timing in the source', options: [
-    { id: 'counted', label: 'Counted' },
+    { id: 'counted', label: 'Counted or in proportion' },
     { id: 'rule', label: 'Described by a rule' },
     { id: 'none', label: 'Not given' },
   ] },
@@ -219,9 +221,9 @@ export function familyOf(technique) {
   return slugs[0] ?? 'other';
 }
 
-export function shapeOf(pattern) {
-  if (!pattern) return 'unmapped';
-  const has = (action) => pattern.phases.some((p) => p.action === action);
+export function shapeOf(phases) {
+  if (!phases.length) return 'unmapped';
+  const has = (action) => phases.some((p) => p.action === action);
   if (has('hold-after-inhale') && has('hold-after-exhale')) return 'both';
   if (has('hold-after-inhale')) return 'full';
   if (has('hold-after-exhale')) return 'empty';
@@ -231,15 +233,16 @@ export function shapeOf(pattern) {
 /** Facet values for a technique: the union over all of its recorded versions. */
 export function facetsOf(idx, technique) {
   const versions = idx.bundle.prescriptions.filter((r) => r.techniqueId === technique.id);
-  const patterns = versions.map((r) => idx.patterns.get(r.patternId));
+  const uses = versions.flatMap(usesOf);
+  const patterns = uses.map((u) => idx.patterns.get(u.patternId));
   const phases = patterns.flatMap((p) => p?.phases ?? []);
   const uniq = (values) => [...new Set(values.filter(Boolean))];
   return {
     tradition: [familyOf(technique)],
-    shape: uniq(patterns.map(shapeOf)),
+    shape: uniq(versions.map((r) => shapeOf(usesOf(r).flatMap((u) => idx.patterns.get(u.patternId).phases)))),
     route: uniq(phases.map((p) => (p.route.endsWith('-nostril') ? 'one-nostril' : p.route === 'unspecified' ? null : p.route))),
     sound: uniq(phases.map((p) => (['hum', 'audible'].includes(p.sound) ? p.sound : null))),
-    timing: uniq(versions.map((r) => ({ ratio: 'counted', 'fixed-ms': 'counted', variable: 'rule' })[r.timing.kind] ?? 'none')),
+    timing: uniq(versions.map((r) => (usesOf(r).some((u) => proportions(u.timing)) ? 'counted' : r.timing.kind === 'variable' ? 'rule' : 'none'))),
     evidence: versions.some((r) => idx.bundle.findings.some((f) => f.prescriptionId === r.id)) ? ['finding'] : [],
   };
 }
@@ -259,28 +262,80 @@ export function traditionLabel(id) {
   return FAMILIES.find((f) => f.id === id)?.label ?? slugLabel(id);
 }
 
+const REPEATS_DRAWN = 4;
+
 /**
- * Breath line geometry: rises on inhale, level on a hold, falls on exhale.
- * Widths are proportional only when every phase has a recorded value.
- * Consecutive phases of the same action share the climb or the fall.
+ * Everything a figure needs, taken only from the record.
+ * mode: scaled (source gives the proportions), order (sequence only),
+ * staged (blocks in order, not to scale), observed (natural breath being watched), blank.
  */
-export function breathLine(phases, values, width, height) {
-  const known = Array.isArray(values) && values.length === phases.length;
-  const weights = known ? values : phases.map(() => 1);
-  const total = weights.reduce((a, b) => a + b, 0);
-  const startsFull = ['exhale', 'hold-after-inhale'].includes(phases[0].action);
-  let level = startsFull ? 1 : 0;
+export function figureOf(idx, rx) {
+  const uses = usesOf(rx);
+  const notShown = (rx.omissions ?? []).map((o) => o.description);
+  if (!uses.length) return { mode: 'blank', parts: [], notShown, reason: rx.unmappedReason };
+  const parts = uses.map((u) => ({
+    phases: idx.patterns.get(u.patternId).phases,
+    values: proportions(u.timing),
+    unit: u.timing.kind === 'fixed-ms' ? 'ms' : 'part',
+    repeat: u.repetitions,
+  }));
+  const mode = rx.stages ? 'staged' : rx.regulation === 'observed' ? 'observed' : parts[0].values ? 'scaled' : 'order';
+  return { mode, parts, notShown, reason: null };
+}
+
+/** A pattern on its own, as shown on pattern pages. */
+export function figureOfPattern(pattern, timing) {
+  const values = proportions(timing);
+  return { mode: values ? 'scaled' : 'order', notShown: [], reason: null,
+    parts: [{ phases: pattern.phases, values, unit: timing?.kind === 'fixed-ms' ? 'ms' : 'part', repeat: null }] };
+}
+
+/** Rank for choosing the picture on a card: the version that tells you most. */
+export function figureRank(figure) {
+  return ['scaled', 'staged', 'order', 'observed', 'blank'].indexOf(figure.mode) + (figure.notShown.length ? 0.5 : 0);
+}
+
+/**
+ * Line geometry: rises on inhale, level on a hold, falls on exhale.
+ * Only `scaled` figures use recorded values for width. Neighbouring phases with
+ * the same action share the climb or the fall. Long repeats are shortened.
+ */
+export function layoutFigure(figure, width, height) {
+  const steps = figure.parts.flatMap((part, stage) => {
+    const repeat = figure.mode === 'staged' && part.repeat ? Math.min(part.repeat.value, REPEATS_DRAWN)
+      : figure.mode === 'observed' ? 3 : 1;
+    return Array.from({ length: repeat }, () => part.phases.map((phase, i) => ({
+      phase, stage, value: part.values?.[i] ?? null, unit: part.unit,
+      weight: figure.mode === 'scaled' ? part.values[i] : figure.mode === 'staged' && repeat === 1 ? 3 : 1,
+    }))).flat();
+  });
+  if (!steps.length) return { segments: [], stages: [] };
+  const total = steps.reduce((a, s) => a + s.weight, 0);
+  let level = ['exhale', 'hold-after-inhale'].includes(steps[0].phase.action) ? 1 : 0;
   let x = 0;
-  const segments = phases.map((phase, i) => {
-    const target = phase.action === 'inhale' ? 1 : phase.action === 'exhale' ? 0 : phase.action === 'hold-after-inhale' ? 1 : 0;
+  const segments = steps.map((step, i) => {
+    const { action } = step.phase;
+    const target = action === 'inhale' || action === 'hold-after-inhale' ? 1 : 0;
     let left = 1;
-    while (phases[i + left]?.action === phase.action) left += 1;
-    const next = phase.action.startsWith('hold') ? target : level + (target - level) / left;
-    const w = (weights[i] / total) * width;
-    const seg = { phase, value: known ? values[i] : null, x1: x, x2: x + w, y1: height * (1 - level), y2: height * (1 - next) };
+    while (steps[i + left]?.phase.action === action) left += 1;
+    const next = action.startsWith('hold') ? target : level + (target - level) / left;
+    const w = (step.weight / total) * width;
+    const seg = { ...step, x1: x, x2: x + w, y1: height * (1 - level), y2: height * (1 - next) };
     x += w;
     level = next;
     return seg;
   });
-  return { known, segments };
+  const stages = figure.mode !== 'staged' ? [] : figure.parts.map((part, i) => {
+    const own = segments.filter((s) => s.stage === i);
+    return { x1: own[0].x1, x2: own.at(-1).x2, label: part.repeat ? `× ${part.repeat.value} ${part.repeat.unit}s` : '' };
+  });
+  return { segments, stages };
 }
+
+export const FIGURE_NOTE = {
+  scaled: 'Drawn to the proportions in the source.',
+  order: 'Order only. No fixed proportions are recorded here, so the widths carry no meaning.',
+  staged: 'Stages in order, not to scale. Long repeats are shortened.',
+  observed: 'A natural breath being watched. The source does not ask you to change or time it.',
+  blank: 'The source does not state a breathing sequence, so there is nothing to draw.',
+};
