@@ -7,8 +7,8 @@
     "comparator": "Normal breathing, no pranayama (control group)",
     "outcome": "Double product",
     "timepoint": "Immediately after the single practice session",
-    "result": "Double product fell in the Bhramari group from 6834.3 to 6204.3 (within-group p=0.0003). The results table marks this as highly significantly different from the control group as well; the exact between-group p-value is not legible beyond the significance band shown.",
-    "limitations": "Single immediate-effect session in adolescents, not a sustained-practice trial; overall sex ratio across both groups (38 males, 22 females) was unbalanced; no blinding was possible for a breathing exercise. The table's between-group significance marks for this row were partly illegible in the source scan.",
+    "result": "Double product fell in the Bhramari group from 6834.3 to 6204.3 (within-group p = 0.0003).",
+    "limitations": "The size of the between-group difference is not reported. One session in adolescents, unblinded.",
     "id": "find-kuppusamy-dop"
   },
   "review": {

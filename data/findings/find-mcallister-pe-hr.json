@@ -8,7 +8,7 @@
     "outcome": "Heart rate",
     "timepoint": "Immediately after the virtual stress test",
     "result": "Prolonged exhalation's heart rate fell significantly from pre- to post-stressor (-5.3 bpm, p=0.002) while normal breathing's rose (+4.4 bpm, p=0.009); however, the direct post-stressor contrast between prolonged exhalation and normal breathing was not statistically significant (p=0.35).",
-    "limitations": "A prior version of this finding described prolonged exhalation as attenuating heart rate compared with normal breathing; the paper's own pairwise contrast between prolonged exhalation and normal breathing at the post-stressor timepoint is not significant (p=0.35), even though prolonged exhalation's own pre-to-post change was significant. Single acute-stress exposure in a laboratory/virtual setting, not a sustained-practice trial.",
+    "limitations": "The group's own drop from before to after the stressor does not show an advantage over normal breathing. One acute stress session, not sustained practice.",
     "id": "find-mcallister-pe-hr"
   },
   "review": {
