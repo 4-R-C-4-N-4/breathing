@@ -158,3 +158,129 @@ export function namesForPattern(idx, patternId) {
   }
   return results;
 }
+
+// ---------------------------------------------------------------------------
+// Browsing labels. Everything below is derived from recorded fields, so a new
+// record is organised without a UI change. Unknown slugs fall back to words.
+
+const FAMILIES = [
+  { id: 'clinical', label: 'Clinical studies', slugs: ['clinical'] },
+  { id: 'hatha', label: 'Haṭha & classical yoga', slugs: ['hatha-yoga', 'yoga-darshana'] },
+  { id: 'buddhist', label: 'Buddhist', slugs: ['tibetan-buddhist', 'theravada-buddhist', 'zen-buddhist', 'buddhist'] },
+  { id: 'taoist', label: 'Taoist', slugs: ['taoist'] },
+  { id: 'christian', label: 'Eastern Christian', slugs: ['eastern-christian', 'hesychasm'] },
+  { id: 'sufi', label: 'Sufi', slugs: ['sufi'] },
+  { id: 'occult', label: 'Western occult', slugs: ['western-occult', 'thelema', 'golden-dawn'] },
+  { id: 'modern', label: 'Modern yoga & New Thought', slugs: ['new-thought', 'modern-yoga'] },
+];
+
+const SHAPES = [
+  { id: 'flow', label: 'No hold described' },
+  { id: 'full', label: 'Hold after inhale' },
+  { id: 'empty', label: 'Hold after exhale' },
+  { id: 'both', label: 'Holds on both sides' },
+  { id: 'unmapped', label: 'Not mapped' },
+];
+
+const FACETS = [
+  { id: 'tradition', label: 'Tradition', options: FAMILIES },
+  { id: 'shape', label: 'Breath shape', options: SHAPES },
+  { id: 'route', label: 'Airway', options: [
+    { id: 'one-nostril', label: 'One nostril at a time' },
+    { id: 'nose', label: 'Nose' },
+    { id: 'mouth', label: 'Mouth' },
+  ] },
+  { id: 'sound', label: 'Sound', options: [
+    { id: 'hum', label: 'Humming' },
+    { id: 'audible', label: 'Audible breath' },
+  ] },
+  { id: 'timing', label: 'Timing in the source', options: [
+    { id: 'counted', label: 'Counted' },
+    { id: 'rule', label: 'Described by a rule' },
+    { id: 'none', label: 'Not given' },
+  ] },
+  { id: 'evidence', label: 'Research', options: [
+    { id: 'finding', label: 'Has a study result' },
+  ] },
+];
+
+export function slugLabel(slug) {
+  const words = slug.replaceAll('-', ' ');
+  return words[0].toUpperCase() + words.slice(1);
+}
+
+/** One home family per technique: a studied protocol is clinical, whatever inspired it. */
+export function familyOf(technique) {
+  const slugs = [...technique.settings.filter((s) => s === 'clinical'), ...technique.lineages, ...technique.settings];
+  for (const slug of slugs) {
+    const family = FAMILIES.find((f) => f.slugs.includes(slug));
+    if (family) return family.id;
+  }
+  return slugs[0] ?? 'other';
+}
+
+export function shapeOf(pattern) {
+  if (!pattern) return 'unmapped';
+  const has = (action) => pattern.phases.some((p) => p.action === action);
+  if (has('hold-after-inhale') && has('hold-after-exhale')) return 'both';
+  if (has('hold-after-inhale')) return 'full';
+  if (has('hold-after-exhale')) return 'empty';
+  return 'flow';
+}
+
+/** Facet values for a technique: the union over all of its recorded versions. */
+export function facetsOf(idx, technique) {
+  const versions = idx.bundle.prescriptions.filter((r) => r.techniqueId === technique.id);
+  const patterns = versions.map((r) => idx.patterns.get(r.patternId));
+  const phases = patterns.flatMap((p) => p?.phases ?? []);
+  const uniq = (values) => [...new Set(values.filter(Boolean))];
+  return {
+    tradition: [familyOf(technique)],
+    shape: uniq(patterns.map(shapeOf)),
+    route: uniq(phases.map((p) => (p.route.endsWith('-nostril') ? 'one-nostril' : p.route === 'unspecified' ? null : p.route))),
+    sound: uniq(phases.map((p) => (['hum', 'audible'].includes(p.sound) ? p.sound : null))),
+    timing: uniq(versions.map((r) => ({ ratio: 'counted', 'fixed-ms': 'counted', variable: 'rule' })[r.timing.kind] ?? 'none')),
+    evidence: versions.some((r) => idx.bundle.findings.some((f) => f.prescriptionId === r.id)) ? ['finding'] : [],
+  };
+}
+
+/** Facets with counts. Options nothing uses are dropped; unknown families are appended. */
+export function facetIndex(facetSets) {
+  return FACETS.map((facet) => {
+    const counts = new Map();
+    for (const set of facetSets) for (const v of set[facet.id]) counts.set(v, (counts.get(v) ?? 0) + 1);
+    const known = facet.options.map(({ id, label }) => ({ id, label }));
+    const extra = [...counts.keys()].filter((v) => !known.some((o) => o.id === v)).map((v) => ({ id: v, label: slugLabel(v) }));
+    return { ...facet, options: [...known, ...extra].filter((o) => counts.has(o.id)).map((o) => ({ ...o, count: counts.get(o.id) })) };
+  }).filter((facet) => facet.options.length);
+}
+
+export function traditionLabel(id) {
+  return FAMILIES.find((f) => f.id === id)?.label ?? slugLabel(id);
+}
+
+/**
+ * Breath line geometry: rises on inhale, level on a hold, falls on exhale.
+ * Widths are proportional only when every phase has a recorded value.
+ * Consecutive phases of the same action share the climb or the fall.
+ */
+export function breathLine(phases, values, width, height) {
+  const known = Array.isArray(values) && values.length === phases.length;
+  const weights = known ? values : phases.map(() => 1);
+  const total = weights.reduce((a, b) => a + b, 0);
+  const startsFull = ['exhale', 'hold-after-inhale'].includes(phases[0].action);
+  let level = startsFull ? 1 : 0;
+  let x = 0;
+  const segments = phases.map((phase, i) => {
+    const target = phase.action === 'inhale' ? 1 : phase.action === 'exhale' ? 0 : phase.action === 'hold-after-inhale' ? 1 : 0;
+    let left = 1;
+    while (phases[i + left]?.action === phase.action) left += 1;
+    const next = phase.action.startsWith('hold') ? target : level + (target - level) / left;
+    const w = (weights[i] / total) * width;
+    const seg = { phase, value: known ? values[i] : null, x1: x, x2: x + w, y1: height * (1 - level), y2: height * (1 - next) };
+    x += w;
+    level = next;
+    return seg;
+  });
+  return { known, segments };
+}

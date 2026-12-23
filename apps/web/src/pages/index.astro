@@ -1,115 +1,255 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import BreathLine from '../components/BreathLine.astro';
 import bundle from '../data/bundle.json';
-import { indexBundle, foldName } from '../lib/model.mjs';
+import { indexBundle, foldName, facetsOf, facetIndex, traditionLabel, slugLabel } from '../lib/model.mjs';
 
 const idx = indexBundle(bundle);
 const sampleData = bundle.mode === 'fixture';
 
-const cards = bundle.techniques
-  .map((t) => {
-    const preferred = t.names.find((n) => n.role === 'preferred') || t.names[0];
-    const aliases = t.names.filter((n) => n !== preferred).map((n) => n.text);
-    return {
-      id: t.id,
-      preferred: preferred.text,
-      aliases,
-      lineages: t.lineages,
-      settings: t.settings,
-      folded: [preferred.text, ...aliases, ...t.lineages,...t.settings,
-        ...bundle.prescriptions.filter(r=>r.techniqueId===t.id).flatMap(r=>{
-          const work=idx.sources.get(idx.passages.get(r.passageId).sourceId);
-          return [work.title,...work.creators,work.translator||''];
-        })].map(foldName).join(' '),
-    };
-  })
-  .sort((a, b) => a.preferred.localeCompare(b.preferred));
+const cards = bundle.techniques.map((t) => {
+  const preferred = t.names.find((n) => n.role === 'preferred') || t.names[0];
+  const aliases = t.names.filter((n) => n !== preferred).map((n) => n.text);
+  const versions = bundle.prescriptions.filter((r) => r.techniqueId === t.id);
+  const works = versions.map((r) => idx.sources.get(idx.passages.get(r.passageId).sourceId));
+  // Prefer a counted version for the picture; any mapped version otherwise.
+  const shown = versions.find((r) => r.patternId && r.timing.values) || versions.find((r) => r.patternId);
+  const facets = facetsOf(idx, t);
+  return {
+    id: t.id, preferred: preferred.text, aliases, facets, shown, versions: versions.length,
+    pattern: shown && idx.patterns.get(shown.patternId),
+    source: works[0],
+    folded: [preferred.text, ...aliases, traditionLabel(facets.tradition[0]), ...[...t.lineages, ...t.settings].map(slugLabel),
+      ...works.flatMap((w) => [w.title, ...w.creators, w.translator || ''])].map(foldName).join(' '),
+  };
+}).sort((a, b) => a.preferred.localeCompare(b.preferred));
+
+const facets = facetIndex(cards.map((c) => c.facets));
+const optionsOf = (id) => facets.find((f) => f.id === id)?.options ?? [];
+const traditions = optionsOf('tradition');
+const shapes = optionsOf('shape');
+const labelOf = (facet, id) => optionsOf(facet).find((o) => o.id === id)?.label;
+const cell = (t, s) => cards.filter((c) => c.facets.tradition.includes(t) && c.facets.shape.includes(s)).length;
+const byline = (s) => (s.kind === 'paper' ? `${s.creators[0].split(' ').at(-1)}${s.creators.length > 1 ? ' et al.' : ''}` : s.title);
 ---
-<Layout title="Index" sampleData={sampleData} description="Search techniques by name, alias or transliteration.">
+<Layout title="Index" sampleData={sampleData} description="Breathing techniques by tradition, breath shape and source.">
   <div class="folio">
-    <div><p class="eyebrow">Field notes &nbsp; / &nbsp; {bundle.edition.replaceAll('-', ' ')}</p>
-    <h1>Breathmark</h1></div>
+    <div><p class="eyebrow">{cards.length} techniques · {bundle.sources.length} sources · {bundle.findings.length} study {bundle.findings.length === 1 ? 'result' : 'results'}</p>
+    <h1>Breathmark</h1>
+    <p class="lede">Breathing practices across traditions and clinical studies. See the shape of each breath, then follow it to its source.</p></div>
     <svg viewBox="-100 -80 200 160" aria-hidden="true" fill="none" stroke="currentColor">
       {Array.from({length:19},(_,i)=><ellipse rx={76-i*1.6} ry={15+i*1.8} transform={`rotate(${i*9-80})`} />)}
     </svg>
   </div>
-  <p class="lede">
-    Explore breathing practices across traditions and clinical studies. Follow a name to its source or compare how different texts describe a breath.
-  </p>
 
-  <form class="search-form" id="search-form" role="search">
-    <label class="js-only" for="q" style="position:absolute;left:-9999px;">Search names</label>
-    <input
-      type="search"
-      id="q"
-      name="q"
-      placeholder="Search names, texts or authors…"
-      autocomplete="off"
-    />
-    <button type="button" id="clear-btn" class="clear-search">Clear search</button>
-  </form>
+  <section class="overview" aria-labelledby="overview-h">
+    <h2 id="overview-h">Where the breath is held</h2>
+    <div class="matrix-scroll">
+      <table class="matrix">
+        <thead><tr><th scope="col"><span class="vh">Tradition</span></th>{shapes.map((s) => <th scope="col">{s.label}</th>)}</tr></thead>
+        <tbody>
+          {traditions.map((t) => (
+            <tr>
+              <th scope="row"><span class="dot" data-family={t.id}></span>{t.label}</th>
+              {shapes.map((s) => {
+                const n = cell(t.id, s.id);
+                return <td>{n > 0
+                  ? <a class="bubble" data-family={t.id} data-tradition={t.id} data-shape={s.id} style={`--n:${n}`} href={`?tradition=${t.id}&shape=${s.id}#results`} aria-label={`${t.label}, ${s.label}: ${n}`}>{n}</a>
+                  : <span class="none" aria-label="none">·</span>}</td>;
+              })}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="fine">Counts describe what is in this library, not how common a practice is. A technique with several versions can appear in more than one column.</p>
+  </section>
 
-  <p id="no-results" class="no-results" hidden>
-    No names matched. <button type="button" id="clear-inline">Clear search</button>
-  </p>
+  <section id="results" aria-labelledby="results-h">
+    <h2 id="results-h">Techniques</h2>
+    <form class="search-form" id="search-form" role="search">
+      <label class="vh" for="q">Search names, texts or authors</label>
+      <input type="search" id="q" name="q" placeholder="Search names, texts or authors…" autocomplete="off" />
+    </form>
+    <div class="controls js-controls" hidden>
+      <div class="group-by" role="group" aria-label="Group techniques by">
+        <span>Group by</span>
+        {[['tradition', 'Tradition'], ['shape', 'Shape'], ['timing', 'Timing'], ['name', 'A–Z']].map(([id, label]) => (
+          <button type="button" data-group={id} aria-pressed={id === 'tradition' ? 'true' : 'false'}>{label}</button>
+        ))}
+      </div>
+      <details class="filters">
+        <summary>Filters</summary>
+        {facets.map((f) => (
+          <fieldset>
+            <legend>{f.label}</legend>
+            {f.options.map((o) => <button type="button" class="chip" data-facet={f.id} data-value={o.id} aria-pressed="false">{o.label} <span>{o.count}</span></button>)}
+          </fieldset>
+        ))}
+      </details>
+      <div class="active" id="active"></div>
+    </div>
+    <p class="status" id="status" role="status">{cards.length} techniques</p>
+    <p class="key" aria-hidden="true">
+      <span><svg viewBox="0 0 34 12"><path class="solid" d="M1 11 L12 1 H22 L33 11" /></svg> to scale</span>
+      <span><svg viewBox="0 0 34 12"><path class="dash" d="M1 11 L12 1 H22 L33 11" /></svg> order only</span>
+      <span>up = in · level = hold · down = out</span>
+    </p>
+    <p id="no-results" class="no-results" hidden>Nothing matches. <button type="button" id="clear-inline">Clear search and filters</button></p>
 
-  <div class="eyebrow rule">Index · {cards.length} techniques <span>{bundle.sources.length} sources</span></div>
-  <ul class="card-list" id="card-list">
-    {cards.map((c) => (
-      <li class="card" data-folded={c.folded}>
-        <a class="card-title" href={`techniques/${c.id}/`}>{c.preferred}</a>
-        <div class="tags">
-          {c.lineages.map((l) => <span class="tag">{l}</span>)}
-          {c.settings.map((s) => <span class="tag">{s}</span>)}
-          {c.lineages.length === 0 && c.settings.length === 0 && <span class="tag">uncategorized</span>}
-        </div>
-        {c.aliases.length > 0 && <p class="aliases">Also: {c.aliases.join(' · ')}</p>}
-      </li>
-    ))}
-  </ul>
+    <div id="card-list">
+      {traditions.map((t) => (
+        <section class="group" data-family={t.id}>
+          <h3>{t.label}</h3>
+          <ul class="card-list">
+            {cards.filter((c) => c.facets.tradition[0] === t.id).map((c) => (
+              <li class="card" data-family={t.id} data-folded={c.folded} data-name={c.preferred}
+                {...Object.fromEntries(Object.entries(c.facets).map(([k, v]) => [`data-f-${k}`, v.join(' ')]))}>
+                <div class="figure">
+                  {c.pattern
+                    ? <BreathLine phases={c.pattern.phases} values={c.shown.timing.values} unit={c.shown.timing.kind} title={c.preferred} />
+                    : <span class="no-shape">No single shape</span>}
+                </div>
+                <a class="card-title" href={`techniques/${c.id}/`}>{c.preferred}</a>
+                {c.aliases.length > 0 && <p class="aliases">{c.aliases.join(' · ')}</p>}
+                <p class="tags">
+                  <span class="tag family"><span class="dot" data-family={t.id}></span>{t.label}</span>
+                  {c.facets.shape.filter((s) => s !== 'unmapped').map((s) => <span class="tag">{labelOf('shape', s)}</span>)}
+                  {c.facets.route.filter((r) => r !== 'nose').map((r) => <span class="tag">{labelOf('route', r)}</span>)}
+                  {c.facets.sound.map((s) => <span class="tag">{labelOf('sound', s)}</span>)}
+                  {c.facets.evidence.length > 0 && <span class="tag study">Study result</span>}
+                </p>
+                <p class="from">{byline(c.source)}{c.versions > 1 && ` · ${c.versions} versions`}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+  </section>
+  <script type="application/json" id="labels" set:html={JSON.stringify(Object.fromEntries(facets.map((f) => [f.id, { label: f.label, options: f.options.map((o) => [o.id, o.label]) }]))).replaceAll('<', '\\u003c')} />
 </Layout>
 
 <script>
-  // Progressive enhancement only: the full list above already renders
-  // and links work with JavaScript disabled or failed.
-  const input = document.getElementById('q');
-  const items = Array.from(document.querySelectorAll('#card-list .card'));
-  const noResults = document.getElementById('no-results');
-  const clearBtn = document.getElementById('clear-btn');
-  const clearInline = document.getElementById('clear-inline');
+  // Progressive enhancement: the grouped list above is complete without this.
+  const $ = (id) => document.getElementById(id);
+  const labels = JSON.parse($('labels').textContent);
+  const input = $('q');
+  const list = $('card-list');
+  const cards = [...list.querySelectorAll('.card')];
+  const groupButtons = [...document.querySelectorAll('[data-group]')];
+  const chips = [...document.querySelectorAll('.chip[data-facet]')];
+  const facetIds = Object.keys(labels);
+  const has = (card, facet, value) => (card.getAttribute(`data-f-${facet}`) || '').split(' ').includes(value);
+  const fold = (t) => t.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
+  let state;
 
-  function fold(text) {
-    return text
-      .normalize('NFKD')
-      .replace(/[\u0300-\u036f]/g, '')
-      .toLowerCase()
-      .replace(/\s+/g, ' ')
-      .trim();
+  function read() {
+    const params = new URLSearchParams(location.search);
+    const picked = Object.fromEntries(facetIds.map((f) => [f, new Set(
+      params.getAll(f).filter((v) => labels[f].options.some(([id]) => id === v)))]));
+    const group = params.get('group');
+    state = { q: params.get('q') || '', picked, group: groupButtons.some((b) => b.dataset.group === group) ? group : 'tradition' };
+    input.value = state.q;
   }
 
-  function applyFilter() {
-    const term = fold(input.value);
+  function write() {
+    const params = new URLSearchParams();
+    if (state.q) params.set('q', state.q);
+    for (const f of facetIds) for (const v of state.picked[f]) params.append(f, v);
+    if (state.group !== 'tradition') params.set('group', state.group);
+    const query = params.toString();
+    history.replaceState(history.state, '', location.pathname + (query ? `?${query}` : ''));
+  }
+
+  function regroup() {
+    if (list.dataset.group === state.group) return;
+    const byName = (a, b) => a.dataset.name.localeCompare(b.dataset.name);
+    const groups = state.group === 'name' ? [['', 'All techniques']] : labels[state.group].options;
+    list.replaceChildren(...groups.map(([id, label]) => {
+      const section = document.createElement('section');
+      section.className = 'group';
+      if (state.group === 'tradition') section.dataset.family = id;
+      const h = document.createElement('h3');
+      h.textContent = label;
+      const ul = document.createElement('ul');
+      ul.className = 'card-list';
+      // A card sits once, under its first recorded value.
+      ul.append(...cards.filter((c) => !id || (c.getAttribute(`data-f-${state.group}`) || '').split(' ')[0] === id).sort(byName));
+      section.append(h, ul);
+      return section;
+    }));
+    list.dataset.group = state.group;
+  }
+
+  function render() {
+    regroup();
+    const term = fold(state.q);
     let visible = 0;
-    for (const item of items) {
-      const match = term === '' || item.dataset.folded.includes(term);
-      item.hidden = !match;
-      if (match) visible += 1;
+    for (const card of cards) {
+      const ok = (!term || card.dataset.folded.includes(term)) &&
+        facetIds.every((f) => !state.picked[f].size || [...state.picked[f]].some((v) => has(card, f, v)));
+      card.hidden = !ok;
+      if (ok) visible += 1;
     }
-    noResults.hidden = visible !== 0;
-    clearBtn.classList.toggle('visible', term !== '');
+    for (const g of list.children) g.hidden = !g.querySelector('.card:not([hidden])');
+    for (const b of groupButtons) b.setAttribute('aria-pressed', String(b.dataset.group === state.group));
+    for (const c of chips) c.setAttribute('aria-pressed', String(state.picked[c.dataset.facet].has(c.dataset.value)));
+
+    const active = facetIds.flatMap((f) => [...state.picked[f]].map((v) => [f, v]));
+    $('active').replaceChildren(...active.map(([f, v]) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'chip on';
+      const text = labels[f].options.find(([id]) => id === v)[1];
+      b.textContent = `${text} ×`;
+      b.setAttribute('aria-label', `Remove filter: ${text}`);
+      b.onclick = () => { state.picked[f].delete(v); update(); };
+      return b;
+    }));
+    if (active.length || term) {
+      const all = document.createElement('button');
+      all.type = 'button';
+      all.id = 'clear-btn';
+      all.className = 'clear-all';
+      all.textContent = 'Clear all';
+      all.onclick = clear;
+      $('active').append(all);
+    }
+    $('no-results').hidden = visible !== 0;
+    $('status').textContent = visible === cards.length ? `${visible} techniques` : `${visible} of ${cards.length} techniques`;
   }
 
-  function clearSearch() {
-    input.value = '';
-    applyFilter();
+  function update() { write(); render(); }
+  function clear() {
+    state.q = input.value = '';
+    for (const f of facetIds) state.picked[f].clear();
+    update();
     input.focus();
   }
 
-  if (input) {
-    window.addEventListener('pageshow', applyFilter);
-    input.addEventListener('input', applyFilter);
-    clearBtn.addEventListener('click', clearSearch);
-    clearInline.addEventListener('click', clearSearch);
-    document.getElementById('search-form').addEventListener('submit', (e) => e.preventDefault());
-  }
+  document.querySelector('.js-controls').hidden = false;
+  input.addEventListener('input', () => { state.q = input.value.trim(); update(); });
+  $('search-form').addEventListener('submit', (e) => e.preventDefault());
+  $('clear-inline').addEventListener('click', clear);
+  for (const b of groupButtons) b.addEventListener('click', () => { state.group = b.dataset.group; update(); });
+  for (const c of chips) c.addEventListener('click', () => {
+    const set = state.picked[c.dataset.facet];
+    if (!set.delete(c.dataset.value)) set.add(c.dataset.value);
+    update();
+  });
+  for (const a of document.querySelectorAll('.bubble')) a.addEventListener('click', (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault();
+    state.q = input.value = '';
+    for (const f of facetIds) state.picked[f].clear();
+    state.picked.tradition.add(a.dataset.tradition);
+    state.picked.shape.add(a.dataset.shape);
+    update();
+    $('results').scrollIntoView();
+    $('results-h').focus?.();
+  });
+  window.addEventListener('pageshow', () => { read(); render(); });
+  read();
+  render();
 </script>

@@ -140,7 +140,7 @@ Use Node 22, TypeScript, JSON Schema validation and Astro's static output. The f
 
 ### Reader behaviour
 
-Make the index a readable list before adding search. Index names, works and authors locally. Disambiguate collisions with setting, lineage and source. Each technique page groups versions by passage; each pattern page lists the names attached through prescriptions. Offer a static, labelled diagram with a text equivalent. When timing is unknown, show the sequence as words rather than equal-width segments. An unmapped entry still has a source page. A missing search result offers **Clear search**. No Begin button or automatic animation.
+Make the index a readable list before adding search. Index names, works and authors locally. Disambiguate collisions with setting, lineage and source. Each technique page groups versions by passage; each pattern page lists the names attached through prescriptions. Offer a static, labelled diagram with a text equivalent. Draw every mapped version as a breath line: up on inhale, level on a hold, down on exhale. Known proportions are solid and to scale. When timing is unknown, draw it dashed, label it **Order only** and state that widths carry no meaning; never present equal widths as a rhythm (revised after pilot-1, which showed words alone). Group and filter the index by labels derived from recorded fields, with counts, and keep filters in the URL. An unmapped entry still has a source page. A missing search result offers **Clear search**. No Begin button or automatic animation.
 
 ### Verification commands to implement
 

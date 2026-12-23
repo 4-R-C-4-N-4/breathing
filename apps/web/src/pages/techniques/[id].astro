@@ -3,7 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import RhythmDiagram from '../../components/RhythmDiagram.astro';
 import Citation from '../../components/Citation.astro';
 import bundle from '../../data/bundle.json';
-import { indexBundle, prescriptionsByPassage, timingSummary, routeWord, soundWord, phaseWord } from '../../lib/model.mjs';
+import { indexBundle, prescriptionsByPassage, timingSummary, facetsOf, facetIndex, slugLabel } from '../../lib/model.mjs';
 
 export function getStaticPaths() {
   return bundle.techniques.map((t) => ({ params: { id: t.id } }));
@@ -15,24 +15,18 @@ const technique = idx.techniques.get(id);
 const sampleData = bundle.mode === 'fixture';
 const preferred = technique.names.find((n) => n.role === 'preferred') || technique.names[0];
 const groups = prescriptionsByPassage(idx, technique);
+const facets = facetsOf(idx, technique);
+const family = facets.tradition[0];
+const labels = facetIndex([facets]).flatMap((f) => f.options.map((o) => ({ facet: f.id, ...o })));
+const detail = [...technique.lineages, ...technique.settings];
 ---
 <Layout title={preferred.text} sampleData={sampleData} description={`Breathmark entry for ${preferred.text}.`}>
   <p class="breadcrumb"><a href="../../">Index</a> › Technique</p>
   <h1>{preferred.text}</h1>
-  <div class="pill-row">
-    {technique.lineages.map((l) => <span class="pill">{l}</span>)}
-    {technique.settings.map((s) => <span class="pill">{s}</span>)}
+  <p class="fine">{detail.map(slugLabel).join(" · ")}</p>
+  <div class="pill-row" data-family={family}>
+    {labels.map((l) => <a class="pill" href={`../../?${l.facet}=${l.id}#results`}>{l.facet === "tradition" && <span class="dot"></span>}{l.facet === "timing" ? `Timing: ${l.label.toLowerCase()}` : l.label}</a>)}
   </div>
-
-  <h2>Names</h2>
-  <ul class="name-list">
-    {technique.names.map((n) => (
-      <li>
-        {n.text}<span class="role">{n.role} · {n.lang}</span>
-        {n.editorialReason && <> — <em>{n.editorialReason}</em></>}
-      </li>
-    ))}
-  </ul>
 
   <h2>Versions in the record</h2>
   {[...groups.entries()].map(([passageId, rxs]) => {
@@ -45,7 +39,7 @@ const groups = prescriptionsByPassage(idx, technique);
           const pattern = rx.patternId ? idx.patterns.get(rx.patternId) : null;
           const values = rx.timing && (rx.timing.kind === 'ratio' || rx.timing.kind === 'fixed-ms') ? rx.timing.values : null;
           return (
-            <div class="version-block">
+            <div class="version-block" data-family={family}>
               {pattern ? (
                 <>
                   <div class="diagram-wrap">
@@ -89,4 +83,14 @@ const groups = prescriptionsByPassage(idx, technique);
       <p>{f.result}</p><p>{f.population} (n = {f.sampleSize}). Comparison: {f.comparator ?? 'none'}.</p>
       <p>{f.limitations}</p><Citation passage={p} source={idx.sources.get(p.sourceId)}/></section>
   })}
+  <h2>Names</h2>
+  <ul class="name-list">
+    {technique.names.map((n) => (
+      <li>
+        {n.text}<span class="role">{n.role} · {n.lang}</span>
+        {n.editorialReason && <> — <em>{n.editorialReason}</em></>}
+      </li>
+    ))}
+  </ul>
+
 </Layout>

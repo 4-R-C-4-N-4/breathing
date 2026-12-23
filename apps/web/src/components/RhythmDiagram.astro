@@ -1,96 +1,20 @@
 ---
-// Fine-line SVG rhythm diagram. Pure presentation: draws an ordered
-// sequence of phases as arcs around a ring, proportional when timing
-// values are known, and purely labelled (equal arcs + text) when not.
-// No colour-only meaning; every phase is labelled in text too.
+// Large breath line with its full text equivalent.
+import BreathLine from './BreathLine.astro';
 import { phaseWord, routeWord, soundWord } from '../lib/model.mjs';
-
 interface Phase { action: string; route: string; sound: string; }
-interface Props {
-  phases: Phase[];
-  values?: number[] | null; // same length as phases, or null/omitted if unknown
-  id: string;
-  title: string;
-  unit?: string;
-}
+interface Props { phases: Phase[]; values?: number[] | null; id: string; title: string; unit?: string; }
 const { phases, values, id, title, unit } = Astro.props as Props;
 const known = Array.isArray(values) && values.length === phases.length;
-const total = known ? values.reduce((a, b) => a + b, 0) : phases.length;
-const size = 220;
-const cx = size / 2;
-const cy = size / 2;
-const r = 86;
-
-function polar(angleDeg: number, radius: number) {
-  const rad = (angleDeg - 90) * (Math.PI / 180);
-  return [cx + radius * Math.cos(rad), cy + radius * Math.sin(rad)];
-}
-
-const DASH = {
-  inhale: 'none',
-  exhale: 'none',
-  'hold-after-inhale': '1 5',
-  'hold-after-exhale': '1 5',
-};
-const GAP_DEG = phases.length > 1 ? 4 : 0;
-
-let cursor = 0;
-const arcs = phases.map((phase, i) => {
-  const portion = known ? values![i] / total : 1 / total;
-  const startAngle = cursor * 360 + GAP_DEG / 2;
-  cursor += portion;
-  const endAngle = cursor * 360 - GAP_DEG / 2;
-  const [x1, y1] = polar(startAngle, r);
-  const [x2, y2] = polar(endAngle, r);
-  const large = endAngle - startAngle > 180 ? 1 : 0;
-  const [lx, ly] = polar((startAngle + endAngle) / 2, r + 22);
-  const arcWidth = phase.action === 'inhale' ? 5 : phase.action === 'exhale' ? 3 : 2;
-  return {
-    phase, startAngle, endAngle, x1, y1, x2, y2, large, lx, ly, index: i,
-    dash: DASH[phase.action] || 'none', arcWidth,
-  };
-});
 ---
-
-<figure class="rhythm-diagram" aria-describedby={`${id}-text`}>
-  {known && <svg
-    viewBox={`0 0 ${size} ${size}`}
-    width={size}
-    height={size}
-    role="img"
-    aria-label={`Rhythm diagram for ${title}`}
-  >
-    <circle cx={cx} cy={cy} r={r} fill="none" stroke="#c9c0a6" stroke-width="1" />
-    {arcs.map((a) => (
-      <path
-        d={`M ${a.x1} ${a.y1} A ${r} ${r} 0 ${a.large} 1 ${a.x2} ${a.y2}`}
-        fill="none"
-        stroke="#1b1b17"
-        stroke-width={a.arcWidth}
-        stroke-dasharray={a.dash}
-        stroke-linecap="round"
-        data-phase={a.phase.action}
-      />
-    ))}
-    <circle cx={cx} cy={cy} r="3" fill="#1b1b17" />
-  </svg>}
-  <figcaption class="sr-only" id={`${id}-text`}>
+<figure class="rhythm-diagram">
+  <BreathLine phases={phases} values={values} title={title} unit={unit} large />
+  <figcaption id={`${id}-text`}>
+    <p class="scale-note">{known ? 'Drawn to the proportions in the source.' : 'Order only. No fixed proportions are recorded here, so the widths carry no meaning.'}</p>
     <ol class="phase-words">
       {phases.map((phase, i) => (
-        <li>
-          {phaseWord(phase.action)}, {routeWord(phase.route)}, {soundWord(phase.sound)}
-          {known ? ` — ${values![i]} ${unit==='fixed-ms'?'ms':values![i]===1?'part':'parts'}` : ''}
-        </li>
+        <li>{phaseWord(phase.action)}, {routeWord(phase.route)}, {soundWord(phase.sound)}{known ? ` — ${unit === 'fixed-ms' ? `${values![i] / 1000} seconds` : `${values![i]} ${values![i] === 1 ? 'part' : 'parts'}`}` : ''}</li>
       ))}
     </ol>
-    {!known && <p>No fixed proportions recorded. Sequence only.</p>}
   </figcaption>
 </figure>
-
-<style>
-  .rhythm-diagram { margin: 0; text-align: center; }
-  .sr-only {
-    position: static;
-    margin-top: 0.5rem;
-  }
-</style>

@@ -2,7 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import RhythmDiagram from '../../components/RhythmDiagram.astro';
 import bundle from '../../data/bundle.json';
-import { indexBundle, namesForPattern, rhythmKey, sameRhythm, timingSummary, phaseWord, routeWord, soundWord } from '../../lib/model.mjs';
+import { indexBundle, namesForPattern, rhythmKey, sameRhythm, slugLabel, timingSummary, phaseWord, routeWord, soundWord } from '../../lib/model.mjs';
 
 export function getStaticPaths() {
   return bundle.patterns.map((p) => ({ params: { id: p.id } }));
@@ -85,7 +85,7 @@ for (const entry of names) {
       const shared=common.find(p=>p.action.startsWith('hold'))||common[0];
       if(!shared)return null;
       return <li><a href={`../../techniques/${t.id}/`}>{t.names.find(n=>n.role==='preferred').text}</a>
-        <span class="role">{[...t.lineages,...t.settings].join(' · ')} · {match?'Same rhythm':exact?'Same action sequence':`Shared action: ${phaseWord(shared.action)}`}</span></li>;
+        <span class="role">{[...t.lineages,...t.settings].map(slugLabel).join(' · ')} · {match?'Same rhythm':exact?'Same action sequence':`Shared action: ${phaseWord(shared.action)}`}</span></li>;
     })}
   </ul>
 </Layout>

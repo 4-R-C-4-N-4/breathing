@@ -1,0 +1,29 @@
+---
+// The breath line: up on inhale, level on a hold, down on exhale.
+// Solid and to scale when the source gives every count; dashed when only the order is known.
+import { breathLine } from '../lib/model.mjs';
+interface Props { phases: any[]; values?: number[] | null; title: string; unit?: string; large?: boolean; }
+const { phases, values, title, unit, large = false } = Astro.props as Props;
+const W = large ? 360 : 200, H = large ? 84 : 44, PAD = 6;
+const { known, segments } = breathLine(phases, values, W - PAD * 2, H - PAD * 2);
+const px = (n: number) => (n + PAD).toFixed(1);
+const WORD = { inhale: 'In', exhale: 'Out', 'hold-after-inhale': 'Hold', 'hold-after-exhale': 'Hold' };
+const amount = (v: number | null) => (v === null ? '' : unit === 'fixed-ms' ? `${v / 1000}s` : `${v}`);
+const side = (route: string) => ({ 'left-nostril': 'left', 'right-nostril': 'right', mouth: 'mouth' })[route] ?? '';
+const area = `M ${px(0)} ${px(H - PAD * 2)} ` + segments.map((s) => `L ${px(s.x1)} ${px(s.y1)} L ${px(s.x2)} ${px(s.y2)}`).join(' ') + ` L ${px(W - PAD * 2)} ${px(H - PAD * 2)} Z`;
+---
+<svg class:list={['breath-line', { large, known }]} data-timing={known ? 'counted' : 'order-only'} role="img"
+  viewBox={`0 0 ${W} ${large ? H + 40 : H}`}
+  aria-label={`${title}: ${segments.map((s) => WORD[s.phase.action].toLowerCase()).join(', ')}${known ? ', drawn to the recorded proportions' : '; order only, no proportions recorded'}`}>
+  <path class="area" d={area} />
+  {segments.map((s) => (
+    <line class:list={['seg', s.phase.action.startsWith('hold') ? 'hold' : 'move', { voiced: ['hum', 'audible'].includes(s.phase.sound) }]}
+      x1={px(s.x1)} y1={px(s.y1)} x2={px(s.x2)} y2={px(s.y2)} data-phase={s.phase.action} />
+  ))}
+  {large && segments.filter((s) => s.x2 - s.x1 > 22).map((s) => (
+    <text x={px((s.x1 + s.x2) / 2)} y={H + 14} text-anchor="middle">
+      {WORD[s.phase.action]}{amount(s.value) && ` ${amount(s.value)}`}
+      {side(s.phase.route) && <tspan class="side" x={px((s.x1 + s.x2) / 2)} dy="14">{side(s.phase.route)}</tspan>}
+    </text>
+  ))}
+</svg>

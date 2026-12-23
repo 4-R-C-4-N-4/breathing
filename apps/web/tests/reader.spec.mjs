@@ -106,13 +106,14 @@ test('reader: fixture preview behaves per spec', async (t) => {
       assert.equal(inputValue, '', 'Clear search empties the query');
     });
 
-    await t.test('unknown timing renders as words, not equal-width segments', async () => {
+    await t.test('unknown timing is dashed and labelled as order only, with words', async () => {
       await page.goto(`${base}techniques/tech-box/`, { waitUntil: 'load' });
       const text = await page.textContent('body');
       assert.match(text, /Timing not specified in the source/);
-      const svgCount = await page.$$eval('svg', (nodes) => nodes.length);
-      assert.equal(svgCount, 1, 'only the version with known proportions has a diagram');
-      assert.equal(await page.locator('#rx-c-text li').count(),4);
+      assert.equal(await page.locator('svg[data-timing="counted"]').count(), 1, 'only the version with known proportions is drawn to scale');
+      assert.equal(await page.locator('svg[data-timing="order-only"]').count(), 1);
+      assert.match(await page.textContent('#rx-c-text'), /Order only..*widths carry no meaning/s);
+      assert.equal(await page.locator('#rx-c-text li').count(), 4);
     });
 
     await t.test('citation navigation: follow a pattern link to another name, then Back', async () => {
@@ -130,6 +131,26 @@ test('reader: fixture preview behaves per spec', async (t) => {
       await page.waitForSelector('h1:has-text("Pattern")');
       await page.goBack();
       await page.waitForSelector('h1:has-text("Box breathing")');
+    });
+
+    await t.test('filters combine, survive Back, and clear', async () => {
+      await page.goto(base, { waitUntil: 'load' });
+      const titles = () => page.$$eval('#card-list .card:not([hidden]) .card-title', (n) => n.map((x) => x.textContent.trim()));
+      await page.click('.bubble[data-tradition="occult"][data-shape="both"]');
+      assert.deepEqual(await titles(), ['Fourfold Breath']);
+      assert.match(page.url(), /tradition=occult&shape=both/);
+      await page.click('.card:not([hidden]) .card-title');
+      await page.waitForSelector('h1:has-text("Fourfold Breath")');
+      await page.goBack();
+      assert.deepEqual(await titles(), ['Fourfold Breath'], 'Back restores the selection');
+      await page.click('.filters summary');
+      await page.click('.chip[data-facet="tradition"][data-value="clinical"]');
+      assert.equal((await titles()).length, 2, 'choices within a facet widen the result');
+      await page.click('#clear-btn');
+      assert.equal(page.url(), base);
+      await page.goto(base + '?tradition=nonsense&group=shape', { waitUntil: 'load' });
+      assert.equal((await titles()).length, 2, 'unknown values are ignored');
+      assert.equal(await page.textContent('#card-list h3'), 'Holds on both sides');
     });
 
     await t.test('no horizontal overflow at 360 CSS pixels, with search active', async () => {

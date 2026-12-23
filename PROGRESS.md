@@ -1,3 +1,8 @@
+# Phase 2 · corpus and browsing (in progress)
+
+- Baseline: 14 techniques, 7 sources, 1 finding. Collectors work in `bm2-clinical`, `bm2-asia` and `bm2-west`; their records stay draft until a different agent has read the final text.
+- Reader: index grouped by tradition, shape, timing or name; facet filters with counts in the URL; tradition by breath-shape overview; breath line on every mapped entry (solid to scale, dashed order only). Labels are derived from recorded fields; BDF 0.1 is unchanged.
+
 # Phase 1 · pilot-1
 
 ## Published and verified · 2026-12-23
