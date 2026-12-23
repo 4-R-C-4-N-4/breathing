@@ -1,9 +1,10 @@
-# Phase 2 · a practice app (ready on dev, not published)
+# Phase 2 · a practice app (live)
 
+- Published 2026-12-23 at `80ae5ee` ([Actions](https://github.com/4-R-C-4-N-4/breathing/actions/runs/51450551135)). The live catalog test passed and the hosted guides match the repo.
 - Direction from Ivy: this is an app for actively doing breathing practices, not a reference library. The guided player supersedes the earlier "no Begin button" and guidance-approval rules in the spec and design.
 - 37 of 38 techniques have a guide and timed session. Plāvinī is reading only.
 
-- pilot-2: 38 techniques, 50 versions, 22 sources, 43 findings from 10 papers. Review rounds, corrections and gaps are in [research/pilot-2.md](research/pilot-2.md). The live site is still pilot-1 until Ivy approves the release.
+- pilot-2: 38 techniques, 50 versions, 22 sources, 43 findings from 10 papers. Review rounds, corrections and gaps are in [research/pilot-2.md](research/pilot-2.md).
 
 - Baseline: 14 techniques, 7 sources, 1 finding. Collectors work in `bm2-clinical`, `bm2-asia` and `bm2-west`; their records stay draft until a different agent has read the final text.
 - Reader: index grouped by tradition, shape, timing or name; facet filters with counts in the URL; tradition by breath-shape overview; breath line on every mapped entry (solid to scale, dashed order only). Labels are derived from recorded fields; The first cut kept BDF 0.1.
