@@ -1,0 +1,44 @@
+[
+  {
+    "id": "rx-a",
+    "techniqueId": "tech-box",
+    "patternId": "pat-four",
+    "timing": {
+      "kind": "ratio",
+      "values": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "passageIds": [
+        "pass-a",
+        "pass-a",
+        "pass-a",
+        "pass-a"
+      ]
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "Synthetic A"
+  },
+  {
+    "id": "rx-a",
+    "techniqueId": "tech-box",
+    "patternId": "pat-four",
+    "passageId": "pass-a",
+    "timing": {
+      "kind": "unspecified",
+      "values": [
+        1
+      ]
+    },
+    "session": {
+      "duration": null,
+      "repetitions": null
+    },
+    "notes": "Synthetic A"
+  }
+]
