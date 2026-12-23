@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "tech-hyp-nadi-shodhana",
+    "names": [
+      {"text": "Alternate Nostril Breathing", "lang": "en", "role": "preferred", "passageId": "pass-hyp-ii-7-10"},
+      {"text": "Anuloma Viloma", "lang": "sa", "role": "source-term", "passageId": "pass-hyp-ii-7-10"}
+    ],
+    "lineages": ["hatha-yoga"],
+    "settings": []
+  },
+  "review": {"status": "draft", "collector": "traditional-collector"}
+}

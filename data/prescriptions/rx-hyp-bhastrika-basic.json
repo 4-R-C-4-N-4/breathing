@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "rx-hyp-bhastrika-basic",
+    "techniqueId": "tech-hyp-bhastrika",
+    "patternId": "pat-bhastrika-bellows",
+    "passageId": "pass-hyp-ii-59-62",
+    "timing": {"kind": "unspecified"},
+    "session": {"duration": null, "repetitions": null},
+    "notes": "Mechanics from II.60\u201362: forceful nasal exhale then inhale, repeated rapidly like a blacksmith's bellows. No count, ratio or felt-sense rule is given anywhere in these verses, so timing is unspecified rather than variable. Verse 63 directs switching to S\u016brya Bhedana on fatigue, which is a transition cue, not a repetition count, and is not mapped here."
+  },
+  "review": {"status": "draft", "collector": "traditional-collector"}
+}

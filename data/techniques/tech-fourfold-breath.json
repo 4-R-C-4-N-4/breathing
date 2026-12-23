@@ -1,0 +1,11 @@
+{
+  "record": {
+    "id": "tech-fourfold-breath",
+    "names": [
+      {"text": "The Fourfold Breath", "lang": "en", "role": "preferred", "passageId": "pass-golden-dawn-fourfold"}
+    ],
+    "lineages": ["western-occult", "golden-dawn"],
+    "settings": []
+  },
+  "review": {"status": "draft", "collector": "traditional-collector"}
+}

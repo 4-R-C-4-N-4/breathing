@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "tech-hesychast-jesus-prayer-breath",
+    "names": [
+      {"text": "Jesus Prayer breathing method", "lang": "en", "role": "preferred", "passageId": "pass-pilgrim-first-narrative-ii"},
+      {"text": "hesychast psychophysical method", "lang": "en", "role": "alias", "editorialReason": "Modern scholarly descriptive label for the Nikephoros/Pseudo-Symeon breath-and-attention technique; not a term used by the cited source itself."}
+    ],
+    "lineages": ["eastern-christian", "hesychasm"],
+    "settings": []
+  },
+  "review": {"status": "draft", "collector": "traditional-collector"}
+}

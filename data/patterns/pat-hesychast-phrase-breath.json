@@ -1,0 +1,10 @@
+{
+  "record": {
+    "id": "pat-hesychast-phrase-breath",
+    "phases": [
+      {"action": "inhale", "route": "unspecified", "sound": "unspecified"},
+      {"action": "exhale", "route": "unspecified", "sound": "unspecified"}
+    ]
+  },
+  "review": {"status": "draft", "collector": "traditional-collector"}
+}

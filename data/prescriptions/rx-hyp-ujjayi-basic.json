@@ -1,0 +1,16 @@
+{
+  "record": {
+    "id": "rx-hyp-ujjayi-basic",
+    "techniqueId": "tech-hyp-ujjayi",
+    "patternId": "pat-ujjayi",
+    "passageId": "pass-hyp-ii-51-53",
+    "timing": {
+      "kind": "variable",
+      "rule": "Breath is held 'as before' (i.e. as in the preceding kumbhaka instruction elsewhere in the chapter), with no independent numeric value given in this passage.",
+      "passageId": "pass-hyp-ii-51-53"
+    },
+    "session": {"duration": null, "repetitions": null},
+    "notes": "Mechanics from II.51\u201352. Verse 53 states it may be performed in any posture or activity, including walking or standing; that is a usage note, not a session count, and is not mapped to session fields."
+  },
+  "review": {"status": "draft", "collector": "traditional-collector"}
+}

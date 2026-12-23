@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "rx-hesychast-breath-prayer-basic",
+    "techniqueId": "tech-hesychast-jesus-prayer-breath",
+    "patternId": "pat-hesychast-phrase-breath",
+    "passageId": "pass-pilgrim-first-narrative-ii",
+    "timing": {"kind": "unspecified"},
+    "session": {"duration": null, "repetitions": null},
+    "notes": "Mechanics (inhale paired with 'Lord Jesus Christ', exhale paired with 'have mercy on me') are from pilgrim.iv.ii, p.31, which attributes the breath-synced method to Gregory of Sinai, Callistus and Ignatius. The practice duration reported there escalates informally (one hour, then two hours, then 'for as long as I could', eventually most of the day) with no stated count or ratio, so session fields are left null rather than estimated. Passage pass-pilgrim-first-narrative-i supplies an earlier, non-breath-synced instruction (posture and phrase, attributed to St Symeon) and a fallback throat-only method attributed to Nicephorus; neither gives breath-paired mechanics and neither is mapped to a separate prescription here."
+  },
+  "review": {"status": "draft", "collector": "traditional-collector"}
+}

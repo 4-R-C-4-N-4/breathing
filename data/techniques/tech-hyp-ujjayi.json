@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "tech-hyp-ujjayi",
+    "names": [
+      {"text": "Ujj\u0101y\u012b", "lang": "sa", "role": "preferred", "passageId": "pass-hyp-ii-51-53"},
+      {"text": "Victorious Breath", "lang": "en", "role": "translation", "passageId": "pass-hyp-ii-51-53"}
+    ],
+    "lineages": ["hatha-yoga"],
+    "settings": []
+  },
+  "review": {"status": "draft", "collector": "traditional-collector"}
+}

@@ -1,0 +1,10 @@
+{
+  "record": {
+    "id": "pat-liber-e-same-nostril-cycle",
+    "phases": [
+      {"action": "exhale", "route": "left-nostril", "sound": "unspecified"},
+      {"action": "inhale", "route": "left-nostril", "sound": "unspecified"}
+    ]
+  },
+  "review": {"status": "draft", "collector": "traditional-collector"}
+}

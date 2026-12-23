@@ -1,0 +1,16 @@
+{
+  "record": {
+    "id": "rx-golden-dawn-fourfold-basic",
+    "techniqueId": "tech-fourfold-breath",
+    "patternId": "pat-fourfold-breath",
+    "passageId": "pass-golden-dawn-fourfold",
+    "timing": {
+      "kind": "ratio",
+      "values": [4, 4, 4, 4],
+      "passageIds": ["pass-golden-dawn-fourfold", "pass-golden-dawn-fourfold", "pass-golden-dawn-fourfold", "pass-golden-dawn-fourfold"]
+    },
+    "session": {"duration": null, "repetitions": null},
+    "notes": "Mechanics and count from 'Meditation No. 1'. The source states the counted rhythm should run two to three minutes before beginning the meditation itself; left out of session.duration because the schema takes one value and the source gives a range, not a point estimate."
+  },
+  "review": {"status": "draft", "collector": "traditional-collector"}
+}

@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "tech-hyp-bhastrika",
+    "names": [
+      {"text": "Bhastrik\u0101", "lang": "sa", "role": "preferred", "passageId": "pass-hyp-ii-59-62"},
+      {"text": "Bellows Breath", "lang": "en", "role": "translation", "passageId": "pass-hyp-ii-59-62"}
+    ],
+    "lineages": ["hatha-yoga"],
+    "settings": []
+  },
+  "review": {"status": "draft", "collector": "traditional-collector"}
+}

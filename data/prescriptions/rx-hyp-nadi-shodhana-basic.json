@@ -1,0 +1,16 @@
+{
+  "record": {
+    "id": "rx-hyp-nadi-shodhana-basic",
+    "techniqueId": "tech-hyp-nadi-shodhana",
+    "patternId": "pat-nadi-shodhana-full-round",
+    "passageId": "pass-hyp-ii-7-10",
+    "timing": {
+      "kind": "variable",
+      "rule": "Hold 'according to one's ability' (yath\u0101-\u015bakti); no numeric ratio is stated in the root verses for hold duration.",
+      "passageId": "pass-hyp-ii-7-10"
+    },
+    "session": {"duration": null, "repetitions": null},
+    "notes": "Mechanics from II.7\u20139: seated Padm\u00e2sana, alternating-nostril inhale/hold/exhale, reversing sides each round. Verse 10 states purification after three months of practice. Verse 11 adds a progressive schedule of four kumbhaka sessions a day working up to 80 holds per session (320/day), but gives no seconds-based timing; recorded here in notes rather than in session, since the source states a frequency-and-count schedule, not a single session duration or repetition figure."
+  },
+  "review": {"status": "draft", "collector": "traditional-collector"}
+}

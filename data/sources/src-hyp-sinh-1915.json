@@ -1,0 +1,18 @@
+{
+  "record": {
+    "id": "src-hyp-sinh-1915",
+    "kind": "text",
+    "title": "Haṭha Yoga Pradīpikā",
+    "creators": ["Svātmārāma"],
+    "translator": "Pancham Sinh",
+    "edition": "Pancham Sinh (trans.), 1915, Panini Office, Allahabad; sacred-texts.com transcription",
+    "language": "en",
+    "url": "https://sacred-texts.com/book/hatha-yoga-pradipika/chapter-ii-on-pranayama",
+    "accessed": "2026-12-23",
+    "rights": "Public domain (1915 translation); sacred-texts.com hosts a free transcription with Sanskrit in ASCII-plus-diacritic rendering."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector"
+  }
+}

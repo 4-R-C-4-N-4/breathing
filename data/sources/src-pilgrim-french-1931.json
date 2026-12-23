@@ -1,0 +1,18 @@
+{
+  "record": {
+    "id": "src-pilgrim-french-1931",
+    "kind": "text",
+    "title": "The Way of a Pilgrim",
+    "creators": ["Anonymous 19th-century Russian pilgrim"],
+    "translator": "R. M. French",
+    "edition": "Philip Allan & Co., 2nd impression, 1931 (1st impression September 1930)",
+    "language": "en",
+    "url": "https://ccel.org/ccel/philip_allan/pilgrim/pilgrim.iv.i.html",
+    "accessed": "2026-12-23",
+    "rights": "Public domain; the Christian Classics Ethereal Library (CCEL) marks this edition 'Rights: Public Domain'."
+  },
+  "review": {
+    "status": "draft",
+    "collector": "traditional-collector"
+  }
+}

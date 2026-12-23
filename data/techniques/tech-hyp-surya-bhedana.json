@@ -1,0 +1,12 @@
+{
+  "record": {
+    "id": "tech-hyp-surya-bhedana",
+    "names": [
+      {"text": "S\u016brya Bhedana", "lang": "sa", "role": "preferred", "passageId": "pass-hyp-ii-48-50"},
+      {"text": "Sun-Piercing Breath", "lang": "en", "role": "translation", "passageId": "pass-hyp-ii-48-50"}
+    ],
+    "lineages": ["hatha-yoga"],
+    "settings": []
+  },
+  "review": {"status": "draft", "collector": "traditional-collector"}
+}

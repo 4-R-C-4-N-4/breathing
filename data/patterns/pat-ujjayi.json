@@ -1,0 +1,11 @@
+{
+  "record": {
+    "id": "pat-ujjayi",
+    "phases": [
+      {"action": "inhale", "route": "nose", "sound": "audible"},
+      {"action": "hold-after-inhale", "route": "unspecified", "sound": "unspecified"},
+      {"action": "exhale", "route": "left-nostril", "sound": "unspecified"}
+    ]
+  },
+  "review": {"status": "draft", "collector": "traditional-collector"}
+}

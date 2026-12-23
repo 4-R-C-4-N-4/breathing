@@ -1,0 +1,11 @@
+{
+  "record": {
+    "id": "tech-liber-e-pranayama",
+    "names": [
+      {"text": "Liber E Pranayama Practice", "lang": "en", "role": "preferred", "passageId": "pass-liber-e-iv"}
+    ],
+    "lineages": ["western-occult", "thelema"],
+    "settings": []
+  },
+  "review": {"status": "draft", "collector": "traditional-collector"}
+}

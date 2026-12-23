@@ -1,0 +1,10 @@
+{
+  "record": {
+    "id": "pat-bhastrika-bellows",
+    "phases": [
+      {"action": "exhale", "route": "nose", "sound": "audible"},
+      {"action": "inhale", "route": "nose", "sound": "audible"}
+    ]
+  },
+  "review": {"status": "draft", "collector": "traditional-collector"}
+}
