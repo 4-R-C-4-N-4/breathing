@@ -1,0 +1,65 @@
+{
+  "stamps": [
+    {
+      "collector": "clinical-collector",
+      "reviewer": "editorial-ai-studies",
+      "date": "2026-12-23",
+      "records": {
+        "pass-box-breathing": "f10ca8791d3ef476b477709e88d2e77f9545c158768e0640d74e3615138089aa",
+        "tech-box-breathing": "cc6c464ba8d489582d7fc7884e7a213658a1b73b11a36c12108840d8e56b30eb"
+      }
+    },
+    {
+      "collector": "clinical-collector",
+      "reviewer": "editorial-ai-protocols-1",
+      "date": "2026-12-23",
+      "records": {
+        "rx-box-breathing": "5b48f3bea0bcdd162beef4cbea03b29f1b5e7e91288e1314ac86231bfc9f30aa"
+      }
+    },
+    {
+      "collector": "findings-editor",
+      "reviewer": "editorial-ai-findings-1",
+      "date": "2026-12-23",
+      "records": {
+        "find-box-positive-affect-ns": "9e252b004f752a3568560f7bedbad1a9c1170edceb3a0e2c203e79784ad0c4f0"
+      }
+    },
+    {
+      "collector": "clinical-collector-2",
+      "reviewer": "editorial-ai-studies-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-mcallister-box-protocol": "69993930a1815f6faeb763439054ad082d1bda91be22ae3bdd2fc7c447ff69ac"
+      }
+    },
+    {
+      "collector": "clinical-collector-2",
+      "reviewer": "editorial-ai-final-1",
+      "date": "2026-12-23",
+      "records": {
+        "rx-box-breathing-tsst": "dd511494529ed9da4c0982727e41e36917456f61736251435ee9930d6e3581c7"
+      }
+    },
+    {
+      "collector": "findings-editor",
+      "reviewer": "editorial-ai-findings-2",
+      "date": "2026-12-23",
+      "records": {
+        "find-mcallister-box-amylase": "46d1c336c82f9754d3a0129518a4fd5870f67c86b4b7b245eaf98888d5570b79",
+        "find-mcallister-box-anxiety": "483135230c2f28749cbd8c370ae4c7a19e6ab7271b5cd42ecd7f48a1532efa38",
+        "find-mcallister-box-cognitive-ns": "f241cb034dc6930aa5fd900e96b21d325b92cd9157abddc8ea348b5c18944426",
+        "find-mcallister-box-cortisol-ns": "89bceb5884383fd1f2319f0a82fd6daee4506e6a893e5009eb22bdc7575a5cd1",
+        "find-mcallister-box-hr": "c372df85ddddadef7696f0f3648dffe677123783804605f85aa5a095ca9081fe"
+      }
+    },
+    {
+      "collector": "findings-editor",
+      "reviewer": "editorial-ai-final-1",
+      "date": "2026-12-23",
+      "records": {
+        "find-mcallister-box-hrv-ns": "db6d9274b9f094356fa34a174b4f8107ed11b5293e7efa77471e7e0aabc46151"
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["traditional-collector", "traditional-collector-2"],
+  "names": [{ "text": "Ujjāyī", "lang": "sa" }],
+  "lineages": ["hatha-yoga"],
+  "guide": {
+    "for": ["focus", "calm"],
+    "summary": "A soft ocean sound in the throat.",
+    "steps": [
+      "Narrow the back of your throat slightly, as if fogging a mirror with your mouth closed.",
+      "Breathe in with that sound and hold briefly.",
+      "Breathe out through the left nostril."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 5, "cue": "In with a soft sound" },
+          { "do": "hold", "seconds": 4 },
+          { "do": "out", "seconds": 7, "via": "left nostril" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "key": "basic",
+      "passage": {
+        "id": "pass-hyp-ii-51-53",
+        "source": "src-hyp-sinh-1915",
+        "locator": "Hatha Yoga Pradipika II.51–53",
+        "summary": "The audible intake runs from throat to chest. After a retention the breath is released through the left nostril. The text mentions walking or sitting."
+      },
+      "phases": [{ "do": "in", "sound": "audible" }, { "do": "hold" }, { "do": "out", "via": "left nostril" }],
+      "timing": "Breath is held 'as before' (i.e. as in the preceding kumbhaka instruction elsewhere in the chapter), with no independent numeric value given in this passage.",
+      "notes": "The translation specifies the side of release but does not explicitly identify the intake route."
+    },
+    {
+      "id": "rx-ghs-ujjayi",
+      "passage": {
+        "id": "pass-ghs-v-69-72",
+        "source": "src-ghs-vasu-1914",
+        "locator": "Gheranda Samhita, Lesson Fifth, verses 69-72 (Ujjayi Kumbhaka)",
+        "summary": "The mouth is closed and the external air is drawn in through both nostrils while internal air is pulled up from the lungs and throat. The practitioner then 'washes the mouth', i.e. releases a little air through the mouth, performs Jalandhara Bandha, and holds the breath with all his strength, retaining it unhindered. The passage lists claimed protections against several diseases without describing a final release."
+      },
+      "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "mouth" }, { "do": "hold" }],
+      "timing": "Kumbhaka is held 'with all his might... unhindered'; no numeric duration or ratio is given.",
+      "notes": "A little air is released through the mouth before the long hold. The Haṭha Yoga Pradīpikā gives a different sequence that ends with a breath out through the left nostril."
+    }
+  ]
+}

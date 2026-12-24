@@ -1,0 +1,38 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["traditional-collector-3"],
+  "names": [{ "text": "The Retained Breath", "lang": "en" }],
+  "lineages": ["new-thought"],
+  "guide": {
+    "for": ["energy", "focus"],
+    "summary": "A full breath held as long as is comfortable.",
+    "steps": [
+      "Stand tall and breathe in fully.",
+      "Hold for as long as it stays comfortable.",
+      "Breathe out strongly through your open mouth."
+    ],
+    "minutes": 3,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 5, "via": "nose" },
+          { "do": "hold", "seconds": 15 },
+          { "do": "out", "seconds": 3, "via": "mouth" },
+          { "do": "rest", "seconds": 8, "cue": "Breathe normally" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "source": "src-ramacharaka-science-of-breath-1905",
+        "locator": "Chapter XI, \"The Seven Yogi Developing Exercises\" — \"(1) The Retained Breath\"",
+        "summary": "Ramacharaka (pen name of W. W. Atkinson) gives the first of his seven developing exercises: standing erect, inhale a Complete Breath, retain the air \"as long as you can comfortably\", then exhale vigorously through the open mouth, finishing with the Cleansing Breath. He claims benefits for digestion, the nervous system, the blood and breath odor, and suggests timing the retention with a watch to track progress, without stating a fixed count."
+      },
+      "phases": [{ "do": "in" }, { "do": "hold" }, { "do": "out", "via": "mouth" }],
+      "timing": "Retain the inhaled Complete Breath \"as long as you can comfortably\" before exhaling vigorously through the open mouth; the author suggests timing retention with a watch to track progress rather than giving a fixed count.",
+      "notes": "First of the author's \"Seven Yogi Developing Exercises\"; finishes with the Cleansing Breath."
+    }
+  ]
+}

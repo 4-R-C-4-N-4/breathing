@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-gaps",
+      "reviewer": "editorial-ai-practice-1",
+      "date": "2026-12-23",
+      "records": {
+        "pass-coldface-test-protocol": "3a932a04786e75c54b0d44b23f54a514d96fa028cf2a9433a55927fb42536617",
+        "rx-cold-face-dive-reflex": "90db8b8d89554cd157e84709c4f849b13f4dfa1970d196ff9340345fb558e1f1",
+        "tech-cold-face-dive-reflex": "934ce8ba770ed3f8af3d71e99aa4562598214fef6f63474f0532c593cc8c514d"
+      }
+    }
+  ]
+}

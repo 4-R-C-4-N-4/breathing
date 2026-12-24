@@ -1,0 +1,51 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["traditional-collector", "traditional-collector-2"],
+  "names": [{ "text": "Sūrya Bhedana", "lang": "sa" }],
+  "lineages": ["hatha-yoga"],
+  "guide": {
+    "for": ["energy"],
+    "summary": "In through the right, out through the left. The \"sun\" breath.",
+    "steps": [
+      "Use your thumb to close the right nostril and your ring finger to close the left.",
+      "Always breathe in through the right nostril.",
+      "Hold comfortably, then breathe out through the left."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 4, "via": "right nostril" },
+          { "do": "hold", "seconds": 6 },
+          { "do": "out", "seconds": 6, "via": "left nostril" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "key": "basic",
+      "passage": {
+        "id": "pass-hyp-ii-48-50",
+        "source": "src-hyp-sinh-1915",
+        "locator": "Hatha Yoga Pradipika II.48–50",
+        "summary": "The right nostril is used for intake and the left for release. The text describes a bodily sensation rather than a clock time for retention."
+      },
+      "phases": [{ "do": "in", "via": "right nostril" }, { "do": "hold" }, { "do": "out", "via": "left nostril" }],
+      "timing": "The author describes a sensation from nails to hair rather than a duration.",
+      "notes": "Mechanics from II.48–49. Verse 50 instructs repeating 'again and again' with no count given."
+    },
+    {
+      "id": "rx-ghs-surya-bhedana",
+      "passage": {
+        "id": "pass-ghs-v-58-59-66-67",
+        "source": "src-ghs-vasu-1914",
+        "locator": "Gheranda Samhita, Lesson Fifth, verses 58-59 and 66-67 (Surya-bheda Kumbhaka)",
+        "summary": "The external air is drawn in forcefully through the right (sun) nostril and retained, with Jalandhara Bandha, until perspiration appears at the nail tips and hair roots. Verses 66-67, after a digression on the ten vayus, state that the breath is exhaled through the Ida (left) nostril slowly and with continuous force, then drawn in again through the right nostril, retained as above, and exhaled again, repeating with intake always through the right (sun) channel."
+      },
+      "phases": [{ "do": "in", "via": "right nostril" }, { "do": "hold" }, { "do": "out", "via": "left nostril" }],
+      "timing": "Retention is held until perspiration appears at the nail tips and hair roots; no numeric duration or ratio is given.",
+      "notes": "The breath in is always through the right nostril and the breath out through the left."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-holds"],
+  "names": [{ "text": "End-expiratory breath holds (hypoventilation training)", "lang": "en" }],
+  "lineages": ["sport"],
+  "settings": ["clinical"],
+  "guide": {
+    "for": ["performance", "lungs"],
+    "summary": "Hold your breath gently after each out-breath while jogging, to train CO2 tolerance.",
+    "note": "Jog on flat, clear ground and slow down if you feel light-headed.",
+    "steps": [
+      "Warm up with easy jogging first.",
+      "Breathe out normally, then hold your breath for a few strides.",
+      "Breathe normally for a few strides, then repeat the hold.",
+      "Stop the holds if you feel unsteady; keep jogging easy."
+    ],
+    "minutes": 10,
+    "stages": [
+      {
+        "repeat": 6,
+        "phases": [
+          { "do": "out", "seconds": 2, "cue": "Normal exhale" },
+          { "do": "hold", "seconds": 8, "cue": "Hold, keep jogging" },
+          { "do": "in", "seconds": 2, "cue": "Recover" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-woorons-protocol",
+        "source": "woorons-2008",
+        "locator": "Methods",
+        "summary": "Trained runners in the hypoventilation group ran 24 minutes at 70% of max oxygen uptake while holding their breath at functional residual capacity (after a normal exhale, before the next inhale) repeatedly during the run, instead of breathing normally. Twelve sessions of 55 minutes were done over 4 weeks. This did not change maximal oxygen uptake or time to exhaustion, but it reduced the normal rise in blood acidosis seen with training, suggesting an improvement in the muscles' buffering capacity."
+      },
+      "phases": [{ "do": "out" }, { "do": "hold" }],
+      "session": { "minutes": 24 },
+      "notes": "Study protocol: runners held their breath repeatedly at functional residual capacity (after a normal exhale) while running 24 minutes at 70% of max oxygen uptake, 12 sessions over 4 weeks. The paper does not state how long each hold lasted or how often it repeated per minute. This describes a study, not a practice guide."
+    }
+  ]
+}

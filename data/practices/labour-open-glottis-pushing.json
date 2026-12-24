@@ -1,0 +1,39 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-gaps"],
+  "names": [{ "text": "Spontaneous open-glottis pushing", "lang": "en" }],
+  "lineages": ["childbirth", "midwifery"],
+  "settings": ["clinical"],
+  "guide": {
+    "for": ["pregnancy"],
+    "summary": "Push on a long open-throat exhale, instead of holding your breath.",
+    "note": "Keep your throat and mouth open; do not hold your breath.",
+    "steps": [
+      "Breathe in deeply.",
+      "Pull your stomach in as you breathe out.",
+      "Push as long as you can on that one out-breath, with your throat open.",
+      "Breathe in again and repeat until the contraction ends."
+    ],
+    "rounds": 4,
+    "stages": [{ "phases": [{ "do": "in", "seconds": 3 }, { "do": "out", "seconds": 8, "cue": "Push down" }] }]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-eole-open-glottis",
+        "source": "src-eole-protocol-2016",
+        "locator": "Open-glottis pushing arm, intervention description",
+        "summary": "In the open-glottis (spontaneous) pushing arm of this trial, women are told: after inhaling deeply, exhale while pulling in the stomach, using the contraction of the abdominal muscles to help the fetus descend through the birth canal, and push for as long as possible on that one prolonged exhale, in contrast to closed-glottis Valsalva pushing, which holds the inhaled breath."
+      },
+      "phases": [{ "do": "in" }, { "do": "out" }],
+      "timing": "Push for as long as possible on one prolonged exhale, after a deep inhale.",
+      "omissions": [
+        {
+          "kind": "muscular",
+          "description": "The woman is told to pull in her stomach and use the abdominal muscles to help the fetus descend, a muscular action phases cannot express."
+        }
+      ],
+      "notes": "This is the open-glottis arm of a trial comparing it with closed-glottis (Valsalva) pushing. No fixed duration is given; the instruction is to push for as long as possible on the exhale rather than hold the breath."
+    }
+  ]
+}

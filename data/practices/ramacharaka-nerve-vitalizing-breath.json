@@ -1,0 +1,38 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["traditional-collector-3"],
+  "names": [{ "text": "The Yogi Nerve Vitalizing Breath", "lang": "en" }],
+  "lineages": ["new-thought"],
+  "guide": {
+    "for": ["energy"],
+    "summary": "Breath and tensed arms together for a quick lift.",
+    "steps": [
+      "Stand up, breathe in fully and hold.",
+      "Stretch your arms forward, clench your fists and pull them slowly to your shoulders. Push out and pull back a few times.",
+      "Breathe out hard through your mouth and relax."
+    ],
+    "minutes": 2,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 5, "via": "nose" },
+          { "do": "hold", "seconds": 8, "cue": "Pull fists in and out" },
+          { "do": "out", "seconds": 4, "via": "mouth", "cue": "Out hard" },
+          { "do": "rest", "seconds": 8, "cue": "Relax" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "source": "src-ramacharaka-science-of-breath-1905",
+        "locator": "Chapter X, \"A Few Bits of Yogi Lore\" — \"The Yogi Nerve Vitalizing Breath\"",
+        "summary": "Ramacharaka (pen name of W. W. Atkinson) gives a breath-plus-movement exercise he claims the Yogis use to stimulate the nervous system: inhale a Complete Breath and hold it; extend the arms limply forward; slowly draw the fists back toward the shoulders while tensing the muscles until they tremble; push the fists out and snap them back several times while still tensed; then exhale vigorously through the mouth and finish with the Cleansing Breath. No duration or count is given for any phase."
+      },
+      "phases": [{ "do": "in", "via": "nose" }, { "do": "hold" }, { "do": "out", "via": "mouth" }],
+      "omissions": [{ "kind": "movement", "description": "Tensed arm movements performed while the breath is held." }],
+      "notes": "Inhale a Complete Breath and hold it while performing a tensed arm exercise (extend, draw back with increasing muscular tension, push out and snap back several times), then exhale vigorously through the mouth and close with the Cleansing Breath. No duration or repetition count is given."
+    }
+  ]
+}

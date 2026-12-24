@@ -1,0 +1,41 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["traditional-collector-2"],
+  "names": [{ "text": "Kevalī Kumbhaka", "lang": "sa-Latn" }, { "text": "Kevala Kumbhaka", "lang": "sa-Latn" }],
+  "lineages": ["hatha-yoga"],
+  "guide": {
+    "for": ["meditation"],
+    "summary": "One breath in, then rest in the stillness.",
+    "steps": [
+      "Breathe in through both nostrils.",
+      "Hold with no strain and let your mind go quiet.",
+      "Release and breathe normally before the next one."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "repeat": 1,
+        "phases": [
+          { "do": "in", "seconds": 5, "via": "nose" },
+          { "do": "hold", "seconds": 15, "cue": "Rest in the hold" },
+          { "do": "out", "seconds": 7 }
+        ]
+      },
+      { "repeat": 1, "phases": [{ "do": "rest", "seconds": 10, "cue": "Breathe normally" }] }
+    ]
+  },
+  "versions": [
+    {
+      "key": "basic",
+      "passage": {
+        "id": "pass-ghs-v-84-96",
+        "source": "src-ghs-vasu-1914",
+        "locator": "Gheranda Samhita, Lesson Fifth, verses 84-96 (Kevali/Kevala Kumbhaka)",
+        "summary": "Kevala Kumbhaka is described as inspiring air through both nostrils and then retaining it so that nothing is allowed to go out, explicitly without the regular Rechaka and Puraka of other kumbhakas. On the first day the retention is held through a count of one to sixty-four (repetitions of the unconscious Ajapa mantra); the practice is performed eight times a day, once every three hours, or alternatively five or three times a day at stated hours, and the count is increased daily until mastery is attained."
+      },
+      "phases": [{ "do": "in", "via": "nose" }, { "do": "hold" }],
+      "timing": "Retention is counted against the unconscious Ajapa mantra, from one to sixty-four repetitions on the first day, increasing daily until mastery; no fixed numeric target or inhale/exhale ratio is given, and the text states explicitly that there is no regular Rechaka or Puraka in this practice.",
+      "notes": "The text gives eight sessions a day, one every three hours, or alternatively five or three at named hours. That is a daily schedule, not a repetition count."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-gaps",
+      "reviewer": "editorial-ai-practice-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-schagatay-repeated-holds": "1c8cf6be0278edff7058a3524a682503aad9c4f9f850ac4969ef508e117c3438",
+        "rx-repeated-maxholds-spleen": "f0267aeed80a9dbaed6b86613103ade7226e8c5d1620fef1f95d2212c0397dd2",
+        "tech-repeated-maxholds-spleen": "77e0b0eb713e3e2fbf4a421c480676342517724c75e79aff0af284914f2375b3"
+      }
+    }
+  ]
+}

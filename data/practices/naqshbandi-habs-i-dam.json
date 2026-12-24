@@ -1,0 +1,51 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-cultures"],
+  "names": [{ "text": "Habs-i Dam (breath retention dhikr)", "lang": "en" }],
+  "lineages": ["sufi"],
+  "guide": {
+    "for": ["focus", "meditation"],
+    "summary": "Hold the breath gently while feeling your own heartbeat. A Naqshbandi Sufi breath-retention dhikr.",
+    "note": "Traditionally done three to five times spread over the day.",
+    "steps": [
+      "Sit facing a direction that feels calm and close your eyes.",
+      "Breathe in slowly and fully through the nose.",
+      "Hold the breath, and once settled, notice your heartbeat.",
+      "On one beat silently think 'Al', on the next 'lah'.",
+      "When you need to, breathe out slowly and rest."
+    ],
+    "rounds": 1,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 5, "via": "nose" },
+          { "do": "hold", "seconds": 15, "open": true, "cue": "Al... lah" },
+          { "do": "out", "seconds": 5 }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-sezer-habs-i-dam-steps",
+        "source": "sezer-2022-habs-i-dam",
+        "locator": "Section on Habs-e Dam, pp. 176-177, quoting a step list attributed to the Naqshbandi-linked teacher Hazrat Badiuddin Zinda Shah",
+        "summary": "Sitting facing the qiblah with eyes closed, the practitioner inhales slowly through both nostrils, then holds the breath to its breaking point while attending to the two beats of the heart (\"lub\" and \"dub\"), silently reciting \"Al\" on the first beat and \"lah\" on the second so the held breath spells Allah, then exhales slowly; the paper states this is to be done 3 to 5 times a day and only under a murshid's guidance."
+      },
+      "phases": [
+        { "do": "in", "via": "nose", "sound": "silent" },
+        { "do": "hold", "sound": "silent" },
+        { "do": "out", "sound": "silent" }
+      ],
+      "timing": "Hold the breath to its own breaking point while attending to the two heartbeats, silently reciting \"Al\" on the first beat and \"lah\" on the second.",
+      "omissions": [
+        {
+          "kind": "visualisation",
+          "description": "Attending to the heartbeat's two sounds and silently pairing them with the syllables of \"Allah\" during the hold."
+        }
+      ],
+      "notes": "Practised three to five separate times a day, one retention at a time."
+    }
+  ]
+}

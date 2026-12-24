@@ -1,0 +1,89 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["clinical-collector-2", "findings-editor", "collector-birth-heart"],
+  "names": [{ "text": "Resonance breathing", "lang": "en" }],
+  "settings": ["clinical", "physiology-research"],
+  "guide": {
+    "for": ["calm", "heart"],
+    "summary": "About six breaths a minute, the pace where heart and breath tend to fall into step.",
+    "steps": [
+      "Relax your belly and shoulders.",
+      "Follow the circle in and out without forcing depth.",
+      "Adjust the pace until it feels effortless."
+    ],
+    "minutes": 10,
+    "stages": [{ "phases": [{ "do": "in", "seconds": 4.5 }, { "do": "out", "seconds": 5.5 }] }]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-chaitanya-protocol",
+        "source": "chaitanya-2022",
+        "locator": "Methods · Resonance breathing protocol",
+        "summary": "The resonance-breathing rate was found individually using the Lehrer and Gevirtz protocol; in this sample it settled at 6 to 6.5 breaths per minute. The intervention group then practiced 20 minutes of paced breathing at that rate daily, with no inhale-to-exhale split reported."
+      },
+      "phases": [{ "do": "in" }, { "do": "out" }],
+      "timing": "Paced to each participant's individually determined resonance frequency, found to be 6 to 6.5 breaths per minute in this sample; no inhale:exhale split is reported.",
+      "session": { "minutes": 20 },
+      "notes": "Each person breathes at their own resonance rate for 20 minutes a day over four weeks, after a period of training. The paper gives no split between in and out.",
+      "findings": [
+        {
+          "passage": {
+            "id": "pass-chaitanya-result",
+            "source": "chaitanya-2022",
+            "locator": "Results",
+            "summary": "After four weeks, SDNN (p=0.001), pNN50 (p=0.02-0.05) and total power (p=0.002-0.05) increased significantly in the resonance-breathing group (n=25) compared with both its own baseline and the no-intervention control group (n=25); the control group showed no change over the same interval. RMSSD did not change significantly within the resonance-breathing group or against the control group."
+          },
+          "population": "Young men aged 18-30, randomized (resonance-breathing group n=25, control group n=25)",
+          "sampleSize": 50,
+          "comparator": "No-intervention control group (normal breathing)",
+          "timepoint": "After four weeks of daily practice",
+          "limitations": "The difference between groups sits right at the usual cut-off (p = 0.05), so it is borderline. Randomized sample size is per arm; only healthy men without regular exercise, yoga or meditation practice were included, limiting generalizability to women and other groups.",
+          "outcomes": [
+            {
+              "id": "find-chaitanya-pnn50",
+              "outcome": "Heart rate variability (pNN50)",
+              "result": "pNN50 increased in the resonance-breathing group from 30.39 to 54.82 (within-group p=0.02) and differed significantly from the control group after four weeks (between-group p=0.05); the control group showed no significant change (p=0.99)."
+            },
+            {
+              "id": "find-chaitanya-rmssd-ns",
+              "outcome": "Heart rate variability (RMSSD)",
+              "result": "RMSSD did not change significantly within the resonance-breathing group (56.66 to 74.45 ms, p=0.96), and did not differ significantly from the control group after four weeks (between-group p=0.66).",
+              "limitations": "A null RMSSD result does not contradict the significant SDNN, pNN50 and total-power findings in the same participants; the same study's measured HRV response was not uniform across all measures. Randomized sample size is per arm; only healthy men without regular exercise, yoga or meditation practice were included, limiting generalizability to women and other groups."
+            },
+            {
+              "id": "find-chaitanya-sdnn",
+              "outcome": "Heart rate variability (SDNN)",
+              "result": "SDNN increased in the resonance-breathing group from 66.69 to 78.76 ms (within-group p=0.001) and differed significantly from the control group after four weeks (between-group p=0.001); the control group showed no significant change (p=0.40).",
+              "limitations": "Randomized sample size is per arm; only healthy men without regular exercise, yoga or meditation practice were included, limiting generalizability to women and other groups."
+            },
+            {
+              "id": "find-chaitanya-totalpower",
+              "outcome": "Heart rate variability (total power)",
+              "result": "Total power increased in the resonance-breathing group from 3570.23 to 5543.38 ms^2 (within-group p=0.002) and differed significantly from the control group after four weeks (between-group p=0.05); the control group showed no significant change (p=0.73)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rx-resonance-frequency-breathing",
+      "passage": {
+        "id": "pass-resonance-frequency-protocol",
+        "source": "steffen-resonance-frequency-2017",
+        "locator": "Methods: 'Procedure'",
+        "summary": "After each participant's personal resonance frequency was identified between 4.5 and 7.0 breaths per minute (most commonly 5.5/min) using a breathing pacer, the resonance-frequency group breathed at that paced rate, guided by the pacer, for 15 minutes."
+      },
+      "phases": [{ "do": "in" }, { "do": "out" }],
+      "timing": "Breathe at the individually identified resonance rate, most commonly 5.5 breaths per minute (range 4.5-7.0/min), set by a breathing pacer.",
+      "session": { "minutes": 15 },
+      "omissions": [
+        {
+          "kind": "other",
+          "description": "The resonance rate is first identified by testing breathing at several paced rates (4.5-7.0/min) while measuring heart rate variability."
+        }
+      ],
+      "notes": "Resonance frequency is personal and found by testing several paced rates; 5.5 breaths/min was the most common rate found in HRV biofeedback studies cited by the source. The main practice session is 15 minutes at the person's own resonance rate."
+    }
+  ]
+}

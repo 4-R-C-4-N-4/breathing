@@ -1,0 +1,43 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-cultures"],
+  "names": [{ "text": "One Minute Breath (Akal Pranayam)", "lang": "en" }],
+  "lineages": ["sikh"],
+  "guide": {
+    "for": ["calm", "focus"],
+    "summary": "A slow three-part breath you build up until one breath lasts a minute.",
+    "note": "When this is easy, build up to 20 seconds for each part.",
+    "steps": [
+      "Sit tall and get comfortable.",
+      "Breathe in slowly for 10, filling low then high.",
+      "Hold gently for 10.",
+      "Breathe out evenly for 10."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 10, "via": "nose" },
+          { "do": "hold", "seconds": 10 },
+          { "do": "out", "seconds": 10, "via": "nose" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-3ho-one-minute-breath",
+        "source": "threeho-one-minute-breath",
+        "locator": "\"The One Minute Breath\" page, main instructions",
+        "summary": "Inhale slowly and steadily for 20 seconds, filling low, then mid, then high in the torso; lock the breath and hold for 20 seconds; exhale slowly, gently and steadily for 20 seconds; then reverse to the next inhale. Beginners are told to build up from 10-10-10 or 15-15-15 toward 20-20-20."
+      },
+      "phases": [
+        { "do": "in", "via": "nose", "sound": "silent", "seconds": 20 },
+        { "do": "hold", "sound": "silent", "seconds": 20 },
+        { "do": "out", "via": "nose", "sound": "silent", "seconds": 20 }
+      ],
+      "notes": "The page tells beginners to build up gradually, for example from 10-10-10 or 15-15-15 seconds toward the full 20-20-20 one-minute cycle."
+    }
+  ]
+}

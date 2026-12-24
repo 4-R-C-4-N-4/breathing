@@ -1,0 +1,40 @@
+{
+  "stamps": [
+    {
+      "collector": "clinical-collector",
+      "reviewer": "editorial-ai-studies",
+      "date": "2026-12-23",
+      "records": {
+        "pass-cyclic-sighing": "e890d246822c24d0beaaaadd621da726e02a9e6bc2881a9fc76ebb3ef8b3c15a",
+        "rx-cyclic-sighing": "d9bf9eaa9826d1ea112c465c8890008218e6e5ba0a34088f105ebdbdad8ca92d",
+        "tech-cyclic-sighing": "fbc911eb23f8165cfec307d3dd05f857c96e2ce49e30e0a1512785692bed376a"
+      }
+    },
+    {
+      "collector": "clinical-collector-2",
+      "reviewer": "editorial-ai-findings-1",
+      "date": "2026-12-23",
+      "records": {
+        "pass-balban-hrv-rhr": "fb09ea34e73e8e1510ac4a62a34c7ddd67f0bc395ff6c0448785c4b22a4e99e3",
+        "pass-balban-resprate": "498e6beddbeff4c0e090a668bd10e5ee128289eb6173255ad9afd14d3a29e391"
+      }
+    },
+    {
+      "collector": "findings-editor",
+      "reviewer": "editorial-ai-final-1",
+      "date": "2026-12-23",
+      "records": {
+        "find-sighing-hrv-rhr-ns": "61c898681ecb7f4b17bfdf9dd227778b7596e8b4354236ea8b7af28dd47eb342",
+        "find-sighing-resprate": "6167ae4629c7f869f92f2403bf6f4f26093b2e3263353f60e2071575c0371aab"
+      }
+    },
+    {
+      "collector": "findings-editor",
+      "reviewer": "editorial-ai-findings-1",
+      "date": "2026-12-23",
+      "records": {
+        "find-sighing-positive-affect": "dc188b7f204d4cb4624b055879014e3ea4862228f880433b415c2bd53ef94433"
+      }
+    }
+  ]
+}

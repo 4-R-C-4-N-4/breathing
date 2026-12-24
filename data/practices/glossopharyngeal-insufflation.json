@@ -1,0 +1,48 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-holds"],
+  "names": [{ "text": "Lung packing (glossopharyngeal insufflation)", "lang": "en" }],
+  "lineages": ["freediving"],
+  "guide": {
+    "for": ["breath-hold", "lungs"],
+    "summary": "A gentle version of a freediving skill: small mouth gulps to top up a full breath.",
+    "note": "Do this on dry land, lying or sitting down.",
+    "steps": [
+      "Lie down and breathe in fully through your nose.",
+      "Gulp a little air into your mouth, then push it down into your lungs with your tongue.",
+      "Do five small gulps, pause, and let it all go.",
+      "Stop there if you feel light-headed."
+    ],
+    "rounds": 3,
+    "stages": [
+      { "phases": [{ "do": "in", "seconds": 5, "via": "nose", "cue": "Fill up completely" }] },
+      { "repeat": 5, "phases": [{ "do": "in", "seconds": 1.5, "via": "mouth", "cue": "Small gulp" }] },
+      {
+        "phases": [
+          { "do": "hold", "seconds": 3, "cue": "Stay soft" },
+          { "do": "out", "seconds": 7, "cue": "Let it all go" },
+          { "do": "rest", "seconds": 20, "cue": "Breathe normally" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-potkin-gi-method",
+        "source": "potkin-2007",
+        "locator": "Introduction and Methods",
+        "summary": "Glossopharyngeal insufflation ('lung packing' or 'buccal pumping') is used by breath-hold divers to raise lung volume above total lung capacity. After inhaling fully, the diver fills the mouth with air while the glottis stays closed, then opens the glottis and forces that air into the lungs; this gulp is repeated. In the study, five elite divers performed 15 to 30 such pumps, lasting about 30 seconds in total, and this measurably raised vital capacity but also dropped blood pressure sharply and reduced both ventricles' pumping, with lightheadedness and even loss of consciousness reported elsewhere."
+      },
+      "stages": [{ "repeat": 20, "phases": [{ "do": "in", "via": "mouth" }] }, { "phases": [{ "do": "hold" }] }],
+      "session": { "breaths": 20 },
+      "omissions": [
+        {
+          "kind": "other",
+          "description": "A full nasal inhale to total lung capacity precedes the mouth gulps, and the glottis opens and closes between each gulp; neither the glottis mechanics nor the exact pump count are expressed by the phases."
+        }
+      ],
+      "notes": "In the study, divers performed 15-30 of these mouth gulps, totalling about 30 seconds, after a full inhale. The maneuver caused a sharp fall in blood pressure and a rise in heart rate, and reduced pumping by both sides of the heart; it is linked to light-headedness and loss of consciousness in other reports. Recorded here as a single repeated action (mouth gulp into closed-glottis lungs); the full breath that precedes the gulps and the brief hold afterward are not separately staged."
+    }
+  ]
+}

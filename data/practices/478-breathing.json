@@ -1,0 +1,105 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["clinical-collector-2", "findings-editor"],
+  "names": [{ "text": "4-7-8 breathing", "lang": "en" }],
+  "settings": ["clinical"],
+  "guide": {
+    "for": ["sleep", "calm"],
+    "summary": "In for 4, hold for 7, out for 8. A classic for winding down in bed.",
+    "steps": [
+      "Lie down and close your eyes.",
+      "Breathe in quietly through your nose.",
+      "Hold, then breathe out through your mouth with a soft whoosh."
+    ],
+    "minutes": 3,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 4, "via": "nose" },
+          { "do": "hold", "seconds": 7 },
+          { "do": "out", "seconds": 8, "via": "mouth", "cue": "Whoosh it out" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-vierra-478-protocol",
+        "source": "vierra-2022",
+        "locator": "Methods · 2.2 Study protocol",
+        "summary": "Lying down with eyes closed, participants first emptied the lungs through the mouth with a whooshing sound. They then breathed in silently through the nose to a mental count of 4, held for 7 seconds, and breathed out through the mouth with the same sound to a count of 8. They did six cycles in each of three sets, with one minute of normal breathing between sets."
+      },
+      "phases": [
+        { "do": "in", "via": "nose", "sound": "silent", "count": 4 },
+        { "do": "hold", "count": 7 },
+        { "do": "out", "via": "mouth", "sound": "audible", "count": 8 }
+      ],
+      "session": { "cycles": 18 },
+      "omissions": [
+        {
+          "kind": "other",
+          "description": "Each cycle opens with a full, audible exhale through the mouth, outside the 4-7-8 count."
+        }
+      ],
+      "notes": "Six cycles in each of three sets, with a minute of normal breathing between sets. The source gives seconds only for the hold; the in and out breaths are mental counts, so the timing is kept as a ratio.",
+      "findings": [
+        {
+          "passage": {
+            "id": "pass-vierra-hrv-result",
+            "source": "vierra-2022",
+            "locator": "Results · Table 5 and surrounding text",
+            "summary": "In the group without sleep deprivation, low- and very-low-frequency HRV power decreased and high-frequency power increased after the breathing control; the sleep-deprived group showed falls in time-domain and very-low-frequency measures instead. Heart rate and systolic blood pressure fell significantly in both groups."
+          },
+          "population": "Healthy adults aged 19-25 without sleep deprivation (n=21)",
+          "sampleSize": 21,
+          "comparator": "Participants' own pre-breathing baseline (within-subject)",
+          "timepoint": "Immediately after three sets of 4-7-8 breathing control",
+          "limitations": "Single immediate post-practice measurement, not a sustained-practice trial; no inactive control group sat quietly instead, so the breathing's effect cannot be separated from rest or repeated measurement. The paper found no significant between-group (sleep-deprived vs not) difference on these measures, only within-group pre/post changes.",
+          "outcomes": [
+            {
+              "id": "find-vierra-hr-nosd",
+              "outcome": "Heart rate",
+              "result": "Heart rate fell significantly after the breathing control in the group without sleep deprivation (p<0.05)."
+            },
+            {
+              "id": "find-vierra-hrv-nosd",
+              "outcome": "Heart rate variability, frequency-domain power (low-, very-low- and high-frequency)",
+              "result": "In the group without sleep deprivation, low- and very-low-frequency power fell and normalized high-frequency power rose after the breathing (p < 0.05 each, against their own baseline). High-frequency power in absolute units did not change significantly (p = 0.154)."
+            },
+            {
+              "id": "find-vierra-sbp-nosd",
+              "outcome": "Systolic blood pressure",
+              "result": "Systolic blood pressure fell significantly after the breathing control in the group without sleep deprivation (p<0.05)."
+            }
+          ]
+        },
+        {
+          "passage": "pass-vierra-hrv-result",
+          "population": "Healthy adults aged 19-25 with sleep deprivation (n=22)",
+          "sampleSize": 22,
+          "comparator": "Participants' own pre-breathing baseline (within-subject)",
+          "timepoint": "Immediately after three sets of 4-7-8 breathing control",
+          "limitations": "Single immediate post-practice measurement, not a sustained-practice trial; no inactive control group sat quietly instead, so the breathing's effect cannot be separated from rest or repeated measurement. The paper found no significant between-group (sleep-deprived vs not) difference on these measures, only within-group pre/post changes.",
+          "outcomes": [
+            {
+              "id": "find-vierra-hr-sd",
+              "outcome": "Heart rate",
+              "result": "Heart rate fell significantly after the breathing control in the sleep-deprived group (p<0.05)."
+            },
+            {
+              "id": "find-vierra-hrv-sd",
+              "outcome": "Heart rate variability (time-domain measures, total power and very-low-frequency power)",
+              "result": "In the sleep-deprived group, time-domain measures, total power and very-low-frequency power fell significantly after the breathing control (p<0.05 each); this is a different pattern from the group without sleep deprivation, which showed no change in these measures but did show changes in low- and high-frequency power."
+            },
+            {
+              "id": "find-vierra-sbp-sd",
+              "outcome": "Systolic blood pressure",
+              "result": "Systolic blood pressure fell significantly after the breathing control in the sleep-deprived group (p<0.05)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "traditional-collector-3",
+      "reviewer": "editorial-ai-west-1",
+      "date": "2026-12-23",
+      "records": {
+        "pass-ramacharaka-vocal-breath": "256098ae5af38ea330cdf30f90ad8cebfd684ed3cb06c203ddb8f5ee82682344",
+        "rx-ramacharaka-vocal-breath": "1405d6a5270c6bd503b9c3f57518b44427e4c336153be9bee0dcefd32db40080",
+        "tech-ramacharaka-vocal-breath": "b695b9e34f868af68a9a486e75c5f9223d93993a554c6d201606f8bbf6fadc8c"
+      }
+    }
+  ]
+}

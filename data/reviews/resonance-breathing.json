@@ -1,0 +1,49 @@
+{
+  "stamps": [
+    {
+      "collector": "clinical-collector-2",
+      "reviewer": "editorial-ai-studies-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-chaitanya-protocol": "bcde8696051002ba0dcadddc4ceb9737fb57c67fbecb1ac1310eedb9217ea8e6",
+        "tech-resonance-breathing": "85d5c356b24f2d67a9b62b912b6e52bd6dc6558f0a3ad7a3532c65bc2ab41faa"
+      }
+    },
+    {
+      "collector": "clinical-collector-2",
+      "reviewer": "editorial-ai-final-1",
+      "date": "2026-12-23",
+      "records": {
+        "rx-resonance-breathing": "84d6e8ecd6a206cc74361a98e50ec0517cf55ad2e9f2ee5d529812ec99c1e809"
+      }
+    },
+    {
+      "collector": "findings-editor",
+      "reviewer": "editorial-ai-findings-1",
+      "date": "2026-12-23",
+      "records": {
+        "pass-chaitanya-result": "1a389ff8abb8e55ac7e092f220b3dce9429423df2bc188d16ec5e02dd4bb17e1",
+        "find-chaitanya-rmssd-ns": "09758223ac88de7882934b97d8ab8a4943fb3d4ba3672ead60b5a38287820256",
+        "find-chaitanya-sdnn": "a45717f80f6984a9eb3641740fae788bde3a9135b910f9613f4aa69ef9d87f1e"
+      }
+    },
+    {
+      "collector": "findings-editor",
+      "reviewer": "editorial-ai-final-1",
+      "date": "2026-12-23",
+      "records": {
+        "find-chaitanya-pnn50": "812b5dce73183a68738579fdf939c707e4549b9cfed40d59d4c1d48cd459a3c4",
+        "find-chaitanya-totalpower": "2c6bcae23d2fd0a2ee8d0fecf20386fa84d71f05dc8304c0685bb53402f85ad5"
+      }
+    },
+    {
+      "collector": "collector-birth-heart",
+      "reviewer": "editorial-ai-practice-1",
+      "date": "2026-12-23",
+      "records": {
+        "pass-resonance-frequency-protocol": "d23387e76095645d1e7331815d0d8fa96c457c84573f83151af7350a1e70949f",
+        "rx-resonance-frequency-breathing": "3889e4102a08fe879cddfb929113b6508b34948dc6d50958f32de5150d1e2d19"
+      }
+    }
+  ]
+}

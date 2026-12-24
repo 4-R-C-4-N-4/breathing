@@ -1,0 +1,38 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["traditional-collector-2"],
+  "names": [{ "text": "Ānāpānasati (sixteen trainings)", "lang": "en" }],
+  "lineages": ["theravada-buddhist"],
+  "guide": {
+    "for": ["meditation"],
+    "summary": "Mindfulness of breathing. Know each breath as it comes and goes.",
+    "steps": [
+      "Sit upright and let the breath move by itself.",
+      "Notice whether each breath is long or short.",
+      "Feel the whole body as you breathe, then let it settle."
+    ],
+    "minutes": 10,
+    "natural": true,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 4, "cue": "Know the breath in" },
+          { "do": "out", "seconds": 5, "cue": "Know the breath out" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-mn118-steps",
+        "source": "src-mn118-thanissaro",
+        "locator": "Majjhima Nikaya 118, Anapanasati Sutta, sections on the sixteen trainings (foundations 1-4)",
+        "summary": "Seated cross-legged with body erect, the practitioner breathes in and out mindfully: discerning long and short breathing; training to breathe sensitive to the whole body; training to calm bodily fabrication; then (under feeling, mind and mental-quality frames) training with sensitivity to rapture, pleasure, mental fabrication, calming mental fabrication, the mind itself, satisfying, steadying and releasing the mind, and focusing on inconstancy, dispassion, cessation and relinquishment. No manipulation of inhale/exhale route, ratio or sound is prescribed; the breath is observed as it naturally occurs."
+      },
+      "phases": [{ "do": "in" }, { "do": "out" }],
+      "regulation": "observed",
+      "notes": "Sixteen steps grouped under body, feelings, mind and mental qualities. None of them sets a length, count or airway."
+    }
+  ]
+}

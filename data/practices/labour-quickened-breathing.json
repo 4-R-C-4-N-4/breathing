@@ -1,0 +1,34 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-gaps"],
+  "names": [{ "text": "Light accelerated breathing for labour", "lang": "en" }],
+  "lineages": ["childbirth", "midwifery"],
+  "guide": {
+    "for": ["pregnancy"],
+    "summary": "A faster version of slow breathing for when a contraction gets stronger.",
+    "note": "Go only as fast as feels comfortable; slow down if you feel dizzy.",
+    "steps": [
+      "Start with slow tummy breathing as the contraction builds.",
+      "As it gets stronger, let your breathing quicken to match it.",
+      "Keep your breath out longer than your breath in.",
+      "Slow back down as the contraction eases."
+    ],
+    "minutes": 5,
+    "stages": [
+      { "phases": [{ "do": "in", "seconds": 2, "via": "nose" }, { "do": "out", "seconds": 3, "via": "mouth" }] }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-rotunda-quickened",
+        "source": "src-rotunda-labour-breathing",
+        "locator": "Directions, point 5",
+        "summary": "As a first-stage contraction increases in intensity, the breath may need to quicken to match it. The advice is to keep quickening the pace while continuing to expand the tummy on the in-breath and keeping the breath out longer than the breath in."
+      },
+      "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "mouth" }],
+      "timing": "Quicken the pace to match how strong the contraction feels, while still keeping the breath out longer than the breath in.",
+      "notes": "This is the slow paced breathing sped up as a contraction peaks; no fixed seconds are given."
+    }
+  ]
+}

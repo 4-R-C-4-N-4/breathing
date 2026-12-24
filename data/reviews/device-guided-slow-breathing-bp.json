@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-gaps",
+      "reviewer": "editorial-ai-practice-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-resperate-protocol": "0c3d469c51941448b4ab138c9de864a32566a724f24d10c3f58054541ee27901",
+        "rx-device-guided-slow-breathing-bp": "eeeeb597fa94ac43bcdf34917bdf6d18a812c384676c3594dd278195211aff93",
+        "tech-device-guided-slow-breathing-bp": "1ec41dcca86473e6561b7466c230816f94feb1686b73b7b7481022e5920f0901"
+      }
+    }
+  ]
+}

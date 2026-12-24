@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-holds",
+      "reviewer": "editorial-ai-practice-1",
+      "date": "2026-12-23",
+      "records": {
+        "pass-wimhof-official-steps": "cfd1a4b1cc5c19e6f45fe51beea1cf65077af51a71ff9672e8df6dc1a3b4e7d3",
+        "rx-wim-hof-method": "772729edc720264ae6458e2f91baf8b8b80d5c497d18523dc5afeb3d0b1f2d1b",
+        "tech-wim-hof-method": "04b72ade70386516e58d0c94aaa6fdefc7310e0ade113350e84265f512221803"
+      }
+    }
+  ]
+}

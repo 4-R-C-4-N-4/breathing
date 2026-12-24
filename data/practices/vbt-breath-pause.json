@@ -1,0 +1,44 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-cultures"],
+  "names": [{ "text": "Vijnana Bhairava breath-turn pause", "lang": "en" }],
+  "lineages": ["tantra"],
+  "guide": {
+    "for": ["meditation", "calm"],
+    "summary": "Rest quietly in the brief stillness at the top and bottom of each breath. A classic tantric pointing-out practice.",
+    "steps": [
+      "Breathe normally and notice the very top of the in-breath.",
+      "Let yourself pause there for a moment before breathing out.",
+      "Notice the very bottom of the out-breath and pause there too.",
+      "Keep resting in these two brief gaps as the breath continues."
+    ],
+    "minutes": 8,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 4 },
+          { "do": "hold", "seconds": 2, "cue": "Rest here" },
+          { "do": "out", "seconds": 4 },
+          { "do": "hold", "seconds": 2, "cue": "Rest here" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "source": "vbt-lakshmanjoo-mystery-within",
+        "locator": "Verse 24 (practice/yukti 1, in the Wallis-style numbering used by this edition's commentary)",
+        "summary": "Prana (the exhale) rises and jiva (the inhale) descends; by pausing with awareness at the two points where each arises, and dwelling there, one abides in a state of inner fullness."
+      },
+      "phases": [
+        { "do": "out", "sound": "silent" },
+        { "do": "hold" },
+        { "do": "in", "sound": "silent" },
+        { "do": "hold" }
+      ],
+      "timing": "Pause with attention at the top of the inhale and the bottom of the exhale; the text gives no count, only that one should dwell at these two points.",
+      "notes": "A pointing-out practice (yukti) rather than a timed drill: the pause itself, not its length, is the instruction."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-birth-heart",
+      "reviewer": "editorial-ai-practice-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-postpartum-diaphragmatic-breathing": "e1f5b2cd7229a7ff725fa68e94851e3e54e22d58f8c597f5624c6e8ff5708eb7",
+        "rx-postpartum-diaphragmatic-breathing": "8f0bc4e5cd60c3a2e5f5374489112dc255f510be1416036fb2cfff344fed60ae",
+        "tech-postpartum-diaphragmatic-breathing": "b5142c44bce09ce7bd7245efe3d0d4d74343e49e2bd7eb1aafe97ec88390f34d"
+      }
+    }
+  ]
+}

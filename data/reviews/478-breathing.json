@@ -1,0 +1,49 @@
+{
+  "stamps": [
+    {
+      "collector": "clinical-collector-2",
+      "reviewer": "editorial-ai-sources-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-vierra-478-protocol": "f5779ec4e8e927616d212d406e1f7ee6004a2526c3a0ee6bda718e3948411d0d",
+        "rx-478-breathing": "cb9212905eaa62cedfcab57cc1f327e4b37d80334cdb533c8e2d275f0c5a8d04"
+      }
+    },
+    {
+      "collector": "clinical-collector-2",
+      "reviewer": "editorial-ai-findings-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-vierra-hrv-result": "4eb855d9779141b16080d80d3017f4d01edd330327b1f82918cc4cac37756cc3"
+      }
+    },
+    {
+      "collector": "findings-editor",
+      "reviewer": "editorial-ai-findings-2",
+      "date": "2026-12-23",
+      "records": {
+        "find-vierra-hr-nosd": "f524f3815ccb68d71ca29301a714bf0a6c26baf519d627ef15a22671fd602d27",
+        "find-vierra-sbp-nosd": "ba05f19e680abe81e0e956d05a873a172e48def4e2756be853cad2c045fd9a02",
+        "find-vierra-hr-sd": "4bc379e9bf20ac734c8890d578c944072a6874d96c648679d297f8eb8e5df598",
+        "find-vierra-hrv-sd": "ceb2e9615ef2d5c4130e2d8e1409ad45167826ad691d5c84c9b18a6705474ffe",
+        "find-vierra-sbp-sd": "e258eef6e7295e0d5ff053240ae8be07fc8d5e64864125ae1925cc18d3f3eb67"
+      }
+    },
+    {
+      "collector": "findings-editor",
+      "reviewer": "editorial-ai-final-1",
+      "date": "2026-12-23",
+      "records": {
+        "find-vierra-hrv-nosd": "a61c6644619f566b8f707ce0e35e29e22b19080df0933e27065a1f0722e3489a"
+      }
+    },
+    {
+      "collector": "clinical-collector-2",
+      "reviewer": "editorial-ai-studies-2",
+      "date": "2026-12-23",
+      "records": {
+        "tech-478-breathing": "77e756f33db6d25005250c171974e1dc4b90bdeb51518b75e37c3677f40a0b14"
+      }
+    }
+  ]
+}

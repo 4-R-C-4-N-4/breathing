@@ -1,0 +1,22 @@
+{
+  "stamps": [
+    {
+      "collector": "traditional-collector-3",
+      "reviewer": "editorial-ai-west-1",
+      "date": "2026-12-23",
+      "records": {
+        "pass-liber-ru-third-practice": "7ec17352d2cfbfaf6df56fc13f4015de4cd278ad7e73ffd4622114ca460559e3",
+        "tech-crowley-walking-pranayama": "c460e539ba8b8482912615b6b27e7b61a76a49313f684a854d95bc9d5ae7c16e"
+      }
+    },
+    {
+      "collector": "traditional-collector-3",
+      "reviewer": "editorial-ai-final-1",
+      "date": "2026-12-23",
+      "records": {
+        "rx-crowley-walking-pranayama-double-exhale": "707f4c3be43e05978425c429a1d540c9ac13feb2e4a876225caca3cef0da816f",
+        "rx-crowley-walking-pranayama-equal": "6ac2a5e0b3cd80f1547b716b4b27024ff6c472668475e024769f19701c21a382"
+      }
+    }
+  ]
+}

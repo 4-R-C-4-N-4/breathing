@@ -1,0 +1,37 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["traditional-collector-3"],
+  "names": [{ "text": "The Yogi Complete Breath", "lang": "en" }],
+  "lineages": ["new-thought"],
+  "guide": {
+    "for": ["energy", "calm"],
+    "summary": "One smooth breath that fills the lungs from the bottom up.",
+    "steps": [
+      "Fill your belly, then your ribs, then your upper chest.",
+      "Hold for a few seconds.",
+      "Breathe out slowly, drawing your belly in at the end."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 5, "via": "nose", "cue": "Belly, ribs, chest" },
+          { "do": "hold", "seconds": 3 },
+          { "do": "out", "seconds": 6 }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "source": "src-ramacharaka-science-of-breath-1905",
+        "locator": "Chapter VIII, \"How to Acquire the Yogi Complete Breath\"",
+        "summary": "Ramacharaka (a pen name used by the American writer William Walker Atkinson for this early 20th-century Western synthesis, not a traditional Hatha manual) describes the Complete Breath as one continuous inhalation through the nostrils that fills the lower, middle and then upper lungs in sequence, a brief retention of a few seconds, and a slow exhalation while the chest is held firm and the abdomen drawn in. The text calls this the foundation breath underlying the other exercises in the book."
+      },
+      "phases": [{ "do": "in", "via": "nose" }, { "do": "hold" }, { "do": "out" }],
+      "timing": "Inhale continuously until the lungs are filled from bottom to top, retain \"a few seconds\", then exhale slowly; no numeric count is given for any phase.",
+      "notes": "Foundation breath of the book; the text calls for practicing it several times a day without a fixed count."
+    }
+  ]
+}

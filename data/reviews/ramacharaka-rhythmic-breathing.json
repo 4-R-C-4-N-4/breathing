@@ -1,0 +1,21 @@
+{
+  "stamps": [
+    {
+      "collector": "traditional-collector-3",
+      "reviewer": "editorial-ai-west-1",
+      "date": "2026-12-23",
+      "records": {
+        "pass-ramacharaka-rhythmic-breathing": "829e42365f80090b5c8253f782860aae947c41290f1e51c7c61c1a8130f94b14",
+        "tech-ramacharaka-rhythmic-breathing": "baaed75c78439bc2887cf1553f74cf0b0e79f616c61e87d14497b7e7e031111b"
+      }
+    },
+    {
+      "collector": "traditional-collector-3",
+      "reviewer": "editorial-ai-final-1",
+      "date": "2026-12-23",
+      "records": {
+        "rx-ramacharaka-rhythmic-breathing": "0c4449f11aeca82a155f30e499467adf1ce31a60893fd60b94d7cfac7e2199ee"
+      }
+    }
+  ]
+}

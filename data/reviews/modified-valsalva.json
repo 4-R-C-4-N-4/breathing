@@ -1,0 +1,16 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-birth-heart",
+      "reviewer": "editorial-ai-practice-1",
+      "date": "2026-12-23",
+      "records": {
+        "pass-revert-modified-valsalva": "53f1312a755a740985c8034d3b60a16136b5989285a1d77a8edbaebb90f59759",
+        "rx-modified-valsalva": "a7f228317435595c3e193639098a14c2da3cc984346fa0f5c8cd06066f9fabb9",
+        "pass-revert-findings": "9fc31810e280177c2336d3682f4753c798a7839323931e50b605e30eeaec9d71",
+        "find-revert-modified-vs-standard-valsalva": "6b5316088b0caa33f0c5e4b04e94e62dd16c9e9bfbb5c399776263e8b8c28f6d",
+        "tech-modified-valsalva": "5eaf96dec1ba77294502fe18ef17494bb937cd036432ab4737b382d1a99e6ddd"
+      }
+    }
+  ]
+}

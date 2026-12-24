@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-cultures",
+      "reviewer": "editorial-ai-practice-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-vbt-breath-pause": "c07106b39c0fc2797f70974fffa32a534b1f0e72f86ea5a6dbad30f731cc6b25",
+        "rx-vbt-breath-pause": "ccfac1c61764a03eacc03f16954a00f7ee855b1a740024af0a428f34cb0dd596",
+        "tech-vbt-breath-pause": "bedc7f33568e32c9278e12fc4304293d6c048ba0d1abd8e1feeee42011d0dd5e"
+      }
+    }
+  ]
+}

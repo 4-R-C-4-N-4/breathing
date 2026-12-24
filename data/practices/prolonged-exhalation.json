@@ -1,0 +1,93 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["clinical-collector-2", "findings-editor"],
+  "names": [{ "text": "Prolonged exhalation breath", "lang": "en" }],
+  "settings": ["clinical"],
+  "guide": {
+    "for": ["calm"],
+    "summary": "A short breath in and an out breath twice as long.",
+    "steps": [
+      "Breathe in through your nose.",
+      "Purse your lips and breathe out slowly.",
+      "Breathe normally until the next prompt."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "repeat": 1,
+        "phases": [
+          { "do": "in", "seconds": 3, "via": "nose" },
+          { "do": "out", "seconds": 6, "via": "mouth", "cue": "Out through pursed lips" }
+        ]
+      },
+      { "repeat": 1, "phases": [{ "do": "rest", "seconds": 21, "cue": "Breathe normally" }] }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-mcallister-pe-protocol",
+        "source": "mcallister-2026",
+        "locator": "Methods · 2.2.2 Breathing interventions",
+        "summary": "The prolonged-exhalation group performed a deep inhalation through the nose for 3 seconds followed by a slow, controlled exhalation through pursed lips for 6 seconds, repeating this single breath once every 30 seconds for 5 minutes while breathing normally between prompted breaths."
+      },
+      "phases": [{ "do": "in", "via": "nose", "seconds": 3 }, { "do": "out", "via": "mouth", "seconds": 6 }],
+      "session": { "minutes": 5 },
+      "omissions": [
+        {
+          "kind": "other",
+          "description": "Normal breathing between prompts. The long exhale is done once every 30 seconds, not back to back."
+        }
+      ],
+      "notes": "A single prompted breath repeated once every 30 seconds for 5 minutes, with normal breathing in between prompts.",
+      "findings": [
+        {
+          "passage": "pass-mcallister-result",
+          "population": "Healthy adults completing a virtual Trier Social Stress Test, randomized (prolonged exhalation n=22, normal breathing n=22)",
+          "sampleSize": 44,
+          "comparator": "Normal breathing before the stress test",
+          "timepoint": "Immediately after the virtual stress test",
+          "limitations": "Single acute-stress exposure in a laboratory/virtual setting, not a sustained-practice trial.",
+          "outcomes": [
+            {
+              "id": "find-mcallister-pe-amylase",
+              "outcome": "Salivary alpha-amylase",
+              "result": "Normal breathing's amylase rose sharply after the stressor (+27.7 U/mL, p<0.001) while prolonged exhalation showed no change (-1.2, p=0.87); post-stressor amylase was significantly lower with prolonged exhalation than normal breathing (p=0.004)."
+            },
+            {
+              "id": "find-mcallister-pe-anxiety",
+              "outcome": "State anxiety (State Anxiety Inventory)",
+              "result": "Normal breathing's anxiety rose after the stressor (+1.6, p<0.001) while prolonged exhalation showed no change (-0.2, p=0.59); the prolonged-exhalation-vs-normal-breathing contrast at the same post-stressor timepoint was not itself significant (p=0.78).",
+              "limitations": "The only significant between-group anxiety difference occurred before the breathing task, not after. Single acute-stress exposure in a laboratory/virtual setting, not a sustained-practice trial."
+            },
+            {
+              "id": "find-mcallister-pe-cognitive-ns",
+              "outcome": "Cognitive performance (Stroop task, mental arithmetic)",
+              "result": "No significant treatment effects or interactions were found for any cognitive-performance measure comparing prolonged exhalation with normal breathing (all p>0.10)."
+            },
+            {
+              "id": "find-mcallister-pe-cortisol-ns",
+              "outcome": "Salivary cortisol",
+              "result": "No significant treatment main effect or treatment-by-time interaction was found for cortisol comparing prolonged exhalation with normal breathing; the decline seen across the session reflects normal diurnal variation rather than the stressor or breathing condition.",
+              "timepoint": "Across the stress-test protocol",
+              "limitations": "Single acute-stress exposure in a laboratory/virtual setting, not a sustained-practice trial. The modified virtual TSST protocol may not have elicited a typical cortisol stress response."
+            },
+            {
+              "id": "find-mcallister-pe-hr",
+              "outcome": "Heart rate",
+              "result": "Prolonged exhalation's heart rate fell significantly from pre- to post-stressor (-5.3 bpm, p=0.002) while normal breathing's rose (+4.4 bpm, p=0.009); however, the direct post-stressor contrast between prolonged exhalation and normal breathing was not statistically significant (p=0.35).",
+              "limitations": "The group's own drop from before to after the stressor does not show an advantage over normal breathing. One acute stress session, not sustained practice."
+            },
+            {
+              "id": "find-mcallister-pe-hrv-ns",
+              "outcome": "Heart rate variability (RMSSD, SDNN)",
+              "result": "No significant treatment main effect or treatment-by-time interaction was found for RMSSD or SDNN comparing prolonged exhalation with normal breathing (all p ≥ 0.17).",
+              "timepoint": "Across the stress-test protocol",
+              "limitations": "A null HRV result does not contradict the significant heart-rate, anxiety and amylase findings for prolonged exhalation. Single acute-stress exposure in a laboratory/virtual setting, not a sustained-practice trial."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

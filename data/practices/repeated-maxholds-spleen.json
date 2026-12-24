@@ -1,0 +1,48 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-gaps"],
+  "names": [{ "text": "Repeated maximal breath-holds with spleen contraction", "lang": "en" }],
+  "lineages": ["freediving", "ama-diving"],
+  "settings": ["clinical"],
+  "guide": {
+    "for": ["breath-hold"],
+    "summary": "Five maximal breath-holds, two minutes apart, from a freediving study.",
+    "note": "Do this on dry land, lying or sitting down.",
+    "steps": [
+      "Breathe normally, then take a full breath in.",
+      "Hold your breath for as long as you comfortably can.",
+      "Breathe out and recover for two minutes.",
+      "Repeat for a total of five holds."
+    ],
+    "rounds": 5,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 3 },
+          { "do": "hold", "seconds": 60, "open": true, "cue": "Hold maximally" },
+          { "do": "out", "seconds": 3 },
+          { "do": "rest", "seconds": 120 }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-schagatay-repeated-holds",
+        "source": "src-schagatay-2001",
+        "locator": "Methods",
+        "summary": "Twenty resting subjects lying prone, ten of them splenectomised, performed a series of five maximal voluntary breath-holds with the face immersed in 10°C water, spaced two minutes apart, with blood sampled between holds. In subjects with an intact spleen, haematocrit and haemoglobin rose and the point at which the diaphragm began involuntary contractions was delayed across the series; splenectomised subjects showed neither effect, though the diving bradycardia appeared in both groups."
+      },
+      "phases": [{ "do": "in" }, { "do": "hold" }, { "do": "out" }],
+      "session": { "rounds": 5 },
+      "omissions": [
+        {
+          "kind": "other",
+          "description": "The protocol immerses the face in 10°C water during each hold, a cold-water element the phases cannot express."
+        }
+      ],
+      "notes": "Five maximal breath-holds, face immersed in 10°C water, two minutes of rest between holds. Hold durations were not fixed in advance (each held maximally) and varied across the series; the paper does not give per-hold seconds."
+    }
+  ]
+}

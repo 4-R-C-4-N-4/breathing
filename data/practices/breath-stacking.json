@@ -1,0 +1,52 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-gaps"],
+  "names": [{ "text": "Breath stacking", "lang": "en" }, { "text": "Air stacking", "lang": "en" }],
+  "lineages": ["physiotherapy", "respiratory-therapy"],
+  "guide": {
+    "for": ["lungs"],
+    "summary": "Stack several breaths in on top of each other for a deeper lung fill.",
+    "steps": [
+      "Breathe out fully.",
+      "Take a full breath in, then another on top of it without breathing out.",
+      "Repeat until you feel as full as you can.",
+      "Hold for a few seconds, then breathe out slowly.",
+      "Rest at least 30 seconds before the next attempt."
+    ],
+    "rounds": 5,
+    "stages": [
+      {
+        "phases": [
+          { "do": "out", "seconds": 3 },
+          { "do": "in", "seconds": 2 },
+          { "do": "in", "seconds": 2 },
+          { "do": "in", "seconds": 2 },
+          { "do": "hold", "seconds": 4 },
+          { "do": "out", "seconds": 5, "via": "mouth" },
+          { "do": "rest", "seconds": 30 }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-breathstacking-steps",
+        "source": "src-royal-berkshire-breathstacking",
+        "locator": "Breath stacking, steps 1-6",
+        "summary": "Breathe out fully, then take a full breath in. Try to hold the breath for a few seconds, then take another breath on top of the previous one, without breathing out in between; repeat this stacking for 2 to 5 breaths in until as deep a breath as possible is reached. Hold for 3-5 seconds, then slowly breathe out. Rest at least 30 seconds between attempts, and repeat the whole sequence up to 5 times in a session."
+      },
+      "phases": [
+        { "do": "out" },
+        { "do": "in" },
+        { "do": "in" },
+        { "do": "in" },
+        { "do": "hold" },
+        { "do": "out", "via": "mouth" }
+      ],
+      "timing": "Hold 1-2 seconds between each stacked breath in, taking 2-5 breaths to reach a full inhale, then hold the full breath for 3-5 seconds before breathing out.",
+      "session": { "rounds": 5 },
+      "notes": "Rest at least 30 seconds between attempts; up to 5 attempts in a session. The pattern shows 3 stacked inhales as a representative example; the source allows 2 to 5."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-eastasia"],
+  "names": [
+    { "text": "Zhan zhuang standing breath", "lang": "en" },
+    { "text": "Zhan Zhuang", "lang": "en", "role": "transliteration" },
+    { "text": "Standing like a tree", "lang": "en" }
+  ],
+  "lineages": ["qigong", "taoist"],
+  "guide": {
+    "for": ["energy", "calm"],
+    "summary": "Stand rooted like a tree and let your belly breathe quietly through the nose.",
+    "steps": [
+      "Stand with feet shoulder width apart, knees soft, arms rounded as if hugging a tree.",
+      "Breathe quietly through your nose, letting your belly expand gently on the inhale.",
+      "Let your belly soften on the exhale without forcing it.",
+      "Rest attention on the breath at your lower belly; return to it when thoughts drift.",
+      "Finish by resting both hands over your lower belly for five slow breaths."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 4, "via": "nose", "cue": "Belly softly expands" },
+          { "do": "out", "seconds": 4, "via": "nose", "cue": "Belly softly settles" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-whitetiger-zhan-zhuang-breath",
+        "source": "whitetiger-zhan-zhuang",
+        "locator": "Steps 9 and 11 of the standing posture instructions",
+        "summary": "Standing rooted in the \"hug a tree\" posture, breathe quietly through the nose: the belly gently expands on the inhale and softens on the exhale. Attention rests on the breath at the lower belly; when a thought arises, it is let go and attention returns to the breath. On finishing, both hands rest over the lower belly for five slow breaths to \"store the energy.\""
+      },
+      "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "nose" }],
+      "session": { "minutes": 5 },
+      "omissions": [
+        {
+          "kind": "muscular",
+          "description": "Belly gently expands on the inhale and softens on the exhale while standing in the rounded-arm posture."
+        }
+      ],
+      "notes": "The source gives no seconds for inhale or exhale, only that the breath through the nose should be quiet and the belly should move with it; five slow breaths close the session, build time is suggested elsewhere in the article as minutes standing."
+    }
+  ]
+}

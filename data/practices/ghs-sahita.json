@@ -1,0 +1,48 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["traditional-collector-2"],
+  "names": [{ "text": "Sahita Kumbhaka", "lang": "sa-Latn" }],
+  "lineages": ["hatha-yoga"],
+  "guide": {
+    "for": ["meditation", "focus"],
+    "summary": "Alternate nostrils in the traditional 1 : 4 : 2 proportion.",
+    "steps": [
+      "Use your thumb to close the right nostril and your ring finger to close the left.",
+      "The hold is four times the breath in, and the breath out is twice as long.",
+      "Start with this short count and lengthen it with the pace control."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 3, "via": "left nostril" },
+          { "do": "hold", "seconds": 12 },
+          { "do": "out", "seconds": 6, "via": "right nostril" },
+          { "do": "in", "seconds": 3, "via": "right nostril" },
+          { "do": "hold", "seconds": 12 },
+          { "do": "out", "seconds": 6, "via": "left nostril" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "key": "sagarbha",
+      "passage": {
+        "id": "pass-ghs-v-46-57",
+        "source": "src-ghs-vasu-1914",
+        "locator": "Gheranda Samhita, Lesson Fifth, verses 46-57 (Sahita Kumbhaka)",
+        "summary": "Eight kumbhakas are named; Sahita is of two kinds, Sagarbha (with repetition of a seed mantra) and Nirgarbha (without it). In the Sagarbha method the practitioner inhales through the left nostril while repeating a seed syllable 16 times, retains while repeating a second syllable 64 times, then exhales through the right nostril repeating a third syllable 32 times, then repeats the cycle starting on the right nostril, alternating sides. The Nirgarbha method uses the same proportion of matras (1, 4 and 2 units) without the mantra, graded as lowest (12:48:24), middling (16:64:32) or best (20:80:40 matras, glossed by the translator as roughly seconds)."
+      },
+      "phases": [
+        { "do": "in", "via": "left nostril", "count": 16 },
+        { "do": "hold", "count": 64 },
+        { "do": "out", "via": "right nostril", "count": 32 },
+        { "do": "in", "via": "right nostril", "count": 16 },
+        { "do": "hold", "count": 64 },
+        { "do": "out", "via": "left nostril", "count": 32 }
+      ],
+      "notes": "Counted in repetitions of a mantra, not seconds. The text also describes a version without the mantra in the same 1:4:2 proportion, at three lengths."
+    }
+  ]
+}

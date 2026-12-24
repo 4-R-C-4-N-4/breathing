@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-cultures",
+      "reviewer": "editorial-ai-practice-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-sezer-habs-i-dam-steps": "5e85c00c4e945146d2e0fa65371768dc65fc3d683b8402b2fb696037ae23509b",
+        "rx-naqshbandi-habs-i-dam": "e7798f75065645d64c4e756df46b3c44bc5623932020ec9632a953e38618f8a4",
+        "tech-naqshbandi-habs-i-dam": "50c96a28c699bfa76aa0a739449b55d8a6ec9e916b29c5e428ec2f2772aceff1"
+      }
+    }
+  ]
+}

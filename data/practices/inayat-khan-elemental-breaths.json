@@ -1,0 +1,104 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-cultures"],
+  "names": [{ "text": "Purification Breaths (element breaths)", "lang": "en" }],
+  "lineages": ["sufi"],
+  "guide": {
+    "for": ["energy", "meditation"],
+    "summary": "Five short rounds, each breathing a different way through nose or mouth. A Sufi morning purification.",
+    "steps": [
+      "Stand upright, feet slightly apart, hands relaxed at your sides.",
+      "Breathe in and out through the nose five times (Earth).",
+      "Breathe in through the nose, out through the mouth, five times (Water).",
+      "Breathe in through the mouth, out through the nose, five times (Fire).",
+      "Breathe in and out through the mouth five times (Air), then finish with five very light, silent breaths in and out through the nose (Ether)."
+    ],
+    "rounds": 5,
+    "stages": [
+      {
+        "repeat": 5,
+        "phases": [
+          { "do": "in", "seconds": 4, "via": "nose", "cue": "Earth" },
+          { "do": "out", "seconds": 6, "via": "nose" }
+        ]
+      },
+      {
+        "repeat": 5,
+        "phases": [
+          { "do": "in", "seconds": 4, "via": "nose", "cue": "Water" },
+          { "do": "out", "seconds": 6, "via": "mouth" }
+        ]
+      },
+      {
+        "repeat": 5,
+        "phases": [
+          { "do": "in", "seconds": 4, "via": "mouth", "cue": "Fire" },
+          { "do": "out", "seconds": 6, "via": "nose" }
+        ]
+      },
+      {
+        "repeat": 5,
+        "phases": [
+          { "do": "in", "seconds": 4, "via": "mouth", "cue": "Air" },
+          { "do": "out", "seconds": 6, "via": "mouth" }
+        ]
+      },
+      {
+        "repeat": 5,
+        "phases": [
+          { "do": "in", "seconds": 4, "via": "nose", "cue": "Ether, very light" },
+          { "do": "out", "seconds": 6, "via": "nose" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-inayatiyya-purification",
+        "source": "inayatiyya-purification",
+        "locator": "\"Purification\" page, General Instructions",
+        "summary": "Standing upright, feet slightly apart, hands at the sides, the practitioner does five breaths of five repetitions each, done each morning: Earth (in nose, out nose, visualising gold), Water (in nose, out mouth, visualising green), Fire (in mouth, out nose, visualising red), Air (in mouth, out mouth, visualising blue), and an added Ether breath (in nose, out nose, very subtle, visualising grey or transparency)."
+      },
+      "stages": [
+        {
+          "repeat": 5,
+          "phases": [
+            { "do": "in", "via": "nose", "sound": "silent" },
+            { "do": "out", "via": "nose", "sound": "silent" }
+          ]
+        },
+        {
+          "repeat": 5,
+          "phases": [
+            { "do": "in", "via": "nose", "sound": "silent" },
+            { "do": "out", "via": "mouth", "sound": "silent" }
+          ]
+        },
+        {
+          "repeat": 5,
+          "phases": [
+            { "do": "in", "via": "mouth", "sound": "silent" },
+            { "do": "out", "via": "nose", "sound": "silent" }
+          ]
+        },
+        {
+          "repeat": 5,
+          "phases": [
+            { "do": "in", "via": "mouth", "sound": "silent" },
+            { "do": "out", "via": "mouth", "sound": "silent" }
+          ]
+        },
+        {
+          "repeat": 5,
+          "phases": [
+            { "do": "in", "via": "nose", "sound": "silent" },
+            { "do": "out", "via": "nose", "sound": "silent" }
+          ]
+        }
+      ],
+      "session": { "rounds": 5 },
+      "notes": "Five ordered stages (Earth, Water, Fire, Air, Ether), each repeated five times in sequence; the Ether stage uses the same nose-nose routing as Earth but is described as far more subtle and barely perceptible, so it reuses that pattern rather than a new one."
+    }
+  ]
+}

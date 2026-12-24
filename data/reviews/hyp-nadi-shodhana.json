@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "traditional-collector",
+      "reviewer": "editorial-ai-texts-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-hyp-ii-7-10": "03811b988e606c0fcda5a92a751366f39ed5bd1a0f9130b57b89f940a32292e5",
+        "rx-hyp-nadi-shodhana-basic": "b1159d2792b76dcf03041ef2b4292be5c2f6845662fb664bc16d96f97fa58d00",
+        "tech-hyp-nadi-shodhana": "2f93bd2da3ba05e4c8a1c300b54f06ebd63556a0d65e5211bb9dc7d0de2173c5"
+      }
+    }
+  ]
+}

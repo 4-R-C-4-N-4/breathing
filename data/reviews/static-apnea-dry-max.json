@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-gaps",
+      "reviewer": "editorial-ai-practice-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-dryapnea-sex-protocol": "5ae30b805f95cefc21634726fc6ee755eeed665a8e55c33ab392a6341ff766f6",
+        "rx-static-apnea-dry-max": "c755588cc0015d6d681176d7c25e8b1389210e1eb885f69ce1eb4caaf194d9b6",
+        "tech-static-apnea-dry-max": "1e9bdd9d9bbcdefc6038eb9c6a8acf2a0bbbc8d9344325a9702b71490e2018e1"
+      }
+    }
+  ]
+}

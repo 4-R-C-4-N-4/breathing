@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-holds",
+      "reviewer": "editorial-ai-practice-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-woorons-protocol": "3302461144fe91ecda9aface574e8f9d6349f96036c4af5bb402fecfd56ac0e3",
+        "rx-end-expiratory-hypoventilation": "52636578f5d96d09d58e5aff8736cc708d7894df5f89a26a84b0e7b275f6fb2d",
+        "tech-end-expiratory-hypoventilation": "b91c2fb6521a8f593f1f062a487c72d7a8b1579c715083d310dafdf9a0d26683"
+      }
+    }
+  ]
+}

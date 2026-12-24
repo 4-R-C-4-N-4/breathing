@@ -1,0 +1,48 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-birth-heart"],
+  "names": [{ "text": "Segmental costal expansion breathing", "lang": "en" }],
+  "lineages": ["physiotherapy"],
+  "guide": {
+    "for": ["lungs"],
+    "summary": "Push your lower ribs against a towel to open one side of your chest.",
+    "steps": [
+      "Sit upright and wrap a folded towel around your lower ribs.",
+      "Hold the ends snug across your lap.",
+      "Breathe out fully, then breathe in through your nose, pushing your ribs into the towel.",
+      "Hold for 3 seconds, then breathe out smoothly and release the towel's pull."
+    ],
+    "rounds": 6,
+    "stages": [
+      {
+        "repeat": 6,
+        "phases": [
+          { "do": "out", "seconds": 2, "cue": "Breathe out fully" },
+          { "do": "in", "seconds": 3, "via": "nose", "cue": "Push ribs out" },
+          { "do": "hold", "seconds": 3 },
+          { "do": "out", "seconds": 3, "cue": "Release smoothly" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-segmental-expansion-protocol",
+        "source": "bookphysio-segmental-expansion",
+        "locator": "Section: 'Self-Facilitated Lateral Costal Expansion with Towel Resistance'",
+        "summary": "Sitting upright with a folded towel wrapped around the lower rib cage and held snug, exhale completely, then inhale deeply through the nose, pushing the lower ribs outward against the towel. Hold the breath for 3 seconds feeling the ribs expand, then exhale smoothly while releasing tension. Perform 6 to 8 breaths on the affected side, 3 to 4 times daily."
+      },
+      "phases": [{ "do": "in", "via": "nose" }, { "do": "hold" }, { "do": "out" }],
+      "timing": "Exhale fully, inhale through the nose pushing the ribs against a snug towel, hold 3 seconds, then exhale smoothly; only the hold has a stated count.",
+      "session": { "breaths": 6 },
+      "omissions": [
+        {
+          "kind": "other",
+          "description": "A folded towel is wrapped around the lower ribs and held snug to give resistance to push against on the inhale."
+        }
+      ],
+      "notes": "6 to 8 breaths on the affected side, 3 to 4 times daily. Only the 3-second hold at full expansion has a stated count; in- and out-breath lengths are not given."
+    }
+  ]
+}

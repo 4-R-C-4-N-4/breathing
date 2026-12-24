@@ -1,0 +1,41 @@
+{
+  "stamps": [
+    {
+      "collector": "clinical-collector-2",
+      "reviewer": "editorial-ai-sources-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-kuppusamy-protocol": "ec72c1e5160f062a3fc5c535326a231ab2e1ee2abd3e19b58e5a21d26cef9a38",
+        "rx-bhramari-clinical": "a9edb65624fcf2c0c7b96fd13ffaaca5e54069be4e7ef69a876809949d03255f"
+      }
+    },
+    {
+      "collector": "findings-editor",
+      "reviewer": "editorial-ai-findings-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-kuppusamy-result": "74ac51fdf7156dcadf3e12844fd9b1f8d56796adbf01aa03f14e6d939c810d94",
+        "find-kuppusamy-hr": "6830070cece4edfbca46b0ae54142a3488b72a40e216b94807ef87a204dbeeb6",
+        "find-kuppusamy-map": "b6628af0d756e3f1cb41b1d1e89434e387ec4939fe814adbf189d3aa8a8ab1dd",
+        "find-kuppusamy-pp-ns": "5485f094788dbcb434ed806dbb3f2b759e6d4ef9fad852a7677df49252f1109b",
+        "find-kuppusamy-rpp": "89b9f053225f6762480c7401ed9445bd21216f9bb29ea9b2a211d28e9331e4d1"
+      }
+    },
+    {
+      "collector": "findings-editor",
+      "reviewer": "editorial-ai-final-1",
+      "date": "2026-12-23",
+      "records": {
+        "find-kuppusamy-dop": "4482894b69709728a7ed66a06416d7c5a9072a686f1d5b74c944baef11f3d62d"
+      }
+    },
+    {
+      "collector": "clinical-collector-2",
+      "reviewer": "editorial-ai-studies-2",
+      "date": "2026-12-23",
+      "records": {
+        "tech-bhramari-clinical": "0776d6fc65c579c383d997822d52ace13a160f3a59e7722875c63b843c1feb60"
+      }
+    }
+  ]
+}

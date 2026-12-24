@@ -1,0 +1,83 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["clinical-collector-2", "findings-editor"],
+  "names": [{ "text": "Bhramari pranayama", "lang": "en" }],
+  "settings": ["clinical"],
+  "guide": {
+    "for": ["calm", "sleep"],
+    "summary": "A slow breath in and a long hum out.",
+    "steps": [
+      "Sit with your eyes closed and thumbs gently over your ears.",
+      "Breathe in slowly through your nose.",
+      "Hum all the way out and feel the vibration."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 5, "via": "nose" },
+          { "do": "out", "seconds": 15, "via": "nose", "cue": "Hum" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-kuppusamy-protocol",
+        "source": "kuppusamy-2016",
+        "locator": "Materials and Methods · Bhramari Pranayama",
+        "summary": "Participants sat with eyes closed and ears covered by the thumbs. They breathed in slowly through both nostrils for about 5 seconds and out the same way for about 15 seconds while chanting and humming, at 3–4 breaths a minute. A spell of this breathing followed by one minute of rest counted as one cycle; up to five cycles filled 45 minutes."
+      },
+      "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "nose", "sound": "hum" }],
+      "timing": "About 5 seconds in and about 15 seconds out, at 3–4 breaths a minute. Both lengths are approximate in the source.",
+      "session": { "minutes": 45, "cycles": 5 },
+      "notes": "Up to five cycles in 45 minutes. A cycle here is a spell of repeated breaths plus one minute of rest, not one breath. The thumbs cover the ears and the exhale carries a chant.",
+      "findings": [
+        {
+          "passage": {
+            "id": "pass-kuppusamy-result",
+            "source": "kuppusamy-2016",
+            "locator": "Results",
+            "summary": "Heart rate fell significantly after the Bhramari group's practice; the text and results table give this as p=0.006, while the abstract states p=0.001 for the same value. Mean arterial pressure, rate pressure product and double product also fell significantly in the Bhramari group and were marked as significantly different from the control group in the table. Pulse pressure fell but was not statistically significant (p=0.0592) either within the Bhramari group or against the control group."
+          },
+          "population": "Healthy adolescents, randomized (Bhramari pranayama group n=30, control group n=30)",
+          "sampleSize": 60,
+          "comparator": "Normal breathing, no pranayama (control group)",
+          "timepoint": "Immediately after the single practice session",
+          "limitations": "Single immediate-effect session in adolescents, not a sustained-practice trial; overall sex ratio across both groups (38 males, 22 females) was unbalanced; no blinding was possible for a breathing exercise.",
+          "outcomes": [
+            {
+              "id": "find-kuppusamy-dop",
+              "outcome": "Double product",
+              "result": "Double product fell in the Bhramari group from 6834.3 to 6204.3 (within-group p = 0.0003) and was lower than in the control group afterwards (p < 0.001).",
+              "limitations": "Double product is an estimate of the heart’s workload, not a health outcome. One session in adolescents, unblinded."
+            },
+            {
+              "id": "find-kuppusamy-hr",
+              "outcome": "Heart rate",
+              "result": "Heart rate fell in the Bhramari group from 77.35 to 72.7 beats/min. The text and table give this paired (within-group) change as p=0.006; the paper's abstract instead states p=0.001 for the same comparison. The table marks the post-practice value as also significantly different from the control group (p<0.05); the control group's heart rate did not change significantly.",
+              "limitations": "The abstract's p=0.001 for this result conflicts with the p=0.006 given in the text and results table; this record uses the text/table value. Single immediate-effect session in adolescents, not a sustained-practice trial; overall sex ratio across both groups (38 males, 22 females) was unbalanced; no blinding was possible for a breathing exercise."
+            },
+            {
+              "id": "find-kuppusamy-map",
+              "outcome": "Mean arterial pressure",
+              "result": "Mean arterial pressure fell in the Bhramari group from 88.3 to 85.33 mmHg (within-group p=0.0241). The results table marks this as also significantly different from the control group, at the p<0.01 level; the exact between-group p-value is not given beyond that band."
+            },
+            {
+              "id": "find-kuppusamy-pp-ns",
+              "outcome": "Pulse pressure",
+              "result": "Pulse pressure fell slightly in the Bhramari group (42.7 to 40.45 mmHg) but the text and results table both give this as not statistically significant (p=0.0592), and the table shows no significant difference from the control group either.",
+              "limitations": "The abstract says pulse pressure fell significantly, but the text and results table do not (p = 0.0592); this record follows the table. One session in adolescents, unblinded. A null result does not prove there is no effect."
+            },
+            {
+              "id": "find-kuppusamy-rpp",
+              "outcome": "Rate pressure product",
+              "result": "Rate pressure product fell in the Bhramari group from 90.32 to 81.64 (within-group p=0.006). The results table marks this as also significantly different from the control group, at the p<0.01 level; the exact between-group p-value is not given beyond that band."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

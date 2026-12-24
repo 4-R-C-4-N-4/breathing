@@ -1,0 +1,51 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-world"],
+  "names": [{ "text": "Ibuki breathing", "lang": "en" }],
+  "lineages": ["karate", "martial-arts"],
+  "guide": {
+    "for": ["energy", "focus"],
+    "summary": "Hard karate breath: deep quiet inhale, then a powerful, audible, full-body exhale.",
+    "steps": [
+      "Stand in a stable, rooted stance.",
+      "Inhale calmly through your nose, deep into your lower belly.",
+      "Exhale powerfully and audibly through your mouth, tensing belly, trunk and legs.",
+      "Keep the tension a moment after the exhale, then let it go and breathe in again."
+    ],
+    "rounds": 10,
+    "stages": [
+      {
+        "repeat": 10,
+        "phases": [
+          { "do": "in", "seconds": 4, "via": "nose", "cue": "Fill the belly" },
+          { "do": "out", "seconds": 4, "via": "mouth", "cue": "Powerful exhale" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-okami-ibuki-execution",
+        "source": "src-okami-ibuki-nogare",
+        "locator": "\"Ibuki (息吹) – the hard breathing\", brief description of the execution",
+        "summary": "From an upright, stable stance, inhale calmly through the nose, deep into the lower abdomen (tanden); the chest barely rises. Exhale powerfully and audibly through the slightly open mouth or from the throat, evenly and completely, while the muscles of the abdomen, trunk and legs tense. Tension in the tanden is held through the whole breathing cycle, on the inhale as on the exhale. After the exhale is complete, the tanden tension remains while the rest of the body releases, then the next inhale follows."
+      },
+      "phases": [
+        { "do": "in", "via": "nose", "sound": "silent" },
+        { "do": "out", "via": "mouth", "sound": "audible" }
+      ],
+      "omissions": [
+        {
+          "kind": "muscular",
+          "description": "The abdomen, trunk and legs are tensed through the whole cycle, with tanden tension held between breaths; this record carries only the inhale and exhale."
+        },
+        {
+          "kind": "movement",
+          "description": "Ibuki is normally performed while moving through the stances and strikes of a kata (Sanchin or Tenshō), not seated and still."
+        }
+      ],
+      "notes": "The source paces Ibuki to a kata (Sanchin or Tenshō) rather than giving seconds or a breath count; tempo and intensity build gradually under a teacher's guidance."
+    }
+  ]
+}

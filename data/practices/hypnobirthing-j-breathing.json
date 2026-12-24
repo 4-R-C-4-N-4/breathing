@@ -1,0 +1,45 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-birth-heart"],
+  "names": [{ "text": "Birth breathing (J breathing)", "lang": "en" }],
+  "lineages": ["childbirth"],
+  "guide": {
+    "for": ["pregnancy"],
+    "summary": "A quick breath in, a longer breath out, to breathe your baby down.",
+    "note": "Used for bearing down once pushing begins.",
+    "steps": [
+      "Relax your jaw and rest your tongue behind your upper teeth.",
+      "Take a quicker breath in through your nose.",
+      "Breathe out for longer through your nose, directing the breath down.",
+      "Let your lower belly work gently as the breath leaves."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "repeat": 6,
+        "phases": [
+          { "do": "in", "seconds": 2, "via": "nose", "cue": "Quick breath in" },
+          { "do": "out", "seconds": 5, "via": "nose", "cue": "Breathe down and out" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "source": "hypnobirthing-australia-breathing",
+        "locator": "Section: 'For the Breathing/Bearing Down'",
+        "summary": "Birth (J) breathing is in and out through the nose, with a quicker breath in and a longer breath out, directing the breath down and out; the breath resonates at the back of the nose and the stomach muscles work on the out-breath."
+      },
+      "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "nose" }],
+      "timing": "A quicker breath in through the nose, then a longer breath out through the nose, directing the breath down and out while bearing down.",
+      "omissions": [
+        {
+          "kind": "muscular",
+          "description": "The stomach muscles work as the breath goes out, bearing the baby down."
+        }
+      ],
+      "notes": "Used for bearing down in the second stage. The source gives a relative rhythm (quick in, longer out) but no counts."
+    }
+  ]
+}

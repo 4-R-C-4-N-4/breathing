@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "traditional-collector-2",
+      "reviewer": "editorial-ai-asia-1",
+      "date": "2026-12-23",
+      "records": {
+        "pass-ghs-v-84-96": "631a97cf8465d904eb22dd4ca9cf3576001355a6a40e644a2de9eb473f9ff5fc",
+        "rx-ghs-kevali-basic": "d04675990b2e65d6d7d793fd8afa7a9ab5d983723df201f6c3a25503923c1b9b",
+        "tech-ghs-kevali": "08c3f27e6c9a2e5ceaefcf873ea7713c63459bf9ce2001dd0aadff90a9e857e4"
+      }
+    }
+  ]
+}

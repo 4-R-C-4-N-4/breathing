@@ -1,0 +1,30 @@
+{
+  "stamps": [
+    {
+      "collector": "clinical-collector",
+      "reviewer": "editorial-ai-texts-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-hyp-ii-68": "e9c9317435bb6d5e8ef5db31daac84416016b983c09cb7ef4ca1210491e46660",
+        "rx-hyp-bhramari": "7161bf1d376e2a01c06f7114f76924f18e87c8a97bff90278890bc46df5b8b35",
+        "tech-hyp-bhramari": "3e7fcc6126caf51b66b207b1ed001de8b8b1b53d531129321f7321d631469442"
+      }
+    },
+    {
+      "collector": "traditional-collector-2",
+      "reviewer": "editorial-ai-asia-1",
+      "date": "2026-12-23",
+      "records": {
+        "pass-ghs-v-78-82": "c38e449bfb850af5e806f35dbba031efd29049b9e3787264763927de1d776298"
+      }
+    },
+    {
+      "collector": "traditional-collector-2",
+      "reviewer": "editorial-ai-final-1",
+      "date": "2026-12-23",
+      "records": {
+        "rx-ghs-bhramari": "685ae1b5146bbf16f50a7fbc9aa155e52ca5056b6ce1320bd78c0ce4103ebb08"
+      }
+    }
+  ]
+}

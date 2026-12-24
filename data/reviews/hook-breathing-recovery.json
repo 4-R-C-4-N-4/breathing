@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-holds",
+      "reviewer": "editorial-ai-practice-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-hook-breathing": "355497ca7116471fdd2404df3e8b52f7781ac7db4ffe7210adacc45d1e886f75",
+        "rx-hook-breathing-recovery": "086ca85d9e504cc2ec9639ac70b994d012a8bc3701f69a4e3658046546414f57",
+        "tech-hook-breathing-recovery": "d8e49e1a412418a3f5ba137164670e3c2eb479a5e925da4175282d5e239a099c"
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-eastasia"],
+  "names": [
+    { "text": "Rising and falling of the abdomen", "lang": "en" },
+    { "text": "Anapanasati (abdomen-based)", "lang": "en" }
+  ],
+  "lineages": ["theravada-buddhist"],
+  "guide": {
+    "for": ["calm", "meditation"],
+    "summary": "Just watch your belly rise and fall with each natural breath, and quietly note it.",
+    "note": "Place a hand on your belly at first if the movement is hard to feel.",
+    "steps": [
+      "Sit or lie down and bring your attention to your belly.",
+      "Notice your belly rising as you breathe in; silently note 'rising'.",
+      "Notice your belly falling as you breathe out; silently note 'falling'.",
+      "Keep breathing exactly as you normally would, don't slow, speed or deepen it.",
+      "If your mind wanders, note 'wandering' and come back to rising and falling."
+    ],
+    "minutes": 10,
+    "natural": true,
+    "stages": [
+      { "phases": [{ "do": "in", "seconds": 4, "cue": "Rising" }, { "do": "out", "seconds": 4, "cue": "Falling" }] }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "source": "mahasi-vipassana-exercises",
+        "locator": "Opening basic exercise, \"the rising and falling of the abdomen\"",
+        "summary": "\"You will find the abdomen rising when you breathe in, and falling when you breathe out. The rising should be noted mentally as 'rising', and the falling as 'falling'.\" The manner of breathing is not to be changed -- not slowed, hastened or deepened -- only watched and labelled as it occurs naturally."
+      },
+      "unmappedReason": "The source has the meditator watch the breath's natural rise and fall rather than follow an instructed inhale/exhale sequence; no route or sound is stated to map.",
+      "notes": "The breath is watched exactly as it happens, with no instructed airway, sound or count; only the mental label 'rising'/'falling' is added."
+    }
+  ]
+}

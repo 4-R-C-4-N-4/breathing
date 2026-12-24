@@ -1,0 +1,47 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-cultures"],
+  "names": [{ "text": "Whispered \"Ah\"", "lang": "en" }],
+  "settings": ["somatic-education"],
+  "guide": {
+    "for": ["calm", "lungs"],
+    "summary": "Smile, let your jaw drop, and whisper a long, open 'Ah' on the out-breath. An Alexander Technique release.",
+    "steps": [
+      "Think of something that makes you smile.",
+      "Let your jaw fall open gently, without pulling your head back.",
+      "Whisper 'Ah' for as long as that breath lasts, then stop before squeezing.",
+      "Close your mouth and wait for the next breath to come in through your nose on its own.",
+      "Repeat for several breaths."
+    ],
+    "rounds": 6,
+    "stages": [
+      {
+        "phases": [
+          { "do": "out", "seconds": 6, "via": "mouth", "cue": "Ah" },
+          { "do": "in", "seconds": 3, "via": "nose" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "source": "alexander-technique-whispered-ah",
+        "locator": "\"The Procedure\" (numbered list)",
+        "summary": "Think of something funny to smile at; let the jaw fall open without pulling the chin in or the head back; rest the tongue tip at the top of the lower teeth; without first taking a breath, whisper \"Ah!\" loudly and openly for as long as the breath lasts, stopping before having to squeeze; close the mouth and wait for the ribs' own reflex expansion to draw the next breath in through the nose; repeat for several Ahs on consecutive out-breaths."
+      },
+      "phases": [
+        { "do": "out", "via": "mouth", "sound": "audible" },
+        { "do": "in", "via": "nose", "sound": "silent" }
+      ],
+      "timing": "Whisper the \"Ah\" for as long as the current breath lasts, stopping before having to squeeze out the last of it; let the next inhale come on its own through the nose.",
+      "omissions": [
+        {
+          "kind": "muscular",
+          "description": "Letting the jaw fall open without pulling the chin or head back, tongue tip at the top of the lower teeth, and smiling genuinely before whispering."
+        }
+      ],
+      "notes": "Repeated for a series of several Ahs on consecutive out-breaths; no breath is taken before whispering, it begins wherever the practitioner is in their own breath cycle."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "stamps": [
+    {
+      "collector": "clinical-collector",
+      "reviewer": "editorial-ai-studies",
+      "date": "2026-12-23",
+      "records": {
+        "pass-vase-breathing": "50b9032aeeec9345f4de8d0b71a19701be5d530842e4d78993d4c585f9cf4ea2",
+        "tech-vase-breathing": "b4b8f7cf9b940a8f6ed10f65727630f97717903f6a395f8b311bc59c24d9b4a9"
+      }
+    },
+    {
+      "collector": "clinical-collector",
+      "reviewer": "editorial-ai-protocols-1",
+      "date": "2026-12-23",
+      "records": {
+        "rx-vase-breathing": "263edffbbc403c377b758fe781628e1ad02326ae13ed3ebf2bdd515ab1fa7b13"
+      }
+    },
+    {
+      "collector": "clinical-collector-2",
+      "reviewer": "editorial-ai-findings-1",
+      "date": "2026-12-23",
+      "records": {
+        "pass-kozhevnikov-gb-temp": "7281fc85f820aa785b62c10ac6f335612b97602f434aed9aaabb060565e25885",
+        "find-kozhevnikov-gb-temp-null": "a8d3cf5ae72d2ca28b6f73c5be89cab9a6dc0c9729770c2aa339c5df67ff7d72",
+        "pass-kozhevnikov-mfb-temp": "b29d770fe198e8c1538295c9cf2b4b3698954110dddb5438aff13c330390ce6d",
+        "find-kozhevnikov-mfb-temp": "1d3b67f9759d7ddcc689ed611245eaef2352d3282245b580a7e1619f55fc1cbb"
+      }
+    }
+  ]
+}

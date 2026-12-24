@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-holds",
+      "reviewer": "editorial-ai-practice-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-nasal-running-protocol": "55cbf99fa699563bdc93f1cec896a0ad5fb401a55f7cf51e741cd08bd5b0cb8c",
+        "rx-nasal-breathing-running": "698317e3d58d78f8022d677d647c6440e54553276365b9c116a144b641ece0f6",
+        "tech-nasal-breathing-running": "844a9e285135c792d02599117a523150419e9be69e94067bee07513a7c8549d8"
+      }
+    }
+  ]
+}

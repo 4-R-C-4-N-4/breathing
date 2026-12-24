@@ -1,0 +1,46 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-birth-heart"],
+  "names": [{ "text": "Postpartum diaphragmatic breathing", "lang": "en" }],
+  "lineages": ["physiotherapy"],
+  "guide": {
+    "for": ["pregnancy", "calm"],
+    "summary": "Gentle belly breathing to reconnect your core after birth.",
+    "note": "Stop if you feel pelvic heaviness or sharp incision pain.",
+    "steps": [
+      "Lie on your back with knees bent, or on your side.",
+      "Place one hand on your ribs, one on your belly.",
+      "Breathe in through your nose, letting your ribs and belly widen.",
+      "Breathe out slowly through your mouth as if through a straw, softly lifting your pelvic floor."
+    ],
+    "rounds": 8,
+    "stages": [
+      {
+        "repeat": 8,
+        "phases": [
+          { "do": "in", "seconds": 3, "via": "nose", "cue": "Ribs widen" },
+          { "do": "out", "seconds": 4, "via": "mouth", "cue": "Gentle lift" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "source": "bloom-method-postpartum-breathing",
+        "locator": "Section: 'A Simple Postpartum Breathing and Pelvic Floor Activation Technique'",
+        "summary": "Lying supported with one hand on the lower ribs and one on the belly, inhale through the nose directing air to the ribs and belly, then exhale slowly through the mouth as if through a straw, adding a gentle pelvic floor lift on the exhale. Practise 5 to 10 breaths at a time, a few times daily."
+      },
+      "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "mouth" }],
+      "session": { "breaths": 5 },
+      "omissions": [
+        {
+          "kind": "muscular",
+          "description": "A gentle pelvic-floor lift is added on the exhale, imagined as picking up a blueberry."
+        },
+        { "kind": "visualisation", "description": "Imagine the ribs 'melting' or a flower opening on the inhale." }
+      ],
+      "notes": "5 to 10 breaths at a time, a few times daily; no count is given for the in- or out-breath, so timing is unspecified."
+    }
+  ]
+}

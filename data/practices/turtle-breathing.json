@@ -1,0 +1,50 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-eastasia"],
+  "names": [
+    { "text": "Turtle breathing", "lang": "en" },
+    { "text": "Gui Xi", "lang": "en", "role": "transliteration" }
+  ],
+  "lineages": ["taoist", "qigong"],
+  "guide": {
+    "for": ["calm", "meditation"],
+    "summary": "Curl forward on a slow exhale, like a turtle drawing in, then rise on the inhale.",
+    "note": "Move and breathe together; if they fall out of sync, pause and take a breath to realign them.",
+    "steps": [
+      "Sit with hands resting on your knees and eyes closed.",
+      "Take one deep breath.",
+      "Exhale very slowly while curling your spine forward, chin tucking first.",
+      "Inhale slowly while uncurling back up to sitting straight.",
+      "Keep each breath silent, if you hear yourself breathing hard, slow down."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "repeat": 3,
+        "phases": [
+          { "do": "out", "seconds": 8, "cue": "Curl forward slowly" },
+          { "do": "in", "seconds": 8, "cue": "Uncurl back up" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-kali-turtle-breathing",
+        "source": "kali-turtle-breathing",
+        "locator": "Full handout, single-page instructions",
+        "summary": "Seated with hands on the knees, eyes closed: take a deep breath, then exhale while very slowly curling forward vertebra by vertebra, tucking the chin first, until the spine is fully curled. Inhale while slowly sitting back up until the spine is straight again -- one cycle. Breathing should be slow enough that no heavy breathing is heard, never held, and practiced in multiples of three cycles."
+      },
+      "phases": [{ "do": "in" }, { "do": "out" }],
+      "session": { "cycles": 3 },
+      "omissions": [
+        {
+          "kind": "movement",
+          "description": "Exhale while curling the spine forward one vertebra at a time, chin tucked first; inhale while uncurling back to upright."
+        }
+      ],
+      "notes": "No seconds are given; the source only asks for the breath to be slow enough that it is silent, matched to the curl of the spine."
+    }
+  ]
+}

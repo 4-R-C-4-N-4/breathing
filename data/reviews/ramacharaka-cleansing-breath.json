@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "traditional-collector-3",
+      "reviewer": "editorial-ai-west-1",
+      "date": "2026-12-23",
+      "records": {
+        "pass-ramacharaka-cleansing-breath": "2bb715c22d2ebbcc6a9a016595bbcab9084a2337420567573a914a3ab7bdc74a",
+        "rx-ramacharaka-cleansing-breath": "fab028e5838a2c00398abb6f317ea9b81497917e409bded61b08f8f64bc3cb1a",
+        "tech-ramacharaka-cleansing-breath": "69fe338d3e5b3d2e260b1154586c40199fda1a609862f7407418e036933f2930"
+      }
+    }
+  ]
+}

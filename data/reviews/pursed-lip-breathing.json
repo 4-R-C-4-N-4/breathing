@@ -1,0 +1,39 @@
+{
+  "stamps": [
+    {
+      "collector": "clinical-collector-2",
+      "reviewer": "editorial-ai-studies-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-ceyhan-protocol": "97ecd29230178687245e0a0fe28beb57be34cfda6d475258d2e50d5c6e3c37c5",
+        "tech-pursed-lip-breathing": "8d4bf9a8f02134fa79bfe9805b63004414e40ef2f095adee3ca4b3f7a00a79a5"
+      }
+    },
+    {
+      "collector": "clinical-collector-2",
+      "reviewer": "editorial-ai-protocols-1",
+      "date": "2026-12-23",
+      "records": {
+        "rx-pursed-lip-breathing": "b6427407eeb50b71b9f21c0ef4374b02cddb9b58f62361cf627f13816286c236"
+      }
+    },
+    {
+      "collector": "clinical-collector-2",
+      "reviewer": "editorial-ai-findings-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-ceyhan-result": "a97b1c238d7c8e42a51a54dc5608c3d863d97316ddb861f33f942f93c92b3e9b"
+      }
+    },
+    {
+      "collector": "integrating-editor",
+      "reviewer": "editorial-ai-findings-2",
+      "date": "2026-12-23",
+      "records": {
+        "find-ceyhan-plb-cat": "5149f658417ec20fd169248b7999cd694d3625a665358b75c86d14c2a9476f8a",
+        "find-ceyhan-plb-mmrc": "94203f76d4ce2dec4c4a9a54011966472cb28c14ae385085a28f988dfdf0b7c4",
+        "find-ceyhan-plb-sgrq": "c04d5fea182fb308af3763712c2e8490f4824e4736198422a763624c51ee4bbf"
+      }
+    }
+  ]
+}

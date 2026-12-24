@@ -1,0 +1,34 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-eastasia"],
+  "names": [
+    { "text": "Naikan introspective breathing", "lang": "en" },
+    { "text": "内観", "lang": "en", "role": "source-term" }
+  ],
+  "lineages": ["zen-buddhist"],
+  "guide": {
+    "for": ["calm", "sleep"],
+    "summary": "Lie down and let the breath settle low into the belly, gathering warmth at the tanden.",
+    "steps": [
+      "Lie on your back with your legs stretched out comfortably.",
+      "Let your breath sink low into your belly without forcing it.",
+      "Picture warmth gathering in your lower belly.",
+      "Simply stay with the breath there as the body quiets."
+    ],
+    "minutes": 10,
+    "natural": true,
+    "stages": [{ "phases": [{ "do": "in", "seconds": 4 }, { "do": "out", "seconds": 4 }] }]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-hakuin-naikan-breath",
+        "source": "hakuin-yasenkanna-terebess",
+        "locator": "Opening physiological passage on the breath",
+        "summary": "\"The exhaled breath issues from the heart and the lungs; the inhaled breath enters through the kidneys and liver. With each exhalation of breath, the defensive energy and nutritive blood move forward three inches in their conduits; they also advance three inches with each inhalation of breath.\" Hakuyu's teaching pairs this breath with gathering the ki (vital heat) down into the tanden, the lower belly, while lying on the back."
+      },
+      "unmappedReason": "Hakuyu's teaching describes the breath's internal path through the organs rather than giving an inhale/exhale sequence with stated route or sound.",
+      "notes": "The text describes where the breath is felt to originate and travel internally, not an airway, sound or count, so no pattern is mapped."
+    }
+  ]
+}

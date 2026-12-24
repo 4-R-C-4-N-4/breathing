@@ -1,0 +1,62 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-eastasia"],
+  "names": [
+    { "text": "Tsa lung breathing", "lang": "en" },
+    { "text": "རྩ་རླུང་", "lang": "en", "role": "source-term" },
+    { "text": "Tsa lung trul khor", "lang": "en" }
+  ],
+  "lineages": ["tibetan-buddhist", "bon"],
+  "guide": {
+    "for": ["energy", "meditation"],
+    "summary": "Inhale, hold, re-inhale and exhale through the nose while clearing one energy centre at a time.",
+    "note": "Each round traditionally pairs this breath with its own head, arm or torso movement at a different energy centre.",
+    "steps": [
+      "Sit upright, hands resting one on the other below your navel.",
+      "Inhale gently through your nose, guiding the breath upward.",
+      "Hold the breath, then take a second small inhale on top of it.",
+      "Exhale fully through your nose, releasing tension at that centre.",
+      "Repeat three to five times before moving attention to another centre."
+    ],
+    "rounds": 5,
+    "stages": [
+      {
+        "repeat": 3,
+        "phases": [
+          { "do": "in", "seconds": 3, "via": "nose", "cue": "Breathe in gently" },
+          { "do": "hold", "seconds": 4, "cue": "Hold and focus" },
+          { "do": "in", "seconds": 2, "via": "nose", "cue": "Re-inhale a little" },
+          { "do": "out", "seconds": 5, "via": "nose", "cue": "Release fully" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-three-doors-tsa-lung-breath",
+        "source": "three-doors-tsa-lung",
+        "locator": "Shared breath structure, steps 5-6, before the exercise-specific movements",
+        "summary": "\"Inhale gently and softly through your nostrils, guiding the breath... up through the central channel to the chakra being worked with. Hold your breath... and focus at that chakra. Re-inhale. This ignites the medicine.\" The movement for that exercise is performed while holding. \"At the end of the movement, exhale the breath through the nostrils while you guide the subtle lung to release through the chakra.\" Each of the five exercises repeats this breath three to five times at a different chakra, paired with its own rotation or stretch."
+      },
+      "phases": [
+        { "do": "in", "via": "nose" },
+        { "do": "hold" },
+        { "do": "in", "via": "nose" },
+        { "do": "out", "via": "nose" }
+      ],
+      "session": { "cycles": 3 },
+      "omissions": [
+        {
+          "kind": "movement",
+          "description": "Each of the five exercises pairs this breath with its own rotation or stretch at a different chakra (e.g. head rotations at the throat/crown, arm lassoing at the heart)."
+        },
+        {
+          "kind": "visualisation",
+          "description": "Positive qualities are visualised entering with the inhale and obstacles are visualised clearing with the exhale."
+        }
+      ],
+      "notes": "No seconds are given; the hold lasts for the movement of that exercise, repeated three to five times before moving to the next chakra."
+    }
+  ]
+}

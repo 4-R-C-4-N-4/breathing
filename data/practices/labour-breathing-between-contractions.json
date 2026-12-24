@@ -1,0 +1,41 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-gaps"],
+  "names": [
+    { "text": "Breathing between contractions", "lang": "en" },
+    { "text": "Deep cleansing breathing", "lang": "en" }
+  ],
+  "lineages": ["childbirth", "midwifery"],
+  "guide": {
+    "for": ["pregnancy", "calm"],
+    "summary": "One deep cleansing breath, then let your body rest until the next contraction.",
+    "steps": [
+      "As a contraction starts, breathe in slowly and deeply through your nose.",
+      "Breathe out fully through your mouth, letting your body relax.",
+      "Between contractions, let your breathing return to normal.",
+      "Rest and let your body recover until the next one begins."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 4, "via": "nose" },
+          { "do": "out", "seconds": 4, "via": "mouth" },
+          { "do": "rest", "seconds": 30 }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-eohu-between-contractions",
+        "source": "src-eohu-labour-breathing",
+        "locator": "Deep cleansing breathing",
+        "summary": "At the beginning and end of each contraction, the page recommends a deep, cleansing breath: breathe in slowly through the nose, as deeply as possible, then breathe out through the mouth, releasing the same amount of air, letting the body relax on the out-breath. Between contractions, the general tip is to breathe normally and let the body rest, never holding the breath."
+      },
+      "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "mouth" }],
+      "notes": "Deep cleansing breath used at the start and end of each contraction; between contractions the page's general tip is just to breathe normally and let the body rest, with no fixed pattern given for that part."
+    }
+  ]
+}

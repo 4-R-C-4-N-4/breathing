@@ -1,0 +1,39 @@
+{
+  "stamps": [
+    {
+      "collector": "clinical-collector-2",
+      "reviewer": "editorial-ai-studies-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-come-protocol": "0f5f25509fd06c0491902bb3248588fddd44bd3d84e08717c48a59f00a0a7575",
+        "tech-anb-clinical": "9b640ab91728debac386e23c831a030edcf20aaf849aea80dab151b823e21060"
+      }
+    },
+    {
+      "collector": "clinical-collector-2",
+      "reviewer": "editorial-ai-final-1",
+      "date": "2026-12-23",
+      "records": {
+        "rx-anb-clinical": "d12beed1b32be54f8cd34fff5055b99a76ce00c26460dcdab38b772e23e4b52e"
+      }
+    },
+    {
+      "collector": "clinical-collector-2",
+      "reviewer": "editorial-ai-findings-1",
+      "date": "2026-12-23",
+      "records": {
+        "pass-come-result": "b4ac7938ec8146caf301672f53de04441defdb789112be66067d422e242813c4"
+      }
+    },
+    {
+      "collector": "findings-editor",
+      "reviewer": "editorial-ai-findings-1",
+      "date": "2026-12-23",
+      "records": {
+        "find-come-migraine-frequency": "237d7bc2b9a82ff7f50b00d7473d97cbf0d6c058a8048abbe56e4bc6bd39f070",
+        "find-come-migraine-midas": "883d3c72b98d0568bd2ebd2d7bd6c1b3004a83d3cb3567215dffd381f9875bfb",
+        "find-come-migraine-severity-ns": "fb1e3211b6c793889a5ed6dc3433fb381d93d82d179206cd4ad4f583a2096bbc"
+      }
+    }
+  ]
+}

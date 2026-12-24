@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-holds",
+      "reviewer": "editorial-ai-practice-1",
+      "date": "2026-12-23",
+      "records": {
+        "pass-usar-respiratory-pause": "da7d4274987c6eb2394ea5f3245b22012403b2a263549de3595c9178ff702330",
+        "rx-marksman-respiratory-pause": "c0883a9d33a28a0bc430446070647f138bbde4c34a8ce2ccbbfc80323edc55f8",
+        "tech-marksman-respiratory-pause": "444b67b6e78256f3c7d96745e503afe50743e8a64c3b7796fdc62419f28e2660"
+      }
+    }
+  ]
+}

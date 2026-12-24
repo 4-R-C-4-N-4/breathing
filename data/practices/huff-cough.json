@@ -1,0 +1,44 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-gaps"],
+  "names": [{ "text": "Huff cough", "lang": "en" }, { "text": "Forced expiratory technique", "lang": "en" }],
+  "lineages": ["physiotherapy", "respiratory-therapy"],
+  "guide": {
+    "for": ["lungs"],
+    "summary": "A quick, open-throat huff to shift mucus without a hard cough.",
+    "steps": [
+      "Take a breath in, a little deeper than normal.",
+      "Open your mouth and squeeze the air out quickly, as if misting a mirror.",
+      "Use your tummy muscles, without forcing so hard it makes you wheeze.",
+      "Follow with a few breaths of relaxed breathing control."
+    ],
+    "rounds": 3,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 2, "via": "nose" },
+          { "do": "out", "seconds": 1, "via": "mouth", "cue": "Huff" },
+          { "do": "rest", "seconds": 20 }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-leeds-huff",
+        "source": "src-leeds-acbt",
+        "locator": "Forced expiratory Technique ('Huffing')",
+        "summary": "To huff: start with a breath in, then squeeze air quickly from the lungs out through the open mouth and throat, as if trying to mist up a mirror or glasses, using the tummy muscles to help squeeze the air out without forcing so hard that it causes wheezing. Huffing should always be followed by a period of relaxed breathing control."
+      },
+      "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "mouth", "sound": "audible" }],
+      "omissions": [
+        {
+          "kind": "other",
+          "description": "The huff is one part of the wider Active Cycle of Breathing Technique, which also includes relaxed breathing control and deeper thoracic expansion breaths around it."
+        }
+      ],
+      "notes": "A breath in, then a quick squeeze of air out through an open mouth and throat (not a cough), using the tummy muscles; no seconds are given, and huffing should always be followed by relaxed breathing control."
+    }
+  ]
+}

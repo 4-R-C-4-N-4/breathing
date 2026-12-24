@@ -1,0 +1,49 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-gaps"],
+  "names": [
+    { "text": "Cold-face breath-hold (dive reflex)", "lang": "en" },
+    { "text": "Cold face test", "lang": "en" }
+  ],
+  "lineages": ["freediving"],
+  "settings": ["clinical"],
+  "guide": {
+    "for": ["breath-hold", "heart"],
+    "summary": "Hold your breath with a cold, wet cloth on your face to slow your heart.",
+    "note": "Use a cold, wet cloth rather than ice-water immersion.",
+    "steps": [
+      "Sit calmly until your breathing settles.",
+      "Take a normal breath in and hold it.",
+      "Press a cold, wet cloth or ice pack over your face for 30 seconds.",
+      "Lift the cloth away and breathe out."
+    ],
+    "rounds": 1,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 2 },
+          { "do": "hold", "seconds": 30, "cue": "Cold on face" },
+          { "do": "out", "seconds": 3 }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-coldface-test-protocol",
+        "source": "src-coldface-oscillation-2001",
+        "locator": "Facial immersion test, Methods",
+        "summary": "After the heart rate stabilised while seated, the subject leaned forward and immersed the face, breath held at the mid-respiratory point, into 4°C ice-cold water for 30 seconds. Heart rate was recorded continuously and fell in a damped oscillating curve during the immersion, a response described as diving bradycardia and attributed mainly to the breath-hold rather than the water contact itself."
+      },
+      "phases": [{ "do": "in" }, { "do": "hold" }, { "do": "out" }],
+      "omissions": [
+        {
+          "kind": "other",
+          "description": "The protocol immerses the face in near-freezing water for the duration of the hold, an element the phases cannot express."
+        }
+      ],
+      "notes": "The breath is held at the mid-respiratory point while the face is immersed in 4°C water for 30 seconds; the inhale and exhale either side of the hold are not timed by the protocol."
+    }
+  ]
+}

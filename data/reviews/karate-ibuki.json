@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-world",
+      "reviewer": "editorial-ai-practice-1",
+      "date": "2026-12-23",
+      "records": {
+        "pass-okami-ibuki-execution": "eb9d6befa5efe08aade3a57c1fd2c1cc83fbbb3b39d9f8ea5cef793614ba1456",
+        "rx-karate-ibuki": "163fe9de28302de9985da5d1604938c4e6359036af824ea6e023f2e36e492658",
+        "tech-karate-ibuki": "2b5612613a5963e17f47334ede693ef67cf7b700aa42b06b422b983beb75885e"
+      }
+    }
+  ]
+}

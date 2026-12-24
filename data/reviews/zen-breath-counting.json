@@ -1,0 +1,21 @@
+{
+  "stamps": [
+    {
+      "collector": "traditional-collector-2",
+      "reviewer": "editorial-ai-sources-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-three-pillars-counting": "123873c6dad5bbf5d6f58d285a96610190a7ffa19f48a0ec5c6396f9054a4d95",
+        "rx-zen-breath-counting": "0ec96cb6bedca3cb698ef6f75d5d86a80ecb884dfc6ca8cc73a20bb5f2567445"
+      }
+    },
+    {
+      "collector": "traditional-collector-2",
+      "reviewer": "editorial-ai-asia-1",
+      "date": "2026-12-23",
+      "records": {
+        "tech-zen-breath-counting": "03609330546894286c58c7480af159c4fa12f22ec37a973305be049e958c4988"
+      }
+    }
+  ]
+}

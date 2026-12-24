@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-holds",
+      "reviewer": "editorial-ai-practice-1",
+      "date": "2026-12-23",
+      "records": {
+        "pass-positivehealth-rebirthing-account": "82d06bcd08d4ed7bc0fd89ea4975e77d37ca13a48ae33f418b4f74bb3d024fea",
+        "rx-rebirthing-connected-breathing": "a060499ee5db37188cc6362bd39ad8f7c4b4105eda3460164a92d214f22549f3",
+        "tech-rebirthing-connected-breathing": "4fd87cc20966c56da781ffebc085ee7bdaa970ab3b0e89f3dc2b94b77d4c4ae3"
+      }
+    }
+  ]
+}

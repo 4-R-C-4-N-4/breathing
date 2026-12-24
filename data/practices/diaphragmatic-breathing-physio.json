@@ -1,0 +1,46 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-birth-heart"],
+  "names": [{ "text": "Diaphragmatic breathing", "lang": "en" }],
+  "lineages": ["physiotherapy"],
+  "guide": {
+    "for": ["lungs", "calm"],
+    "summary": "Belly breathing in for 4, out for 6 through pursed lips.",
+    "note": "Keep your chest hand still; only the belly hand should move.",
+    "steps": [
+      "Lie down with knees bent, or sit comfortably.",
+      "Put one hand on your chest, one below your ribs.",
+      "Breathe in through your nose for a count of 4, feeling your belly rise.",
+      "Breathe out through pursed lips for a count of 6, feeling your belly fall."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "repeat": 12,
+        "phases": [
+          { "do": "in", "seconds": 4, "via": "nose", "cue": "Belly rises" },
+          { "do": "out", "seconds": 6, "via": "mouth", "cue": "Pursed lips out" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-royal-berkshire-diaphragmatic",
+        "source": "royal-berkshire-diaphragmatic-breathing",
+        "locator": "Section: 'Diaphragmatic breathing technique while lying down'",
+        "summary": "Lying with knees bent, one hand on the upper chest and one below the rib cage, breathe in slowly through the nose for a count of 4 so the stomach moves out, then breathe out slowly through pursed lips for a count of 6 so the stomach falls; the upper chest stays still throughout. Practise for 5 to 10 minutes."
+      },
+      "phases": [{ "do": "in", "via": "nose", "count": 4 }, { "do": "out", "via": "mouth", "count": 6 }],
+      "session": { "minutes": 5 },
+      "omissions": [
+        {
+          "kind": "other",
+          "description": "One hand rests on the upper chest and one below the ribs to feel that the chest stays still."
+        }
+      ],
+      "notes": "In for a count of 4 through the nose, out for a count of 6 through pursed lips, lying or seated with one hand on the chest and one below the ribs; practised 5 to 10 minutes during a rest period."
+    }
+  ]
+}

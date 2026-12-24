@@ -1,0 +1,73 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["clinical-collector-2", "findings-editor"],
+  "names": [{ "text": "Buteyko breathing technique", "lang": "en" }],
+  "settings": ["clinical"],
+  "guide": {
+    "for": ["calm"],
+    "summary": "Light, quiet breathing with a gentle pause after the out breath.",
+    "steps": [
+      "Breathe softly through your nose, a little less than you want to.",
+      "After a normal out breath, pinch your nose and pause.",
+      "Let go at the first urge to breathe, then return to light breathing."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "repeat": 6,
+        "phases": [
+          { "do": "in", "seconds": 3, "via": "nose", "cue": "Light in" },
+          { "do": "out", "seconds": 4, "via": "nose", "cue": "Soft out" }
+        ]
+      },
+      { "repeat": 1, "phases": [{ "do": "hold", "seconds": 10, "cue": "Pause, nose closed" }] }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-vagedes-protocol",
+        "source": "vagedes-2024",
+        "locator": "Methods · Buteyko Group (BG) intervention",
+        "summary": "The Buteyko course taught deliberate hypoventilation exercises and extended breath-holds after a normal exhalation (the control pause), repeated during a five-day group course and twice daily at home for 20 minutes over three months. The paper describes a breath-hold maneuver and reduced-volume breathing, not a timed inhale-exhale cycle."
+      },
+      "phases": [{ "do": "out", "via": "nose" }, { "do": "hold" }],
+      "session": { "minutes": 20 },
+      "omissions": [
+        {
+          "kind": "breath-volume",
+          "description": "Exercises in deliberately reduced breathing. Only the control pause, a hold after a normal exhale, is drawn."
+        }
+      ],
+      "notes": "Taught over a five-day course, then practised for 20 minutes twice a day at home for three months. The figure shows the control pause: breathe normally through the nose, then hold after a gentle exhale.",
+      "findings": [
+        {
+          "passage": {
+            "id": "pass-vagedes-result",
+            "source": "vagedes-2024",
+            "locator": "Results",
+            "summary": "The Buteyko group's control pause showed a significant time-by-group interaction (F(1,58.09)=28.70, p<0.001) and significant main effects of study group (F(1,58.27)=5.91, p=0.018) and time (F(1,58.36)=17.67, p<0.001) relative to usual-treatment controls; forced expiratory volume in 1 second did not change significantly in either group."
+          },
+          "population": "Adults with asthma, randomized (Buteyko group n=30, usual-treatment group n=30)",
+          "sampleSize": 60,
+          "comparator": "Usual asthma therapy without Buteyko training",
+          "timepoint": "Three months after starting training",
+          "outcomes": [
+            {
+              "id": "find-vagedes-buteyko-cp",
+              "outcome": "Voluntary control pause duration (breath-hold after normal exhalation)",
+              "result": "The control pause showed a significant time-by-group interaction (F(1,58.09)=28.70, p<0.001) and significant main effects of study group (F(1,58.27)=5.91, p=0.018) and time (F(1,58.36)=17.67, p<0.001) favoring the Buteyko group.",
+              "limitations": "All 60 randomized participants were analysed with single imputation used for a small proportion of missing data (about 2-4%); no blinding was possible for a self-administered breathing therapy."
+            },
+            {
+              "id": "find-vagedes-buteyko-fev1-ns",
+              "outcome": "Forced expiratory volume in 1 second (FEV1)",
+              "result": "FEV1 did not change significantly in either the Buteyko group or the usual-treatment group over three months.",
+              "limitations": "A null result for lung function does not contradict the significant control-pause finding in the same participants, which the paper interprets as a breathing-pattern change rather than a change in airway calibre. All 60 randomized participants were analysed with single imputation used for a small proportion of missing data."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-holds"],
+  "names": [{ "text": "Appoggio (singer's breath support)", "lang": "en" }],
+  "lineages": ["singing"],
+  "guide": {
+    "for": ["performance", "lungs"],
+    "summary": "Breathe in, then let the breath out slowly and evenly to support a sung phrase.",
+    "steps": [
+      "Breathe in low and open, without raising your shoulders.",
+      "Begin your phrase or note.",
+      "Hold the breath back gently so it releases slowly, not all at once.",
+      "Let the last of the air out only as the phrase ends."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "repeat": 4,
+        "phases": [
+          { "do": "in", "seconds": 3, "cue": "Open, low breath" },
+          { "do": "out", "seconds": 10, "via": "mouth", "cue": "Let it out evenly" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-appoggio-lamperti",
+        "source": "voicescience-appoggio",
+        "locator": "Definition and Historical Development sections",
+        "summary": "Appoggio (Italian for 'support' or 'leaning') is the coordination of breath with singing taught in Italian vocal pedagogy. Francesco Lamperti (1890) described it as holding back the breath so that no more air escapes the lungs than is needed to form the note: the singer inhales, then opposes the inhaling muscles against the exhaling ones so the breath is let out slowly and evenly under command, rather than collapsing all at once, while sustaining a sung phrase."
+      },
+      "phases": [{ "do": "in" }, { "do": "out" }],
+      "session": { "minutes": 5 },
+      "notes": "Lamperti (1890) describes holding the breath back with the inhaling muscles so the exhale releases slowly and evenly, letting out only as much air as a sung note needs rather than collapsing the breath all at once. No metronomic timing is given in the source; a sung phrase stands in place of the exhale phase here."
+    }
+  ]
+}

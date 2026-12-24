@@ -1,0 +1,32 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-world"],
+  "names": [{ "text": "Breath Perception", "lang": "en" }],
+  "lineages": ["jain"],
+  "guide": {
+    "for": ["calm", "meditation"],
+    "summary": "Breathe slowly, silently and continuously, with full awareness of each breath.",
+    "steps": [
+      "Sit comfortably with your spine upright.",
+      "Breathe in slowly and silently through your nose.",
+      "Breathe out just as slowly and silently.",
+      "Stay aware of each breath arriving and leaving, without holding it."
+    ],
+    "minutes": 5,
+    "stages": [
+      { "phases": [{ "do": "in", "seconds": 6, "via": "nose" }, { "do": "out", "seconds": 6, "via": "nose" }] }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-mahaprajna-deep-breathing",
+        "source": "src-mahaprajna-preksha",
+        "locator": "\"The Practice of Deep Breathing\"",
+        "summary": "For dhyana-sadhana it is necessary to practise deep breathing: both inhalation and exhalation must be silent, slow, continuous and easy. This deep breathing, with full, moment-to-moment awareness of each incoming and outgoing breath, is distinct from pranayama; pranayama itself, including kumbhaka (the holding of breath), is not necessary for this meditation. If breath-holding is attempted, it should not exceed five to seven seconds in the early stages, and never be forced."
+      },
+      "phases": [{ "do": "in", "sound": "silent" }, { "do": "out", "sound": "silent" }],
+      "notes": "The source describes the breath qualitatively, as silent, slow, continuous and easy, with full awareness of each breath, rather than giving seconds or a count. It explicitly says pranayama retention is not required, and caps any attempted hold at five to seven seconds in the early stages."
+    }
+  ]
+}

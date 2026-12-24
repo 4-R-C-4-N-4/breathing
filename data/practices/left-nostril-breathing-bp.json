@@ -1,0 +1,52 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-gaps"],
+  "names": [
+    { "text": "Left-nostril breathing for blood pressure", "lang": "en" },
+    { "text": "Chandra nadi pranayama", "lang": "en" }
+  ],
+  "lineages": ["hatha-yoga"],
+  "settings": ["clinical"],
+  "guide": {
+    "for": ["heart", "calm"],
+    "summary": "Breathe slowly through your left nostril only, right nostril closed.",
+    "steps": [
+      "Sit upright with your eyes closed.",
+      "Close your right nostril gently with your right thumb.",
+      "Breathe in through your left nostril for a count of 5.",
+      "Breathe out through your left nostril for a count of 5.",
+      "Continue for about 5 minutes."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 5, "via": "left nostril" },
+          { "do": "out", "seconds": 5, "via": "left nostril" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-telles-chandranadi-protocol",
+        "source": "src-telles-chandranadi-2012",
+        "locator": "Materials and methods",
+        "summary": "Seated erect with eyes closed, patients formed nasika mudra, closed the right nostril with the right thumb, and breathed calmly and regularly through the unblocked left nostril only, inhaling and exhaling for an equal count of 5 given by the instructor, at a rate of 6 breaths per minute, for 27 rounds (about 5 minutes)."
+      },
+      "phases": [
+        { "do": "in", "via": "left nostril", "count": 5 },
+        { "do": "out", "via": "left nostril", "count": 5 }
+      ],
+      "session": { "minutes": 5, "rounds": 27 },
+      "omissions": [
+        {
+          "kind": "other",
+          "description": "The right nostril is held closed throughout with the right thumb in nasika mudra, a hand position the phases cannot express."
+        }
+      ],
+      "notes": "27 rounds at 6 breaths per minute, about 5 minutes total, with an instructor giving the count of 5 for both the in- and out-breath through the left nostril only."
+    }
+  ]
+}

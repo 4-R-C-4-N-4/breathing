@@ -1,0 +1,51 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-gaps"],
+  "names": [
+    { "text": "Puff-puff-blow breathing (transition)", "lang": "en" },
+    { "text": "Pant-pant-blow", "lang": "en" }
+  ],
+  "lineages": ["childbirth", "midwifery"],
+  "guide": {
+    "for": ["pregnancy"],
+    "summary": "Puff, puff, blow at the peak of a contraction, like blowing out a candle.",
+    "steps": [
+      "At the peak of a contraction, purse your lips.",
+      "Puff out twice, short and quick.",
+      "Follow with one longer blow out, like blowing out a candle.",
+      "Return to slow tummy breathing as the peak passes."
+    ],
+    "minutes": 1,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 1 },
+          { "do": "out", "seconds": 0.6, "via": "mouth", "cue": "Puff" },
+          { "do": "in", "seconds": 0.6 },
+          { "do": "out", "seconds": 0.6, "via": "mouth", "cue": "Puff" },
+          { "do": "in", "seconds": 1 },
+          { "do": "out", "seconds": 2.5, "via": "mouth", "cue": "Blow" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-rotunda-puff-puff-blow",
+        "source": "src-rotunda-labour-breathing",
+        "locator": "Directions, point 6",
+        "summary": "At the peak of a contraction, 'puff, puff, blow' can help: through pursed lips, do two short puffs out, then a longer blow, as if trying to blow out a candle. As the peak passes, the leaflet says to return to deep tummy breathing."
+      },
+      "phases": [
+        { "do": "in" },
+        { "do": "out", "via": "mouth", "sound": "audible" },
+        { "do": "in" },
+        { "do": "out", "via": "mouth", "sound": "audible" },
+        { "do": "in" },
+        { "do": "out", "via": "mouth", "sound": "audible" }
+      ],
+      "notes": "No seconds are given; the two puffs are short and the final blow is longer, 'as if blowing out a candle'. Used at the peak of a contraction, then a return to slow paced breathing as the peak passes."
+    }
+  ]
+}

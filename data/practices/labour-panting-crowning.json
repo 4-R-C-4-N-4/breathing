@@ -1,0 +1,38 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-gaps"],
+  "names": [{ "text": "Panting to slow crowning", "lang": "en" }],
+  "lineages": ["childbirth", "midwifery"],
+  "guide": {
+    "for": ["pregnancy"],
+    "summary": "Short, light pants to slow the birth as the baby's head crowns.",
+    "note": "Follow your midwife’s pace on the day.",
+    "steps": [
+      "When told to stop pushing, open your mouth.",
+      "Take short, light pants or soft blows.",
+      "Keep your breaths quick and shallow, not deep.",
+      "Follow your midwife's pace until told to push again."
+    ],
+    "minutes": 1,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 0.7, "via": "mouth" },
+          { "do": "out", "seconds": 0.7, "via": "mouth", "cue": "Pant" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-hse-panting-crowning",
+        "source": "src-hse-birthing-baby",
+        "locator": "Birthing your baby, paragraph 1",
+        "summary": "As the baby's head crowns, the midwife will ask the woman to stop pushing and to pant or blow a few short, quick breaths. This helps the head be born slowly and gently, and panting and blowing out this way helps to prevent tearing of the perineum."
+      },
+      "phases": [{ "do": "in", "via": "mouth" }, { "do": "out", "via": "mouth", "sound": "audible" }],
+      "notes": "The page describes 'a few short, quick breaths' of panting or blowing, with no seconds given; it is used only for the short time the head is crowning, guided live by the midwife."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["traditional-collector-3"],
+  "names": [{ "text": "The Yogi Cleansing Breath", "lang": "en" }],
+  "lineages": ["new-thought"],
+  "guide": {
+    "for": ["energy"],
+    "summary": "A full breath blown out in short puffs. Good to finish a session.",
+    "steps": [
+      "Take a full breath and hold it briefly.",
+      "Purse your lips and keep your cheeks relaxed.",
+      "Blow the air out in short, strong puffs until you are empty."
+    ],
+    "minutes": 1,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 5, "via": "nose" },
+          { "do": "hold", "seconds": 3 },
+          { "do": "out", "seconds": 5, "via": "mouth", "cue": "Puff, puff, puff" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "source": "src-ramacharaka-science-of-breath-1905",
+        "locator": "Chapter X, \"A Few Bits of Yogi Lore\" — \"The Yogi Cleansing Breath\"",
+        "summary": "Ramacharaka (pen name of W. W. Atkinson) describes a breath he says is used by Yogis to end other exercises: inhale a Complete Breath, retain it a few seconds, then purse the lips and expel the air in a series of vigorous, separated little puffs rather than one continuous exhalation, pausing briefly between puffs, until the lungs are empty. He attributes a refreshing, cleansing effect on the lungs and nervous system to this staccato exhalation."
+      },
+      "phases": [{ "do": "in", "via": "nose" }, { "do": "hold" }, { "do": "out", "via": "mouth" }],
+      "omissions": [
+        {
+          "kind": "articulation",
+          "description": "The exhale leaves in separate, vigorous puffs with short pauses, not one stream."
+        }
+      ],
+      "notes": "Inhale a Complete Breath, retain a few seconds, then expel through pursed lips in repeated vigorous puffs with brief retained pauses between them until the lungs are empty. Used by the author to close other exercises in the book."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["traditional-collector-2"],
+  "names": [{ "text": "Plāvinī", "lang": "sa-Latn" }],
+  "lineages": ["hatha-yoga"],
+  "readingOnly": "The verse gives a result, not something to follow.",
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-hyp-ii-70",
+        "source": "src-hyp-sinh-1915",
+        "locator": "Hatha Yoga Pradipika II.70",
+        "summary": "The belly and the whole interior of the body are filled with air until the body floats on deep water like a lotus leaf. No inhale/exhale/retention sequence is described; the verse describes a resulting buoyant state rather than a breathing cycle."
+      },
+      "unmappedReason": "The verse describes a body filled with air until it floats. It does not describe breathing in, holding or breathing out.",
+      "notes": "This translation describes only the result, not how to breathe."
+    }
+  ]
+}
