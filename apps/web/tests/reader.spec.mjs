@@ -143,7 +143,7 @@ test('reader: fixture preview behaves per spec', async (t) => {
       const steps = await page.innerText('#rx-steps-text');
       for (const expected of [/4–6 steps/, /until empty — In short puffs/, /Rest or breathe normally — about 2 seconds/]) assert.match(steps, expected);
       assert.match(await page.innerText('main'), /3–4 sets · about 2–3 minutes/);
-      await page.goto(`${base}patterns/pat-rest/`, { waitUntil: 'load' });
+      await page.goto(`${base}patterns/pat-sample-hold/`, { waitUntil: 'load' });
       assert.match(await page.innerText('main'), /Rounds demo[\s\S]*Stage 2 of 2/);
       await page.goto(`${base}techniques/tech-blank/`, { waitUntil: 'load' });
       assert.match(await page.innerText('main'), /does not state a breathing sequence[\s\S]*Synthetic: sequence not stated/);

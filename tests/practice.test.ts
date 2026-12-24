@@ -50,10 +50,13 @@ test('the example in the instructions is a valid practice', () => {
   assert.deepEqual(check(JSON.parse(json)), []);
 });
 
-test('awkward practices fit without losing a word', () => {
+test('awkward practices fit without losing a word', (t) => {
+  const { save, issues } = folder(t);
   for (const [name, version] of Object.entries<any>(read('fixtures/0.3/awkward-versions.json'))) {
     const data = practice({ versions: [version] });
     assert.deepEqual(check(data), [], name);
+    save('practices/sample', data);
+    assert.deepEqual(issues(), [], `${name}: data:check`);
     const records = expandPractice({ slug: 'sample', file: '', data }, new Map());
     const source = read('fixtures/0.3/example.json').sources[0];
     const bundle: any = { formatVersion: '0.3', edition: 'e', mode: 'catalog', sources: [{ ...source, id: 'src-sample' }], passages: [], techniques: [], patterns: [], prescriptions: [], findings: [] };
@@ -167,6 +170,61 @@ test('nothing goes out unread: draft, approve, edit, approve again', (t) => {
   edited.versions[0].key = 'renamed';
   save('practices/sample', edited);
   assert(issues().some((i) => /"rx-sample" was reviewed and is now gone\. Ids are permanent/.test(i)));
+});
+
+const newOrder = [{ do: 'in', via: 'mouth', sound: 'audible' }, { do: 'hold' }, { do: 'out', via: 'nose', sound: 'hum' }];
+
+test('a reviewed practice cannot be renamed or deleted unnoticed', (t) => {
+  const { dir, save, issues } = folder(t);
+  save('practices/sample', practice());
+  approve(dir, 'sample', 'bob', '2026-01-02');
+  const gone = ['file name: data/practices/sample.json was reviewed and is now gone. The file name is a permanent id, so bring it back. If you mean to remove the practice, delete this file too.'];
+  rmSync(path.join(dir, 'practices/sample.json'));
+  assert.deepEqual(issues(), gone, 'deleted');
+  save('practices/simple', practice());
+  assert.deepEqual(issues(), gone, 'renamed');
+  rmSync(path.join(dir, 'reviews/sample.json'));
+  assert.deepEqual(issues(), [], 'a practice nobody has reviewed can go');
+});
+
+test('practices that share a new sequence are approved in any order', (t) => {
+  const { dir, save, issues, publish } = folder(t);
+  for (const name of ['a-sample', 'z-sample']) save(`practices/${name}`, practice({ names: [{ text: name, lang: 'en' }], versions: [{ passage, phases: newOrder }] }));
+  approve(dir, 'z-sample', 'bob', '2026-01-02');
+  assert.deepEqual(issues(), []);
+  assert.deepEqual(waitingForReview(load(dir).records), ['a-sample']);
+  assert.deepEqual(publish().prescriptions.map((r) => r.id), ['rx-z-sample']);
+  assert.equal(publish().patterns.length, 1);
+});
+
+test('a sequence can be corrected after it was approved', (t) => {
+  const { dir, save, issues, publish } = folder(t);
+  save('practices/sample', practice({ versions: [{ passage, phases: newOrder }] }));
+  approve(dir, 'sample', 'bob', '2026-01-02');
+  save('practices/sample', practice({ versions: [{ passage, phases: [{ ...newOrder[0], via: 'nose' }, ...newOrder.slice(1)] }] }));
+  assert.deepEqual(issues(), ['versions[0]: changed since bob reviewed it, so that review no longer counts. Another reader can check it and run: npm run review -- sample --as <name>']);
+  assert.throws(publish);
+  approve(dir, 'sample', 'carol', '2026-01-03');
+  assert.deepEqual(issues(), []);
+  assert.deepEqual(publish().patterns.map((r) => r.id), ['pat-in-nose-audible-hold-full-out-nose-hum']);
+});
+
+test('a passage written in another unreviewed practice is read along with the one that cites it', (t) => {
+  const { dir, save, issues, publish } = folder(t);
+  save('practices/a-sample', practice({ names: [{ text: 'First', lang: 'en' }] }));
+  save('practices/b-sample', practice({ collectors: ['dan'], names: [{ text: 'Second', lang: 'en' }], versions: [{ passage: 'pass-a-sample', phases: newOrder }] }));
+  assert.deepEqual(toReview(load(dir), 'b-sample').map((r) => r.id), ['rx-b-sample', 'tech-b-sample', 'pass-a-sample', 'src-sample']);
+  assert.throws(() => approve(dir, 'b-sample', 'alice', '2026-01-02'), /someone else has to check it/, 'alice wrote the passage');
+  assert.throws(() => approve(dir, 'b-sample', 'dan', '2026-01-02'), /someone else has to check it/);
+  approve(dir, 'b-sample', 'bob', '2026-01-02');
+  assert.deepEqual(issues(), []);
+  assert.deepEqual(waitingForReview(load(dir).records), ['a-sample']);
+  assert.deepEqual([publish().prescriptions, publish().passages].map(([r]) => r.id), ['rx-b-sample', 'pass-a-sample']);
+
+  approve(dir, 'a-sample', 'carol', '2026-01-03');
+  assert.deepEqual(issues(), []);
+  assert.equal(publish().prescriptions.length, 2);
+  assert.deepEqual(read(path.join(dir, 'reviews/a-sample.json')).stamps.map((s: { reviewer: string }) => s.reviewer), ['bob', 'carol'], 'both approvals are kept');
 });
 
 test('an unnamed edition gets a new id exactly when the content changes', (t) => {

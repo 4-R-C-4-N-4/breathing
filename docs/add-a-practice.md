@@ -1,6 +1,6 @@
 # Add a practice
 
-One practice is one file: `data/practices/<name>.json`. The file name becomes its permanent id, so `box-breathing.json` is `tech-box-breathing` everywhere else.
+One practice is one file: `data/practices/<name>.json`. The file name becomes its permanent id, so `box-breathing.json` is `tech-box-breathing` everywhere else. Once someone has reviewed the practice, the check refuses a rename.
 
 1. **Source.** If the book or paper isn't in `data/sources/` yet, add it there. Copy a neighbour and set its `review` to `{ "status": "draft", "collector": "your-name" }`.
 2. **Practice.** Write the file. Start from the example below. Most editors complete and explain each field from the `$schema` line.

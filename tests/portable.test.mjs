@@ -22,7 +22,7 @@ test('offline CLI: both directions, context and version scoping',t=>{
  assert.deepEqual(query('--pattern','pat-four').map(r=>r.id),['rx-a','rx-b','rx-c']);
  assert.equal(query('--name','prana demo').length,3);
  assert.deepEqual(query('--name','Variant C').map(r=>r.id),['rx-c']);
- assert.deepEqual(query('--pattern','pat-rest').map(r=>[r.id,r.staged,r.notShown.length]),[['rx-rounds',true,1]]);
+ assert.deepEqual(query('--pattern','pat-sample-hold').map(r=>[r.id,r.staged,r.notShown.length]),[['rx-rounds',true,1]]);
  assert.equal(query('--name','Watching demo')[0].observed,true);
  assert.deepEqual(query('--name','Blank demo')[0].patternIds,[]);
  assert.equal(invoke().status,2);

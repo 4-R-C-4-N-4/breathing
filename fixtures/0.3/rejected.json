@@ -100,7 +100,7 @@
         }
       },
       {
-        "patternId": "pat-rest",
+        "patternId": "pat-sample-hold",
         "timing": {
           "kind": "fixed-ms",
           "values": [
@@ -151,7 +151,7 @@
         }
       },
       {
-        "patternId": "pat-rest",
+        "patternId": "pat-sample-hold",
         "timing": {
           "kind": "fixed-ms",
           "values": [
@@ -201,7 +201,7 @@
         }
       },
       {
-        "patternId": "pat-rest",
+        "patternId": "pat-sample-hold",
         "timing": {
           "kind": "fixed-ms",
           "values": [
@@ -253,7 +253,7 @@
         }
       },
       {
-        "patternId": "pat-rest",
+        "patternId": "pat-sample-hold",
         "timing": {
           "kind": "fixed-ms",
           "values": [

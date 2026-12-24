@@ -3,6 +3,7 @@ import type { AuthoredRecord, Review, ValidationIssue } from './types.js';
 import { RECORD_KINDS, ValidationFailure } from './types.js';
 import { canonical } from './schema.js';
 import { checkPractice, expandPractice, mechanicsKey } from './practice.js';
+import { prescriptionRefs } from './refs.js';
 import type { PracticeFile } from './practice.js';
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
@@ -67,12 +68,21 @@ export function load(dataDir: string): Loaded {
     const own: Stamp[] = (existsSync(reviewFile) && read(reviewFile)?.stamps) || [];
     stamps.set(slug, own);
     const expanded = expandPractice(practice, known);
-    for (const { kind, id, at, record } of expanded) {
+    const reviewOf = (id: string, record: Record<string, unknown>): Review => {
       const mine = own.filter((s) => s.records[id]);
       const stamp = mine.find((s) => matchesRevision(record, s.records[id])) ?? mine.at(-1);
-      const review: Review = stamp
+      return stamp
         ? { status: 'reviewed', collector: stamp.collector, reviewer: stamp.reviewer, date: stamp.date, revision: stamp.records[id] }
         : { status: 'draft', collector: data.collectors.join(', ') };
+    };
+    // A generated pattern only repeats a version's phases, and its id spells them out. Whoever approved the version has read it.
+    const reviewOfPattern = (id: string, record: Record<string, unknown>): Review => {
+      const users = expanded.filter((r) => r.kind === 'prescriptions' && prescriptionRefs(r.record).some((ref) => ref.id === id)).map((r) => reviewOf(r.id, r.record));
+      const read = users.find((r) => r.status === 'reviewed');
+      return read ? { ...read, revision: revisionOf(record) } as Review : users[0];
+    };
+    for (const { kind, id, at, record } of expanded) {
+      const review = kind === 'patterns' ? reviewOfPattern(id, record) : reviewOf(id, record);
       const entry: AuthoredRecord = { kind, id, filePath, at, practice: slug, record: canonical(kind, record), review };
       const twin = kind === 'patterns' ? generated.get(id) : undefined;
       if (twin) { if (twin.review.status === 'draft') twin.review = review; continue; }
@@ -83,6 +93,12 @@ export function load(dataDir: string): Loaded {
     for (const id of new Set(own.flatMap((s) => Object.keys(s.records)))) {
       if (!ids.has(id)) issues.push({ file: practice.file, field: 'id', reason: `"${id}" was reviewed and is now gone. Ids are permanent, so bring it back. If you mean to remove it, take it out of ${relative(reviewFile)} too.` });
     }
+  }
+  // A review without its practice means a published file was renamed or deleted. Its links would stop working unnoticed.
+  for (const file of jsonFiles(path.join(dataDir, 'reviews'))) {
+    const name = path.basename(file);
+    if (existsSync(path.join(dataDir, 'practices', name))) continue;
+    issues.push({ file: relative(file), field: 'file name', reason: `data/practices/${name} was reviewed and is now gone. The file name is a permanent id, so bring it back. If you mean to remove the practice, delete this file too.` });
   }
   return { records, practices, stamps, issues };
 }

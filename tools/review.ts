@@ -10,15 +10,17 @@ import path from 'node:path';
 
 const stale = (r: AuthoredRecord) => r.review.status === 'draft' || !matchesRevision(r.record, r.review.revision);
 
-/** The practice's own unread records, and the shared ones it leans on. */
+/** The practice's own unread records, and the ones it leans on: shared records, and passages written in another practice. */
 export function toReview({ records }: Loaded, slug: string): AuthoredRecord[] {
   const byId = new Map(records.map((r) => [r.id, r]));
-  const own = records.filter((r) => r.practice === slug);
+  // Generated patterns are read as part of the version they come from.
+  const generated = (r: AuthoredRecord) => r.kind === 'patterns' && !!r.practice;
+  const own = records.filter((r) => r.practice === slug && !generated(r));
   const shared = new Set<AuthoredRecord>();
   const follow = (value: unknown): void => {
     if (typeof value === 'string') {
       const r = byId.get(value);
-      if (r && !r.practice && !shared.has(r)) { shared.add(r); follow(r.record); }
+      if (r && r.practice !== slug && !generated(r) && !shared.has(r)) { shared.add(r); follow(r.record); }
     } else if (value && typeof value === 'object') Object.values(value).forEach(follow);
   };
   own.forEach((r) => follow(r.record));
@@ -32,19 +34,21 @@ export function approve(dataDir: string, slug: string, reviewer: string, date: s
   if (!practice) throw new Error(`There is no data/practices/${slug}.json.`);
   if (loaded.issues.length) throw new Error(loaded.issues.map((i) => `${i.file} [${i.field}]: ${i.reason}`).join('\n'));
   const pending = toReview(loaded, slug);
-  const authors: string[] = [...practice.data.collectors, ...pending.filter((r) => !r.practice).map((r) => r.review.collector)];
+  const writers = (name: string): string[] => loaded.practices.find((p) => p.slug === name)!.data.collectors;
+  const authors: string[] = [...writers(slug), ...pending.flatMap((r) => (r.practice ? writers(r.practice) : [r.review.collector]))];
   if (authors.includes(reviewer)) throw new Error(`${reviewer} wrote some of this, so someone else has to check it.`);
   if (!pending.length) return [];
 
-  const own = pending.filter((r) => r.practice);
-  if (own.length) {
+  // Each part is stamped beside the practice it is written in.
+  for (const home of new Set(pending.flatMap((r) => r.practice ?? []))) {
+    const own = pending.filter((r) => r.practice === home);
     const ids = new Set(own.map((r) => r.id));
-    const kept: Stamp[] = loaded.stamps.get(slug)!
+    const kept: Stamp[] = loaded.stamps.get(home)!
       .map((s) => ({ ...s, records: Object.fromEntries(Object.entries(s.records).filter(([id]) => !ids.has(id))) }))
       .filter((s) => Object.keys(s.records).length);
-    const stamp: Stamp = { collector: practice.data.collectors.join(', '), reviewer, date, records: Object.fromEntries(own.map((r) => [r.id, revisionOf(r.record)])) };
+    const stamp: Stamp = { collector: writers(home).join(', '), reviewer, date, records: Object.fromEntries(own.map((r) => [r.id, revisionOf(r.record)])) };
     mkdirSync(path.join(dataDir, 'reviews'), { recursive: true });
-    writeFileSync(path.join(dataDir, 'reviews', `${slug}.json`), `${JSON.stringify({ stamps: [...kept, stamp] }, null, 2)}\n`);
+    writeFileSync(path.join(dataDir, 'reviews', `${home}.json`), `${JSON.stringify({ stamps: [...kept, stamp] }, null, 2)}\n`);
   }
   for (const r of pending.filter((x) => !x.practice)) {
     const file = JSON.parse(readFileSync(r.filePath, 'utf8'));
@@ -66,7 +70,8 @@ function main() {
     if (!pending.length) { console.log(`Nothing to check: every part of ${slug} has been read as it stands.`); return; }
     console.log(`${practice.file}: ${pending.length} part(s) to check against the source.\n`);
     for (const r of pending) {
-      console.log(`- ${r.at ?? path.relative(process.cwd(), r.filePath)} (${r.id})`);
+      const file = path.relative(process.cwd(), r.filePath);
+      console.log(`- ${r.practice === slug ? r.at : r.at ? `${file}, ${r.at}` : file} (${r.id})`);
       if (r.kind === 'passages') console.log(`  Open: ${source(r.record.sourceId)?.title}, ${r.record.locator}\n  ${source(r.record.sourceId)?.url}`);
       if (r.kind === 'sources') console.log(`  Check title, edition, translator and rights: ${r.record.url}`);
     }

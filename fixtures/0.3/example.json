@@ -41,7 +41,7 @@
       ]
     },
     {
-      "id": "pat-rest",
+      "id": "pat-sample-hold",
       "phases": [
         {
           "action": "hold-after-exhale",
@@ -263,7 +263,7 @@
           ]
         },
         {
-          "patternId": "pat-rest",
+          "patternId": "pat-sample-hold",
           "timing": {
             "kind": "fixed-ms",
             "values": [
