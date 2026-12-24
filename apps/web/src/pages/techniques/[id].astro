@@ -6,7 +6,7 @@ import Player from '../../components/Player.astro';
 import Citation from '../../components/Citation.astro';
 import bundle from '../../data/bundle.json';
 import guideData from '../../data/guides.json';
-import { indexBundle, prescriptionsByPassage, timingSummary, figureOf, figureOfGuide, usesOf, facetsOf, facetIndex, slugLabel } from '../../lib/model.mjs';
+import { indexBundle, prescriptionsByPassage, quantity, timingSummary, figureOf, figureOfGuide, usesOf, facetsOf, facetIndex, slugLabel } from '../../lib/model.mjs';
 
 export function getStaticPaths() {
   return bundle.techniques.map((t) => ({ params: { id: t.id } }));
@@ -60,12 +60,12 @@ const detail = [...technique.lineages, ...technique.settings];
                 <dd>{rx.stages ? 'Given per stage above.' : timingSummary(rx.timing)}</dd>
                 <dt>Session</dt>
                 <dd>
-                  {rx.session.repetitions ? `${rx.session.repetitions.value} ${rx.session.repetitions.unit}${rx.session.repetitions.value === 1 ? '' : 's'}` : 'Repetitions unspecified'}
+                  {quantity(rx.session.repetitions) ?? 'Repetitions unspecified'}
                   {' · '}
-                  {rx.session.duration ? `${rx.session.duration.value} ${rx.session.duration.unit}${rx.session.duration.value === 1 ? '' : 's'}` : 'Duration unspecified'}
+                  {quantity(rx.session.duration) ?? 'Duration unspecified'}
                 </dd>
-                <dt>Notes</dt>
-                <dd>{rx.notes}</dd>
+                {rx.session.schedule && <><dt>How often</dt><dd>{rx.session.schedule.text}</dd></>}
+                {rx.notes && <><dt>Notes</dt><dd>{rx.notes}</dd></>}
               </dl>
             </div>
           );

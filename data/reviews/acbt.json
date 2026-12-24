@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-birth-heart",
+      "reviewer": "editorial-ai-practice-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-acbt-protocol": "a04ef057756fe0129f70f47504e4e5e3e0d471926d3abf09374dd034b5e391e5",
+        "rx-acbt": "c9770d1f6a194c499622b37a1dc8b5c3b80120e068f3bd690e54d1260ca15bd9",
+        "tech-acbt": "1ae20184c8360c74c0377aa3990e61bc0097e9c6ca89b360a89069d41eeb5a25"
+      }
+    }
+  ]
+}

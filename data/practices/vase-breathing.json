@@ -1,0 +1,92 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["clinical-collector", "clinical-collector-2"],
+  "names": [
+    {
+      "text": "G-tummo vase breathing",
+      "lang": "en",
+      "editorialReason": "Combines the name of the practice with the authors’ term for its somatic component."
+    }
+  ],
+  "lineages": ["tibetan-buddhist"],
+  "settings": ["physiology-research"],
+  "guide": {
+    "for": ["energy", "meditation"],
+    "summary": "Hold the breath low in the belly, like a filled vase.",
+    "steps": [
+      "Breathe in deeply and send the breath down into your belly.",
+      "Swallow, then gently tighten your belly and pelvic floor.",
+      "Hold, picturing warmth below your navel, then release."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 5 },
+          { "do": "hold", "seconds": 10, "cue": "Hold low, tighten gently" },
+          { "do": "out", "seconds": 6 }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "source": "kozhevnikov-2013",
+        "locator": "Two types of g-tummo practice, opening paragraphs",
+        "summary": "The researchers describe a retained breath accompanied by contractions of abdominal and pelvic muscles. They distinguish forceful and gentle forms with different purposes and visualizations."
+      },
+      "phases": [{ "do": "in" }, { "do": "hold" }],
+      "omissions": [
+        { "kind": "muscular", "description": "Abdominal and pelvic muscle contractions during the held breath." },
+        {
+          "kind": "visualisation",
+          "description": "Visualisation, which differs between the forceful and gentle forms."
+        }
+      ],
+      "notes": "The vase is one component of a contemplative practice. This account is from a physiology paper, not a lineage manual or a standardized timing prescription.",
+      "findings": [
+        {
+          "passage": {
+            "id": "pass-kozhevnikov-gb-temp",
+            "source": "kozhevnikov-2013",
+            "locator": "Results · Study 1 · Temperature changes",
+            "summary": "No elevation in core body temperature was observed among the four participants who performed only the Gentle Breath baseline or meditation condition; their final average temperature was 36.42 degrees C (SD 0.14), consistent with normal."
+          },
+          "population": "Experienced g-tummo meditators recruited from Tibetan monasteries (Study 1)",
+          "sampleSize": 4,
+          "comparator": null,
+          "timepoint": "End of Baseline and Meditation Gentle Breath",
+          "limitations": "Uncontrolled within-subject observation with no comparison group; consistent with practitioners' own account that Gentle Breath maintains rather than raises heat, but the sample is only four meditators.",
+          "outcomes": [
+            {
+              "id": "find-kozhevnikov-gb-temp-null",
+              "outcome": "Core (axillary) body temperature at end of practice vs. start of day",
+              "result": "No elevation in core body temperature was observed for either the Gentle Breath baseline or the Gentle Breath meditation; final average temperature was 36.42 degrees C (SD 0.14), within the normal range."
+            }
+          ]
+        },
+        {
+          "passage": {
+            "id": "pass-kozhevnikov-mfb-temp",
+            "source": "kozhevnikov-2013",
+            "locator": "Results · Study 1 · Temperature changes and Table 1",
+            "summary": "By the end of Meditation Forceful Breath the average core body temperature of six meditators reached 37.6 degrees C (SD 0.52), significantly above normal axillary temperature (t(5)=4.77, p=.005); the maximum individual increase was 2.2 degrees C."
+          },
+          "population": "Experienced g-tummo meditators recruited from Tibetan monasteries (Study 1)",
+          "sampleSize": 6,
+          "comparator": null,
+          "timepoint": "End of Meditation Forceful Breath (with visualization)",
+          "limitations": "No comparison group and only six meditators, so the rise cannot be attributed to the breathing alone. The practice also included visualisation.",
+          "outcomes": [
+            {
+              "id": "find-kozhevnikov-mfb-temp",
+              "outcome": "Core (axillary) body temperature at end of practice vs. start of day",
+              "result": "Average core temperature reached 37.6 degrees C (SD 0.52), significantly above normal axillary temperature (one-sample t(5)=4.77, p=.005); maximum individual increase was 2.2 degrees C."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

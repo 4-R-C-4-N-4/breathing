@@ -1,0 +1,47 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-holds"],
+  "names": [{ "text": "Hook breathing (recovery breath)", "lang": "en" }],
+  "lineages": ["freediving"],
+  "guide": {
+    "for": ["breath-hold"],
+    "summary": "The recovery breath freedivers use right after surfacing from a hold.",
+    "steps": [
+      "Right after you finish a breath hold, take one deep breath in.",
+      "Pause briefly, as if catching the breath mid-exhale.",
+      "Let the air out slowly against softly pursed lips.",
+      "Repeat for a few breaths until you feel steady again."
+    ],
+    "rounds": 2,
+    "stages": [
+      {
+        "repeat": 3,
+        "phases": [
+          { "do": "in", "seconds": 3, "cue": "Deep breath" },
+          { "do": "hold", "seconds": 2, "cue": "Brief catch" },
+          { "do": "out", "seconds": 5, "via": "mouth", "cue": "Press out slowly" }
+        ]
+      },
+      { "phases": [{ "do": "rest", "seconds": 10, "cue": "Breathe normally" }] }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-hook-breathing",
+        "source": "schagatay-2019-hook",
+        "locator": "Abstract and Introduction",
+        "summary": "Hook breathing is used by freedivers after surfacing to speed recovery of blood oxygen. It is a deep inspiration with the breathing cycle interrupted early during the exhale by a Valsalva-like maneuver, followed by expiration performed against resistance to keep airway pressure positive through the out-breath. In divers with slow oxygen recovery, hook breathing returned saturation to 95% in about 60 seconds versus 120 seconds with normal breathing; divers with already-fast recovery showed no difference. Similar after-dive breathing has been seen among Ama divers in Japan and Sama-Bajau divers in Indonesia, and a related technique is used by fighter pilots to resist G-force blackout."
+      },
+      "phases": [{ "do": "in" }, { "do": "hold" }, { "do": "out" }],
+      "session": { "minutes": 2 },
+      "omissions": [
+        {
+          "kind": "muscular",
+          "description": "The exhale is performed against resistance (pursed lips or a narrowed throat) to keep airway pressure positive, not released freely."
+        }
+      ],
+      "notes": "Used right after surfacing from a dive, not during the dive itself. The brief hold is a Valsalva-like interruption of the exhale, and the exhale that follows is pushed out against resistance (pursed lips or a closed-off throat) rather than let go freely; that resisted quality is not expressed by the phases themselves."
+    }
+  ]
+}

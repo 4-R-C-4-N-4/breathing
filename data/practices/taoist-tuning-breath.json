@@ -1,0 +1,31 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["traditional-collector-2"],
+  "names": [{ "text": "Turning the Light Around and Tuning the Breathing", "lang": "en" }],
+  "lineages": ["taoist"],
+  "guide": {
+    "for": ["meditation"],
+    "summary": "Rest your attention on the breath until both grow quiet.",
+    "steps": [
+      "Sit comfortably and half-close your eyes.",
+      "Let your mind rest on the breath and the breath rest on your mind.",
+      "Listen for the breath becoming soundless."
+    ],
+    "minutes": 10,
+    "natural": true,
+    "stages": [{ "phases": [{ "do": "in", "seconds": 5 }, { "do": "out", "seconds": 6 }] }]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-golden-flower-ch4",
+        "source": "src-golden-flower-cleary-1991",
+        "locator": "The Secret of the Golden Flower, chapter IV, \"Turning the Light Around and Tuning the Breathing\"",
+        "summary": "Attention and breathing are used to steady each other as a remedy for drowsiness and wandering thought. The chapter gives no airway, count, ratio or length for the breath."
+      },
+      "phases": [{ "do": "in" }, { "do": "out" }],
+      "regulation": "observed",
+      "notes": "Chapter IV frames this breath-mind pairing as a correction for oblivion and distraction during the larger practice of turning the light around, not as an independent exercise with its own count."
+    }
+  ]
+}

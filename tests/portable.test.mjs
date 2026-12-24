@@ -18,11 +18,11 @@ function sandbox(t,path){
  return {cwd,invoke,query};
 }
 test('offline CLI: both directions, context and version scoping',t=>{
- const {invoke,query,cwd}=sandbox(t,'fixtures/0.2/example.json');
+ const {invoke,query,cwd}=sandbox(t,'fixtures/0.3/example.json');
  assert.deepEqual(query('--pattern','pat-four').map(r=>r.id),['rx-a','rx-b','rx-c']);
  assert.equal(query('--name','prana demo').length,3);
  assert.deepEqual(query('--name','Variant C').map(r=>r.id),['rx-c']);
- assert.deepEqual(query('--pattern','pat-rest').map(r=>[r.id,r.staged,r.notShown.length]),[['rx-rounds',true,1]]);
+ assert.deepEqual(query('--pattern','pat-sample-hold').map(r=>[r.id,r.staged,r.notShown.length]),[['rx-rounds',true,1]]);
  assert.equal(query('--name','Watching demo')[0].observed,true);
  assert.deepEqual(query('--name','Blank demo')[0].patternIds,[]);
  assert.equal(invoke().status,2);
@@ -43,7 +43,7 @@ test('catalog: all records round trip with original locators',t=>{
  }
 });
 
-test('the CLI still reads a 0.1 edition',t=>{
- const {query}=sandbox(t,'fixtures/0.1/example.json');
+for(const v of ['0.1','0.2']) test(`the CLI still reads a ${v} edition`,t=>{
+ const {query}=sandbox(t,`fixtures/${v}/example.json`);
  assert.deepEqual(query('--pattern','pat-four').map(r=>r.id),['rx-a','rx-b','rx-c']);
 });

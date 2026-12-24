@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 146" width="360" height="146" role="img" aria-label="Jesus Prayer with the breath: what the breath, mind, voice and body do together">
+<style>
+text{font:500 11px system-ui,sans-serif;text-anchor:middle;fill:#163c38}.m{text-anchor:end;fill:#6b6454}.b{font-weight:600}.t{fill:#1b1b17}
+.line{fill:none;stroke:#963e23;stroke-width:2.4;stroke-linejoin:round}.area{fill:#963e23;opacity:.1}.let{fill:none;stroke:#963e23;stroke-width:1.4;opacity:.7}.rule{stroke:#c9c0a6}
+.mind{fill:#dfe6f5}.voice{fill:#efe0f3}.body{fill:#dcecdd}
+@media (prefers-color-scheme:dark){text{fill:#dfe9e6}.m{fill:#b6ae9b}.t{fill:#f3f1ea}.line,.let{stroke:#e58a6c}.area{fill:#e58a6c}.rule{stroke:#4a4638}.mind{fill:#2b3a5c}.voice{fill:#4b2f55}.body{fill:#26472b}}
+</style>
+<path class="area" d="M 8 52 L 8.0 52.0 L 164.4 6.0 L 164.4 6.0 L 352.0 52.0 L 352 52 Z"/>
+<path class="line" d="M 8 52.0 L 164.4 6.0 L 352.0 52.0"/>
+<text class="b" x="86.2" y="66">in 5s</text>
+<text class="b" x="258.2" y="66">out 6s</text>
+<rect class="mind" x="9.0" y="74" width="342.0" height="18" rx="5"/><text class="t" x="180.0" y="87">attention: heart</text>
+<rect class="voice" x="9.0" y="96" width="154.4" height="18" rx="5"/><text class="t" x="86.2" y="109">think “Lord Jesus Christ”</text>
+<rect class="voice" x="165.4" y="96" width="185.6" height="18" rx="5"/><text class="t" x="258.2" y="109">think “have mercy on me”</text>
+<rect class="body" x="9.0" y="118" width="342.0" height="18" rx="5"/><text class="t" x="180.0" y="131">close eyes</text>
+</svg>

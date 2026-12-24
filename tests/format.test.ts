@@ -39,7 +39,7 @@ test('rejects repeated mechanics, invalid phase counts and missing primary label
 
 function emptyBundle(overrides: Partial<TestBundle> = {}): TestBundle {
   return {
-    formatVersion: '0.2',
+    formatVersion: '0.3',
     edition: 'test-edition',
     mode: 'catalog',
     sources: [],
@@ -400,16 +400,18 @@ test('buildPortableEdition: refuses when the authoring set itself is invalid', (
   }
 });
 
-const example = () => JSON.parse(readFileSync('fixtures/0.2/example.json', 'utf8'));
+const example = () => JSON.parse(readFileSync('fixtures/0.3/example.json', 'utf8'));
 
-test('0.2: the example passes, and a 0.1 bundle migrates by version number alone', () => {
+test('0.3: the example passes, and 0.1 and 0.2 bundles migrate by version number alone', () => {
   assert.doesNotThrow(() => validateBundle(example()));
-  const old = JSON.parse(readFileSync('fixtures/0.1/example.json', 'utf8'));
-  assert.throws(() => validateBundle(old), ValidationFailure);
-  assert.doesNotThrow(() => validateBundle({ ...old, formatVersion: '0.2' }));
+  for (const version of ['0.1', '0.2']) {
+    const old = JSON.parse(readFileSync(`fixtures/${version}/example.json`, 'utf8'));
+    assert.throws(() => validateBundle(old), ValidationFailure);
+    assert.doesNotThrow(() => validateBundle({ ...old, formatVersion: '0.3' }));
+  }
 });
 
-test('0.2: stages, partial drawings, ratios and observed breath are checked', () => {
+test('stages, partial drawings, ratios and observed breath are checked', () => {
   const broken: Record<string, (rx: (id: string) => any) => void> = {
     'stage points nowhere': (rx) => { rx('rx-rounds').stages[0].patternId = 'pat-missing'; },
     'stage timing length': (rx) => { rx('rx-rounds').stages[1].timing.values = [1, 2]; },
@@ -418,6 +420,9 @@ test('0.2: stages, partial drawings, ratios and observed breath are checked', ()
     'omission cites nothing real': (rx) => { rx('rx-rounds').omissions[0].passageId = 'pass-missing'; },
     'omission without a drawing': (rx) => { rx('rx-blank').omissions = rx('rx-rounds').omissions; },
     'ratio length': (rx) => { rx('rx-a').timing.ratio.values = [1, 1]; },
+    'details for another number of phases': (rx) => { rx('rx-steps').phaseDetails.pop(); },
+    'per-phase timing for another number of phases': (rx) => { rx('rx-steps').timing.phases.pop(); },
+    'a range that runs backwards': (rx) => { rx('rx-steps').session.duration.max = 1; },
     'observed but timed': (rx) => { rx('rx-watch').timing = { kind: 'ratio', values: [1, 1], passageIds: ['pass-b', 'pass-b'] }; },
   };
   for (const [name, breakIt] of Object.entries(broken)) {
@@ -427,7 +432,7 @@ test('0.2: stages, partial drawings, ratios and observed breath are checked', ()
   }
 });
 
-test('0.2: a draft pattern inside a stage blocks the export', () => {
+test('a draft pattern inside a stage blocks the export', () => {
   const dir = mkdtempSync(path.join(tmpdir(), 'bdf-'));
   try {
     const rx: any = { ...prescription('rx-s', 'tech-s', 'x', 'pass-s'), patternId: null,

@@ -1,0 +1,54 @@
+{
+  "breath": {
+    "in": "Breathe in",
+    "out": "Breathe out",
+    "hold": "Hold",
+    "breathe": "Breathe",
+    "let": "Let the breath come and go by itself"
+  },
+  "mind": {
+    "attend": "Keep your attention on {on}",
+    "follow": "Follow {on}",
+    "count": "Count {on}",
+    "picture": "Picture {on}",
+    "guide": "Lead {on} from {from} to {to}",
+    "feel": "Feel {on}",
+    "listen": "Listen to {on}",
+    "calm": "Let {on} grow calm",
+    "raise": "Call up {on}",
+    "release": "Let go of {on}",
+    "contemplate": "Look into {on}"
+  },
+  "voice": {
+    "say": "Say {on}",
+    "think": "Silently say {on}",
+    "chant": "Chant {on}",
+    "sing": "Sing {on}",
+    "hum": "Hum {on}",
+    "whisper": "Whisper {on}",
+    "sound": "Make the sound {on}"
+  },
+  "body": {
+    "sit": "Sit {on}",
+    "stand": "Stand {on}",
+    "lie": "Lie down {on}",
+    "kneel": "Kneel {on}",
+    "walk": "Walk {on}",
+    "run": "Run {on}",
+    "tense": "Tense {on}",
+    "relax": "Relax {on}",
+    "expand": "Let {on} expand",
+    "draw-in": "Draw in {on}",
+    "push": "Push with {on}",
+    "lift": "Lift {on}",
+    "lower": "Lower {on}",
+    "bend": "Bend {on}",
+    "straighten": "Straighten {on}",
+    "move": "Move {on}",
+    "touch": "Touch {on}",
+    "press": "Press {on}",
+    "close": "Close {on}",
+    "open": "Open {on}",
+    "smile": "Smile"
+  }
+}

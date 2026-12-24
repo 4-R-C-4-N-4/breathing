@@ -1,0 +1,36 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-gaps"],
+  "names": [{ "text": "Breathing out and pushing", "lang": "en" }, { "text": "Coached pushing", "lang": "en" }],
+  "lineages": ["childbirth", "midwifery"],
+  "guide": {
+    "for": ["pregnancy"],
+    "summary": "Breathe in, then push down on the breath out, guided by your midwife.",
+    "steps": [
+      "Take a deep breath in.",
+      "As you breathe out, push down as if passing a bowel movement.",
+      "Take another breath when you need to and push again.",
+      "Rest between contractions and have a drink."
+    ],
+    "rounds": 4,
+    "stages": [{ "phases": [{ "do": "in", "seconds": 3 }, { "do": "out", "seconds": 6, "cue": "Push down" }] }]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-hse-exhale-pushing",
+        "source": "src-hse-breathing-pushing",
+        "locator": "Breathing out and pushing during childbirth, steps 1-4",
+        "summary": "Once the cervix is fully dilated, the midwife guides when to breathe out and push: take a deep breath in, and when breathing out, push down into the bottom as if trying to pass a bowel movement; take a breath when needed and push again; rest between contractions, taking a drink, before the next urge to push."
+      },
+      "phases": [{ "do": "in" }, { "do": "out" }],
+      "omissions": [
+        {
+          "kind": "muscular",
+          "description": "Pushing down 'into the bottom as if trying to pass a bowel movement' is a muscular cue the phases cannot express."
+        }
+      ],
+      "notes": "Coached pushing guided live by the midwife once the cervix is fully dilated: breathe in, push on the breath out, take another breath when needed and push again, then rest between contractions."
+    }
+  ]
+}

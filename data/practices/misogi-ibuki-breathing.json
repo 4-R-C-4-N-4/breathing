@@ -1,0 +1,49 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-eastasia"],
+  "names": [
+    { "text": "Ibuki breathing", "lang": "en" },
+    { "text": "息吹", "lang": "en", "role": "source-term" },
+    { "text": "Misogi ibuki", "lang": "en" }
+  ],
+  "lineages": ["shinto"],
+  "guide": {
+    "for": ["energy", "focus"],
+    "summary": "Three rounds of in through the nose, hold, and out through the mouth, a Shinto purification breath.",
+    "steps": [
+      "Stand with your feet apart.",
+      "Breathe in through your nose.",
+      "Hold while your hands move down toward your navel.",
+      "Breathe out through your mouth as your hands finish lowering. Do this three times."
+    ],
+    "rounds": 3,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 4, "via": "nose" },
+          { "do": "hold", "seconds": 2, "cue": "Lower hands slowly" },
+          { "do": "out", "seconds": 6, "via": "mouth", "cue": "Hands to navel" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-shirayama-ibuki",
+        "source": "shirayama-misogi-mlit",
+        "locator": "Sixth step, \"ibuki\" (\"blowing away sins\")",
+        "summary": "Standing with the feet apart, breathe in through the nose, then hold the breath while moving the hands down to the navel; as the hands move down, breathe out through the mouth. This sequence -- inhale, hold, exhale -- is repeated three times before continuing the misogi ritual."
+      },
+      "phases": [{ "do": "in", "via": "nose" }, { "do": "hold" }, { "do": "out", "via": "mouth" }],
+      "session": { "cycles": 3 },
+      "omissions": [
+        {
+          "kind": "movement",
+          "description": "Hands lower toward the knees, then rise overhead on the inhale, and lower again to the navel during the held breath and exhale."
+        }
+      ],
+      "notes": "No seconds are given for any phase; the hold lasts as long as it takes to lower the hands to the navel."
+    }
+  ]
+}

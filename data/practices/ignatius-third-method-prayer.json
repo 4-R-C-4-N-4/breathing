@@ -1,0 +1,32 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-world"],
+  "names": [{ "text": "Third Method of Prayer", "lang": "en" }],
+  "lineages": ["catholic"],
+  "guide": {
+    "for": ["meditation", "calm"],
+    "summary": "Pray one word of the Our Father on each breath, resting on its meaning until the next.",
+    "steps": [
+      "Sit quietly and let your breath settle into its own pace.",
+      "On one breath in or out, say one word of the Our Father to yourself.",
+      "Rest your attention on that word's meaning until your next breath.",
+      "Move to the next word on the next breath, through the whole prayer."
+    ],
+    "minutes": 5,
+    "natural": true,
+    "stages": [{ "phases": [{ "do": "in", "seconds": 4 }, { "do": "out", "seconds": 5, "cue": "One word" }] }]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-ignatius-third-method",
+        "source": "src-ignatius-mullan-1914",
+        "locator": "Three Methods of Prayer, Third Method of Prayer (§258)",
+        "summary": "With each breath in or out, one word of the Our Father (or another recited prayer) is said mentally, so that only one word falls between one breath and the next. During the time from one breath to another, attention is given chiefly to the word's meaning, or to the person it is said to, or to one's own lowness compared with God's greatness. The same rule carries through the Hail Mary, the Soul of Christ, the Creed and the Hail Holy Queen."
+      },
+      "phases": [{ "do": "in", "sound": "silent" }, { "do": "out", "sound": "silent" }],
+      "regulation": "observed",
+      "notes": "The breath is not forced into a shape; rather one silent word of a chosen prayer rides each breath, in or out, and attention rests on it until the next breath. Word count and so session length vary with the prayer chosen (Our Father, Hail Mary, Soul of Christ, Creed or Hail Holy Queen)."
+    }
+  ]
+}

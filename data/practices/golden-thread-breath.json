@@ -1,0 +1,44 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-birth-heart"],
+  "names": [{ "text": "Golden thread breath", "lang": "en" }],
+  "lineages": ["hatha-yoga", "childbirth"],
+  "guide": {
+    "for": ["pregnancy", "calm"],
+    "summary": "In through the nose, out through barely parted lips like a thread.",
+    "steps": [
+      "Kneel on a cushion, spine tall, shoulders soft.",
+      "Part your lips just slightly.",
+      "Breathe in through your nose for a count of 4.",
+      "Breathe out through parted lips for a count of 6, imagining a thread unspooling."
+    ],
+    "rounds": 10,
+    "stages": [
+      {
+        "repeat": 10,
+        "phases": [
+          { "do": "in", "seconds": 4, "via": "nose", "cue": "Breathe in" },
+          { "do": "out", "seconds": 6, "via": "mouth", "cue": "Golden thread out" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "source": "lauracolucci-golden-thread",
+        "locator": "Section: 'How to practise the Golden Thread Breath'",
+        "summary": "Kneeling with lips slightly parted, inhale through the nose for a count of four, then exhale slowly through the parted lips for a count of six while visualising a golden thread leaving the lips. Continue for 10 to 15 rounds."
+      },
+      "phases": [{ "do": "in", "via": "nose", "count": 4 }, { "do": "out", "via": "mouth", "count": 6 }],
+      "session": { "rounds": 10 },
+      "omissions": [
+        {
+          "kind": "visualisation",
+          "description": "Picture a golden thread leaving the lips on the exhale and floating in the air before it falls."
+        }
+      ],
+      "notes": "Ten to fifteen rounds are suggested; the record keeps the lower bound as the repetition count."
+    }
+  ]
+}

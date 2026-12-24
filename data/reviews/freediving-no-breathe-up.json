@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-holds",
+      "reviewer": "editorial-ai-practice-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-aida2-no-breathe-up": "a691ec2f438afceeec552d5222ea1d7fc41dde9593e102b24efa3c83ac0bee2c",
+        "rx-freediving-no-breathe-up": "007bd881276aee02ca618d2d9a2bba1287cdde5146261f792aeacdae949a4537",
+        "tech-freediving-no-breathe-up": "9081afabb2788ba885c7265922d82f0da231212fe53d42b1d08ce3473acc8020"
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-cultures"],
+  "names": [
+    { "text": "Agnisara Kriya (fire-purification pump)", "lang": "en" },
+    { "text": "Vahnisara", "lang": "en" }
+  ],
+  "lineages": ["hatha-yoga"],
+  "guide": {
+    "for": ["energy", "lungs"],
+    "summary": "Hold the breath out and pump the belly toward the spine. A hatha yoga fire-breath cleanse.",
+    "note": "Pump the belly roughly 10-15 times during each held-out pause.",
+    "steps": [
+      "Stand or sit and take a full breath in, then breathe all the way out.",
+      "With the breath held out, pump your belly in toward your spine, again and again.",
+      "When you need to breathe, relax and inhale gently.",
+      "Rest a few normal breaths, then repeat."
+    ],
+    "rounds": 4,
+    "stages": [
+      {
+        "phases": [
+          { "do": "out", "seconds": 4 },
+          { "do": "hold", "seconds": 15, "cue": "Pump the belly" },
+          { "do": "in", "seconds": 4 },
+          { "do": "rest", "seconds": 15, "cue": "Breathe normally" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-gheranda-agnisara",
+        "source": "gheranda-samhita-vasu-1914",
+        "locator": "Lesson First, verses 20-21 (Vahnisara / Agnisara)",
+        "summary": "The navel is pressed back toward the spine one hundred times. The text calls this the fire process and credits it with curing stomach diseases and raising the inner fire. It does not mention holding the breath."
+      },
+      "unmappedReason": "The verse describes pressing the navel toward the spine, not breathing in or out.",
+      "notes": "One hundred presses. Modern teachers usually do them with the breath held out."
+    }
+  ]
+}

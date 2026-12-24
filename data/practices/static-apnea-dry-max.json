@@ -1,0 +1,52 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-gaps"],
+  "names": [
+    { "text": "Static apnea with final breath", "lang": "en" },
+    { "text": "Dry maximal breath-hold", "lang": "en" }
+  ],
+  "lineages": ["freediving"],
+  "settings": ["clinical"],
+  "guide": {
+    "for": ["breath-hold"],
+    "summary": "A capped first hold, then a maximal second hold, two minutes apart.",
+    "note": "Do this on dry land, lying or sitting down.",
+    "steps": [
+      "Take a full breath in.",
+      "Hold your breath for up to one minute, then breathe out.",
+      "Rest for two minutes.",
+      "Take a full breath in again and hold for as long as you can."
+    ],
+    "rounds": 2,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 3 },
+          { "do": "hold", "seconds": 60, "cue": "Hold" },
+          { "do": "out", "seconds": 3 },
+          { "do": "rest", "seconds": 120 }
+        ]
+      },
+      {
+        "phases": [
+          { "do": "in", "seconds": 3 },
+          { "do": "hold", "seconds": 90, "open": true, "cue": "Hold maximally" },
+          { "do": "out", "seconds": 3 }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-dryapnea-sex-protocol",
+        "source": "src-dryapnea-sex-2024",
+        "locator": "Methods, apnea protocol",
+        "summary": "Non-diver volunteers performed two dry (out-of-water) breath-holds on land, two minutes apart: the first breath-hold was capped at 60 seconds, and the second was held for as long as possible as a maximal effort. Heart rate, oxygen saturation and spleen volume were measured around both holds."
+      },
+      "phases": [{ "do": "in" }, { "do": "hold" }, { "do": "out" }],
+      "session": { "rounds": 2 },
+      "notes": "First hold capped at 60 seconds, two minutes of rest, then a second hold taken to maximal effort with no fixed duration; the 60,000 ms timing value covers only the first hold."
+    }
+  ]
+}

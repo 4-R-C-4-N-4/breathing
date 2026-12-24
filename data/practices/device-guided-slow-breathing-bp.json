@@ -1,0 +1,33 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-gaps"],
+  "names": [{ "text": "Device-guided slow breathing for blood pressure", "lang": "en" }],
+  "lineages": ["respiratory-therapy"],
+  "settings": ["clinical"],
+  "guide": {
+    "for": ["heart"],
+    "summary": "Slow, steady breathing with a longer out-breath, paced for blood pressure.",
+    "steps": [
+      "Sit comfortably and relax your shoulders.",
+      "Breathe in gently for a count of 4.",
+      "Breathe out slowly for a count of 6, longer than the in-breath.",
+      "Continue for about 15 minutes, aiming below 10 breaths a minute."
+    ],
+    "minutes": 15,
+    "stages": [{ "phases": [{ "do": "in", "seconds": 4 }, { "do": "out", "seconds": 6 }] }]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-resperate-protocol",
+        "source": "src-logtenberg-resperate-2009",
+        "locator": "Methods, device-guided breathing",
+        "summary": "Hypertensive patients used the Resperate device, which listens to the breath and generates musical tones guiding the user to breathe more slowly, with the exhale tone lasting longer than the inhale tone, aiming for a rate below 10 breaths per minute. Patients did at least 45 minutes a week, preferably 10-15 minutes daily; the group that reached a mean rate of about 6 breaths per minute showed a smaller blood-pressure drop than a small subgroup that stayed above 10, a result the paper flags as unexpected."
+      },
+      "phases": [{ "do": "in" }, { "do": "out" }],
+      "timing": "Breathe at a device-paced rate below 10 breaths per minute, with the exhale tone lasting longer than the inhale tone.",
+      "session": { "minutes": 15 },
+      "notes": "At least 45 minutes a week, ideally 10-15 minutes daily, over 9 weeks in the trial. The device learns the user's spontaneous rate then slows it with musical tones; the exact seconds per breath vary by user."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-cultures"],
+  "names": [{ "text": "Piko-Piko breathing", "lang": "en" }],
+  "lineages": ["breathwork"],
+  "guide": {
+    "for": ["calm", "energy"],
+    "summary": "Move your attention from crown to navel as you breathe. From Serge Kahili King’s Huna teaching.",
+    "steps": [
+      "Notice your natural breathing without changing it.",
+      "Find the crown of your head and your navel with your attention.",
+      "As you breathe in, rest your attention at the crown of your head.",
+      "As you breathe out, rest your attention at your navel.",
+      "Keep breathing this way for as long as you like."
+    ],
+    "minutes": 5,
+    "natural": true,
+    "stages": [{ "phases": [{ "do": "in", "seconds": 4 }, { "do": "out", "seconds": 4 }] }]
+  },
+  "versions": [
+    {
+      "passage": {
+        "source": "huna-aloha-spirit-pikopiko",
+        "locator": "\"The Aloha Spirit\" page, \"The Technique\"",
+        "summary": "Become aware of natural breathing, then locate the crown of the head and the navel. As you inhale, place attention on the crown of the head; as you exhale, place attention on the navel. Continue for as long as desired; the page notes this piko-piko (\"center to center\") technique can be used while moving or still, with eyes open or closed, for grounding, centering, meditation and healing."
+      },
+      "phases": [{ "do": "in", "sound": "silent" }, { "do": "out", "sound": "silent" }],
+      "omissions": [
+        {
+          "kind": "visualisation",
+          "description": "Placing attention on the crown of the head during the inhale and on the navel during the exhale."
+        }
+      ],
+      "notes": "The breath keeps its own natural rhythm; only the point of attention changes between the inhale (crown of the head) and the exhale (navel). Continue for as long as feels useful."
+    }
+  ]
+}

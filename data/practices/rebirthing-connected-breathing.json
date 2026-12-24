@@ -1,0 +1,39 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-holds"],
+  "names": [{ "text": "Rebirthing (conscious connected breathing)", "lang": "en" }],
+  "lineages": ["breathwork"],
+  "guide": {
+    "for": ["meditation", "calm"],
+    "summary": "Breathe continuously with no pause between in and out, letting it grow fuller over time.",
+    "steps": [
+      "Lie down comfortably and close your eyes.",
+      "Breathe in, then straight into breathing out, with no pause between them.",
+      "Let each breath grow a little fuller and more energetic than the last.",
+      "Stay with this connected breath for the whole session."
+    ],
+    "minutes": 20,
+    "stages": [
+      {
+        "repeat": 15,
+        "phases": [
+          { "do": "in", "seconds": 3, "cue": "No pause" },
+          { "do": "out", "seconds": 3, "cue": "Straight into out" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-positivehealth-rebirthing-account",
+        "source": "positivehealth-rebirthing",
+        "locator": "Opening narrative and description",
+        "summary": "Rebirthing is built around lying down and breathing continuously, with no pause between the in-breath and the out-breath, letting the breath grow from shallow to steadily more energetic over the course of a session (the described session runs about 40 minutes) with a Rebirther's encouragement. The connected breathing is said to bring old body memories and feelings to the surface for the breather to notice and integrate, without separate, deliberate holds."
+      },
+      "phases": [{ "do": "in" }, { "do": "out" }],
+      "session": { "minutes": 40 },
+      "notes": "Lying down, breathe continuously with no pause between the in-breath and the out-breath, letting the breath grow from shallow toward steadily more energetic over the session, with a Rebirther's encouragement. No route, sound or exact pace is given in the source; the connectedness (no pause) is the only stated rule, so no hold phase appears."
+    }
+  ]
+}

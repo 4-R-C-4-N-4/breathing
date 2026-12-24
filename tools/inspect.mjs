@@ -4,7 +4,7 @@ import {readFileSync} from 'node:fs';
 import {resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 
-const help=`Breathmark · BDF 0.2 (also reads 0.1)
+const help=`Breathmark · BDF 0.3 (also reads 0.1 and 0.2)
 Usage: node inspect.mjs FILE (list | --name TEXT | --pattern ID) [--json]
 Search a name or alias, then follow a pattern to other versions:
   node inspect.mjs breathmark.json list
@@ -16,13 +16,13 @@ function lookup(items){
 }
 function main(args){
  if(['--help','-h'].includes(args[0])) {console.log(help); return 0;}
- if(args[0]==='--version'){console.log(`BDF 0.2 · ${fileURLToPath(import.meta.url)}`);return 0;}
+ if(args[0]==='--version'){console.log(`BDF 0.3 · ${fileURLToPath(import.meta.url)}`);return 0;}
  const json=args.at(-1)==='--json';if(json) args.pop();
  const [file,op,text]=args;
  if(!(op==='list' && args.length===2 || ['--pattern','--name'].includes(op)&&args.length===3&&normalize(text))){console.error(help);return 2;}
  const path=resolve(file);
  const b=JSON.parse(readFileSync(path,'utf8'));
- if(!['0.1','0.2'].includes(b.formatVersion)||!['fixture','catalog'].includes(b.mode)) throw Error('Expected BDF 0.1 or 0.2 catalog or fixture');
+ if(!['0.1','0.2','0.3'].includes(b.formatVersion)||!['fixture','catalog'].includes(b.mode)) throw Error('Expected BDF 0.1, 0.2 or 0.3 catalog or fixture');
  const technique=lookup(b.techniques),passage=lookup(b.passages),source=lookup(b.sources),pattern=lookup(b.patterns);
  const rows=[];
  for(const rx of b.prescriptions){

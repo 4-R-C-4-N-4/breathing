@@ -1,0 +1,132 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-holds"],
+  "names": [{ "text": "CO2 tolerance table", "lang": "en" }],
+  "lineages": ["freediving"],
+  "guide": {
+    "for": ["breath-hold"],
+    "summary": "Eight rounds: a steady 1:30 hold, with the rest between rounds getting shorter each time.",
+    "note": "Do this on dry land, lying or sitting down.",
+    "steps": [
+      "Lie down or sit safely; never try this alone in water.",
+      "Breathe normally for the rest period shown.",
+      "Take one easy full breath, then hold gently for 1:30.",
+      "Stay calm through each round as the rest shortens."
+    ],
+    "rounds": 1,
+    "stages": [
+      { "phases": [{ "do": "rest", "seconds": 120, "cue": "Breathe easy" }] },
+      {
+        "phases": [
+          { "do": "in", "seconds": 2, "via": "nose", "cue": "Full breath" },
+          { "do": "hold", "seconds": 90, "cue": "Stay relaxed" }
+        ]
+      },
+      { "phases": [{ "do": "rest", "seconds": 105, "cue": "Breathe easy" }] },
+      {
+        "phases": [
+          { "do": "in", "seconds": 2, "via": "nose", "cue": "Full breath" },
+          { "do": "hold", "seconds": 90, "cue": "Stay relaxed" }
+        ]
+      },
+      { "phases": [{ "do": "rest", "seconds": 90, "cue": "Breathe easy" }] },
+      {
+        "phases": [
+          { "do": "in", "seconds": 2, "via": "nose", "cue": "Full breath" },
+          { "do": "hold", "seconds": 90, "cue": "Stay relaxed" }
+        ]
+      },
+      { "phases": [{ "do": "rest", "seconds": 75, "cue": "Breathe easy" }] },
+      {
+        "phases": [
+          { "do": "in", "seconds": 2, "via": "nose", "cue": "Full breath" },
+          { "do": "hold", "seconds": 90, "cue": "Stay relaxed" }
+        ]
+      },
+      { "phases": [{ "do": "rest", "seconds": 60, "cue": "Breathe easy" }] },
+      {
+        "phases": [
+          { "do": "in", "seconds": 2, "via": "nose", "cue": "Full breath" },
+          { "do": "hold", "seconds": 90, "cue": "Stay relaxed" }
+        ]
+      },
+      { "phases": [{ "do": "rest", "seconds": 45, "cue": "Breathe easy" }] },
+      {
+        "phases": [
+          { "do": "in", "seconds": 2, "via": "nose", "cue": "Full breath" },
+          { "do": "hold", "seconds": 90, "cue": "Stay relaxed" }
+        ]
+      },
+      { "phases": [{ "do": "rest", "seconds": 30, "cue": "Breathe easy" }] },
+      {
+        "phases": [
+          { "do": "in", "seconds": 2, "via": "nose", "cue": "Full breath" },
+          { "do": "hold", "seconds": 90, "cue": "Stay relaxed" }
+        ]
+      },
+      { "phases": [{ "do": "rest", "seconds": 15, "cue": "Breathe easy" }] },
+      {
+        "phases": [
+          { "do": "in", "seconds": 2, "via": "nose", "cue": "Full breath" },
+          { "do": "hold", "seconds": 90, "cue": "Stay relaxed" }
+        ]
+      },
+      { "phases": [{ "do": "rest", "seconds": 30, "cue": "Breathe easy" }] }
+    ]
+  },
+  "versions": [
+    {
+      "passage": "pass-fii-co2o2",
+      "stages": [
+        {
+          "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "nose" }],
+          "timing": "Breathe normally for 2:00 (mm:ss)."
+        },
+        { "phases": [{ "do": "in", "via": "nose", "seconds": 1 }, { "do": "hold", "seconds": 90 }] },
+        {
+          "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "nose" }],
+          "timing": "Breathe normally for 1:45 (mm:ss)."
+        },
+        { "phases": [{ "do": "in", "via": "nose", "seconds": 1 }, { "do": "hold", "seconds": 90 }] },
+        {
+          "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "nose" }],
+          "timing": "Breathe normally for 1:30 (mm:ss)."
+        },
+        { "phases": [{ "do": "in", "via": "nose", "seconds": 1 }, { "do": "hold", "seconds": 90 }] },
+        {
+          "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "nose" }],
+          "timing": "Breathe normally for 1:15 (mm:ss)."
+        },
+        { "phases": [{ "do": "in", "via": "nose", "seconds": 1 }, { "do": "hold", "seconds": 90 }] },
+        {
+          "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "nose" }],
+          "timing": "Breathe normally for 1:00 (mm:ss)."
+        },
+        { "phases": [{ "do": "in", "via": "nose", "seconds": 1 }, { "do": "hold", "seconds": 90 }] },
+        {
+          "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "nose" }],
+          "timing": "Breathe normally for 0:45 (mm:ss)."
+        },
+        { "phases": [{ "do": "in", "via": "nose", "seconds": 1 }, { "do": "hold", "seconds": 90 }] },
+        {
+          "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "nose" }],
+          "timing": "Breathe normally for 0:30 (mm:ss)."
+        },
+        { "phases": [{ "do": "in", "via": "nose", "seconds": 1 }, { "do": "hold", "seconds": 90 }] },
+        {
+          "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "nose" }],
+          "timing": "Breathe normally for 0:15 (mm:ss)."
+        },
+        { "phases": [{ "do": "in", "via": "nose", "seconds": 1 }, { "do": "hold", "seconds": 90 }] }
+      ],
+      "numbersFrom": {
+        "id": "pass-freedivingbase-co2-table",
+        "source": "freedivingbase-tables-2026",
+        "locator": "Section 'CO2 tables: shorter rest, same hold'",
+        "summary": "An illustrative 8-round CO2 table for a diver with a 3:00 max static hold: the hold stays at 1:30 every round while rest drops from 2:00 to 1:45, 1:30, 1:15, 1:00, 0:45, 0:30 and 0:15. Hold time is set at about 50% of a recent max static done safely with a buddy; dry tables can be done alone, pool tables need a trained buddy, and tables should never be done alone in open water."
+      },
+      "session": { "rounds": 8 },
+      "notes": "Illustrative 8-round table for a diver with a 3:00 max static hold (freedivingbase.com): the hold stays at 1:30 every round while rest shrinks from 2:00 down to 0:15. Hold length should be set to about half of a recent, safely supervised max hold, not copied as an absolute number. Dry tables can be done alone; never do them alone in open water."
+    }
+  ]
+}

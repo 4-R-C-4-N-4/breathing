@@ -1,0 +1,39 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-holds"],
+  "names": [{ "text": "Nasal-only breathing for running", "lang": "en" }],
+  "lineages": ["sport"],
+  "guide": {
+    "for": ["performance", "energy"],
+    "summary": "Run an easy session breathing only through your nose, mouth closed the whole time.",
+    "steps": [
+      "Start an easy run or jog, keeping your mouth closed.",
+      "Breathe in and out through your nose only, even if it feels hard at first.",
+      "Slow your pace whenever you feel short of breath, but keep nose breathing.",
+      "Switch back to normal breathing once you finish."
+    ],
+    "minutes": 15,
+    "stages": [
+      {
+        "repeat": 20,
+        "phases": [
+          { "do": "in", "seconds": 2, "via": "nose", "cue": "In through the nose" },
+          { "do": "out", "seconds": 2, "via": "nose", "cue": "Out through the nose" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-nasal-running-protocol",
+        "source": "tspace-nasal-breathing-thesis",
+        "locator": "Abstract and Methods",
+        "summary": "A trained runner completed a 6-week training program in which every running effort -- easy runs, interval workouts and time trials -- was done breathing only through the nose, with no mouth breathing allowed. The first week was markedly slower and produced noticeable breathlessness; by the sixth week nose-breathing pace had become faster than the runner's earlier mouth-breathing pace, breath-hold time had improved by 77%, and a 5 km time trial improved by about 6%."
+      },
+      "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "nose" }],
+      "session": { "minutes": 6 },
+      "notes": "In the source case study, every run for 6 weeks -- easy runs, intervals and time trials -- was done breathing only through the nose, no mouth breathing allowed. Pace was slower and breathless in week one, then recovered and ultimately exceeded the earlier mouth-breathing pace by week six, alongside a 77% longer breath hold and a faster 5 km time. Session length in the guide below is a single easy run, not the full 6-week program; no breathing rate or cadence is given in the source."
+    }
+  ]
+}

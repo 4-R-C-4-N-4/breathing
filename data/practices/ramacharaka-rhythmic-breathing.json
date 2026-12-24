@@ -1,0 +1,42 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["traditional-collector-3"],
+  "names": [{ "text": "Yogi Rhythmic Breathing", "lang": "en" }],
+  "lineages": ["new-thought"],
+  "guide": {
+    "for": ["calm", "focus"],
+    "summary": "Breathe in time with your pulse: six in, three held, six out, three empty.",
+    "steps": [
+      "Find your pulse and count along until you feel the beat.",
+      "Breathe in for six beats and hold for three.",
+      "Breathe out for six beats and wait for three. Match the pace control to your pulse."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 6, "via": "nose" },
+          { "do": "hold", "seconds": 3 },
+          { "do": "out", "seconds": 6, "via": "nose" },
+          { "do": "hold", "seconds": 3 }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "source": "src-ramacharaka-science-of-breath-1905",
+        "locator": "Chapter XIII, \"Vibration and Yogi Rhythmic Breathing\"",
+        "summary": "Ramacharaka (pen name of W. W. Atkinson) times breathing against the practitioner's own pulse rather than the clock. Sitting erect, inhale a Complete Breath over six pulse beats, retain for three beats, exhale slowly through the nostrils over six beats, and pause three beats before the next breath, so that retention and the pause between breaths are each half the length of inhalation or exhalation. He states the exercise can later be extended toward about fifteen pulse units per inhalation/exhalation while keeping the same 2:1 proportion, and that it should close with the Cleansing Breath."
+      },
+      "phases": [
+        { "do": "in", "via": "nose", "count": 6 },
+        { "do": "hold", "count": 3 },
+        { "do": "out", "via": "nose", "count": 6 },
+        { "do": "hold", "count": 3 }
+      ],
+      "notes": "Counted in the practitioner’s own pulse beats, not seconds. Each hold is half as long as the breath in or out. The author later lengthens the breaths to about fifteen beats in the same proportion."
+    }
+  ]
+}

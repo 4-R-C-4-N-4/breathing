@@ -1,0 +1,48 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-eastasia"],
+  "names": [
+    { "text": "Reverse abdominal breathing", "lang": "en" },
+    { "text": "Fan Fu Hu Xi", "lang": "en", "role": "transliteration" },
+    { "text": "Daoist breathing", "lang": "en" }
+  ],
+  "lineages": ["taoist", "qigong"],
+  "guide": {
+    "for": ["energy", "focus"],
+    "summary": "Draw the belly in as you inhale, let it out as you exhale, the Daoist reverse of normal breathing.",
+    "note": "Get comfortable with ordinary belly breathing first.",
+    "steps": [
+      "Stand or sit with hands resting lightly on your lower belly.",
+      "Breathe in through your nose, drawing your belly in and lifting your pelvic floor a little.",
+      "Breathe out through your nose, letting your belly and pelvic floor relax outward.",
+      "If this feels tense, pause and return to normal belly breathing for a while."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 4, "via": "nose", "cue": "Belly draws in" },
+          { "do": "out", "seconds": 4, "via": "nose", "cue": "Belly pushes out" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-yang-reverse-abdominal",
+        "source": "yang-breathing-tai-chi",
+        "locator": "Section \"Reverse Abdominal Breathing (Fan Fu Hu Xi, Ni Fu Hu Xi)\"",
+        "summary": "Standing with hands lightly on the lower dantian and tongue on the palate, the practitioner draws the abdomen in and lifts the huiyin (perineum) on the inhale, then pushes the abdomen out and gently lowers the huiyin on the exhale -- the reverse of normal abdominal breathing. Yang notes it can create tension in the dantian and to return to normal abdominal breathing if so."
+      },
+      "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "nose" }],
+      "omissions": [
+        {
+          "kind": "muscular",
+          "description": "Abdomen draws in and the huiyin (perineum) lifts on the inhale; abdomen pushes out and huiyin gently lowers on the exhale -- the reverse of normal abdominal breathing."
+        }
+      ],
+      "notes": "The source gives no counts or seconds, only the directions of the abdomen and huiyin; practiced for as long as it stays comfortable."
+    }
+  ]
+}

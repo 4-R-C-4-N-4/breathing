@@ -1,6 +1,6 @@
 // Pure session engine: no DOM, clock or audio. Any client can run a guide with this.
 
-/** Lung level (0 empty, 1 full) at both ends of each phase. Neighbouring in or out phases share the change. */
+/** Lung level (0 empty, 1 full) at both ends of each phase. Neighbouring in or out phases share the change, also with a hold between them in the same stage. */
 function withLevels(phases, startLevel) {
   let level = startLevel;
   return phases.map((p, i) => {
@@ -8,7 +8,11 @@ function withLevels(phases, startLevel) {
     if (p.do === 'in' || p.do === 'out') {
       const target = p.do === 'in' ? 1 : 0;
       let left = 0, own = p.seconds;
-      for (let j = i; phases[j]?.do === p.do; j += 1) left += phases[j].seconds;
+      for (let j = i, held = false; phases[j] && !(held && phases[j].stage !== p.stage); j += 1) {
+        if (phases[j].do === p.do) left += phases[j].seconds;
+        else if (phases[j].do === 'hold') held = true;
+        else break;
+      }
       to = level + (target - level) * (own / left);
     }
     if (p.do === 'rest') to = 0.35;
@@ -20,8 +24,8 @@ function withLevels(phases, startLevel) {
 
 /** One full pass through every stage. */
 export function expandCycle(guide) {
-  return guide.stages.flatMap((stage) => Array.from({ length: stage.repeat ?? 1 }, (_, n) =>
-    stage.phases.map((p, i) => ({ ...p, ...(stage.repeat > 1 && { breath: n + 1, of: stage.repeat }), start: i === 0 }))).flat());
+  return guide.stages.flatMap((stage, s) => Array.from({ length: stage.repeat ?? 1 }, (_, n) =>
+    stage.phases.map((p, i) => ({ ...p, stage: s, ...(stage.repeat > 1 && { breath: n + 1, of: stage.repeat }), start: i === 0 }))).flat());
 }
 
 /**

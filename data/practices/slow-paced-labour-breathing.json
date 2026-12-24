@@ -1,0 +1,32 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-gaps"],
+  "names": [{ "text": "Slow paced breathing for first-stage labour", "lang": "en" }],
+  "lineages": ["childbirth", "midwifery"],
+  "guide": {
+    "for": ["pregnancy", "calm"],
+    "summary": "Slow, steady breathing to stay calm through an early labour contraction.",
+    "steps": [
+      "As a contraction starts, breathe in gently through your nose.",
+      "Let your tummy expand as you breathe in.",
+      "Breathe out slowly through your mouth, longer than the in-breath.",
+      "Repeat until the contraction passes."
+    ],
+    "minutes": 5,
+    "stages": [
+      { "phases": [{ "do": "in", "seconds": 3, "via": "nose" }, { "do": "out", "seconds": 6, "via": "mouth" }] }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-rotunda-slow-paced",
+        "source": "src-rotunda-labour-breathing",
+        "locator": "Directions, points 1-4",
+        "summary": "At the start of a first-stage contraction, breathe in through the nose into the tummy, letting it expand, then breathe out through the mouth and let the tummy soften. The breath out should be made longer than the breath in, for example in for 3 seconds and out for 6 seconds."
+      },
+      "phases": [{ "do": "in", "via": "nose", "count": 3 }, { "do": "out", "via": "mouth", "count": 6 }],
+      "notes": "Used through a first-stage contraction; the leaflet gives the breath-in/breath-out seconds as an example, not a fixed count."
+    }
+  ]
+}

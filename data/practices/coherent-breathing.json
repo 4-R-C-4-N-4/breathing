@@ -1,0 +1,52 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["clinical-collector"],
+  "names": [{ "text": "Coherent breathing", "lang": "en" }],
+  "settings": ["clinical"],
+  "guide": {
+    "for": ["calm", "heart", "focus"],
+    "summary": "Slow, even breaths at about five and a half a minute.",
+    "steps": [
+      "Sit or lie comfortably.",
+      "Breathe in and out through your nose for the same length.",
+      "Keep it smooth, with no pause at either end."
+    ],
+    "minutes": 10,
+    "stages": [
+      { "phases": [{ "do": "in", "seconds": 5.5, "via": "nose" }, { "do": "out", "seconds": 5.5, "via": "nose" }] }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "source": "fincham-2023",
+        "locator": "Methods · Intervention and Abstract",
+        "summary": "The study used audio to pace equal inward and outward breaths through the nose. The comparison group followed a faster rhythm with the same proportions."
+      },
+      "phases": [{ "do": "in", "via": "nose", "count": 1 }, { "do": "out", "via": "nose", "count": 1 }],
+      "notes": "The paced portion followed a preparation. Each phase lasted about 5.5 seconds, not an exact fixed deadline. Sessions lasted about ten minutes daily for four weeks. Only the equal proportion is encoded.",
+      "findings": [
+        {
+          "passage": {
+            "id": "pass-stress",
+            "source": "fincham-2023",
+            "locator": "Abstract; Results · Primary outcome: stress, Table 2",
+            "summary": "Stress scores improved over time across the groups. The difference in change between them was not statistically significant."
+          },
+          "population": "Adults randomized online via Prolific",
+          "sampleSize": 400,
+          "comparator": "Paced breathing at 12 breaths per minute",
+          "timepoint": "Four weeks (T2)",
+          "limitations": "The count is randomized participants, not completers. Self-report; a null result does not prove equivalence.",
+          "outcomes": [
+            {
+              "id": "stress-four-weeks",
+              "outcome": "Self-reported stress",
+              "result": "No clear advantage over the comparison group (group × time p = 0.765)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

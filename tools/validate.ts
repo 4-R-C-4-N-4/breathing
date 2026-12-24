@@ -1,14 +1,17 @@
 import { getBundleValidator } from './lib/schema.js';
 import { checkGraph } from './lib/graph.js';
 import { prescriptionRefs } from './lib/refs.js';
+import { explain, nearest } from './lib/explain.js';
+import { load, matchesRevision } from './lib/load.js';
+import type { Loaded } from './lib/load.js';
 import type { Bundle, ValidationIssue, AuthoredRecord, Review } from './lib/types.js';
 import { ValidationFailure, RECORD_KINDS } from './lib/types.js';
-import { readFileSync, readdirSync, existsSync } from 'node:fs';
-import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 export { ValidationFailure } from './lib/types.js';
+export { readAuthoredRecords, revisionOf } from './lib/load.js';
 export type { Bundle, AuthoredRecord, Review } from './lib/types.js';
 
 /**
@@ -21,12 +24,11 @@ export function validateBundle(bundle: unknown): asserts bundle is Bundle {
   const issues: ValidationIssue[] = [];
   const check = getBundleValidator();
   if (!check(bundle)) {
-    for (const err of (check.errors as Array<{ instancePath: string; message?: string }>) ?? []) {
-      issues.push({
-        file: 'bundle',
-        field: err.instancePath || '(root)',
-        reason: err.message ?? 'schema violation',
-      });
+    for (const { field, reason } of explain(check.errors)) {
+      // Name the record, not its position in the bundle.
+      const [, kind, index, rest] = /^(\w+)\[(\d+)\]\.?(.*)$/.exec(field) ?? [];
+      const id = kind && (bundle as any)?.[kind]?.[index]?.id;
+      issues.push(id ? { file: `${kind}/${id}`, field: rest || '(root)', reason } : { file: 'bundle', field, reason });
     }
   } else {
     issues.push(...checkGraph(bundle as Bundle));
@@ -34,30 +36,9 @@ export function validateBundle(bundle: unknown): asserts bundle is Bundle {
   if (issues.length > 0) throw new ValidationFailure(issues);
 }
 
-export function revisionOf(record: Record<string, unknown>): string {
-  return createHash('sha256').update(JSON.stringify(record), 'utf8').digest('hex');
-}
-
-/** Reads every `data/<kind>/<id>.json` authoring file into a flat list. */
-export function readAuthoredRecords(dataDir: string): AuthoredRecord[] {
-  const out: AuthoredRecord[] = [];
-  for (const kind of RECORD_KINDS) {
-    const dir = path.join(dataDir, kind);
-    if (!existsSync(dir)) continue;
-    for (const entry of readdirSync(dir).sort()) {
-      if (!entry.endsWith('.json')) continue;
-      const filePath = path.join(dir, entry);
-      const parsed = JSON.parse(readFileSync(filePath, 'utf8'));
-      const id = entry.slice(0, -'.json'.length);
-      out.push({ kind, id, filePath, record: parsed.record, review: parsed.review });
-    }
-  }
-  return out;
-}
-
 const FIXTURES_PATH = path.resolve(
   path.dirname(fileURLToPath(import.meta.url)),
-  '../fixtures/0.2/example.json'
+  '../fixtures/0.3/example.json'
 );
 
 /** IDs reserved by the frozen fixture; authored records must never reuse them. */
@@ -118,12 +99,12 @@ export function checkAuthoredRecords(records: AuthoredRecord[]): ValidationIssue
           reason: 'a collector cannot review their own extraction',
         });
       }
-      const expected = revisionOf(r.record);
-      if (review.revision !== expected) {
+      if (!matchesRevision(r.record, review.revision)) {
         issues.push({
           file,
-          field: 'review.revision',
-          reason: `revision '${review.revision}' does not match sha256 of the current record ('${expected}'); re-review after edits`,
+          field: r.at ?? 'review.revision',
+          reason: `changed since ${review.reviewer} reviewed it, so that review no longer counts. Another reader can check it and run: npm run review -- ${r.practice ?? r.id} --as <name>`,
+          awaitingReview: true,
         });
       }
     } else {
@@ -163,6 +144,7 @@ export function checkAuthoredRecords(records: AuthoredRecord[]): ValidationIssue
         file: path.relative(process.cwd(), r.filePath),
         field: 'review',
         reason: `reviewed record depends on draft record '${draftDep}'`,
+        awaitingReview: true,
       });
     }
   }
@@ -173,7 +155,7 @@ export function checkAuthoredRecords(records: AuthoredRecord[]): ValidationIssue
 /** Builds a catalog-mode bundle (all authored records) for whole-dataset checks. */
 export function toCatalogBundle(records: AuthoredRecord[], edition = 'dev'): Bundle {
   const bundle: Bundle = {
-    formatVersion: '0.2',
+    formatVersion: '0.3',
     edition,
     mode: 'catalog',
     sources: [],
@@ -187,27 +169,87 @@ export function toCatalogBundle(records: AuthoredRecord[], edition = 'dev'): Bun
   return bundle;
 }
 
-function main() {
-  const dataDir = path.resolve(
-    path.dirname(fileURLToPath(import.meta.url)),
-    '../data'
-  );
-  const records = readAuthoredRecords(dataDir);
-  const issues = checkAuthoredRecords(records);
-  const bundle = toCatalogBundle(records);
-  try {
-    validateBundle(bundle);
-  } catch (e) {
-    if (e instanceof ValidationFailure) issues.push(...e.issues);
-    else throw e;
+/** Points an issue about a record at the file and place where it was written. */
+function locate(issue: ValidationIssue, records: AuthoredRecord[]): ValidationIssue {
+  const [kind, id] = issue.file.split('/');
+  const r = records.find((x) => x.kind === kind && x.id === id);
+  if (!r) return issue;
+  return { ...issue, file: path.relative(process.cwd(), r.filePath), field: [r.at, issue.field].filter(Boolean).join(' · ') };
+}
+
+/** Everything wrong with data/, in the author's terms. Empty means it can be exported. */
+export function checkData({ records, issues }: Loaded): ValidationIssue[] {
+  const all = [...issues, ...checkAuthoredRecords(records)];
+  const dois = new Map<string, string>();
+  for (const { record, kind, id, filePath } of records) {
+    if (kind !== 'sources' || !record.doi) continue;
+    const doi = String(record.doi).toLowerCase();
+    if (dois.has(doi)) all.push({ file: path.relative(process.cwd(), filePath), field: 'doi', reason: `"${dois.get(doi)}" is already this paper. Cite that one.` });
+    else dois.set(doi, id);
   }
+  try {
+    validateBundle(toCatalogBundle(records));
+  } catch (e) {
+    if (!(e instanceof ValidationFailure)) throw e;
+    // A practice that could not be read leaves dangling links behind. Report the cause, not the echo.
+    all.push(...e.issues.filter((i) => !issues.length || !/^no such/.test(i.reason)).map((i) => locate(i, records)));
+  }
+  return all;
+}
+
+/** Hints that never block: words nobody has used before, and names that may already be here. */
+export function hints({ practices, records }: Loaded, vocabulary: Record<string, Record<string, string>>): string[] {
+  const out: string[] = [];
+  const unknown = (file: string, list: string, word: string) => {
+    if (vocabulary[list][word]) return;
+    const close = nearest(word, Object.keys(vocabulary[list]));
+    out.push(`${file}: "${word}" is new in ${list}.${close ? ` Did you mean "${close}"?` : ''} If you mean it, add a line for it to data/vocabulary.json.`);
+  };
+  for (const p of practices) {
+    for (const l of p.data.lineages ?? []) unknown(p.file, 'lineages', l);
+    for (const s of p.data.settings ?? []) unknown(p.file, 'settings', s);
+    for (const v of p.data.versions ?? []) for (const o of v.omissions ?? []) unknown(p.file, 'omissions', o.kind);
+  }
+  for (const r of records) if (r.kind === 'sources') unknown(path.relative(process.cwd(), r.filePath), 'sourceKinds', String(r.record.kind));
+
+  const address = (r: AuthoredRecord) => String(r.record.url).replace(/\/+$/, '').toLowerCase();
+  const sources = records.filter((r) => r.kind === 'sources');
+  for (const r of sources.filter((x) => x.review?.status === 'draft')) {
+    const twin = sources.find((o) => o !== r && address(o) === address(r));
+    if (twin) out.push(`${path.relative(process.cwd(), r.filePath)}: "${twin.id}" has the same address. If it is the same source, cite that one.`);
+  }
+
+  const fold = (t: string) => t.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/\s+/g, ' ').trim();
+  const waiting = new Set(waitingForReview(records));
+  for (const p of practices.filter((x) => waiting.has(x.slug))) {
+    for (const n of p.data.names) {
+      const twin = practices.find((o) => o !== p && o.data.names.some((m: { text: string }) => fold(m.text) === fold(n.text)));
+      if (twin) out.push(`${p.file}: "${n.text}" is also a name in ${twin.file}. If it is the same practice from another source, add a version there instead.`);
+    }
+  }
+  return out;
+}
+
+/** Practices with something a second reader has not approved yet. */
+export const waitingForReview = (records: AuthoredRecord[]) =>
+  [...new Set(records.filter((r) => r.practice && r.review.status === 'draft').map((r) => r.practice!))];
+
+export const DATA_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../data');
+
+function main() {
+  const loaded = load(DATA_DIR);
+  const issues = checkData(loaded);
+  const vocabulary = JSON.parse(readFileSync(path.join(DATA_DIR, 'vocabulary.json'), 'utf8'));
+  for (const i of issues) console.error(`${i.file} [${i.field}]: ${i.reason}`);
+  for (const h of hints(loaded, vocabulary)) console.log(`note: ${h}`);
   if (issues.length > 0) {
-    for (const i of issues) console.error(`${i.file} [${i.field}]: ${i.reason}`);
     console.error(`\n${issues.length} issue(s) found.`);
     process.exitCode = 1;
-  } else {
-    console.log(`OK: ${records.length} authored record(s), no issues.`);
+    return;
   }
+  const waiting = waitingForReview(loaded.records);
+  console.log(`OK: ${loaded.practices.length} practices, ${loaded.records.length} records, no issues.`);
+  for (const slug of waiting) console.log(`Waiting for a second reader, not published yet: ${slug} (npm run review -- ${slug})`);
 }
 
 const isMain = process.argv[1] && import.meta.url === `file://${process.argv[1]}`;

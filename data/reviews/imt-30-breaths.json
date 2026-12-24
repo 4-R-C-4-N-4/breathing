@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-gaps",
+      "reviewer": "editorial-ai-practice-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-imt-30-breaths-instructions": "e5c8582f7eac836c901e28d2f67f9a9c9a0f5534ac64a4d189eca0ade367155b",
+        "rx-imt-30-breaths": "727326c5a2f83509f70c16c3b5d66f79b9c9c199410c496a7741a2f79b6d36ff",
+        "tech-imt-30-breaths": "0d9eaad1984af6e9d5d620e45ec1bbe531b789730762228fb8f6c7fa04644671"
+      }
+    }
+  ]
+}

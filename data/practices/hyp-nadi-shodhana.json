@@ -1,0 +1,67 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["traditional-collector"],
+  "names": [
+    {
+      "text": "Alternate nostril breathing",
+      "lang": "en",
+      "editorialReason": "Descriptive English index heading for the alternating sides in II.7–9."
+    },
+    {
+      "text": "Nāḍī Śodhana",
+      "lang": "sa-Latn",
+      "editorialReason": "Editorial search label for the purification described in II.10, not a quotation of the heading."
+    }
+  ],
+  "lineages": ["hatha-yoga"],
+  "guide": {
+    "for": ["calm", "meditation"],
+    "summary": "Alternate-nostril breathing with a hold between sides.",
+    "steps": [
+      "Use your thumb to close the right nostril and your ring finger to close the left.",
+      "In through the left, hold, out through the right.",
+      "In through the right, hold, out through the left. That is one round."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 4, "via": "left nostril" },
+          { "do": "hold", "seconds": 4 },
+          { "do": "out", "seconds": 8, "via": "right nostril" },
+          { "do": "in", "seconds": 4, "via": "right nostril" },
+          { "do": "hold", "seconds": 4 },
+          { "do": "out", "seconds": 8, "via": "left nostril" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "key": "basic",
+      "passage": {
+        "id": "pass-hyp-ii-7-10",
+        "source": "src-hyp-sinh-1915",
+        "locator": "Hatha Yoga Pradipika II.7–11",
+        "summary": "A left-sided intake precedes retention and release on the right. The next intake is on the right, reversing the sequence. The author frames this as purification.",
+        "guruLinks": [
+          {
+            "url": "https://guru-ai.org/read/hinduism/yoga-sutras-book-02/049",
+            "label": "Yoga Sutras II.49, Charles Johnston",
+            "relationship": "related"
+          }
+        ]
+      },
+      "phases": [
+        { "do": "in", "via": "left nostril" },
+        { "do": "hold" },
+        { "do": "out", "via": "right nostril" },
+        { "do": "in", "via": "right nostril" },
+        { "do": "hold" },
+        { "do": "out", "via": "left nostril" }
+      ],
+      "timing": "Hold 'according to one's ability' (yathā-śakti); no numeric ratio is stated in the root verses for hold duration.",
+      "notes": "Verse 11 discusses a progressive schedule, not fixed phase lengths. This diagram describes the paired sequence only."
+    }
+  ]
+}

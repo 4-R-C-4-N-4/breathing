@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-holds",
+      "reviewer": "editorial-ai-practice-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-appoggio-lamperti": "66612798465dcb9495c0c34b3b57ea9fa0692cfa0f41823be0a5f814afe1f846",
+        "rx-appoggio-breath-support": "eeca12ef1d2e5682a841f77681a4d5f9fdb06657aecc42f67d6c8d6847a40019",
+        "tech-appoggio-breath-support": "0230c4d05b2149801d961e27cec8cf37b8406660ea9e89acf644bdfabe17fca4"
+      }
+    }
+  ]
+}

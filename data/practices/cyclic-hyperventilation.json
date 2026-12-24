@@ -1,0 +1,67 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["clinical-collector", "findings-editor"],
+  "names": [{ "text": "Cyclic hyperventilation with retention", "lang": "en" }],
+  "settings": ["clinical"],
+  "guide": {
+    "for": ["energy"],
+    "summary": "Thirty big breaths, then a hold with empty lungs. Three rounds.",
+    "steps": [
+      "Sit or lie down somewhere safe. Never do this in water or while driving.",
+      "Take 30 deep breaths: full in, relaxed out.",
+      "Empty your lungs and hold for 15 seconds, then start the next round."
+    ],
+    "rounds": 3,
+    "stages": [
+      {
+        "repeat": 30,
+        "phases": [
+          { "do": "in", "seconds": 1.6, "via": "nose", "cue": "Deep in" },
+          { "do": "out", "seconds": 1.4, "via": "mouth", "cue": "Let go" }
+        ]
+      },
+      {
+        "repeat": 1,
+        "phases": [
+          { "do": "out", "seconds": 4, "via": "mouth", "cue": "Empty your lungs" },
+          { "do": "hold", "seconds": 15, "cue": "Hold empty" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "source": "balban-2023",
+        "locator": "STAR Methods · Description of breathing protocols · D, rounds 1–3",
+        "summary": "The trial distinguished repeated deep breaths with passive exhalation from a pause after the last complete exhalation of each round."
+      },
+      "stages": [
+        { "repeat": 30, "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "mouth" }] },
+        {
+          "phases": [{ "do": "out", "via": "mouth" }, { "do": "hold" }],
+          "timing": "One full exhale of unstated length, then 15 seconds with the lungs empty."
+        }
+      ],
+      "session": { "minutes": 5, "rounds": 3 },
+      "notes": "Three rounds within a five-minute timer. Each round is 30 deep breaths with a passive exhale, then one exhale that empties the lungs and a 15-second hold. Breathing in through the nose was preferred, with the mouth allowed. No pace is given for the 30 breaths. This describes a study; it is not a practice guide.",
+      "findings": [
+        {
+          "passage": "pass-balban-sighing-affect",
+          "population": "Adults recruited remotely during COVID-19, randomized (cyclic hyperventilation with retention n=33, mindfulness meditation n=24)",
+          "sampleSize": 57,
+          "comparator": "Mindfulness meditation (equivalent daily duration)",
+          "timepoint": "Across 28 days of daily practice",
+          "limitations": "Small per-arm sample limits power to detect an arm-specific difference; a non-significant result is not evidence of equivalence.",
+          "outcomes": [
+            {
+              "id": "find-hyperventilation-positive-affect-ns",
+              "outcome": "Daily positive affect (PANAS)",
+              "result": "Cyclic hyperventilation with retention had a numerically higher daily increase in positive affect than mindfulness meditation, but the mixed-effects comparison was not statistically significant."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

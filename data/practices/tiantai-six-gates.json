@@ -1,0 +1,36 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-eastasia"],
+  "names": [
+    { "text": "Six gates to the sublime", "lang": "en" },
+    { "text": "Liu Miao Fa Men", "lang": "en", "role": "transliteration" }
+  ],
+  "lineages": ["chinese-buddhist", "taoist"],
+  "guide": {
+    "for": ["meditation", "focus"],
+    "summary": "Count ten breaths, then simply follow them, the first two of Zhiyi's six gates.",
+    "steps": [
+      "Sit comfortably and let the breath settle into an easy rhythm.",
+      "Silently count each full breath from one up to ten, then start again at one.",
+      "When counting feels unnecessary, drop it and just follow the breath coming and going.",
+      "If the mind wanders, come back to counting for a while."
+    ],
+    "minutes": 10,
+    "natural": true,
+    "count": 10,
+    "stages": [{ "phases": [{ "do": "in", "seconds": 4 }, { "do": "out", "seconds": 4 }] }]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-zhiyi-six-gates-sequence",
+        "source": "zhiyi-six-dharma-gates",
+        "locator": "Opening section on the six gates and the counting gate",
+        "summary": "Zhiyi names six sequential gates to settle the mind on the breath: counting the breath from one to ten without losing focus, following the breath's coming and going, stabilizing (stilling) the mind, contemplating the aggregates and sense realms, turning the contemplation back onto the contemplating mind itself, and purification, resting in the mind's fundamental purity. Each gate is practiced until it starts to feel coarse, at which point the practitioner lets it go and takes up the next."
+      },
+      "unmappedReason": "Zhiyi describes successive objects of attention on the breath, not an instructed inhale/exhale sequence with route or sound; the source states no mechanics to map.",
+      "session": { "breaths": 10 },
+      "notes": "The text orders six named stages of attention (counting, following, stabilizing, contemplating, turning, purifying) but gives no airway, sound or duration for any breath, so no pattern is mapped. Counting itself runs from one to ten breaths before restarting."
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "patterns": [
+    {
+      "id": "pat-four",
+      "phases": [
+        {
+          "action": "inhale",
+          "route": "unspecified",
+          "sound": "unspecified"
+        },
+        {
+          "action": "hold-after-inhale",
+          "route": "unspecified",
+          "sound": "unspecified"
+        },
+        {
+          "action": "exhale",
+          "route": "unspecified",
+          "sound": "unspecified"
+        },
+        {
+          "action": "hold-after-exhale",
+          "route": "unspecified",
+          "sound": "unspecified"
+        }
+      ]
+    },
+    {
+      "id": "pat-flow",
+      "phases": [
+        {
+          "action": "inhale",
+          "route": "unspecified",
+          "sound": "unspecified"
+        },
+        {
+          "action": "exhale",
+          "route": "unspecified",
+          "sound": "unspecified"
+        }
+      ]
+    },
+    {
+      "id": "pat-sample-hold",
+      "phases": [
+        {
+          "action": "hold-after-exhale",
+          "route": "unspecified",
+          "sound": "unspecified"
+        }
+      ]
+    },
+    {
+      "id": "pat-pause",
+      "phases": [
+        {
+          "action": "inhale",
+          "route": "nose",
+          "sound": "unspecified"
+        },
+        {
+          "action": "exhale",
+          "route": "mouth",
+          "sound": "audible"
+        },
+        {
+          "action": "rest",
+          "route": "unspecified",
+          "sound": "unspecified"
+        }
+      ]
+    }
+  ],
+  "techniques": [
+    {
+      "id": "tech-box",
+      "names": [
+        {
+          "text": "Box breathing",
+          "lang": "en",
+          "role": "preferred",
+          "passageId": "pass-a"
+        },
+        {
+          "role": "alias",
+          "text": "Prāṇa demo",
+          "lang": "en",
+          "editorialReason": "Fixture"
+        },
+        {
+          "role": "alias",
+          "text": "Variant C",
+          "lang": "en",
+          "editorialReason": "Fixture",
+          "prescriptionId": "rx-c"
+        }
+      ],
+      "lineages": [],
+      "settings": [
+        "clinical"
+      ]
+    },
+    {
+      "id": "tech-fourfold",
+      "names": [
+        {
+          "text": "Fourfold Breath",
+          "lang": "en",
+          "role": "preferred",
+          "passageId": "pass-b"
+        },
+        {
+          "role": "alias",
+          "text": "Prāṇa demo",
+          "lang": "en",
+          "editorialReason": "Fixture"
+        }
+      ],
+      "lineages": [
+        "western-occult"
+      ],
+      "settings": []
+    },
+    {
+      "id": "tech-rounds",
+      "names": [
+        {
+          "text": "Rounds demo",
+          "lang": "en",
+          "role": "preferred",
+          "passageId": "pass-a"
+        }
+      ],
+      "lineages": [],
+      "settings": [
+        "clinical"
+      ]
+    },
+    {
+      "id": "tech-watch",
+      "names": [
+        {
+          "text": "Watching demo",
+          "lang": "en",
+          "role": "preferred",
+          "passageId": "pass-b"
+        }
+      ],
+      "lineages": [
+        "zen-buddhist"
+      ],
+      "settings": []
+    },
+    {
+      "id": "tech-blank",
+      "names": [
+        {
+          "text": "Blank demo",
+          "lang": "en",
+          "role": "preferred",
+          "passageId": "pass-b"
+        }
+      ],
+      "lineages": [
+        "taoist"
+      ],
+      "settings": []
+    }
+  ],
+  "prescriptions": [
+    {
+      "id": "rx-a",
+      "techniqueId": "tech-box",
+      "patternId": "pat-four",
+      "passageId": "pass-a",
+      "timing": {
+        "kind": "variable",
+        "rule": "Equal sides, personal pace.",
+        "passageId": "pass-a",
+        "ratio": {
+          "values": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "passageIds": [
+            "pass-a",
+            "pass-a",
+            "pass-a",
+            "pass-a"
+          ]
+        }
+      },
+      "session": {
+        "duration": null,
+        "repetitions": null
+      },
+      "notes": "Synthetic A"
+    },
+    {
+      "id": "rx-b",
+      "techniqueId": "tech-fourfold",
+      "patternId": "pat-four",
+      "passageId": "pass-b",
+      "timing": {
+        "kind": "ratio",
+        "values": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "passageIds": [
+          "pass-b",
+          "pass-b",
+          "pass-b",
+          "pass-b"
+        ]
+      },
+      "session": {
+        "duration": null,
+        "repetitions": null
+      },
+      "notes": "Synthetic B"
+    },
+    {
+      "id": "rx-c",
+      "techniqueId": "tech-box",
+      "patternId": "pat-four",
+      "passageId": "pass-a",
+      "timing": {
+        "kind": "unspecified"
+      },
+      "session": {
+        "duration": null,
+        "repetitions": null
+      },
+      "notes": "Synthetic A"
+    },
+    {
+      "id": "rx-rounds",
+      "techniqueId": "tech-rounds",
+      "patternId": null,
+      "passageId": "pass-a",
+      "timing": {
+        "kind": "unspecified"
+      },
+      "stages": [
+        {
+          "patternId": "pat-flow",
+          "timing": {
+            "kind": "unspecified"
+          },
+          "repetitions": {
+            "value": 30,
+            "unit": "breath",
+            "passageId": "pass-a"
+          },
+          "phaseDetails": [
+            null,
+            "Let go without pushing."
+          ]
+        },
+        {
+          "patternId": "pat-sample-hold",
+          "timing": {
+            "kind": "fixed-ms",
+            "values": [
+              15000
+            ],
+            "passageIds": [
+              "pass-a"
+            ]
+          },
+          "repetitions": null
+        }
+      ],
+      "omissions": [
+        {
+          "kind": "movement",
+          "description": "Synthetic arm movement.",
+          "passageId": "pass-a"
+        }
+      ],
+      "session": {
+        "duration": null,
+        "repetitions": {
+          "value": 3,
+          "unit": "round",
+          "passageId": "pass-a"
+        },
+        "schedule": {
+          "text": "Once a day before eating.",
+          "passageId": "pass-a"
+        }
+      },
+      "notes": "Synthetic staged version"
+    },
+    {
+      "id": "rx-watch",
+      "techniqueId": "tech-watch",
+      "patternId": "pat-flow",
+      "passageId": "pass-b",
+      "timing": {
+        "kind": "unspecified"
+      },
+      "regulation": "observed",
+      "session": {
+        "duration": null,
+        "repetitions": null
+      },
+      "notes": "Synthetic observed breath"
+    },
+    {
+      "id": "rx-blank",
+      "techniqueId": "tech-blank",
+      "patternId": null,
+      "unmappedReason": "Synthetic: sequence not stated.",
+      "passageId": "pass-b",
+      "timing": {
+        "kind": "unspecified"
+      },
+      "session": {
+        "duration": null,
+        "repetitions": null
+      },
+      "notes": "Synthetic"
+    },
+    {
+      "id": "rx-steps",
+      "techniqueId": "tech-rounds",
+      "patternId": "pat-pause",
+      "passageId": "pass-b",
+      "timing": {
+        "kind": "by-phase",
+        "phases": [
+          {
+            "unit": "count",
+            "value": 4,
+            "max": 6
+          },
+          {
+            "text": "until empty"
+          },
+          {
+            "unit": "ms",
+            "value": 2000,
+            "about": true
+          }
+        ],
+        "countedIn": "steps",
+        "passageId": "pass-b"
+      },
+      "phaseDetails": [
+        null,
+        "In short puffs.",
+        null
+      ],
+      "session": {
+        "duration": {
+          "value": 2,
+          "max": 3,
+          "about": true,
+          "unit": "minute",
+          "passageId": "pass-b"
+        },
+        "repetitions": {
+          "value": 3,
+          "max": 4,
+          "unit": "set",
+          "passageId": "pass-b"
+        }
+      }
+    }
+  ],
+  "formatVersion": "0.3",
+  "mode": "fixture",
+  "edition": "synthetic",
+  "findings": [],
+  "sources": [
+    {
+      "id": "src-a",
+      "kind": "text",
+      "title": "Example a",
+      "creators": [
+        "Test author"
+      ],
+      "edition": "Synthetic",
+      "language": "en",
+      "url": "https://example.org/a",
+      "rights": "Test only",
+      "accessed": "2026-12-23"
+    },
+    {
+      "id": "src-b",
+      "kind": "text",
+      "title": "Example b",
+      "creators": [
+        "Test author"
+      ],
+      "edition": "Synthetic",
+      "language": "en",
+      "url": "https://example.org/b",
+      "rights": "Test only",
+      "accessed": "2026-12-23"
+    }
+  ],
+  "passages": [
+    {
+      "id": "pass-a",
+      "sourceId": "src-a",
+      "locator": "Example §a",
+      "summary": "Synthetic test only."
+    },
+    {
+      "id": "pass-b",
+      "sourceId": "src-b",
+      "locator": "Example §b",
+      "summary": "Synthetic test only."
+    }
+  ]
+}

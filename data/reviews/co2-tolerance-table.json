@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-holds",
+      "reviewer": "editorial-ai-practice-1",
+      "date": "2026-12-23",
+      "records": {
+        "pass-freedivingbase-co2-table": "1bfa9fffa78b8ae1b2946ec73caf2c7a5b0445d1df67d0e0017ebb9034915426",
+        "rx-co2-tolerance-table": "21a7ac00406dfd8851d2751c8276b966e93d06eeb32fab9510eac1f553b320fc",
+        "tech-co2-tolerance-table": "e6b40cb81e71d47bda20a69543895ef1b40b4a755f8fd6513906dde6524a773e"
+      }
+    }
+  ]
+}

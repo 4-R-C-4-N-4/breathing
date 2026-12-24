@@ -1,0 +1,45 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-holds"],
+  "names": [{ "text": "BOLT score (control pause)", "lang": "en" }],
+  "lineages": ["freediving"],
+  "guide": {
+    "for": ["breath-hold"],
+    "summary": "Measure your BOLT score: how long until the first real urge to breathe.",
+    "steps": [
+      "Breathe normally in and out through your nose.",
+      "After a normal out-breath, pinch your nose shut.",
+      "Count the seconds until you feel the first clear urge to breathe in.",
+      "Let go and breathe normally again; note your score."
+    ],
+    "rounds": 1,
+    "stages": [
+      {
+        "repeat": 3,
+        "phases": [
+          { "do": "in", "seconds": 3, "via": "nose", "cue": "Normal breath" },
+          { "do": "out", "seconds": 3, "via": "nose", "cue": "Normal breath" }
+        ]
+      },
+      {
+        "phases": [
+          { "do": "hold", "seconds": 25, "open": true, "cue": "Pinch your nose" },
+          { "do": "rest", "seconds": 20, "cue": "Breathe normally" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-bolt-score",
+        "source": "oxygen-advantage-bolt",
+        "locator": "Instruction section",
+        "summary": "To measure the BOLT (Body Oxygen Level Test) score, take a normal, silent breath in through the nose, then allow a normal, silent breath out through the nose, then pinch the nose closed with the fingers and count the seconds until the first distinct desire to breathe in. Best measured just after waking. A score of 10s is poor, 20s suboptimal, 30s good, and 40+ seconds excellent; many athletes reach about 40 seconds with training."
+      },
+      "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "nose" }, { "do": "hold" }],
+      "session": { "rounds": 1 },
+      "notes": "This is a measurement, not a training session: a normal (not maximal) nose breath in, a normal breath out, then pinch the nose and time the seconds to the first clear urge to breathe. Best measured right after waking. 10s is poor, 20s suboptimal, 30s good, 40+ excellent."
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "$schema": "../practice.schema.json",
+  "collectors": ["clinical-collector", "findings-editor", "clinical-collector-2"],
+  "names": [{ "text": "Box breathing", "lang": "en" }],
+  "settings": ["clinical"],
+  "essence": [
+    {
+      "beats": [
+        [{ "do": "in", "count": 1 }],
+        [{ "do": "hold", "count": 1 }],
+        [{ "do": "out", "count": 1 }],
+        [{ "do": "hold", "count": 1 }]
+      ]
+    }
+  ],
+  "guide": {
+    "for": ["focus", "calm"],
+    "summary": "Four equal sides: in, hold, out, hold. Steady and easy to remember.",
+    "minutes": 5,
+    "stages": [
+      {
+        "throughout": [{ "do": "sit" }],
+        "beats": [
+          [{ "do": "in", "via": "nose", "seconds": 4 }],
+          [{ "do": "hold", "seconds": 4 }],
+          [{ "do": "out", "via": "nose", "seconds": 4 }],
+          [{ "do": "hold", "seconds": 4 }]
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "source": "balban-2023",
+        "locator": "STAR Methods · Description of breathing protocols · C, steps 1–5 and following instructions",
+        "summary": "The four sides represent an intake, a pause, an outward breath and a second pause. Each side was assigned the same length.",
+        "guruLinks": [
+          {
+            "url": "https://guru-ai.org/read/hinduism/yoga-sutras-book-02/050",
+            "label": "Yoga Sūtras II.50 · Charles Johnston on time and number (a parallel, not a source for this study)",
+            "relationship": "related"
+          }
+        ]
+      },
+      "stages": [
+        {
+          "throughout": [{ "do": "sit" }],
+          "beats": [
+            [{ "do": "in", "via": ["nose", "mouth"], "seconds": [3, 10] }],
+            [{ "do": "hold", "seconds": [3, 10] }],
+            [{ "do": "out", "via": ["nose", "mouth"], "seconds": [3, 10] }],
+            [{ "do": "hold", "seconds": [3, 10] }]
+          ]
+        }
+      ],
+      "session": { "minutes": 5 },
+      "notes": "All four sides are the same length. It is set by how long one slow breath out lasts: 3 to 4 seconds a side under 20, 5 to 6 from 25 to 45, and 8 to 10 from 50. Shorten it if it strains.",
+      "findings": [
+        {
+          "passage": "pass-balban-sighing-affect",
+          "population": "Adults recruited remotely during COVID-19, randomized (box breathing n=21, mindfulness meditation n=24)",
+          "sampleSize": 45,
+          "comparator": "Mindfulness meditation (equivalent daily duration)",
+          "timepoint": "Across 28 days of daily practice",
+          "limitations": "Small per-arm sample limits power to detect an arm-specific difference; a non-significant result is not evidence of equivalence.",
+          "outcomes": [
+            {
+              "id": "find-box-positive-affect-ns",
+              "outcome": "Daily positive affect (PANAS)",
+              "result": "Box breathing had a numerically higher daily increase in positive affect than mindfulness meditation, but the mixed-effects comparison was not statistically significant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tsst",
+      "passage": {
+        "id": "pass-mcallister-box-protocol",
+        "source": "mcallister-2026",
+        "locator": "Methods · 2.2.2 Breathing interventions",
+        "summary": "The box-breathing group followed an equal 4-second inhale, 4-second hold, 4-second exhale, 4-second hold cycle for 5 minutes, paced by a visual prompt timer."
+      },
+      "uses": ["timer"],
+      "stages": [
+        {
+          "throughout": [{ "do": "follow", "on": "timer" }],
+          "beats": [
+            [{ "do": "in", "seconds": 4 }],
+            [{ "do": "hold", "seconds": 4 }],
+            [{ "do": "out", "seconds": 4 }],
+            [{ "do": "hold", "seconds": 4 }]
+          ]
+        }
+      ],
+      "session": { "minutes": 5 },
+      "findings": [
+        {
+          "passage": "pass-mcallister-result",
+          "population": "Healthy adults completing a virtual Trier Social Stress Test, randomized (box breathing n=22, normal breathing n=22)",
+          "sampleSize": 44,
+          "comparator": "Normal breathing before the stress test",
+          "timepoint": "Immediately after the virtual stress test",
+          "limitations": "Single acute-stress exposure in a laboratory/virtual setting, not a sustained-practice trial.",
+          "outcomes": [
+            {
+              "id": "find-mcallister-box-amylase",
+              "outcome": "Salivary alpha-amylase",
+              "result": "Salivary alpha-amylase showed a significant treatment-by-time interaction (F(6,179)=2.80, p=0.013). Normal breathing's amylase rose sharply after the stressor (+27.7 U/mL, p<0.001) while box breathing showed no change (+1.9, p=0.80); post-stressor amylase was significantly lower with box breathing than normal breathing (p=0.002)."
+            },
+            {
+              "id": "find-mcallister-box-anxiety",
+              "outcome": "State anxiety (State Anxiety Inventory)",
+              "result": "State anxiety showed a significant treatment-by-time interaction (F(6,189)=2.29, p=0.037). Normal breathing's anxiety rose after the stressor (+1.6, p<0.001) while box breathing showed no change (+0.05, p=0.91); the box-vs-normal-breathing contrast at the same post-stressor timepoint was not itself significant (p=0.99) -- the interaction reflects divergent trajectories, not a direct between-group difference at that timepoint.",
+              "limitations": "The only significant between-group anxiety difference occurred before the breathing task, at the pre-stressor timepoint, not after. Single acute-stress exposure in a laboratory/virtual setting, not a sustained-practice trial."
+            },
+            {
+              "id": "find-mcallister-box-cognitive-ns",
+              "outcome": "Cognitive performance (Stroop task, mental arithmetic)",
+              "result": "No significant treatment effects or interactions were found for any cognitive-performance measure comparing box breathing with normal breathing (all p>0.10)."
+            },
+            {
+              "id": "find-mcallister-box-cortisol-ns",
+              "outcome": "Salivary cortisol",
+              "result": "No significant treatment main effect (F(2,61)=0.67, p=0.51) or treatment-by-time interaction (F(6,181)=0.53, p=0.79) was found for cortisol comparing box breathing with normal breathing; the decline seen across the session reflects normal diurnal variation rather than the stressor or breathing condition.",
+              "timepoint": "Across the stress-test protocol",
+              "limitations": "Single acute-stress exposure in a laboratory/virtual setting, not a sustained-practice trial. The modified virtual TSST protocol may not have elicited a typical cortisol stress response."
+            },
+            {
+              "id": "find-mcallister-box-hr",
+              "outcome": "Heart rate",
+              "result": "Heart rate showed a significant treatment-by-time interaction across the three study arms (F(6,189)=8.27, p<0.001). The normal-breathing group's heart rate rose after the stressor (+4.4 bpm, p=0.009) while box breathing's fell (-6.4 bpm, p<0.001); post-stressor heart rate was significantly lower with box breathing than normal breathing (p=0.047).",
+              "limitations": "Single acute-stress exposure in a laboratory/virtual setting, not a sustained-practice trial. Heart rate was measured on a separate device than heart rate variability, limiting joint interpretation of those two measures."
+            },
+            {
+              "id": "find-mcallister-box-hrv-ns",
+              "outcome": "Heart rate variability (RMSSD, SDNN)",
+              "result": "No significant treatment main effect or treatment-by-time interaction was found for RMSSD or SDNN comparing box breathing with normal breathing (all p ≥ 0.17).",
+              "timepoint": "Across the stress-test protocol",
+              "limitations": "A null HRV result does not contradict the significant heart-rate, anxiety and amylase findings for box breathing; heart rate and HRV were measured on separate devices in this study. Single acute-stress exposure in a laboratory/virtual setting, not a sustained-practice trial."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

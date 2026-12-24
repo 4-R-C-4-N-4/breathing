@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-holds",
+      "reviewer": "editorial-ai-practice-1",
+      "date": "2026-12-23",
+      "records": {
+        "pass-titze-straw-method": "db4a62c328ca43af6e5c26fc60613d929c2f068a9429170172ec65d171c5cd1d",
+        "rx-straw-phonation": "2d7fd66e2ce409fbae2574292fbd60af683759ec1f18884457d7e9d127d2cbb3",
+        "tech-straw-phonation": "985a48c40b4a7abbde09024d03b91c8cfecae9bb244686d29dbb0e0d84639dc0"
+      }
+    }
+  ]
+}

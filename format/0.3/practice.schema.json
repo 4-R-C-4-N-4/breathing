@@ -1,0 +1,767 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Breathmark practice file",
+  "description": "One practice, as it is written in data/practices/<name>.json. The file name becomes its id.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "collectors": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "description": "Everyone who has written source records here. None of them can review it."
+    },
+    "names": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "text": {
+            "type": "string",
+            "pattern": "\\S",
+            "description": "The name as it is written, accents included."
+          },
+          "lang": {
+            "type": "string",
+            "pattern": "^[A-Za-z]{2,8}(-[A-Za-z0-9]{1,8})*$",
+            "description": "Language tag: en, sa-Latn (Sanskrit in Latin letters), ja-Latn."
+          },
+          "role": {
+            "enum": [
+              "preferred",
+              "alias",
+              "translation",
+              "transliteration",
+              "source-term"
+            ],
+            "description": "Leave it out: the first name in each language is preferred and the rest are aliases."
+          },
+          "passage": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]*$",
+            "description": "Where the name is attested. Leave it out when that is the first version's passage."
+          },
+          "editorialReason": {
+            "type": "string",
+            "pattern": "\\S",
+            "description": "Use when no source gives this name, and say why it is here."
+          },
+          "onlyVersion": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]*$",
+            "description": "The key or id of the one version that uses this name."
+          }
+        },
+        "required": [
+          "text",
+          "lang"
+        ]
+      },
+      "description": "The first is the main one."
+    },
+    "lineages": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9-]*$"
+      },
+      "description": "Traditions it comes from. Known words are in data/vocabulary.json; a new one is fine."
+    },
+    "settings": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9-]*$"
+      },
+      "description": "Where it was studied or taught. Known words are in data/vocabulary.json; a new one is fine."
+    },
+    "guide": {
+      "$ref": "#/$defs/guide"
+    },
+    "readingOnly": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "Use instead of guide when there is nothing to follow, and say why."
+    },
+    "versions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/version"
+      },
+      "description": "One for each source account. Add a version to an existing practice instead of making a second practice for the same thing."
+    },
+    "workingNotes": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "For the reviewer: what was unclear, what was left out and why. Never published."
+    }
+  },
+  "required": [
+    "collectors",
+    "names",
+    "versions"
+  ],
+  "$defs": {
+    "phase": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "One part of a breath. Only do is required: leave out whatever the source does not say.",
+      "properties": {
+        "do": {
+          "enum": [
+            "in",
+            "out",
+            "hold",
+            "rest"
+          ],
+          "description": "in and out move the breath. hold keeps it still because the source says to. rest is a gap the source leaves alone: breathe normally, or wait for the next round."
+        },
+        "via": {
+          "enum": [
+            "nose",
+            "mouth",
+            "left nostril",
+            "right nostril"
+          ],
+          "description": "Leave it out when the source does not say. Put anything finer in detail."
+        },
+        "sound": {
+          "enum": [
+            "hum",
+            "audible",
+            "silent"
+          ],
+          "description": "Leave it out when the source does not say. silent means the source asks for silence. Say what the sound is in detail."
+        },
+        "seconds": {
+          "type": [
+            "number",
+            "array"
+          ],
+          "exclusiveMinimum": 0,
+          "items": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "minItems": 2,
+          "maxItems": 2,
+          "description": "Only when the source gives clock time. A number, or [from, to] when the source gives a range."
+        },
+        "count": {
+          "type": [
+            "integer",
+            "array"
+          ],
+          "minimum": 1,
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "minItems": 2,
+          "maxItems": 2,
+          "description": "Beats, steps, repetitions of a phrase or relative parts. Say which in countedIn. A number, or [from, to] when the source gives a range."
+        },
+        "about": {
+          "enum": [
+            true
+          ],
+          "description": "The source calls the number approximate."
+        },
+        "lasting": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Length in words when there is no number: \"as long as comfortable\"."
+        },
+        "detail": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "How this part is done, in your own words: \"through pursed lips\", \"in short puffs\", \"on the syllable ha\"."
+        },
+        "lungs": {
+          "enum": [
+            "full",
+            "empty"
+          ],
+          "description": "Only for a hold with no in or out before it."
+        }
+      },
+      "required": [
+        "do"
+      ]
+    },
+    "passage": {
+      "type": [
+        "string",
+        "object"
+      ],
+      "pattern": "^[a-z][a-z0-9-]*$",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$",
+          "description": "Only to keep an id that is already published."
+        },
+        "source": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$",
+          "description": "A file name in data/sources, without .json."
+        },
+        "locator": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Where to look, exactly: chapter and verse, page, section, table or timestamp."
+        },
+        "summary": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "What the passage says, in your own words."
+        },
+        "guruLinks": {
+          "type": "array",
+          "description": "Optional related reading on guru-ai.org.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "url": {
+                "type": "string",
+                "pattern": "^https://guru-ai\\.org/read/[a-z0-9_-]+/[a-z0-9_-]+/[0-9]{3}$"
+              },
+              "label": {
+                "type": "string",
+                "pattern": "\\S",
+                "description": "Shown on the link."
+              },
+              "relationship": {
+                "enum": [
+                  "related",
+                  "same-edition"
+                ]
+              }
+            },
+            "required": [
+              "url",
+              "label",
+              "relationship"
+            ]
+          }
+        }
+      },
+      "required": [
+        "source",
+        "locator",
+        "summary"
+      ],
+      "description": "The place that supports this. An id instead points to a passage written elsewhere: in another version here, or in data/passages when several practices share it."
+    },
+    "finding": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "One study result passage and the outcomes read from it. What the outcomes have in common is written once.",
+      "properties": {
+        "key": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$",
+          "description": "A short word for this study. Needed for new ids."
+        },
+        "passage": {
+          "$ref": "#/$defs/passage"
+        },
+        "population": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Who took part, and whether they were randomized, analysed or completers."
+        },
+        "sampleSize": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Everyone in the reported comparison, across all the groups compared."
+        },
+        "comparator": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "\\S",
+          "description": "What it was compared with. null when there was no comparison."
+        },
+        "timepoint": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "When it was measured."
+        },
+        "limitations": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "What keeps this result from saying more."
+        },
+        "outcomes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "key": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9-]*$",
+                "description": "A short word for this outcome. Needed for a new id."
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9-]*$",
+                "description": "Only to keep an id that is already published."
+              },
+              "outcome": {
+                "type": "string",
+                "pattern": "\\S",
+                "description": "What was measured."
+              },
+              "result": {
+                "type": "string",
+                "pattern": "\\S",
+                "description": "The between-group result when there is a comparison group. Include null results."
+              },
+              "population": {
+                "type": "string",
+                "pattern": "\\S",
+                "description": "Only when it differs from the study above."
+              },
+              "sampleSize": {
+                "type": "integer",
+                "minimum": 1,
+                "description": "Only when it differs from the study above."
+              },
+              "comparator": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "\\S",
+                "description": "Only when it differs from the study above."
+              },
+              "timepoint": {
+                "type": "string",
+                "pattern": "\\S",
+                "description": "Only when it differs from the study above."
+              },
+              "limitations": {
+                "type": "string",
+                "pattern": "\\S",
+                "description": "Only when it differs from the study above."
+              }
+            },
+            "required": [
+              "outcome",
+              "result"
+            ]
+          },
+          "description": "One entry per outcome."
+        }
+      },
+      "required": [
+        "passage",
+        "outcomes"
+      ]
+    },
+    "version": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "What one source, or one arm of a study, describes.",
+      "properties": {
+        "key": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$",
+          "description": "A short word that tells this version from the others, such as the text it comes from. One version may go without."
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$",
+          "description": "Only to keep an id that is already published."
+        },
+        "passage": {
+          "$ref": "#/$defs/passage"
+        },
+        "phases": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/phase"
+          },
+          "description": "One breath or round, in the source's order, starting where the source starts."
+        },
+        "stages": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "phases": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "$ref": "#/$defs/phase"
+                }
+              },
+              "repeat": {
+                "type": [
+                  "integer",
+                  "array"
+                ],
+                "minimum": 1,
+                "items": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "minItems": 2,
+                "maxItems": 2,
+                "description": "How many times this block repeats before the next one. A number, or [from, to] when the source gives a range."
+              },
+              "timing": {
+                "type": "string",
+                "pattern": "\\S",
+                "description": "A timing rule in words, for this stage."
+              }
+            },
+            "required": [
+              "phases"
+            ]
+          },
+          "description": "Two or more blocks in the source's order, when it is not one repeating breath."
+        },
+        "unmappedReason": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Use instead of phases when the source gives no sequence, or one these words cannot hold. Never borrow a sequence from another text."
+        },
+        "numbersFrom": {
+          "$ref": "#/$defs/passage",
+          "description": "Use when the lengths and repeats of the phases come from a different place than passage."
+        },
+        "countedIn": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "What the counts count: \"steps\", \"pulse beats\", \"repetitions of a mantra\"."
+        },
+        "timing": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "A timing rule in words, next to or instead of numbers: \"equal sides at a comfortable pace\"."
+        },
+        "regulation": {
+          "enum": [
+            "observed"
+          ],
+          "description": "The source has you watch a natural breath, not change it."
+        },
+        "session": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Leave out whatever the source does not say.",
+          "properties": {
+            "seconds": {
+              "type": [
+                "integer",
+                "array"
+              ],
+              "minimum": 1,
+              "items": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "minItems": 2,
+              "maxItems": 2,
+              "description": "Length of one session. A number, or [from, to] when the source gives a range."
+            },
+            "minutes": {
+              "type": [
+                "integer",
+                "array"
+              ],
+              "minimum": 1,
+              "items": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "minItems": 2,
+              "maxItems": 2,
+              "description": "Length of one session. A number, or [from, to] when the source gives a range."
+            },
+            "hours": {
+              "type": [
+                "integer",
+                "array"
+              ],
+              "minimum": 1,
+              "items": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "minItems": 2,
+              "maxItems": 2,
+              "description": "Length of one session. A number, or [from, to] when the source gives a range."
+            },
+            "rounds": {
+              "type": [
+                "integer",
+                "array"
+              ],
+              "minimum": 1,
+              "items": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "minItems": 2,
+              "maxItems": 2,
+              "description": "Passes through everything described above. A number, or [from, to] when the source gives a range."
+            },
+            "breaths": {
+              "type": [
+                "integer",
+                "array"
+              ],
+              "minimum": 1,
+              "items": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "minItems": 2,
+              "maxItems": 2,
+              "description": "Single breaths. A number, or [from, to] when the source gives a range."
+            },
+            "sets": {
+              "type": [
+                "integer",
+                "array"
+              ],
+              "minimum": 1,
+              "items": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "minItems": 2,
+              "maxItems": 2,
+              "description": "Groups of rounds with a break between them. A number, or [from, to] when the source gives a range."
+            },
+            "cycles": {
+              "type": [
+                "integer",
+                "array"
+              ],
+              "minimum": 1,
+              "items": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "minItems": 2,
+              "maxItems": 2,
+              "description": "Kept for published records. Prefer rounds or breaths. A number, or [from, to] when the source gives a range."
+            },
+            "about": {
+              "enum": [
+                true
+              ],
+              "description": "The source calls the session length approximate."
+            },
+            "schedule": {
+              "type": "string",
+              "pattern": "\\S",
+              "description": "How often and for how long: \"twice a day for three months\"."
+            }
+          }
+        },
+        "omissions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "kind": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9-]*$",
+                "description": "What sort of thing it is. Known words are in data/vocabulary.json; a new one is fine."
+              },
+              "description": {
+                "type": "string",
+                "pattern": "\\S",
+                "description": "Shown beside the drawing."
+              }
+            },
+            "required": [
+              "kind",
+              "description"
+            ]
+          },
+          "description": "Things the source asks for that a breath line cannot show: a posture, a contraction, an image, words to say."
+        },
+        "notes": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Anything else a reader should know about this version."
+        },
+        "findings": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/finding"
+          },
+          "description": "Study results for exactly this version."
+        }
+      },
+      "required": [
+        "passage"
+      ]
+    },
+    "guide": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Our instructions and default timing. The source's own wording and numbers belong in versions.",
+      "properties": {
+        "for": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "enum": [
+              "calm",
+              "sleep",
+              "focus",
+              "energy",
+              "meditation",
+              "pregnancy",
+              "heart",
+              "breath-hold",
+              "performance",
+              "lungs"
+            ]
+          },
+          "description": "Shelves on the home page. The first one is where the card sits."
+        },
+        "summary": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "One or two plain sentences for the card, up to 130 characters.",
+          "maxLength": 130
+        },
+        "steps": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "description": "What to do, in order: two to six steps.",
+          "maxItems": 6
+        },
+        "note": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "A line to read before starting, such as who should skip this or where never to do it."
+        },
+        "minutes": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Default length. Use minutes or rounds, not both."
+        },
+        "rounds": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Default number of rounds."
+        },
+        "natural": {
+          "enum": [
+            true
+          ],
+          "description": "Hide the countdown, for practices that watch the breath."
+        },
+        "count": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Show a breath count that starts again after this many."
+        },
+        "stages": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "repeat": {
+                "type": "integer",
+                "minimum": 1,
+                "description": "How many times this block repeats in each round."
+              },
+              "phases": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "do": {
+                      "enum": [
+                        "in",
+                        "out",
+                        "hold",
+                        "rest"
+                      ]
+                    },
+                    "seconds": {
+                      "type": "number",
+                      "exclusiveMinimum": 0,
+                      "description": "Our timing, set to be comfortable."
+                    },
+                    "via": {
+                      "enum": [
+                        "nose",
+                        "mouth",
+                        "left nostril",
+                        "right nostril"
+                      ]
+                    },
+                    "open": {
+                      "enum": [
+                        true
+                      ],
+                      "description": "Only for a hold: the player counts up until the person taps to breathe. seconds is then the suggested length."
+                    },
+                    "cue": {
+                      "type": "string",
+                      "pattern": "\\S",
+                      "description": "Shown under the circle."
+                    }
+                  },
+                  "required": [
+                    "do",
+                    "seconds"
+                  ]
+                }
+              }
+            },
+            "required": [
+              "phases"
+            ]
+          },
+          "description": "What the player runs."
+        }
+      },
+      "required": [
+        "for",
+        "summary",
+        "steps",
+        "stages"
+      ]
+    }
+  }
+}

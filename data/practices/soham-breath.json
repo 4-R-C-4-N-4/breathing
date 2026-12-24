@@ -1,0 +1,32 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-cultures"],
+  "names": [{ "text": "So'ham / Hamsa breath", "lang": "en" }],
+  "lineages": ["tantra"],
+  "guide": {
+    "for": ["meditation", "calm"],
+    "summary": "Silently hear 'so' on the out-breath and 'ham' on the in-breath. A tantric mantra tied to natural breathing.",
+    "steps": [
+      "Sit quietly and let your breath find its own pace.",
+      "As you breathe out, silently hear the sound 'so'.",
+      "As you breathe in, silently hear the sound 'ham'.",
+      "Keep following the breath with these two sounds."
+    ],
+    "minutes": 10,
+    "natural": true,
+    "stages": [{ "phases": [{ "do": "out", "cue": "So", "seconds": 4 }, { "do": "in", "cue": "Ham", "seconds": 4 }] }]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-vbt-soham-hamsa",
+        "source": "vbt-lakshmanjoo-mystery-within",
+        "locator": "Verses 154-156",
+        "summary": "The breath goes out with the sound 'sa' and comes back in with the sound 'ha'; a person is always repeating this mantra, hamsa-hamsa. Verse 155a-156 states air is exhaled with the sound SA and inhaled with the sound HAM, and that this breath-mantra is repeated continuously, said to be recited 21,000 times day and night."
+      },
+      "phases": [{ "do": "out", "sound": "audible" }, { "do": "in", "sound": "audible" }],
+      "session": { "breaths": 21000 },
+      "notes": "The source states the hamsa mantra is repeated with every breath, said to total 21,000 times day and night; no seconds are given, as this rides on the natural breath."
+    }
+  ]
+}

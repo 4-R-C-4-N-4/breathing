@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-birth-heart",
+      "reviewer": "editorial-ai-practice-1",
+      "date": "2026-12-23",
+      "records": {
+        "pass-statpearls-standard-valsalva": "0e38689acdf684798dedacf63eaef8d79f3573fd1a8b285b8bbe10eac458d1e8",
+        "rx-standard-valsalva": "6fea82313d2d39ee016bc27d281f5b2fd3aebf0b27e30bea88b6feaeb40c61a8",
+        "tech-standard-valsalva": "015bc04f5802e79933732e7d71382d169b112245f22e94d1a87659a85e3108f8"
+      }
+    }
+  ]
+}

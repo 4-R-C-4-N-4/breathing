@@ -1,0 +1,32 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-cultures"],
+  "names": [{ "text": "Dadirri (deep listening)", "lang": "en" }],
+  "lineages": ["aboriginal-australian"],
+  "guide": {
+    "for": ["calm", "meditation"],
+    "summary": "Sit in stillness and simply listen, letting your breath settle on its own. An Aboriginal Australian practice of deep listening.",
+    "steps": [
+      "Find a quiet place to sit, such as by water or among trees.",
+      "Let your body settle and your breath find its own quiet rhythm.",
+      "Simply listen, without trying to think or work anything out.",
+      "Stay in this quiet awareness for as long as feels right."
+    ],
+    "minutes": 10,
+    "natural": true,
+    "stages": [{ "phases": [{ "do": "in", "seconds": 4 }, { "do": "out", "seconds": 4 }] }]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-dadirri-reflection",
+        "source": "dadirri-ungunmerr-baumann-reflection",
+        "locator": "Reflection text, opening paragraphs",
+        "summary": "Dadirri is described by its Aboriginal author as inner, deep listening and quiet, still awareness; she writes that she can sit on the riverbank or walk through the trees and find her peace in this silent awareness, with no need of words, and that there is no need to reflect too much or do a lot of thinking — it is just being aware. The text does not instruct any set breathing pattern; the breath is only to be let settle into stillness while listening."
+      },
+      "phases": [{ "do": "in" }, { "do": "out" }],
+      "regulation": "observed",
+      "notes": "No breath technique is stated; the practice is to let the breath settle on its own while listening in stillness, with no need of words."
+    }
+  ]
+}

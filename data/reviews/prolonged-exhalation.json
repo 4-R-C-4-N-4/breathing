@@ -1,0 +1,41 @@
+{
+  "stamps": [
+    {
+      "collector": "clinical-collector-2",
+      "reviewer": "editorial-ai-studies-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-mcallister-pe-protocol": "63e08663bf16176ab539cc07622ae96963d15670066bc87494804464f0349979",
+        "tech-prolonged-exhalation": "dfecd7959ad75afae23563f0130ca661a5b938cb3efd7bb2a216774498f72c02"
+      }
+    },
+    {
+      "collector": "clinical-collector-2",
+      "reviewer": "editorial-ai-final-1",
+      "date": "2026-12-23",
+      "records": {
+        "rx-prolonged-exhalation": "9d453b4ee08f87d9a07cbb448c5a8bd57c40e90a4091b6d212e8d8c6f1aa3edc"
+      }
+    },
+    {
+      "collector": "findings-editor",
+      "reviewer": "editorial-ai-findings-2",
+      "date": "2026-12-23",
+      "records": {
+        "find-mcallister-pe-amylase": "8c9f8ed4435294799d7875afb9711985d7728dc0add6530a945a34cac79edc81",
+        "find-mcallister-pe-anxiety": "99c1dd05d8514fe3276ffc0a7cb8682bddeb53cc40ff9867691dedf7ba0f3a7b",
+        "find-mcallister-pe-cognitive-ns": "e5026d0fb458a1e1ae329e5fa44f8d3b6f31fd9a25bf07d4655f3eb93334e6fa",
+        "find-mcallister-pe-cortisol-ns": "7f76cc13301a159ebc8c64cab6f2f324973040214b3f243831033457ba5cef5f",
+        "find-mcallister-pe-hr": "3791b66fc2926fe39a7a17ea9a519344f2f505e085dfc0c36d76872add4bd6ed"
+      }
+    },
+    {
+      "collector": "findings-editor",
+      "reviewer": "editorial-ai-final-1",
+      "date": "2026-12-23",
+      "records": {
+        "find-mcallister-pe-hrv-ns": "3fd8b7b450f3ec91776e04df4f30d061d15d510ce6eb0fa573fbb45b8f9f23f7"
+      }
+    }
+  ]
+}

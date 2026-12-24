@@ -1,0 +1,40 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-holds"],
+  "names": [{ "text": "Kapalabhati (skull-shining breath)", "lang": "en" }],
+  "lineages": ["hatha-yoga"],
+  "guide": {
+    "for": ["energy"],
+    "summary": "Quick, bellows-like breaths in and out, like a blacksmith's bellows.",
+    "steps": [
+      "Sit tall with a relaxed belly.",
+      "Breathe in and out quickly and evenly, one right after the other.",
+      "Keep the pace light and steady, not strained.",
+      "Rest and breathe normally when you're done."
+    ],
+    "rounds": 3,
+    "stages": [
+      {
+        "repeat": 20,
+        "phases": [
+          { "do": "out", "seconds": 0.6, "via": "nose", "cue": "Quick, light" },
+          { "do": "in", "seconds": 0.6, "via": "nose" }
+        ]
+      },
+      { "phases": [{ "do": "rest", "seconds": 20, "cue": "Breathe normally" }] }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-hyp-kapalabhati-v35",
+        "source": "hatha-yoga-pradipika-sinh-1915",
+        "locator": "Chapter 2, verse 35 (Kapala Bhati)",
+        "summary": "\"When inhalation and exhalation are performed very quickly, like a pair of bellows of a blacksmith, it dries up all the disorders from the excess of phlegm, and is known as Kapala Bhati.\" The verse gives no route (nose or mouth) and no count; it is listed afterward among the six cleansing duties, done before formal pranayama."
+      },
+      "phases": [{ "do": "in" }, { "do": "out" }],
+      "session": { "rounds": 1 },
+      "notes": "Verse 35 of the Pancham Sinh translation: inhalation and exhalation performed very quickly, 'like a pair of bellows of a blacksmith'. The verse gives no route (nose or mouth) and no count, so both are kept unspecified here; it is listed as one of the six cleansing duties performed before formal pranayama."
+    }
+  ]
+}

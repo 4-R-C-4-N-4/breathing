@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-gaps",
+      "reviewer": "editorial-ai-practice-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-leeds-huff": "47e13fbcc0d2d7dd42c567742ee84c5a1decbfe476b44db62b8338d102bf015a",
+        "rx-huff-cough": "2556a0ce48759150924cb407ec63720bfbd6b4efa5d08327fe31fe80f8f0e2b6",
+        "tech-huff-cough": "89806d47a6ba5f09d072d6d5bf00db541c7b796c464604de446cc3e5da9118cc"
+      }
+    }
+  ]
+}

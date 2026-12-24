@@ -1,0 +1,37 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["traditional-collector-3"],
+  "names": [{ "text": "The Yogi Vocal Breath", "lang": "en" }],
+  "lineages": ["new-thought"],
+  "guide": {
+    "for": ["energy"],
+    "summary": "A slow breath in and one big burst out.",
+    "steps": [
+      "Breathe in through your nose as slowly as you can.",
+      "Hold for a few seconds.",
+      "Open your mouth wide and let it all out in one great breath."
+    ],
+    "minutes": 2,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 8, "via": "nose" },
+          { "do": "hold", "seconds": 3 },
+          { "do": "out", "seconds": 2, "via": "mouth", "cue": "All at once" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "source": "src-ramacharaka-science-of-breath-1905",
+        "locator": "Chapter X, \"A Few Bits of Yogi Lore\" — \"The Yogi Vocal Breath\"",
+        "summary": "Ramacharaka (pen name of W. W. Atkinson) presents a breath he credits with the \"melodious, vibrant voices\" of Oriental Yogis, to be used occasionally rather than as ordinary breathing: inhale a Complete Breath as slowly as possible through the nostrils, retain it a few seconds, then expel it vigorously in one great breath through the wide open mouth, finishing with the Cleansing Breath. No numeric duration is attached to any phase."
+      },
+      "phases": [{ "do": "in", "via": "nose" }, { "do": "hold" }, { "do": "out", "via": "mouth" }],
+      "timing": "Inhale through the nostrils \"taking as much time as possible\", retain \"a few seconds\", then expel vigorously in one burst through the open mouth; no numeric count is stated.",
+      "notes": "Presented as an occasional voice-development exercise, not ordinary breathing; the author attributes vocal quality improvements to it and recommends finishing with the Cleansing Breath."
+    }
+  ]
+}

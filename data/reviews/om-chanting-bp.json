@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-gaps",
+      "reviewer": "editorial-ai-practice-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-om-chanting-protocol": "c4d126d12dd8b52cc90396330291b8699dd0d9fcf2cd89c9ac722dc2ff1629e7",
+        "rx-om-chanting-bp": "842e354b4e10fa3169e47182ff2090d8ce1fd6ce0605934c23f609759c40b07c",
+        "tech-om-chanting-bp": "be1b68e27bc88dd00864ce2ba837767e955d340793b367726256da186b36bb48"
+      }
+    }
+  ]
+}

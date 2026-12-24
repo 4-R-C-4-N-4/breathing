@@ -1,0 +1,51 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-holds"],
+  "names": [{ "text": "Circular breathing", "lang": "en" }],
+  "lineages": ["wind-music"],
+  "guide": {
+    "for": ["performance", "lungs"],
+    "summary": "Keep a tone going forever by puffing your cheeks and sneaking a breath through your nose.",
+    "steps": [
+      "Fill your cheeks with air and seal your lips around a small gap.",
+      "Blow a steady stream from your lungs.",
+      "Squeeze your cheeks to keep the air flowing out while you sip air in through your nose at the same moment.",
+      "Switch back to your lungs with a HA from your belly. Aim for one unbroken stream."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "repeat": 4,
+        "phases": [
+          { "do": "out", "seconds": 4, "via": "mouth", "cue": "Steady stream" },
+          { "do": "in", "seconds": 1, "via": "nose", "cue": "Cheeks push, nose sips" }
+        ]
+      },
+      {
+        "phases": [
+          { "do": "out", "seconds": 3, "via": "mouth", "cue": "Strong HA" },
+          { "do": "rest", "seconds": 6, "cue": "Relax" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-didge-circular-breathing",
+        "source": "didgeproject-circular-breathing",
+        "locator": "Steps 1-6",
+        "summary": "Circular breathing keeps a wind instrument's tone going without a break by storing air in the puffed-out cheeks and inhaling through the nose while that stored air is still being pushed out through the mouth. The taught progression: first breathe through the nose alone with cheeks kept inflated; then, while exhaling air from the mouth with cheek pressure, inhale through the nose at the same moment, squeezing the cheek-stored air out as the lungs' air comes in; a strong 'HA' exhale from the diaphragm refills the cheeks, and the cycle repeats continuously."
+      },
+      "phases": [{ "do": "out", "via": "mouth" }, { "do": "in", "via": "nose" }],
+      "session": { "minutes": 5 },
+      "omissions": [
+        {
+          "kind": "movement",
+          "description": "Air is held and squeezed from puffed-out cheeks as a reservoir while the lungs inhale through the nose at the same moment; this simultaneous two-source airflow is not expressed by sequential phases."
+        }
+      ],
+      "notes": "The defining move is simultaneous, not sequential: air stored in puffed cheeks is pushed out through the mouth at the very moment a quick breath is drawn in through the nose, so the tone never stops. Phases can only show this as an alternating exhale/inhale cycle; the simultaneity and the cheek air reservoir are not themselves expressed."
+    }
+  ]
+}

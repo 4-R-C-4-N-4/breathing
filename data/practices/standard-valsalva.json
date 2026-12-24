@@ -1,0 +1,47 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-birth-heart"],
+  "names": [{ "text": "Standard Valsalva maneuver", "lang": "en" }],
+  "settings": ["clinical"],
+  "guide": {
+    "for": ["heart"],
+    "summary": "A firm, timed strain used to help calm a racing heart.",
+    "note": "If your heart keeps racing, or you feel faint or have chest pain, get medical help.",
+    "steps": [
+      "Sit or lie semi-reclined.",
+      "Take a breath in.",
+      "Bear down and hold the strain for 15 seconds, as if blowing into a straw.",
+      "Release and breathe out, then rest."
+    ],
+    "rounds": 1,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 3 },
+          { "do": "hold", "seconds": 15, "cue": "Bear down" },
+          { "do": "out", "seconds": 4, "cue": "Release" },
+          { "do": "rest", "seconds": 30, "cue": "Breathe normally" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-statpearls-standard-valsalva",
+        "source": "statpearls-valsalva-2024",
+        "locator": "Section: 'Technique or Treatment' / 'Standard Valsalva Maneuver'",
+        "summary": "The patient sits, lies supine, or semi-recumbent and performs a forced expiration against a closed glottis. The optimal combination for autonomic testing is 40 mm Hg of pressure sustained for 15 seconds, often performed by blowing into a tube connected to a manometer."
+      },
+      "phases": [{ "do": "in" }, { "do": "hold" }, { "do": "out" }],
+      "session": { "seconds": 15 },
+      "omissions": [
+        {
+          "kind": "muscular",
+          "description": "A sustained forced exhalation effort against a closed glottis, typically against resistance such as a tube and manometer."
+        }
+      ],
+      "notes": "40 mmHg of forced-expiration strain sustained for 15 seconds against a closed glottis is the stated optimal combination; the source gives a pressure and duration for the strain, not seconds for the breath in or out, so the pattern timing stays unspecified."
+    }
+  ]
+}

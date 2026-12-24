@@ -1,0 +1,43 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-birth-heart"],
+  "names": [{ "text": "Conscious breathing (Lamaze)", "lang": "en" }],
+  "lineages": ["childbirth"],
+  "guide": {
+    "for": ["pregnancy", "calm"],
+    "summary": "Slow, steady breathing to ride out a contraction, your own way.",
+    "steps": [
+      "Pick a spot or face to focus on.",
+      "Breathe in slowly, then let the breath out slowly.",
+      "If it helps, add a soft sound like 'hee' as you breathe out.",
+      "As contractions get stronger, let your breathing go faster and lighter if that feels better."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "repeat": 6,
+        "phases": [
+          { "do": "in", "seconds": 3, "cue": "Breathe in slow" },
+          { "do": "out", "seconds": 4, "cue": "Let it go" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "source": "lamaze-gbwc-2021",
+        "locator": "Section: 'Conscious breathing'",
+        "summary": "Conscious (patterned) breathing, especially slow breathing, is used through contractions. There is no single right way: pace, nose or mouth, and sounds like 'hee-hee' only matter if they help the individual. As labour progresses faster, shallower panting, like a dog gently panting, may feel better."
+      },
+      "phases": [{ "do": "in" }, { "do": "out" }],
+      "omissions": [
+        {
+          "kind": "movement",
+          "description": "Often paired with swaying, rocking or changing position through a contraction."
+        }
+      ],
+      "notes": "The source explicitly says there is no single right pace, route or sound; slow, deep breathing through a contraction is offered as a default, with faster shallow panting as labour progresses. No count is given, so the timing and routes are left unspecified rather than invented."
+    }
+  ]
+}

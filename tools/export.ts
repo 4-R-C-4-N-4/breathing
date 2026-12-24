@@ -1,18 +1,13 @@
-import { readAuthoredRecords, checkAuthoredRecords, validateBundle, ValidationFailure } from './validate.js';
+import { checkAuthoredRecords, checkData, validateBundle, ValidationFailure, DATA_DIR } from './validate.js';
+import { load } from './lib/load.js';
+import { canonical } from './lib/schema.js';
+import { guidesFor } from './lib/practice.js';
 import type { AuthoredRecord, Bundle } from './lib/types.js';
 import { RECORD_KINDS } from './lib/types.js';
 import { prescriptionRefs } from './lib/refs.js';
+import { createHash } from 'node:crypto';
 import { writeFileSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
-
-const STRIPPED_KEYS = ['record', 'review']; // authoring wrapper keys stripped from the export
-
-/** Strips review workflow metadata, keeping only the bare BDF record. */
-function toExportRecord(r: AuthoredRecord): Record<string, unknown> {
-  void STRIPPED_KEYS;
-  return r.record;
-}
 
 function sortById<T extends { id: string }>(items: T[]): T[] {
   return [...items].sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
@@ -78,7 +73,7 @@ export function buildPortableEdition(records: AuthoredRecord[], edition: string)
   }
 
   const bundle: Bundle = {
-    formatVersion: '0.2',
+    formatVersion: '0.3',
     edition,
     mode: 'catalog',
     sources: [],
@@ -89,7 +84,7 @@ export function buildPortableEdition(records: AuthoredRecord[], edition: string)
     findings: [],
   };
   for (const kind of RECORD_KINDS) {
-    const items = records.filter((r) => r.kind === kind && keep.has(r.id)).map(toExportRecord);
+    const items = records.filter((r) => r.kind === kind && keep.has(r.id)).map((r) => canonical(kind, r.record));
     const sorted = sortById(items as Array<Record<string, unknown> & { id: string }>);
     bundle[kind] = sorted;
   }
@@ -98,47 +93,35 @@ export function buildPortableEdition(records: AuthoredRecord[], edition: string)
   return bundle;
 }
 
-function parseArgs(argv: string[]): { edition: string } {
-  const idx = argv.indexOf('--edition');
-  if (idx === -1 || !argv[idx + 1]) {
-    throw new Error('Usage: data:export -- --edition <immutable-id>');
-  }
-  return { edition: argv[idx + 1] };
+/** An edition id that changes exactly when the content does, for releases nobody has named. */
+export function contentEdition({ edition: _, ...content }: Bundle, guides: unknown): string {
+  return `catalog-${createHash('sha256').update(JSON.stringify([content, guides])).digest('hex').slice(0, 10)}`;
 }
 
-function stableStringify(bundle: Bundle): string {
-  // Key order matches the schema's declared property order; array order is
-  // already sorted by ID. json stringify with explicit key order per object.
-  const order: (keyof Bundle)[] = [
-    'formatVersion',
-    'edition',
-    'mode',
-    'sources',
-    'passages',
-    'techniques',
-    'patterns',
-    'prescriptions',
-    'findings',
-  ];
-  const ordered: Record<string, unknown> = {};
-  for (const key of order) ordered[key] = bundle[key];
-  return JSON.stringify(ordered, null, 2) + '\n';
+function parseArgs(argv: string[]): { edition: string | null } {
+  const idx = argv.indexOf('--edition');
+  if (idx === -1) return { edition: null };
+  if (!argv[idx + 1]) throw new Error('Usage: data:export [-- --edition <name>]');
+  return { edition: argv[idx + 1] };
 }
 
 function main() {
   const { edition } = parseArgs(process.argv.slice(2));
-  const toolsDir = path.dirname(fileURLToPath(import.meta.url));
-  const dataDir = path.resolve(toolsDir, '../data');
-  const records = readAuthoredRecords(dataDir);
-  const bundle = buildPortableEdition(records, edition);
-  const outDir = path.resolve(toolsDir, '../dist');
+  const loaded = load(DATA_DIR);
+  const issues = checkData(loaded);
+  if (issues.length) throw new ValidationFailure(issues);
+  const bundle = buildPortableEdition(loaded.records, edition ?? 'unnamed');
+  const guides = guidesFor(loaded.practices, new Set(bundle.techniques.map((t) => t.id as string)));
+  if (!edition) bundle.edition = contentEdition(bundle, guides);
+  const outDir = path.resolve(DATA_DIR, '../dist');
   mkdirSync(outDir, { recursive: true });
   const outPath = path.join(outDir, 'breathmark.json');
-  writeFileSync(outPath, stableStringify(bundle), 'utf8');
+  writeFileSync(outPath, `${JSON.stringify(bundle, null, 2)}\n`, 'utf8');
+  writeFileSync(path.join(outDir, 'guides.json'), `${JSON.stringify(guides, null, 1)}\n`, 'utf8');
   console.log(
-    `Wrote ${outPath}: ${bundle.sources.length} sources, ${bundle.passages.length} passages, ` +
+    `Wrote ${outPath} (${bundle.edition}): ${bundle.sources.length} sources, ${bundle.passages.length} passages, ` +
       `${bundle.techniques.length} techniques, ${bundle.patterns.length} patterns, ` +
-      `${bundle.prescriptions.length} prescriptions, ${bundle.findings.length} findings.`
+      `${bundle.prescriptions.length} prescriptions, ${bundle.findings.length} findings, ${guides.guides.length} guides.`
   );
 }
 

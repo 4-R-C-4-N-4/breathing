@@ -1,0 +1,57 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-eastasia"],
+  "names": [
+    { "text": "Ki breathing", "lang": "en" },
+    { "text": "Kokyu ho", "lang": "en" },
+    { "text": "呼吸法", "lang": "en", "role": "source-term" }
+  ],
+  "lineages": ["aikido", "martial-arts"],
+  "guide": {
+    "for": ["calm", "focus"],
+    "summary": "A long, quiet exhale through the mouth, then a full inhale through the nose, centred below the navel.",
+    "note": "When this is easy, build up to 20 seconds each way.",
+    "steps": [
+      "Sit comfortably with attention resting at your One-Point, just below the navel.",
+      "Exhale slowly through your mouth with a soft 'haaaa' sound for as long as feels easy.",
+      "Pause briefly, keeping attention at your One-Point.",
+      "Inhale quietly through your nose until you feel full.",
+      "Pause again at your One-Point before repeating."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "phases": [
+          { "do": "out", "seconds": 10, "via": "mouth", "cue": "Soft haaaa" },
+          { "do": "rest", "seconds": 3, "cue": "Rest low" },
+          { "do": "in", "seconds": 10, "via": "nose", "cue": "Fill quietly" },
+          { "do": "rest", "seconds": 3, "cue": "Rest low" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-shifflett-ki-breathing-cycle",
+        "source": "shifflett-ki-in-aikido",
+        "locator": "Section \"Ki Breathing\", numbered steps 1-8",
+        "summary": "Seated in seiza with attention at the One-Point below the navel: after a full breath, exhale slowly through the mouth with a soft \"haaaa\" sound over 20 seconds or more, bending slightly forward at the end to empty the lungs; rest 5 seconds at the One-Point; then inhale through the nose over about 20 seconds until full, and rest again at the One-Point before repeating."
+      },
+      "phases": [
+        { "do": "out", "via": "mouth", "sound": "audible" },
+        { "do": "hold" },
+        { "do": "in", "via": "nose", "sound": "silent" },
+        { "do": "hold" }
+      ],
+      "timing": "Exhale about 20 seconds or more, rest 5 seconds, inhale about 20 seconds, rest 5 seconds, then repeat.",
+      "omissions": [
+        {
+          "kind": "other",
+          "description": "Attention stays fixed at the One-Point in the lower abdomen throughout both the breath and the two rests."
+        }
+      ],
+      "notes": "The 20-second figures are given as a guideline (\"or more\"), not a fixed count, so the timing is kept variable rather than converted to fixed seconds."
+    }
+  ]
+}

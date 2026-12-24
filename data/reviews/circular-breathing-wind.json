@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-holds",
+      "reviewer": "editorial-ai-practice-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-didge-circular-breathing": "ed317158d5fa6e76ea19e9f4917459880b46f59fd83836daa66303c515412998",
+        "rx-circular-breathing-wind": "a59519bd178533c26c743d61047810336ac9c346064c5a04cb6dde27f9bee01a",
+        "tech-circular-breathing-wind": "5d6a31a14e85fe28695f034dcb4fba256af90b7fcd2cc37713dcfae10b226d27"
+      }
+    }
+  ]
+}

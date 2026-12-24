@@ -1,0 +1,39 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-holds"],
+  "names": [{ "text": "Holotropic breathwork", "lang": "en" }],
+  "lineages": ["breathwork"],
+  "guide": {
+    "for": ["meditation", "energy"],
+    "summary": "Breathe faster and freer than usual, at your own pace, with music to carry you.",
+    "note": "Lie down, and have someone with you for a full session.",
+    "steps": [
+      "Lie down and relax your whole body first.",
+      "Play evocative, wordless music.",
+      "Let your breathing grow faster and fuller than usual, at whatever pace feels right.",
+      "Stay with the faster breath for the length of the music, then let it quiet down."
+    ],
+    "minutes": 30,
+    "stages": [
+      {
+        "repeat": 20,
+        "phases": [
+          { "do": "in", "seconds": 1.5, "cue": "Fuller, faster" },
+          { "do": "out", "seconds": 1.5, "cue": "Let go" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-grof-breathwork-session",
+        "source": "grof-legacy-training-breathwork",
+        "locator": "Full article",
+        "summary": "A Grof/holotropic breathwork session is led in pairs, with a 'breather' and a 'sitter', accompanied by evocative music and supportive bodywork, after a body relaxation exercise. The facilitator starts the music and suggests the breathers increase the rhythm of their breath; from there each person continues breathing faster than usual, at their own pace, for the length of the session, following the music until the experience quiets into a meditative mood. No specific inhale, exhale or hold pattern is prescribed beyond breathing faster and more freely than usual."
+      },
+      "unmappedReason": "The source describes breathing faster at one's own pace with evocative music, but states no ordered sequence of inhale, exhale or hold phases.",
+      "notes": "Led in pairs ('breather' and 'sitter') with evocative music and supportive bodywork, after a relaxation exercise. Breathers are guided to increase the rhythm of their breath and then continue breathing faster than usual, at their own pace, for the session. No specific inhale, exhale or hold pattern, route or sound is given; the source gives only the instruction to breathe faster and more freely."
+    }
+  ]
+}

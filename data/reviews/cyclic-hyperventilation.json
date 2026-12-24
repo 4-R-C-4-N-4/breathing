@@ -1,0 +1,29 @@
+{
+  "stamps": [
+    {
+      "collector": "clinical-collector",
+      "reviewer": "editorial-ai-studies",
+      "date": "2026-12-23",
+      "records": {
+        "pass-cyclic-hyperventilation": "78141d6ddfbd0195576ecb70d6c8ebb5a76410f0b2e8b46ce0394645660a6137",
+        "tech-cyclic-hyperventilation": "147ee233c4343ede1d019ab6e6e38e8c9b884e9c58498ed383aa3f7e8173e407"
+      }
+    },
+    {
+      "collector": "clinical-collector",
+      "reviewer": "editorial-ai-protocols-1",
+      "date": "2026-12-23",
+      "records": {
+        "rx-cyclic-hyperventilation": "f3906d5ebcb7d802ca1ffb8db69cf95f388783a0a3c24f1ce87b84791ee1dedf"
+      }
+    },
+    {
+      "collector": "findings-editor",
+      "reviewer": "editorial-ai-findings-1",
+      "date": "2026-12-23",
+      "records": {
+        "find-hyperventilation-positive-affect-ns": "96db63f85f7aa7a552480193db3cb12e242d803aa2f3b59d9d958d24c44dbb6a"
+      }
+    }
+  ]
+}

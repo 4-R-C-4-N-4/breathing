@@ -1,0 +1,122 @@
+{
+  "a range for each part": {
+    "passage": { "source": "src-sample", "locator": "Example 1", "summary": "Synthetic test only." },
+    "phases": [
+      { "do": "in", "via": "nose", "seconds": [2, 3] },
+      { "do": "out", "via": "mouth", "seconds": [4, 6], "detail": "Through pursed lips." }
+    ],
+    "session": { "minutes": 10 }
+  },
+  "counted in steps, with a gap between breaths": {
+    "passage": { "source": "src-sample", "locator": "Example 2", "summary": "Synthetic test only." },
+    "countedIn": "steps",
+    "phases": [
+      { "do": "in", "count": 8 },
+      { "do": "out", "via": "nose", "count": 8 },
+      { "do": "rest", "count": 8, "detail": "Keep walking." }
+    ]
+  },
+  "rounds of fast breaths, an open hold and a recovery breath": {
+    "passage": { "source": "src-sample", "locator": "Example 3", "summary": "Synthetic test only." },
+    "stages": [
+      {
+        "repeat": [30, 40],
+        "phases": [{ "do": "in", "detail": "Deep." }, { "do": "out", "detail": "Let go without pushing." }]
+      },
+      { "phases": [{ "do": "out" }, { "do": "hold", "lasting": "until the urge to breathe" }] },
+      { "phases": [{ "do": "in", "detail": "Full." }, { "do": "hold", "seconds": 15, "about": true }] }
+    ],
+    "session": { "rounds": [3, 4], "schedule": "Once a day before eating." }
+  },
+  "seconds for one part and a mental count for the others, in sets": {
+    "passage": { "source": "src-sample", "locator": "Example 4", "summary": "Synthetic test only." },
+    "stages": [
+      { "phases": [{ "do": "out", "via": "mouth", "sound": "audible", "detail": "Empty the lungs with a whoosh." }] },
+      {
+        "repeat": 6,
+        "phases": [
+          { "do": "in", "via": "nose", "count": 4 },
+          { "do": "hold", "seconds": 7 },
+          { "do": "out", "via": "mouth", "count": 8 }
+        ]
+      },
+      { "phases": [{ "do": "rest", "seconds": 60 }] }
+    ],
+    "session": { "sets": 3 }
+  },
+  "air let out in puffs": {
+    "passage": { "source": "src-sample", "locator": "Example 5", "summary": "Synthetic test only." },
+    "phases": [
+      { "do": "in", "via": "nose" },
+      { "do": "hold", "lasting": "a few seconds" },
+      { "do": "out", "via": "mouth", "detail": "In short, strong puffs with a pause after each." }
+    ]
+  },
+  "a breath in taken in sips": {
+    "passage": { "source": "src-sample", "locator": "Example 6", "summary": "Synthetic test only." },
+    "phases": [
+      { "do": "in", "detail": "A third full." },
+      { "do": "hold" },
+      { "do": "in", "detail": "Two thirds full." },
+      { "do": "hold" },
+      { "do": "in" },
+      { "do": "out" }
+    ]
+  },
+  "sides that change every three breaths": {
+    "passage": { "source": "src-sample", "locator": "Example 7", "summary": "Synthetic test only." },
+    "stages": [
+      { "repeat": 3, "phases": [{ "do": "in", "via": "right nostril" }, { "do": "out", "via": "left nostril" }] },
+      { "repeat": 3, "phases": [{ "do": "in", "via": "left nostril" }, { "do": "out", "via": "right nostril" }] },
+      { "repeat": 3, "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "nose" }] }
+    ],
+    "omissions": [{ "kind": "visualisation", "description": "Three channels clear one after another." }]
+  },
+  "a syllable on each breath out": {
+    "passage": { "source": "src-sample", "locator": "Example 8", "summary": "Synthetic test only." },
+    "stages": [
+      {
+        "repeat": 6,
+        "phases": [
+          { "do": "in", "via": "nose" },
+          { "do": "out", "via": "mouth", "sound": "audible", "detail": "On the sound xu." }
+        ]
+      },
+      {
+        "repeat": 6,
+        "phases": [
+          { "do": "in", "via": "nose" },
+          { "do": "out", "via": "mouth", "sound": "audible", "detail": "On the sound he." }
+        ]
+      },
+      {
+        "repeat": 6,
+        "phases": [
+          { "do": "in", "via": "nose" },
+          { "do": "out", "via": "mouth", "sound": "audible", "detail": "On the sound hu." }
+        ]
+      }
+    ]
+  },
+  "a phrase and a turn of the head": {
+    "passage": { "source": "src-sample", "locator": "Example 9", "summary": "Synthetic test only." },
+    "phases": [
+      { "do": "in", "detail": "First half of the phrase." },
+      { "do": "out", "detail": "Second half of the phrase." }
+    ],
+    "omissions": [
+      { "kind": "words", "description": "The phrase itself." },
+      { "kind": "head-turn", "description": "The head turns with each half." }
+    ]
+  },
+  "a hold that ends with a sign in the body": {
+    "passage": { "source": "src-sample", "locator": "Example 10", "summary": "Synthetic test only." },
+    "timing": "Hold until sweat appears.",
+    "phases": [{ "do": "in", "via": "right nostril" }, { "do": "hold" }, { "do": "out", "via": "left nostril" }]
+  },
+  "no sequence to draw": {
+    "passage": { "source": "src-sample", "locator": "Example 11", "summary": "Synthetic test only." },
+    "unmappedReason": "Breathing in through the nose while air leaves the mouth cannot be split into parts.",
+    "notes": "Circular breathing."
+  }
+}

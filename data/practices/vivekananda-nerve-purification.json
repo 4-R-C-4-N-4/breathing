@@ -1,0 +1,50 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["traditional-collector-3"],
+  "names": [
+    { "text": "Purification of the Nerves", "lang": "en" },
+    {
+      "text": "Nāḍī Śuddhi",
+      "lang": "sa-Latn",
+      "editorialReason": "Common transliterated name for this preparatory nostril-alternating practice in the wider Hatha/Raja Yoga literature; not Vivekananda's own wording, which does not name the exercise."
+    }
+  ],
+  "lineages": ["modern-yoga"],
+  "guide": {
+    "for": ["calm"],
+    "summary": "Alternate nostrils with no pause between in and out.",
+    "steps": [
+      "Use your thumb to close the right nostril and your ring finger to close the left.",
+      "Fill through the left, then straight out through the right.",
+      "Fill through the right, then straight out through the left."
+    ],
+    "minutes": 3,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 5, "via": "left nostril" },
+          { "do": "out", "seconds": 5, "via": "right nostril" },
+          { "do": "in", "seconds": 5, "via": "right nostril" },
+          { "do": "out", "seconds": 5, "via": "left nostril" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "source": "src-vivekananda-raja-yoga-1896",
+        "locator": "Chapter II, \"The First Steps\", quoting Śaṅkarācārya’s commentary on the Śvetāśvatara Upaniṣad",
+        "summary": "Before giving his own Pranayama instructions, Vivekananda quotes a nerve-purification practice he attributes to Śaṅkarācārya: close the right nostril with the thumb and fill the left nostril with air to one's capacity, then, without pausing, expel it through the right nostril while closing the left; then inhale through the right and expel through the left, again to capacity. He states this is to be practised three or five times at four points of the day (before dawn, midday, evening, midnight), and that fifteen days to a month of this attains purity of the nerves, after which Pranayama proper begins. No breath count is given beyond \"according to one's capacity\"."
+      },
+      "phases": [
+        { "do": "in", "via": "left nostril" },
+        { "do": "out", "via": "right nostril" },
+        { "do": "in", "via": "right nostril" },
+        { "do": "out", "via": "left nostril" }
+      ],
+      "timing": "Fill the left nostril to capacity, then without any interval expel through the right; then inhale through the right and expel through the left, again to capacity. No breath count is stated, only \"according to one's capacity\", and no hold is mentioned between inhale and exhale on either side.",
+      "notes": "Vivekananda quotes this from Śaṅkarācārya as preparation for prāṇāyāma. It is done three or five times at each of four times of day: before dawn, midday, evening and midnight."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "stamps": [
+    {
+      "collector": "traditional-collector-2",
+      "reviewer": "editorial-ai-sources-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-golden-flower-ch4": "d0be013fe68f1763c61263264498d487da115299cc215c06da43f975e6b58c8b"
+      }
+    },
+    {
+      "collector": "traditional-collector-2",
+      "reviewer": "editorial-ai-asia-1",
+      "date": "2026-12-23",
+      "records": {
+        "rx-taoist-tuning-breath": "194c05997728d571de0ab2c1afa08a19f8b7f2d266a778f070ce7b197d015bf1",
+        "tech-taoist-tuning-breath": "f46b0567f9330ff6f8a686114a5dbb02e642573f4b3e27f8be0ac334d11f3b35"
+      }
+    }
+  ]
+}

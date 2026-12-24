@@ -1,3 +1,13 @@
+# Intake · one file per practice (ready for review, not merged)
+
+- A practice is one file in `data/practices/`, checked, reviewed and exported by command. [Add a practice](docs/add-a-practice.md) is the instruction. All 123 practices moved over: the 615 published records and 122 guides match the last edition field for field, and every review stamp kept its reviewer.
+- BDF 0.3 adds rests, ranges, per-phase timing and details in words. Lists stay closed only where the player or drawing acts on the word.
+- Four drawings changed on purpose. The CO2 and O2 tables came out as one flat line, because a rest after a hold counted as another hold; the modified Valsalva had the same slip. In Tsa lung the second breath in now keeps climbing.
+- Open: older records still use 0.2 wording, and an edit to any of them needs a second reader.
+  - The Wim Hof Method and the CO2 and O2 tables give "1 second" for a breath in. Their passages don't say that. 0.2 needed a number for every part, and 0.3 lets it stay out.
+  - Pursed-lip breathing, 4-7-8, coherent breathing, the golden thread breath and the Fourfold Breath could state their ranges, rests and units directly.
+  - `gheranda-samhita-vasu-1914` and `src-ghs-vasu-1914` are the same source twice.
+
 # Practice collection 2 (ready on dev, not published)
 
 - 123 practices, 122 guided, 102 sources. New goals: pregnancy and birth, slow your heart, breath holds, sport and voice, lungs. Details and the remaining wish list are in [research/pilot-3.md](research/pilot-3.md).

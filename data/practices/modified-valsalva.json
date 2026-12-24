@@ -1,0 +1,69 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-birth-heart"],
+  "names": [{ "text": "Modified Valsalva maneuver", "lang": "en" }],
+  "settings": ["clinical"],
+  "guide": {
+    "for": ["heart"],
+    "summary": "A strain followed by lying flat with legs raised, to reset a racing heart.",
+    "note": "If your heart keeps racing, or you feel faint or have chest pain, get medical help.",
+    "steps": [
+      "Sit semi-reclined.",
+      "Take a breath in, then bear down and hold for 15 seconds.",
+      "Immediately lie flat and have your legs lifted for 15 seconds.",
+      "Sit back up slowly and rest."
+    ],
+    "rounds": 1,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 3 },
+          { "do": "hold", "seconds": 15, "cue": "Bear down hard" },
+          { "do": "rest", "seconds": 15, "cue": "Lie flat, legs up" },
+          { "do": "rest", "seconds": 45, "cue": "Sit back, breathe" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-revert-modified-valsalva",
+        "source": "appelboam-revert-2015",
+        "locator": "Methods: 'Procedures'",
+        "summary": "Both groups performed a 40 mm Hg, 15-second standardised forced-expiration strain in a semi-recumbent position. The modified-Valsalva group was then immediately repositioned supine with passive leg raise for 15 seconds before returning to semi-recumbent; the standard group remained semi-recumbent throughout."
+      },
+      "phases": [{ "do": "in" }, { "do": "hold" }, { "do": "out" }],
+      "session": { "seconds": 15 },
+      "omissions": [
+        {
+          "kind": "movement",
+          "description": "Immediately after the strain, lie flat and have the legs passively raised for 15 seconds before sitting back up."
+        }
+      ],
+      "notes": "A 40 mmHg, 15-second forced-expiration strain semi-recumbent, then immediate supine repositioning with passive leg raise for 15 seconds before returning upright. The strain itself has no stated breath-phase seconds, so pattern timing is unspecified; the posture change is recorded as an omission.",
+      "findings": [
+        {
+          "passage": {
+            "id": "pass-revert-findings",
+            "source": "appelboam-revert-2015",
+            "locator": "Findings",
+            "summary": "37 of 214 (17%) participants assigned to the standard Valsalva manoeuvre achieved sinus rhythm at one minute, compared with 93 of 214 (43%) assigned to the modified Valsalva manoeuvre (adjusted odds ratio 3.7, 95% CI 2.3-5.8, p<0.0001)."
+          },
+          "population": "Intention-to-treat, randomised adults with supraventricular tachycardia presenting to UK emergency departments (214 per group).",
+          "sampleSize": 428,
+          "comparator": "Standard semi-recumbent Valsalva manoeuvre (40 mmHg, 15 s strain, no leg raise).",
+          "timepoint": "1 minute after the intervention.",
+          "limitations": "Treating clinicians were not masked to allocation; outcome assessment was confirmed by a masked investigator from ECG.",
+          "outcomes": [
+            {
+              "id": "find-revert-modified-vs-standard-valsalva",
+              "outcome": "Return to sinus rhythm at 1 minute after the manoeuvre.",
+              "result": "43% (93/214) with the modified manoeuvre vs 17% (37/214) with the standard manoeuvre reverted to sinus rhythm (adjusted OR 3.7, 95% CI 2.3-5.8, p<0.0001)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

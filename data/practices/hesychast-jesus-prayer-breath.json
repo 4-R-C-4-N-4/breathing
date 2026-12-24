@@ -1,0 +1,48 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["traditional-collector"],
+  "names": [
+    {
+      "text": "Jesus Prayer with the breath",
+      "lang": "en",
+      "editorialReason": "Descriptive label for the pilgrim’s account."
+    },
+    {
+      "text": "Hesychast prayer",
+      "lang": "en",
+      "editorialReason": "Broader context for discovery, not a claim that every form uses this method."
+    }
+  ],
+  "lineages": ["eastern-christian", "hesychasm"],
+  "guide": {
+    "for": ["meditation"],
+    "summary": "A short prayer carried on the breath.",
+    "steps": [
+      "Sit quietly and bring your attention to your heart.",
+      "Breathing in: \"Lord Jesus Christ\".",
+      "Breathing out: \"have mercy on me\"."
+    ],
+    "minutes": 10,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 5, "cue": "Lord Jesus Christ" },
+          { "do": "out", "seconds": 6, "cue": "have mercy on me" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "id": "rx-hesychast-breath-prayer-basic",
+      "passage": {
+        "id": "pass-pilgrim-first-narrative-ii",
+        "source": "src-pilgrim-french-1931",
+        "locator": "Section II · account of prayer with the breath, attribution to Gregory of Sinai, Callistus and Ignatius",
+        "summary": "The pilgrim describes inward attention to the heart. The invocation of Jesus accompanies the incoming breath, the plea for mercy the outgoing breath. This is an account of prayer, not a pacing exercise."
+      },
+      "phases": [{ "do": "in" }, { "do": "out" }],
+      "notes": "The pilgrim attributes this approach to Gregory of Sinai, Callistus and Ignatius. The changing lengths of personal practice do not specify a fixed session. The diagram shows only the breath accompanying the prayer."
+    }
+  ]
+}

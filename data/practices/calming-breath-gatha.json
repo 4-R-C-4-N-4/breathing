@@ -1,0 +1,46 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-eastasia"],
+  "names": [
+    { "text": "Calming the breath gatha", "lang": "en" },
+    { "text": "Kệ an trú hơi thở", "lang": "en", "role": "source-term" }
+  ],
+  "lineages": ["zen-buddhist"],
+  "guide": {
+    "for": ["calm", "meditation"],
+    "summary": "Breathe in calming your body, breathe out smiling, a short verse to say with the breath.",
+    "steps": [
+      "Sit or lie down comfortably.",
+      "Breathing in, silently say: 'I calm my body.'",
+      "Breathing out, silently say: 'I smile.'",
+      "Breathing in again, silently say: 'Dwelling in the present moment.'",
+      "Breathing out, silently say: 'I know this is a wonderful moment.'"
+    ],
+    "minutes": 5,
+    "natural": true,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 4, "cue": "I calm my body" },
+          { "do": "out", "seconds": 4, "cue": "I smile" },
+          { "do": "in", "seconds": 4, "cue": "In this moment" },
+          { "do": "out", "seconds": 4, "cue": "Wonderful moment" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-plum-village-calming-gatha",
+        "source": "plum-village-calming-gatha",
+        "locator": "Full verse text",
+        "summary": "\"Breathing in, I calm my body. Breathing out, I smile. Dwelling in the present moment, I know this is a wonderful moment!\" Thich Nhat Hanh instructs breathing in mindfully with the first line and out with the second, then in with the third line and out with the fourth."
+      },
+      "phases": [{ "do": "in" }, { "do": "out" }],
+      "regulation": "observed",
+      "session": { "breaths": 4 },
+      "notes": "The breath is not given a route, sound or seconds; each of the four lines of the verse is matched to one natural inhale or exhale."
+    }
+  ]
+}

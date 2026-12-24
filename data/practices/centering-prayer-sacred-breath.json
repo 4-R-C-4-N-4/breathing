@@ -1,0 +1,32 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-cultures"],
+  "names": [{ "text": "Centering Prayer (sacred breath)", "lang": "en" }],
+  "lineages": ["catholic"],
+  "guide": {
+    "for": ["calm", "meditation"],
+    "summary": "Sit quietly and let a single sacred word or a soft breath rest in the background. A Christian contemplative prayer.",
+    "steps": [
+      "Sit comfortably with your eyes closed.",
+      "Lightly introduce a sacred word, or simply notice your breath, as a sign of openness.",
+      "Breathe naturally; when you notice you're caught up in thought, gently return to the word or breath.",
+      "After the sitting, stay in silence for a couple more minutes before opening your eyes."
+    ],
+    "minutes": 20,
+    "natural": true,
+    "stages": [{ "phases": [{ "do": "in", "seconds": 4 }, { "do": "out", "seconds": 4 }] }]
+  },
+  "versions": [
+    {
+      "passage": {
+        "source": "contemplative-outreach-method",
+        "locator": "Guidelines I and the \"sacred word\" note; supplemented by the \"Centering Prayer and the Breath\" page's description of the sacred breath",
+        "summary": "Sitting comfortably with eyes closed, the person settles and introduces a sacred word (or, as the guidelines note, instead a sacred breath may be used) as the symbol of consent to God's presence; whenever caught up in thoughts, they return ever-so-gently to that word or breath, as gently as laying a feather on cotton, for a minimum of twenty minutes, then sit in silence for a further two minutes."
+      },
+      "phases": [{ "do": "in" }, { "do": "out" }],
+      "regulation": "observed",
+      "session": { "minutes": 20 },
+      "notes": "The minimum sitting time is 20 minutes, twice a day, followed by two minutes of silence; the breath (or a sacred word) is only gently noticed, never managed or counted."
+    }
+  ]
+}

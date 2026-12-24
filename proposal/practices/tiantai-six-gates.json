@@ -1,0 +1,53 @@
+{
+  "$schema": "../practice.schema.json",
+  "collectors": ["collector-eastasia"],
+  "names": [
+    { "text": "Six gates to the sublime", "lang": "en" },
+    { "text": "Liu Miao Fa Men", "lang": "en", "role": "transliteration" }
+  ],
+  "lineages": ["chinese-buddhist", "taoist"],
+  "essence": [
+    { "throughout": [{ "do": "count", "on": "breath", "count": 10 }] },
+    { "throughout": [{ "do": "follow", "on": "breath" }] },
+    { "throughout": [{ "do": "calm", "on": "mind" }] },
+    { "throughout": [{ "do": "contemplate", "on": "breath" }] },
+    { "throughout": [{ "do": "contemplate", "on": "watching-mind" }] },
+    { "throughout": [{ "do": "attend", "on": "pure-mind" }] }
+  ],
+  "guide": {
+    "for": ["meditation", "focus"],
+    "summary": "Count ten breaths, then simply follow them, the first two of Zhiyi's six gates.",
+    "stages": [
+      {
+        "until": "coarse",
+        "throughout": [{ "do": "sit" }, { "do": "let" }, { "do": "count", "on": "breath", "count": 10 }]
+      },
+      { "until": "coarse", "throughout": [{ "do": "let" }, { "do": "follow", "on": "breath" }] },
+      { "minutes": 2, "throughout": [{ "do": "let" }, { "do": "calm", "on": "mind" }] },
+      { "minutes": 2, "throughout": [{ "do": "let" }, { "do": "contemplate", "on": "breath" }] },
+      { "minutes": 2, "throughout": [{ "do": "let" }, { "do": "contemplate", "on": "watching-mind" }] },
+      { "minutes": 2, "throughout": [{ "do": "let" }, { "do": "attend", "on": "pure-mind" }] }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-zhiyi-six-gates-sequence",
+        "source": "zhiyi-six-dharma-gates",
+        "locator": "Opening section on the six gates and the counting gate",
+        "summary": "Zhiyi names six sequential gates to settle the mind on the breath: counting the breath from one to ten without losing focus, following the breath's coming and going, stabilizing (stilling) the mind, contemplating the aggregates and sense realms, turning the contemplation back onto the contemplating mind itself, and purification, resting in the mind's fundamental purity. Each gate is practiced until it starts to feel coarse, at which point the practitioner lets it go and takes up the next."
+      },
+      "stages": [
+        {
+          "until": "coarse",
+          "throughout": [{ "do": "breathe", "how": ["smooth"] }, { "do": "count", "on": "breath", "count": 10 }]
+        },
+        { "until": "coarse", "throughout": [{ "do": "follow", "on": "breath" }] },
+        { "throughout": [{ "do": "calm", "on": "mind" }, { "do": "release", "on": "thoughts" }] },
+        { "throughout": [{ "do": "contemplate", "on": "breath" }, { "do": "contemplate", "on": "impermanence" }] },
+        { "throughout": [{ "do": "contemplate", "on": "watching-mind" }] },
+        { "throughout": [{ "do": "attend", "on": "pure-mind" }, { "do": "release", "on": "false-thoughts" }] }
+      ]
+    }
+  ]
+}

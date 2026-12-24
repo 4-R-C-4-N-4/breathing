@@ -1,0 +1,43 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-gaps"],
+  "names": [{ "text": "3:2 rhythmic breathing for running", "lang": "en" }],
+  "lineages": ["sport"],
+  "guide": {
+    "for": ["performance"],
+    "summary": "Inhale for three footstrikes and exhale for two while running easy.",
+    "steps": [
+      "Run at an easy, steady pace.",
+      "Breathe in over three steps.",
+      "Breathe out over two steps.",
+      "Use the pace control to match your stride."
+    ],
+    "minutes": 10,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 1.1, "cue": "3 steps" },
+          { "do": "out", "seconds": 0.75, "cue": "2 steps" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-ala-32-rhythmic",
+        "source": "src-ala-runners-breathing",
+        "locator": "Breathing basics for runners",
+        "summary": "To practice rhythmic breathing while running, use belly breathing and a 5-step pattern: three steps while inhaling and two steps while exhaling. This naturally shifts the breath so it does not always land on the same foot, reducing pressure on the diaphragm and body. At a quicker pace, the pattern can shift to two steps inhaling and one step exhaling."
+      },
+      "phases": [{ "do": "in", "count": 3 }, { "do": "out", "count": 2 }],
+      "omissions": [
+        {
+          "kind": "movement",
+          "description": "The ratio counts footstrikes while running, a movement element the phases cannot express."
+        }
+      ],
+      "notes": "Inhale over three footstrikes and exhale over two, using belly breathing; at a quicker pace the page says the pattern can shift to two steps in and one step out."
+    }
+  ]
+}

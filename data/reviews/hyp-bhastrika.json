@@ -1,0 +1,30 @@
+{
+  "stamps": [
+    {
+      "collector": "traditional-collector",
+      "reviewer": "editorial-ai-texts-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-hyp-ii-59-62": "f5081db745d69c99bb3120f194dbd24ed42c0ee58a8b2d65bc15a87c806e5380",
+        "rx-hyp-bhastrika-basic": "b5a7ca631a68b3fdca969ea1af88d47f7ec7564bef7aa0b484f22eadfd5aeec4",
+        "tech-hyp-bhastrika": "9b8a6dba0b6043d52db6125a83f804e32f9d8dcd903fcce9713012a7325e519a"
+      }
+    },
+    {
+      "collector": "traditional-collector-2",
+      "reviewer": "editorial-ai-asia-1",
+      "date": "2026-12-23",
+      "records": {
+        "pass-ghs-v-75-77": "12594890939c4a171d8b21f68c31e3dcfcc5d20aa5e4a97e95356fc45160198d"
+      }
+    },
+    {
+      "collector": "traditional-collector-2",
+      "reviewer": "editorial-ai-final-1",
+      "date": "2026-12-23",
+      "records": {
+        "rx-ghs-bhastrika": "7880d3e7aa04a441db819dc274d19a013eb011b5d9fe8ac96d06804036fc6846"
+      }
+    }
+  ]
+}

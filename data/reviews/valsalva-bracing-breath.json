@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-holds",
+      "reviewer": "editorial-ai-practice-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-valsalva-lifting": "cc3bd0c89b1a046617ca3a7841a51ba76601bfe6f7da523aeb3e2a8640803179",
+        "rx-valsalva-bracing-breath": "db0c513d2e5c7af41f2bf7180811ea8c9664017325ce672f364d427deb99b93e",
+        "tech-valsalva-bracing-breath": "8cbd15dad25b2db8782a16eabe461a6ac120b4243c25c01de54cc122a6b4103a"
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-holds"],
+  "names": [{ "text": "Wim Hof Method breathing", "lang": "en" }],
+  "lineages": ["breathwork"],
+  "guide": {
+    "for": ["energy", "focus"],
+    "summary": "Thirty full breaths, then a hold, then one giant recovery breath. 3-4 rounds.",
+    "note": "Do this on dry land, lying or sitting down.",
+    "steps": [
+      "Sit or lie down somewhere safe, never near water or driving.",
+      "Take 30 deep breaths: full in, easy out, letting the belly rise.",
+      "After the last exhale, hold until you feel the urge to breathe.",
+      "Take one giant breath in, hold 15 seconds, then let go."
+    ],
+    "rounds": 3,
+    "stages": [
+      {
+        "repeat": 30,
+        "phases": [
+          { "do": "in", "seconds": 1.6, "via": "nose", "cue": "Deep in" },
+          { "do": "out", "seconds": 1.4, "via": "mouth", "cue": "Let go" }
+        ]
+      },
+      { "phases": [{ "do": "hold", "seconds": 30, "cue": "Hold, relaxed", "open": true }] },
+      {
+        "phases": [
+          { "do": "in", "seconds": 4, "cue": "One giant breath" },
+          { "do": "hold", "seconds": 15 },
+          { "do": "out", "seconds": 4, "cue": "Let go" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-wimhof-official-steps",
+        "source": "wimhofmethod-official",
+        "locator": "'How to do Wim Hof Breathwork' steps 1-4",
+        "summary": "Sitting or lying comfortably, inhale deeply through the nose or mouth while pushing the belly out, then let the breath go through the mouth without force; take 30 such breaths one after another. After the final exhale, hold the breath until feeling the urge to breathe again. Then draw one giant breath, let the belly expand fully, hold for 15 seconds, and let go -- that completes one round. Repeat the full cycle 3 to 4 times. The method warns this can rarely cause loss of consciousness, so always practice sitting or lying down, never near water or while driving."
+      },
+      "stages": [
+        { "repeat": 30, "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "mouth" }] },
+        { "phases": [{ "do": "hold" }] },
+        { "phases": [{ "do": "in", "seconds": 1 }, { "do": "hold", "seconds": 15 }] }
+      ],
+      "session": { "rounds": 4 },
+      "notes": "Official steps: 30 deep breaths in through the nose or mouth with the belly pushed out, let go through the mouth without force; after the last exhale, hold until the urge to breathe returns; then one giant recovery breath, held 15 seconds, completes a round. 3-4 rounds. The official page warns it can rarely cause loss of consciousness, so always sit or lie down, never near water or while driving."
+    }
+  ]
+}

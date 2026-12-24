@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-eastasia",
+      "reviewer": "editorial-ai-practice-1",
+      "date": "2026-12-23",
+      "records": {
+        "pass-zhiyi-six-gates-sequence": "3613018a975f5be45e333aa54eb599ba9c41a13f99269eab92448ad361407377",
+        "rx-tiantai-six-gates": "df750843d1b856a7992ebda125ddf436ea5caec7b274c2e7ce50aae996eb916b",
+        "tech-tiantai-six-gates": "44ed519ee8b69260eb57bb3b1d8eb53f37b9b53af34f1f8acf6d7728c521ada5"
+      }
+    }
+  ]
+}

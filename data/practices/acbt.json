@@ -1,0 +1,59 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-birth-heart"],
+  "names": [{ "text": "Active cycle of breathing technique", "lang": "en" }],
+  "lineages": ["respiratory-therapy"],
+  "guide": {
+    "for": ["lungs"],
+    "summary": "Relaxed breathing, deep breaths with a hold, then a huff to clear mucus.",
+    "note": "Cough only after the huffs if you still need to clear mucus.",
+    "steps": [
+      "Sit upright with shoulders relaxed.",
+      "Breathe gently in through your nose and out through your mouth for a minute.",
+      "Take a long slow breath in through your nose, hold for 5 seconds, then breathe out through your mouth.",
+      "Take one or two huffing breaths out with your mouth in an O shape, then cough if needed."
+    ],
+    "minutes": 10,
+    "stages": [
+      {
+        "repeat": 12,
+        "phases": [
+          { "do": "in", "seconds": 3, "via": "nose", "cue": "Relaxed breathing" },
+          { "do": "out", "seconds": 3, "via": "mouth" }
+        ]
+      },
+      {
+        "repeat": 3,
+        "phases": [
+          { "do": "in", "seconds": 4, "via": "nose", "cue": "Long slow breath in" },
+          { "do": "hold", "seconds": 5 },
+          { "do": "out", "seconds": 4, "via": "mouth" }
+        ]
+      },
+      { "repeat": 2, "phases": [{ "do": "out", "seconds": 2, "via": "mouth", "cue": "Huff it out" }] }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-acbt-protocol",
+        "source": "cuh-nhs-acbt",
+        "locator": "Section: 'The three stages of ACBT'",
+        "summary": "Breathing control: relaxed nose-in, mouth-out breathing for one to two minutes. Thoracic expansion: a long slow breath in through the nose, held for up to five seconds, then breathed out through the mouth at a comfortable speed. Forced expiratory technique (huff): a slightly deeper breath in through the nose, then an open-mouth huff out as if steaming a mirror, one or two huffs before coughing."
+      },
+      "stages": [
+        { "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "mouth" }] },
+        {
+          "phases": [
+            { "do": "in", "via": "nose", "seconds": 4 },
+            { "do": "hold", "seconds": 5 },
+            { "do": "out", "via": "mouth", "seconds": 4 }
+          ]
+        },
+        { "repeat": 2, "phases": [{ "do": "out", "via": "mouth", "sound": "audible" }] }
+      ],
+      "session": { "minutes": 10 },
+      "notes": "Breathing control is held for one to two minutes before moving on. Sessions usually last 10 to 20 minutes; the shorter end is kept here. The three stages are ordered and repeated as a cycle, so they are recorded as stages rather than one pattern."
+    }
+  ]
+}

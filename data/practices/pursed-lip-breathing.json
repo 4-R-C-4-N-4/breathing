@@ -1,0 +1,71 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["clinical-collector-2", "integrating-editor"],
+  "names": [{ "text": "Pursed-lip breathing", "lang": "en" }],
+  "settings": ["clinical"],
+  "guide": {
+    "for": ["calm"],
+    "summary": "In through the nose, out through pursed lips. Good when you feel short of breath.",
+    "steps": [
+      "Relax your neck and shoulders.",
+      "Breathe in through your nose, as if smelling flowers.",
+      "Purse your lips and breathe out as if making a candle flicker."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 2.5, "via": "nose" },
+          { "do": "out", "seconds": 5, "via": "mouth", "cue": "Out through pursed lips" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-ceyhan-protocol",
+        "source": "ceyhan-2022",
+        "locator": "Table 2 · Steps of breathing exercise",
+        "summary": "Patients were trained to breathe in through the nose for 2 to 3 seconds, purse the lips, and exhale for 4 to 6 seconds without inflating the cheeks or tightening the abdomen, repeating for about 10 minutes with rest as needed."
+      },
+      "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "mouth" }],
+      "timing": "Inhale through the nose for 2 to 3 seconds; exhale through pursed lips for 4 to 6 seconds. Both are stated as ranges, not fixed values.",
+      "session": { "minutes": 10 },
+      "notes": "Taught as part of inhaler training for COPD; patients rested when they had difficulty continuing.",
+      "findings": [
+        {
+          "passage": {
+            "id": "pass-ceyhan-result",
+            "source": "ceyhan-2022",
+            "locator": "Results · Tables 4 and 5",
+            "summary": "Both groups improved on every scale. The change was larger with pursed-lip breathing for overall COPD impact (CAT, p = 0.002) and breathlessness (mMRC, p = 0.040). Quality of life (SGRQ) did not differ between the groups (group × time p = 0.154 for the total score)."
+          },
+          "population": "Adults with COPD who used their inhaler incorrectly at baseline",
+          "sampleSize": 67,
+          "comparator": "Inhaler training alone",
+          "timepoint": "Four weeks",
+          "limitations": "Patients were allocated by clinic day, not one by one, and completed the scales themselves. Only those who finished four weeks were analysed (67 of 78), and home practice was self-reported.",
+          "outcomes": [
+            {
+              "id": "find-ceyhan-plb-cat",
+              "outcome": "Overall impact of COPD (CAT score)",
+              "result": "Larger improvement with pursed-lip breathing added to inhaler training: median change 5.5 points versus 3.0 (between groups p = 0.002)."
+            },
+            {
+              "id": "find-ceyhan-plb-mmrc",
+              "outcome": "Breathlessness (mMRC scale)",
+              "result": "Larger improvement with pursed-lip breathing added to inhaler training: median change 1.0 versus 0.0 (between groups p = 0.040)."
+            },
+            {
+              "id": "find-ceyhan-plb-sgrq",
+              "outcome": "Quality of life (SGRQ total score)",
+              "result": "No clear advantage over inhaler training alone (group × time p = 0.154). Both groups improved.",
+              "limitations": "A null result does not prove equivalence. Patients were allocated by clinic day, not one by one, and completed the scales themselves. Only those who finished four weeks were analysed (67 of 78), and home practice was self-reported."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

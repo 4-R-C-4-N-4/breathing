@@ -1,0 +1,63 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-birth-heart"],
+  "names": [{ "text": "Rosary and mantra breathing", "lang": "en" }],
+  "settings": ["clinical"],
+  "guide": {
+    "for": ["heart", "calm"],
+    "summary": "Chant a slow phrase to settle your breathing near six a minute.",
+    "steps": [
+      "Sit comfortably and relax your shoulders.",
+      "Choose a short phrase or mantra you can repeat aloud.",
+      "Breathe in through your nose.",
+      "Speak your phrase slowly as you breathe out, filling about 10 seconds per breath."
+    ],
+    "minutes": 6,
+    "stages": [
+      {
+        "repeat": 36,
+        "phases": [
+          { "do": "in", "seconds": 4, "via": "nose", "cue": "Breathe in" },
+          { "do": "out", "seconds": 6, "via": "mouth", "cue": "Speak slowly" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": "pass-bernardi-rosary-protocol",
+      "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "mouth", "sound": "audible" }],
+      "timing": "Each cycle (a prayer phrase or mantra spoken freely, inhale through the nose then exhale while speaking) took close to 10 seconds, with no stated split between the in- and out-breath.",
+      "session": { "minutes": 6 },
+      "omissions": [
+        {
+          "kind": "articulation",
+          "description": "A full prayer phrase (Ave Maria) or mantra is spoken aloud across the breath cycle."
+        }
+      ],
+      "notes": "Each cycle of the Ave Maria, or of the mantra 'om-mani-padme-om', recited freely without instructed pace, took close to 10 seconds and slowed breathing to about 6 breaths per minute; the 6-minute duration matches the paced-breathing comparison sequence in the same study.",
+      "findings": [
+        {
+          "passage": {
+            "id": "pass-bernardi-rosary-findings",
+            "source": "bernardi-bmj-2001",
+            "locator": "Results",
+            "summary": "Baroreflex sensitivity increased significantly from 9.5 (SD 4.6) ms/mm Hg during free talking to 11.5 (SD 4.9) ms/mm Hg during recitation of the Ave Maria or the mantra (P<0.05), both of which slowed breathing to almost exactly 6 breaths per minute."
+          },
+          "population": "23 healthy adults (16 men, 7 women) in Florence and Pavia, Italy.",
+          "sampleSize": 23,
+          "comparator": "Free talking (unpaced conversational speech).",
+          "timepoint": "Within the same recording session, each condition about 3-6 minutes.",
+          "limitations": "Small, healthy, non-randomised repeated-measures sample; conditions were not blinded and order effects were only partly controlled.",
+          "outcomes": [
+            {
+              "id": "find-bernardi-rosary-baroreflex",
+              "outcome": "Baroreflex sensitivity (ms/mmHg).",
+              "result": "Baroreflex sensitivity rose from 9.5 (SD 4.6) ms/mmHg during free talking to 11.5 (SD 4.9) ms/mmHg during recitation of the Ave Maria or mantra (P<0.05)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

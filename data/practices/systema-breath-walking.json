@@ -1,0 +1,89 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-cultures"],
+  "names": [{ "text": "Systema breath-walking", "lang": "en" }],
+  "lineages": ["systema"],
+  "guide": {
+    "for": ["energy", "focus"],
+    "summary": "Match your steps to your breath while walking, then slowly lengthen each breath. A Russian Systema drill.",
+    "note": "Lengthen the steps-per-breath gradually; never strain the inhale.",
+    "steps": [
+      "Walk at a relaxed pace.",
+      "Breathe in for one step and out for one step.",
+      "Add a step each time, up to five.",
+      "Work back down to one."
+    ],
+    "minutes": 6,
+    "stages": [
+      {
+        "repeat": 3,
+        "phases": [{ "do": "in", "seconds": 0.7, "cue": "1 step" }, { "do": "out", "seconds": 0.7, "cue": "1 step" }]
+      },
+      {
+        "repeat": 3,
+        "phases": [
+          { "do": "in", "seconds": 1.4, "cue": "2 steps" },
+          { "do": "out", "seconds": 1.4, "cue": "2 steps" }
+        ]
+      },
+      {
+        "repeat": 3,
+        "phases": [
+          { "do": "in", "seconds": 2.1, "cue": "3 steps" },
+          { "do": "out", "seconds": 2.1, "cue": "3 steps" }
+        ]
+      },
+      {
+        "repeat": 3,
+        "phases": [
+          { "do": "in", "seconds": 2.8, "cue": "4 steps" },
+          { "do": "out", "seconds": 2.8, "cue": "4 steps" }
+        ]
+      },
+      {
+        "repeat": 3,
+        "phases": [
+          { "do": "in", "seconds": 3.5, "cue": "5 steps" },
+          { "do": "out", "seconds": 3.5, "cue": "5 steps" }
+        ]
+      },
+      {
+        "repeat": 3,
+        "phases": [
+          { "do": "in", "seconds": 2.8, "cue": "4 steps" },
+          { "do": "out", "seconds": 2.8, "cue": "4 steps" }
+        ]
+      },
+      {
+        "repeat": 3,
+        "phases": [
+          { "do": "in", "seconds": 2.1, "cue": "3 steps" },
+          { "do": "out", "seconds": 2.1, "cue": "3 steps" }
+        ]
+      },
+      {
+        "repeat": 3,
+        "phases": [
+          { "do": "in", "seconds": 1.4, "cue": "2 steps" },
+          { "do": "out", "seconds": 1.4, "cue": "2 steps" }
+        ]
+      },
+      {
+        "repeat": 3,
+        "phases": [{ "do": "in", "seconds": 0.7, "cue": "1 step" }, { "do": "out", "seconds": 0.7, "cue": "1 step" }]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "source": "russianmartialart-breath-walking",
+        "locator": "Article, quoting Chapter 7 (\"Hit the Road\") of Vladimir Vasiliev's \"Let Every Breath...\"",
+        "summary": "Walking at a normal, relaxed pace, begin with one step per complete inhale and one step per complete exhale. After some circuits, extend to a single smooth inhale over two steps and a single smooth exhale over two steps, then to three steps, and on up to seven or more, trying to complete roughly the same number of circuits at each count; after reaching a peak count, work back down the same sequence to one step per inhale and one step per exhale."
+      },
+      "phases": [{ "do": "in" }, { "do": "out" }],
+      "timing": "Match one full inhale to a fixed number of walking steps and one full exhale to the same number of steps; start at one step per phase, raise the step count every few circuits up to a comfortable peak (commonly up to seven or more), then lower it back down to one.",
+      "notes": "A pyramid structure: step count rises then falls back to one step per inhale and one step per exhale, keeping roughly the same number of circuits at each count."
+    }
+  ]
+}

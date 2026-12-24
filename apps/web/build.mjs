@@ -33,7 +33,7 @@ let outDir;
 let isFixtureBuild;
 
 if (args.fixture) {
-  bundlePath = path.join(repoRoot, 'fixtures', '0.2', 'example.json');
+  bundlePath = path.join(repoRoot, 'fixtures', '0.3', 'example.json');
   outDir = path.join(repoRoot, 'preview', 'breathing');
   isFixtureBuild = true;
 } else if (args.bundle) {
@@ -72,11 +72,9 @@ if(!isFixtureBuild && !bundle.prescriptions.length) throw Error('Empty productio
 const dataDir = path.join(webDir, 'src', 'data');
 mkdirSync(dataDir, { recursive: true });
 writeFileSync(path.join(dataDir, 'bundle.json'), JSON.stringify(bundle));
-const { loadGuides } = await import('../../tools/guides.mjs');
-const known = new Set(bundle.techniques.map((t) => t.id));
-const guideFile = isFixtureBuild ? JSON.parse(readFileSync(path.join(repoRoot, 'fixtures', 'guides.json'), 'utf8')) : loadGuides();
-guideFile.guides = guideFile.guides.filter((g) => known.has(g.techniqueId));
-writeFileSync(path.join(dataDir, 'guides.json'), JSON.stringify(guideFile));
+// The export writes the guides next to the bundle, for the same techniques.
+const guidesPath = isFixtureBuild ? path.join(repoRoot, 'fixtures', 'guides.json') : path.join(path.dirname(bundlePath), 'guides.json');
+cpSync(guidesPath, path.join(dataDir, 'guides.json'));
 
 // Clean and build.
 if (existsSync(outDir)) rmSync(outDir, { recursive: true, force: true });
@@ -108,7 +106,7 @@ if (result.status !== 0) {
 cpSync(astroOutDir, outDir, { recursive: true });
 if (!isFixtureBuild) {
   cpSync(bundlePath,path.join(outDir,'breathmark.json'));
-  writeFileSync(path.join(outDir, 'guides.json'), JSON.stringify(guideFile, null, 1) + '\n');
+  cpSync(guidesPath,path.join(outDir,'guides.json'));
 }
 rmSync(astroOutDir, { recursive: true, force: true });
 

@@ -1,0 +1,42 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-birth-heart"],
+  "names": [{ "text": "Papworth method", "lang": "en" }],
+  "lineages": ["respiratory-therapy"],
+  "guide": {
+    "for": ["lungs", "calm"],
+    "summary": "Easy nose breathing, low and slow, matched to what you're doing.",
+    "steps": [
+      "Notice if you're breathing fast or high in your chest.",
+      "Close your mouth and breathe in gently through your nose.",
+      "Let the breath out through your nose too, slow and unforced.",
+      "Keep this gentle nose breathing going as you carry on with your activity."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 3, "via": "nose", "cue": "Gentle breath in" },
+          { "do": "out", "seconds": 4, "via": "nose", "cue": "Slow breath out" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "source": "papworth-method-wikipedia",
+        "locator": "Introduction",
+        "summary": "The Papworth method is a diaphragmatic breathing technique developed at Papworth Hospital that emphasises nose breathing and a breathing pattern suited to current activity, paired with relaxation exercises, to replace rapid shallow upper-chest 'over-breathing' with gentler, more relaxed abdominal and diaphragmatic breathing."
+      },
+      "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "nose" }],
+      "omissions": [
+        {
+          "kind": "other",
+          "description": "Paired with relaxation exercises and training to notice and correct over-breathing during daily activity."
+        }
+      ],
+      "notes": "The source describes nose breathing and a pattern matched to current activity, replacing rapid shallow upper-chest breathing with slower abdominal and diaphragmatic breathing, but gives no counts or session length."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "stamps": [
+    {
+      "collector": "clinical-collector",
+      "reviewer": "editorial-ai-studies",
+      "date": "2026-12-23",
+      "records": {
+        "pass-coherent-breathing": "efaf064a333b79db1c1aebbe222213a256e7902696ae1262826969716626c5d0",
+        "rx-coherent-breathing": "0fd5ed3a914433d8890747ea76085a0c6bfe86994b5b45d19624d55cb02ed0c6",
+        "pass-stress": "04ce4bca9e85fa2c575bca11c8fad9d1ede5bba880756ac7dbe23165c4fbacf4",
+        "stress-four-weeks": "95ef95ebb568177ee0137a2f3a7fa93294d97272af18d2d017d01e461bf165a4",
+        "tech-coherent-breathing": "8f35a69e133c911214b189a91c021ee946c55531b7b678ed6d55fca889473af8"
+      }
+    }
+  ]
+}

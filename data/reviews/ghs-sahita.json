@@ -1,0 +1,21 @@
+{
+  "stamps": [
+    {
+      "collector": "traditional-collector-2",
+      "reviewer": "editorial-ai-asia-1",
+      "date": "2026-12-23",
+      "records": {
+        "pass-ghs-v-46-57": "655e920abcad177c3cb277666d6e09af1089262e0eb8d526a0c51427746959bd",
+        "tech-ghs-sahita": "78c9106aefe36e0f6c176db9c96bb04026725cd8496444cc6046ad8f9d0f86b5"
+      }
+    },
+    {
+      "collector": "traditional-collector-2",
+      "reviewer": "editorial-ai-final-1",
+      "date": "2026-12-23",
+      "records": {
+        "rx-ghs-sahita-sagarbha": "d3ada3ad02738a139b44ac65cd0b109797d5197fa2e1156a67ad85651b304fd5"
+      }
+    }
+  ]
+}

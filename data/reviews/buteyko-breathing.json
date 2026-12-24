@@ -1,0 +1,38 @@
+{
+  "stamps": [
+    {
+      "collector": "clinical-collector-2",
+      "reviewer": "editorial-ai-studies-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-vagedes-protocol": "e5f1c0b2856e76ff124312c45368d3312aff4c7777d4599af1eda37128ce9e69",
+        "tech-buteyko-breathing": "ec78510a26c534d5fc45d2c68e8ab2b9c25e3254cb0189acb7cb4531c72b8d2f"
+      }
+    },
+    {
+      "collector": "clinical-collector-2",
+      "reviewer": "editorial-ai-final-1",
+      "date": "2026-12-23",
+      "records": {
+        "rx-buteyko-breathing": "7ef41d774b62666369ad808491502563564a21985fb391788eb42fe5cf4fc2eb"
+      }
+    },
+    {
+      "collector": "clinical-collector-2",
+      "reviewer": "editorial-ai-findings-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-vagedes-result": "1d9cbf5ea870df8098dca98e90697ac1561dd5f825d3c601642ee1580670c240"
+      }
+    },
+    {
+      "collector": "findings-editor",
+      "reviewer": "editorial-ai-findings-2",
+      "date": "2026-12-23",
+      "records": {
+        "find-vagedes-buteyko-cp": "c834aec65ad32481b5808ff15563abd2bd102da4f28715a48e5d6aa8aa300c2f",
+        "find-vagedes-buteyko-fev1-ns": "42b02089797662611dec8e77316352e054fe035e11c8571f2373a3900a07e12d"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "stamps": [
+    {
+      "collector": "traditional-collector",
+      "reviewer": "editorial-ai-texts-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-liber-e-iv": "82005d2631b3699c599ff049ae703c8257f8a40e17300a79bb39336c31c11aae",
+        "rx-liber-e-stage1": "3b8609e26cb602938a6e6212625da69bcc101fe348141c45e38e0fe1feb95890",
+        "tech-liber-e-pranayama": "ecbf21ba509f9970d6a8564f4cca9f0b426375f73dd2697940901476602d8528"
+      }
+    },
+    {
+      "collector": "traditional-collector-3",
+      "reviewer": "editorial-ai-final-1",
+      "date": "2026-12-23",
+      "records": {
+        "rx-liber-e-stage2": "df55ab13ef96d73dba74818ef0c81d68b567c8c998cc7c1f0b5171f1f5f79599",
+        "rx-liber-e-stage3": "d75466b374162285a832a1ebd8f46c1025825139ea5c9ae444bd5f8c6b0430f1",
+        "rx-liber-e-stage4": "6521c9598d4859245f50173a6aed1260901865a89fb7aeb6ca02069278f8d33c",
+        "rx-liber-e-stage5": "9b2c19aabaf997ac0766b9cebe73a2e1ad0567be77944648d11fd700cdc55b12"
+      }
+    }
+  ]
+}

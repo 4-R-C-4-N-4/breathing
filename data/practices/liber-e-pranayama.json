@@ -1,0 +1,93 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["traditional-collector", "traditional-collector-3"],
+  "names": [{ "text": "Liber E · Pranayama", "lang": "en" }],
+  "lineages": ["western-occult", "thelema"],
+  "guide": {
+    "for": ["focus"],
+    "summary": "A long breath out and a shorter one in, one nostril at a time.",
+    "steps": [
+      "Use your thumb to close the right nostril and your ring finger to close the left.",
+      "Breathe out for 20 and in for 10 on the left.",
+      "Switch hands and do the same on the right. Speed up the pace if this is too long."
+    ],
+    "minutes": 10,
+    "stages": [
+      {
+        "phases": [
+          { "do": "out", "seconds": 20, "via": "left nostril" },
+          { "do": "in", "seconds": 10, "via": "left nostril" },
+          { "do": "out", "seconds": 20, "via": "right nostril" },
+          { "do": "in", "seconds": 10, "via": "right nostril" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "id": "rx-liber-e-stage1",
+      "passage": {
+        "id": "pass-liber-e-iv",
+        "source": "src-crowley-liber-e-1909",
+        "locator": "Liber E IV.1–5, 8",
+        "summary": "The first exercise begins with an exhalation. Both phases use the left nostril, then both use the right. Section IV.2 lengthens the pair to 30 and 15 seconds. Sections IV.3–5 change the rhythm again; IV.8 cautions against strain."
+      },
+      "phases": [
+        { "do": "out", "via": "left nostril", "seconds": 20 },
+        { "do": "in", "via": "left nostril", "seconds": 10 },
+        { "do": "out", "via": "right nostril", "seconds": 20 },
+        { "do": "in", "via": "right nostril", "seconds": 10 }
+      ],
+      "session": { "hours": 1 },
+      "notes": "Only IV.1 is encoded here. The original hour is a source detail, not a recommended duration."
+    },
+    {
+      "id": "rx-liber-e-stage2",
+      "passage": "pass-liber-e-iv",
+      "phases": [
+        { "do": "out", "via": "left nostril", "seconds": 30 },
+        { "do": "in", "via": "left nostril", "seconds": 15 },
+        { "do": "out", "via": "right nostril", "seconds": 30 },
+        { "do": "in", "via": "right nostril", "seconds": 15 }
+      ],
+      "notes": "Second stage, tried once the first is easy: 30 seconds out and 15 in, through one nostril and then the other."
+    },
+    {
+      "id": "rx-liber-e-stage3",
+      "passage": "pass-liber-e-iv",
+      "phases": [
+        { "do": "out", "via": "left nostril", "seconds": 15 },
+        { "do": "in", "via": "left nostril", "seconds": 15 },
+        { "do": "hold", "seconds": 15 },
+        { "do": "out", "via": "right nostril", "seconds": 15 },
+        { "do": "in", "via": "right nostril", "seconds": 15 },
+        { "do": "hold", "seconds": 15 }
+      ],
+      "notes": "Third stage: 15 seconds each for the breath out, the breath in and a hold, on each side."
+    },
+    {
+      "id": "rx-liber-e-stage4",
+      "passage": "pass-liber-e-iv",
+      "phases": [
+        { "do": "out", "via": "left nostril", "seconds": 40 },
+        { "do": "in", "via": "left nostril", "seconds": 20 },
+        { "do": "out", "via": "right nostril", "seconds": 40 },
+        { "do": "in", "via": "right nostril", "seconds": 20 }
+      ],
+      "notes": "Fourth stage: no hold, with 40 seconds out and 20 in on each side."
+    },
+    {
+      "id": "rx-liber-e-stage5",
+      "passage": "pass-liber-e-iv",
+      "phases": [
+        { "do": "out", "via": "left nostril", "seconds": 20 },
+        { "do": "in", "via": "left nostril", "seconds": 10 },
+        { "do": "hold", "seconds": 30 },
+        { "do": "out", "via": "right nostril", "seconds": 20 },
+        { "do": "in", "via": "right nostril", "seconds": 10 },
+        { "do": "hold", "seconds": 30 }
+      ],
+      "notes": "Fifth and last stage: 20 seconds out, 10 in and a 30-second hold on each side."
+    }
+  ]
+}

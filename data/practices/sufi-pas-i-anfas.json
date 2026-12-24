@@ -1,0 +1,34 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-world"],
+  "names": [{ "text": "Pas-i anfas", "lang": "en" }],
+  "lineages": ["sufi"],
+  "guide": {
+    "for": ["meditation", "calm"],
+    "summary": "Watch your own natural breath, silently naming it on the way in and out.",
+    "steps": [
+      "Sit quietly and let your breath find its own rhythm.",
+      "As you breathe in, silently say \"Allah\".",
+      "As you breathe out, silently say \"Hu\".",
+      "Stay attentive to each breath without forcing or counting it."
+    ],
+    "minutes": 5,
+    "natural": true,
+    "stages": [
+      { "phases": [{ "do": "in", "seconds": 4, "cue": "Allah" }, { "do": "out", "seconds": 4, "cue": "Hu" }] }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-ashfaq-pas-i-anfas",
+        "source": "src-ashfaq-oriens-2009",
+        "locator": "Translator's footnote 2, on pas-i anfas (breaths-vigilance)",
+        "summary": "Pas-i anfas, or breaths-vigilance, is concerned with exercising vigilance over the ordinary, unforced alternation of inhalation and exhalation: the aspirant silently recites \"Allah\" with each ingress and invokes \"Hu\" with every egress, remaining attentive to the regular alternation of breath. This is distinguished from habs-i nafas, a related but separate method in which the breath is actively confined (held) after a silent \"la ilaha\" on the inhale and released on an audible \"illa'Llah\"."
+      },
+      "phases": [{ "do": "in", "sound": "silent" }, { "do": "out" }],
+      "regulation": "observed",
+      "notes": "The source does not force or count the breath; it has the aspirant watch the breath's own regular alternation while laying silent dhikr onto it. No durations or counts are given."
+    }
+  ]
+}

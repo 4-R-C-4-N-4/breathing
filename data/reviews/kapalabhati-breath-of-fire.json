@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-holds",
+      "reviewer": "editorial-ai-practice-1",
+      "date": "2026-12-23",
+      "records": {
+        "pass-hyp-kapalabhati-v35": "0ed6c72afc906df3e1fa3a8e1ff7b3b434dfdf6afc2777300fc18f00b3f85721",
+        "rx-kapalabhati-breath-of-fire": "57fe24427df38c5fefa07214ac05b60bb0b9df236a46347a204b3750f7cf5aa7",
+        "tech-kapalabhati-breath-of-fire": "75eff5e3ea139d7689a7e623121b9a133b6c68138f7fb16e7374cf1d830d9f95"
+      }
+    }
+  ]
+}

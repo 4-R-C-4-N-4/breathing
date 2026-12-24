@@ -1,0 +1,44 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["traditional-collector"],
+  "names": [{ "text": "The Fourfold Breath", "lang": "en" }],
+  "lineages": ["western-occult", "golden-dawn"],
+  "guide": {
+    "for": ["focus", "meditation"],
+    "summary": "The Golden Dawn count: start empty, then in, full and out on a count of four.",
+    "steps": [
+      "Empty your lungs and hold for four.",
+      "Breathe in, hold full and breathe out, four each.",
+      "Find a counting speed that feels calm and keep it."
+    ],
+    "minutes": 3,
+    "stages": [
+      {
+        "phases": [
+          { "do": "hold", "seconds": 4, "cue": "Hold empty" },
+          { "do": "in", "seconds": 4 },
+          { "do": "hold", "seconds": 4, "cue": "Hold full" },
+          { "do": "out", "seconds": 4 }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "id": "rx-golden-dawn-fourfold-basic",
+      "passage": {
+        "id": "pass-golden-dawn-fourfold",
+        "source": "src-regardie-golden-dawn-1937",
+        "locator": "The Golden Dawn, vol. I (1937), 'Meditation No. 1', instructions preceding the meditation",
+        "summary": "A pause after exhalation starts the sequence. Intake, a full pause and release follow. All four sides have equal counts, but the speed of counting is personal."
+      },
+      "phases": [
+        { "do": "hold", "count": 4 },
+        { "do": "in", "count": 4 },
+        { "do": "hold", "count": 4 },
+        { "do": "out", "count": 4 }
+      ],
+      "notes": "Mechanics and count from 'Meditation No. 1'. The source states the counted rhythm should run two to three minutes before beginning the meditation itself; left out of session.duration because the schema takes one value and the source gives a range, not a point estimate."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "stamps": [
+    {
+      "collector": "traditional-collector-2",
+      "reviewer": "editorial-ai-asia-1",
+      "date": "2026-12-23",
+      "records": {
+        "pass-ys-ii-49-51": "d6e1436f7b3d13c22b729a97e3d245b2942a68bc07994a75e82203d7a0dde7da",
+        "tech-yoga-sutras-vrtti-pranayama": "0a2ac4b0574ea6e454b0473988403dc250bad8b0ec1350799e66492190fca2b9"
+      }
+    },
+    {
+      "collector": "traditional-collector-2",
+      "reviewer": "editorial-ai-final-1",
+      "date": "2026-12-23",
+      "records": {
+        "rx-yoga-sutras-vrtti-pranayama": "7883b79dd96646c4e2e89c3a07241323deb9a0f86fa2bec46b6ddca5e94b859b"
+      }
+    }
+  ]
+}

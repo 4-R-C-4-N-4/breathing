@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-holds",
+      "reviewer": "editorial-ai-practice-1",
+      "date": "2026-12-23",
+      "records": {
+        "pass-bolt-score": "807b74d6729413c1aff041b215fbe1d13a2468f36c77bd40a2ce2ca3954ab4ab",
+        "rx-bolt-score-control-pause": "bc05077dc1a0e9f6482a9c8a0b2e18b179a1c8318d9a0e79c981c28bf0c83e3a",
+        "tech-bolt-score-control-pause": "a59999b3a32c79c8ba189ab487af3ea37bf629b4c0aa467dbedfc6acea8dd589"
+      }
+    }
+  ]
+}

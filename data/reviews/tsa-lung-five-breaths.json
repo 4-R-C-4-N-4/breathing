@@ -1,0 +1,14 @@
+{
+  "stamps": [
+    {
+      "collector": "collector-eastasia",
+      "reviewer": "editorial-ai-practice-2",
+      "date": "2026-12-23",
+      "records": {
+        "pass-three-doors-tsa-lung-breath": "0d00b818008f8ec51a462e97a038427ad64916b2f73ff9a42ae04d24d406f6e5",
+        "rx-tsa-lung-five-breaths": "55cab88a7f75dbbce0d0f542c2853dd2f6f6f2bf325d7772f956618e1e18d1b6",
+        "tech-tsa-lung-five-breaths": "f2cfb3475b4a1ddfed3f4e2ee6fb666b7ef39993c460d4c15448d6a0ad229e71"
+      }
+    }
+  ]
+}

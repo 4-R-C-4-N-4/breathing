@@ -1,0 +1,53 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["intake-trial-collector"],
+  "names": [{ "text": "Walking Exercise", "lang": "en" }],
+  "lineages": ["new-thought"],
+  "guide": {
+    "for": ["focus", "energy"],
+    "summary": "Match your breath to your steps: eight in, eight out, eight easy.",
+    "steps": [
+      "Walk at an even pace with your head up.",
+      "Breathe in over eight steps, then out through your nose over eight.",
+      "Walk eight more steps before the next breath. Stop before you get tired."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 5, "cue": "In for 8 steps" },
+          { "do": "out", "seconds": 5, "via": "nose", "cue": "Out for 8 steps" },
+          { "do": "rest", "seconds": 5, "cue": "Keep walking for 8 steps" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "source": "src-ramacharaka-science-of-breath-1905",
+        "locator": "Chapter XI, \"The Seven Yogi Developing Exercises\" — \"(5) Walking Exercise\"",
+        "summary": "Ramacharaka (pen name of W. W. Atkinson) sets the breath to an even walking step, one count to a step. A Complete Breath is drawn in over eight steps and let out slowly through the nostrils over eight. The walker rests between breaths for another eight steps, then begins again, stopping when tired. He adds that some keep the breath for four steps before letting it out over eight."
+      },
+      "countedIn": "steps",
+      "phases": [
+        { "do": "in", "count": 8, "detail": "A Complete Breath." },
+        { "do": "out", "via": "nose", "count": 8 },
+        { "do": "rest", "count": 8, "detail": "Keep walking and counting." }
+      ],
+      "session": { "schedule": "Until tired, then again after a rest, several times a day." }
+    },
+    {
+      "key": "with-hold",
+      "passage": "pass-ramacharaka-walking-exercise",
+      "countedIn": "steps",
+      "phases": [
+        { "do": "in", "count": 8, "detail": "A Complete Breath." },
+        { "do": "hold", "count": 4 },
+        { "do": "out", "count": 8 }
+      ],
+      "notes": "A variation the author says some practitioners use."
+    }
+  ],
+  "workingNotes": "Trial of the one-file intake. The passage does not say which airway the breath in uses, so it is left out even though the Complete Breath is described elsewhere as nasal. The variation does not say whether the eight-step rest stays, so it is left out there."
+}

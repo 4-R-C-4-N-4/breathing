@@ -1,0 +1,71 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["clinical-collector-2", "findings-editor"],
+  "names": [{ "text": "Alternate nostril breathing", "lang": "en" }],
+  "settings": ["clinical"],
+  "guide": {
+    "for": ["calm", "focus"],
+    "summary": "Alternate nostrils with no holds. A gentle daily version.",
+    "steps": [
+      "Use your thumb to close the right nostril and your ring finger to close the left.",
+      "Breathe in on one side and out on the other, then swap.",
+      "Keep the breath quiet and even."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 4, "via": "left nostril" },
+          { "do": "out", "seconds": 6, "via": "right nostril" },
+          { "do": "in", "seconds": 4, "via": "right nostril" },
+          { "do": "out", "seconds": 6, "via": "left nostril" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-come-protocol",
+        "source": "come-2025",
+        "locator": "Methods · Intervention",
+        "summary": "The intervention group received a one-on-one session teaching alternate nostril breathing and practiced it three times daily for three months at home, with phone-call adherence checks. The published text does not give the nostril sequence, hold placement or a breath count; it references a supplementary participant handout not reproduced here."
+      },
+      "unmappedReason": "The published methods do not give the nostril order, any holds or a count. They refer to a separate handout for participants.",
+      "notes": "Taught one to one, then practised at home three times a day for three months.",
+      "findings": [
+        {
+          "passage": {
+            "id": "pass-come-result",
+            "source": "come-2025",
+            "locator": "Results · Tables 2-4",
+            "summary": "After three months the intervention group's median migraine attack frequency was lower than the control group's (12 vs 17, p=0.002) and its MIDAS score was lower (27.34 vs 33.96, p=0.003). Attack severity fell in both groups with no significant between-group difference (p=0.074)."
+          },
+          "population": "Adults aged 18-50 with diagnosed migraine, randomized (intervention n=43, control n=43)",
+          "sampleSize": 86,
+          "comparator": "Usual care, no breathing instruction",
+          "timepoint": "Three months after starting the intervention",
+          "limitations": "Open-label design with no sham or blinding; self-reported diary-based outcomes; the exact breathing mechanics taught to participants are not described in the available text.",
+          "outcomes": [
+            {
+              "id": "find-come-migraine-frequency",
+              "outcome": "Migraine attack frequency (monthly diary)",
+              "result": "Median migraine attack frequency after three months was lower in the intervention group than control (12 vs 17, p=0.002); before the intervention the groups did not differ (15 vs 18, p=0.416)."
+            },
+            {
+              "id": "find-come-migraine-midas",
+              "outcome": "Migraine-related disability (MIDAS score)",
+              "result": "MIDAS score after three months was lower in the intervention group than control (27.34 vs 33.96, p=0.003); before the intervention the groups did not differ (33.06 vs 34.67, p=0.485)."
+            },
+            {
+              "id": "find-come-migraine-severity-ns",
+              "outcome": "Migraine attack severity (visual analogue scale)",
+              "result": "Attack severity fell within both groups (intervention p=0.001, control p=0.001), but there was no significant between-group difference after three months (4 vs 7 median VAS score, p=0.074).",
+              "limitations": "A null between-group result does not prove the intervention has no effect on severity; both groups received the same baseline migraine education, which may explain the shared improvement. Open-label design with no sham or blinding; self-reported diary-based outcomes; the exact breathing mechanics taught to participants are not described in the available text."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

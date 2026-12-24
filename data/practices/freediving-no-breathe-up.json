@@ -1,0 +1,40 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-holds"],
+  "names": [{ "text": "Freediver's relaxed breathe-up", "lang": "en" }],
+  "lineages": ["freediving"],
+  "guide": {
+    "for": ["breath-hold", "calm"],
+    "summary": "No special breath-up needed: just relax and let your breathing settle before a hold.",
+    "steps": [
+      "Lie down or sit comfortably.",
+      "Breathe low into your belly, naturally, through your nose.",
+      "Let go of tension in your shoulders, jaw and face with every out-breath.",
+      "Stay like this until you feel calm, not rushed."
+    ],
+    "minutes": 3,
+    "stages": [
+      {
+        "repeat": 6,
+        "phases": [
+          { "do": "in", "seconds": 4, "via": "nose", "cue": "Low and easy" },
+          { "do": "out", "seconds": 5, "via": "nose", "cue": "Let it go" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-aida2-no-breathe-up",
+        "source": "aida2-manual-2026",
+        "locator": "Ch. 4.1 'No need for a special breath-up'; Ch. 3.5-3.6",
+        "summary": "AIDA2 teaches that a healthy body at rest is already close to fully oxygenated, so there is no special 'breath-up' that loads extra oxygen before a dive. The last phase before a breath hold should instead be physical and mental relaxation and focus on the natural breath, done low in the belly. Hyperventilating before a hold is discouraged: it raises heart rate, reduces blood flow to the brain and can bring on a blackout earlier, not later."
+      },
+      "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "nose" }],
+      "regulation": "observed",
+      "session": { "minutes": 3 },
+      "notes": "AIDA2 explicitly teaches there is no special 'breath-up' that loads extra oxygen; the last minutes before a hold are just relaxed, belly-led natural breathing. Recorded as an observed breath, not an instructed pattern."
+    }
+  ]
+}

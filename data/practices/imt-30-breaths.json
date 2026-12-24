@@ -1,0 +1,47 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-gaps"],
+  "names": [{ "text": "Inspiratory muscle training, 30 breaths", "lang": "en" }],
+  "lineages": ["respiratory-therapy"],
+  "settings": ["clinical"],
+  "guide": {
+    "for": ["lungs"],
+    "summary": "30 fast, deep breaths against a resistance device to train breathing muscles.",
+    "note": "You need a breathing trainer, a small device you breathe in through.",
+    "steps": [
+      "Breathe in fast and deep against the device.",
+      "Breathe out slowly and quietly.",
+      "Pause until you want to breathe in again. This stops you getting light-headed.",
+      "Do 30 breaths."
+    ],
+    "rounds": 1,
+    "stages": [
+      {
+        "repeat": 30,
+        "phases": [
+          { "do": "in", "seconds": 2, "via": "mouth", "cue": "Fast, deep" },
+          { "do": "out", "seconds": 4, "via": "mouth", "cue": "Slow, quiet" },
+          { "do": "rest", "seconds": 2, "cue": "Wait for the urge" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-imt-30-breaths-instructions",
+        "source": "src-imt-osa-feasibility-2021",
+        "locator": "Methods, basic instructions quoted to participants",
+        "summary": "Participants were told: inhalations against the device's resistance should be fast, deep and noisy, with the shoulders relaxed and the diaphragm expanding to fill the lungs as much as possible; exhalations should be much slower and quieter than the inhalations; to prevent light-headedness, hold the breath after each exhale until the urge to breathe in again returns. Thirty such breaths made one session."
+      },
+      "phases": [
+        { "do": "in", "via": "mouth", "sound": "audible" },
+        { "do": "out", "via": "mouth" },
+        { "do": "hold" }
+      ],
+      "timing": "Inhale fast, deep and noisy against the device's resistance; exhale much more slowly and quietly; hold after the exhale until the urge to breathe in returns.",
+      "session": { "breaths": 30 },
+      "notes": "One session is 30 loaded breaths against an inspiratory muscle training device; this feasibility study used one session a day, though two is common in other IMT protocols."
+    }
+  ]
+}

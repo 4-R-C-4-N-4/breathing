@@ -1,0 +1,48 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["traditional-collector-2"],
+  "names": [{ "text": "Mūrcchā", "lang": "sa-Latn" }],
+  "lineages": ["hatha-yoga"],
+  "guide": {
+    "for": ["meditation"],
+    "summary": "A full breath, chin to chest, then a very slow release.",
+    "steps": [
+      "Breathe in fully.",
+      "Lower your chin to your chest and hold.",
+      "Lift your chin a little and breathe out very slowly."
+    ],
+    "minutes": 3,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 5 },
+          { "do": "hold", "seconds": 8, "cue": "Chin down, hold" },
+          { "do": "out", "seconds": 10 }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-hyp-ii-69",
+        "source": "src-hyp-sinh-1915",
+        "locator": "Hatha Yoga Pradipika II.69",
+        "summary": "At the end of the intake, Jalandhara Bandha is applied firmly, and the air is then released slowly. Sinh's translation says this 'swoon of the mind' (Murccha) gives comfort by joining the mind with the self."
+      },
+      "phases": [{ "do": "in" }, { "do": "hold" }, { "do": "out" }],
+      "notes": "The verse names Jalandhara Bandha at the end of the intake and a slow release but gives no numeric hold length."
+    },
+    {
+      "id": "rx-ghs-murccha",
+      "passage": {
+        "id": "pass-ghs-v-83",
+        "source": "src-ghs-vasu-1914",
+        "locator": "Gheranda Samhita, Lesson Fifth, verse 83 (Murccha)",
+        "summary": "Having performed Kumbhaka comfortably, the practitioner withdraws the mind from all objects and fixes it between the eyebrows, which is said to cause a fainting of the mind and bring happiness by joining mind with self. No inhale, exhale or retention mechanics beyond the unspecified prior Kumbhaka are given here."
+      },
+      "unmappedReason": "The verse refers to a comfortable retention explained elsewhere. It does not say how to breathe in or out.",
+      "notes": "Verse 83 is much briefer than the account in the Haṭha Yoga Pradīpikā."
+    }
+  ]
+}

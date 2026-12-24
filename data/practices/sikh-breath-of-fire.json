@@ -1,0 +1,42 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-world"],
+  "names": [{ "text": "Breath of Fire", "lang": "en" }],
+  "lineages": ["sikh"],
+  "guide": {
+    "for": ["energy", "focus"],
+    "summary": "A fast, equal, continuous breath through the nose, powered from the navel.",
+    "steps": [
+      "Sit tall with your mouth closed.",
+      "Breathe rapidly through your nose, pumping the navel in on the exhale.",
+      "Keep the inhale and exhale equal in length and strength, with no pause between them.",
+      "Keep your chest, face and shoulders relaxed throughout."
+    ],
+    "minutes": 1,
+    "stages": [
+      { "phases": [{ "do": "in", "seconds": 0.25, "via": "nose" }, { "do": "out", "seconds": 0.25, "via": "nose" }] }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-3ho-breath-of-fire",
+        "source": "src-3ho-breath-of-fire",
+        "locator": "Breath of Fire, description and practice notes",
+        "summary": "Breath of Fire is a rapid, rhythmic, continuous breath, equal on the inhale and exhale with no pause between them, at roughly 2-3 cycles per second. It is always practiced through the nostrils with the mouth closed, powered from the navel point and diaphragm. On the exhale, air is expelled powerfully through the nose by pressing the navel point and solar plexus back toward the spine; on the inhale, the upper abdominal muscles relax and the breath comes in as the diaphragm releases. The chest stays relaxed and slightly lifted throughout, with no rigidity of hands, feet, face or abdomen. Beginners are told to start with 1-3 minutes, building up over time."
+      },
+      "phases": [
+        { "do": "in", "via": "nose", "count": 1 },
+        { "do": "out", "via": "nose", "sound": "audible", "count": 1 }
+      ],
+      "session": { "minutes": 1 },
+      "omissions": [
+        {
+          "kind": "muscular",
+          "description": "The navel point and solar plexus actively drive the exhale; the chest stays relaxed and slightly lifted throughout. Not encoded here beyond the breath itself."
+        }
+      ],
+      "notes": "The source gives pace (roughly 2-3 cycles per second) rather than seconds per breath, and a beginner duration of 1-3 minutes, building toward up to 31 minutes with practice."
+    }
+  ]
+}

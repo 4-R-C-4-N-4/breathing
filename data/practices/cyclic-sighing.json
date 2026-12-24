@@ -1,0 +1,94 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["clinical-collector", "findings-editor", "clinical-collector-2"],
+  "names": [{ "text": "Cyclic sighing", "lang": "en" }],
+  "settings": ["clinical"],
+  "guide": {
+    "for": ["calm"],
+    "summary": "Two breaths in, one long breath out. The quickest way here to settle down.",
+    "steps": [
+      "Breathe in through your nose until your lungs feel almost full.",
+      "Take a second, short sip of air to top them up.",
+      "Let it all go slowly through your mouth."
+    ],
+    "minutes": 5,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 3, "via": "nose" },
+          { "do": "in", "seconds": 1, "via": "nose", "cue": "Sip in more" },
+          { "do": "out", "seconds": 7, "via": "mouth", "cue": "Long, slow out" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "source": "balban-2023",
+        "locator": "STAR Methods · Description of breathing protocols · B",
+        "summary": "The second intake extends the first. A slow outward breath completes the cycle."
+      },
+      "phases": [{ "do": "in", "via": "nose" }, { "do": "in", "via": "nose" }, { "do": "out", "via": "mouth" }],
+      "session": { "minutes": 5 },
+      "notes": "The five-minute protocol preferred two nasal intakes and a mouth exhalation. An all-nasal alternative was allowed. No fixed phase lengths were prescribed.",
+      "findings": [
+        {
+          "passage": {
+            "id": "pass-balban-hrv-rhr",
+            "source": "balban-2023",
+            "locator": "Results · Breathwork produces a significantly greater reduction in respiratory rate compared with mindfulness meditation",
+            "summary": "No significant changes were found in heart rate variability or resting heart rate over the course of the study in either the mindfulness meditation or breathwork groups, and no individual breathwork arm differed from mindfulness meditation on these measures."
+          },
+          "population": "Adults recruited remotely during COVID-19 and analysed (all breathwork n=78, mindfulness meditation n=22); 84 and 24 were randomized",
+          "sampleSize": 100,
+          "comparator": "Mindfulness meditation (equivalent daily duration)",
+          "timepoint": "Across 28 days of daily practice",
+          "limitations": "Fewer people were analysed than randomized, and the paper does not explain the gap. Results for each breathing group are described but not shown.",
+          "outcomes": [
+            {
+              "id": "find-sighing-hrv-rhr-ns",
+              "outcome": "Slope of daily heart rate variability (RMSSD) and resting heart rate",
+              "result": "No significant change in heart rate variability or resting heart rate was found over the study in either the mindfulness meditation or combined breathwork groups, and no individual breathwork arm, including cyclic sighing, differed significantly from mindfulness meditation on these measures."
+            }
+          ]
+        },
+        {
+          "passage": "pass-balban-sighing-affect",
+          "population": "Adults recruited remotely during COVID-19, randomized (cyclic sighing n=30, mindfulness meditation n=24)",
+          "sampleSize": 54,
+          "comparator": "Mindfulness meditation (equivalent daily duration)",
+          "timepoint": "Across 28 days of daily practice",
+          "limitations": "Self-report measure; the other two breathwork arms (box breathing, cyclic hyperventilation with retention) moved in the same direction but did not reach significance against mindfulness meditation.",
+          "outcomes": [
+            {
+              "id": "find-sighing-positive-affect",
+              "outcome": "Daily positive affect (PANAS)",
+              "result": "Cyclic sighing showed a significantly larger daily increase in positive affect than mindfulness meditation, with the gap widening over more days on protocol (mixed-effects model, p<0.05)."
+            }
+          ]
+        },
+        {
+          "passage": {
+            "id": "pass-balban-resprate",
+            "source": "balban-2023",
+            "locator": "Results · Breathwork produces a significantly greater reduction in respiratory rate compared with mindfulness meditation",
+            "summary": "The combined breathwork group's respiratory-rate slope fell significantly more than the mindfulness meditation group's; among individual arms, only cyclic sighing differed significantly from mindfulness meditation on this measure."
+          },
+          "population": "Adults recruited remotely during COVID-19 and analysed (cyclic sighing n=27, mindfulness meditation n=22); 30 and 24 were randomized",
+          "sampleSize": 49,
+          "comparator": "Mindfulness meditation (equivalent daily duration)",
+          "timepoint": "Across 28 days of daily practice",
+          "limitations": "Fewer people were analysed than randomized, and the paper does not explain the gap. Breathing rate came from a consumer wearable, and practice at home was not supervised.",
+          "outcomes": [
+            {
+              "id": "find-sighing-resprate",
+              "outcome": "Slope of daily respiratory rate (wearable-derived)",
+              "result": "Cyclic sighing's respiratory-rate slope fell significantly more than mindfulness meditation's (p<0.05); this was the only breathwork arm to differ significantly from mindfulness meditation on this measure."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 // Pure data helpers for the Breathmark reader. No DOM, no network.
-// Operates only on an already-validated portable bundle (see format/0.2).
+// Operates only on an already-validated portable bundle (see format/0.3).
 
 export function gcd(a, b) {
   a = Math.abs(a); b = Math.abs(b);
@@ -47,7 +47,7 @@ export function proportions(timing) {
 /** The patterns a version uses: one, or one per stage. Each use has its own timing. */
 export function usesOf(rx) {
   if (rx.stages) return rx.stages.map((s, i) => ({ ...s, stage: i + 1, rx }));
-  return rx.patternId ? [{ patternId: rx.patternId, timing: rx.timing, repetitions: null, stage: null, rx }] : [];
+  return rx.patternId ? [{ patternId: rx.patternId, timing: rx.timing, phaseDetails: rx.phaseDetails, repetitions: null, stage: null, rx }] : [];
 }
 
 /**
@@ -75,10 +75,35 @@ export function samePace(a, b, patterns) {
     sameRhythm(a,b,patterns) && a.timing.values.every((v,i)=>v===b.timing.values[i]);
 }
 
+const plural = (n, unit) => (n === 1 || unit.endsWith('s') ? unit : `${unit}s`);
+
+/** "3 rounds", "2–3 minutes", "about 10 minutes". Null when the source gives no amount. */
+export function quantity(q) {
+  if (!q) return null;
+  return `${q.about ? 'about ' : ''}${q.value}${q.max ? `–${q.max}` : ''} ${plural(q.max ?? q.value, q.unit)}`;
+}
+
+/** The recorded length of one phase in words, or an empty string. */
+export function amountText(timing, i) {
+  if (timing?.kind === 'by-phase') {
+    const a = timing.phases[i];
+    if (!a) return '';
+    if (a.text) return a.text;
+    const scale = a.unit === 'ms' ? 1000 : 1;
+    const unit = a.unit === 'ms' ? 'second' : timing.countedIn ?? 'count';
+    return quantity({ ...a, value: a.value / scale, max: a.max && a.max / scale, unit });
+  }
+  const values = proportions(timing);
+  if (!values) return '';
+  if (timing.kind === 'fixed-ms') return `${values[i] / 1000} seconds`;
+  return timing.countedIn ? `${values[i]} ${timing.countedIn}` : `${values[i]} ${plural(values[i], 'part')}`;
+}
+
 export function timingSummary(timing) {
   if (!timing) return 'Unspecified timing.';
   if (timing.kind === 'unspecified') return 'Timing not specified in the source.';
-  if (timing.kind === 'ratio') return `Ratio ${timing.values.join(':')} (relative parts, not seconds).`;
+  if (timing.kind === 'by-phase') return timing.rule ?? 'Given for each part.';
+  if (timing.kind === 'ratio') return timing.countedIn ? `${timing.values.join(':')}, counted in ${timing.countedIn}.` : `Ratio ${timing.values.join(':')} (relative parts, not seconds).`;
   if (timing.kind === 'fixed-ms') {
     return `Fixed timing: ${timing.values.map((v) => `${v / 1000}s`).join(' · ')}.`;
   }
@@ -91,6 +116,7 @@ const PHASE_WORD = {
   exhale: 'Exhale',
   'hold-after-inhale': 'Hold (after inhale)',
   'hold-after-exhale': 'Hold (after exhale)',
+  rest: 'Rest or breathe normally',
 };
 
 export function phaseWord(action) {
@@ -264,7 +290,7 @@ export function facetsOf(idx, technique, guide) {
     shape: uniq(versions.map((r) => shapeOf(usesOf(r).flatMap((u) => idx.patterns.get(u.patternId).phases)))),
     route: uniq(phases.map((p) => (p.route.endsWith('-nostril') ? 'one-nostril' : p.route === 'unspecified' ? null : p.route))),
     sound: uniq(phases.map((p) => (['hum', 'audible'].includes(p.sound) ? p.sound : null))),
-    timing: uniq(versions.map((r) => (usesOf(r).some((u) => proportions(u.timing)) ? 'counted' : r.timing.kind === 'variable' ? 'rule' : 'none'))),
+    timing: uniq(versions.map((r) => (usesOf(r).some((u) => proportions(u.timing) || u.timing.kind === 'by-phase') ? 'counted' : r.timing.kind === 'variable' ? 'rule' : 'none'))),
     evidence: versions.some((r) => idx.bundle.findings.some((f) => f.prescriptionId === r.id)) ? ['finding'] : [],
   };
 }
@@ -298,9 +324,11 @@ export function figureOf(idx, rx) {
   const parts = uses.map((u) => ({
     phases: idx.patterns.get(u.patternId).phases,
     values: proportions(u.timing),
+    timing: u.timing,
+    details: u.phaseDetails ?? [],
     unit: u.timing.kind === 'fixed-ms' ? 'ms' : 'part',
     repeat: u.repetitions,
-    rule: u.timing.kind === 'variable' ? u.timing.rule : null,
+    rule: u.timing.rule ?? null,
   }));
   const mode = rx.stages ? 'staged' : rx.regulation === 'observed' ? 'observed' : parts[0].values ? 'scaled' : 'order';
   return { mode, parts, notShown, reason: null };
@@ -310,7 +338,7 @@ export function figureOf(idx, rx) {
 export function figureOfPattern(pattern, timing) {
   const values = proportions(timing);
   return { mode: values ? 'scaled' : 'order', notShown: [], reason: null,
-    parts: [{ phases: pattern.phases, values, unit: timing?.kind === 'fixed-ms' ? 'ms' : 'part', repeat: null }] };
+    parts: [{ phases: pattern.phases, values, timing, details: [], unit: timing?.kind === 'fixed-ms' ? 'ms' : 'part', repeat: null }] };
 }
 
 /** The figure for a guide: always timed, because the guide sets the pace. */
@@ -319,6 +347,8 @@ export function figureOfGuide(guide) {
     const { do: what } = phases[i];
     if (what === 'in') return 'inhale';
     if (what === 'out') return 'exhale';
+    // The next breath in shows that the lungs emptied during a rest.
+    if (what === 'rest' && [...phases.slice(i), ...phases].find((p) => p.do === 'in' || p.do === 'out')?.do === 'in') return 'hold-after-exhale';
     for (let j = i - 1 + phases.length; j > i - 1; j -= 1) {
       const before = phases[j % phases.length].do;
       if (before === 'in') return 'hold-after-inhale';
@@ -362,12 +392,22 @@ export function layoutFigure(figure, width, height) {
   const total = steps.reduce((a, s) => a + s.weight, 0);
   let level = ['exhale', 'hold-after-inhale'].includes(steps[0].phase.action) ? 1 : 0;
   let x = 0;
+  // Sips with holds between them in one stage are one climb, so the line keeps its level on those holds.
+  const still = (s) => s?.phase.action.startsWith('hold') && !s.phase.rest;
+  const nextMove = (i) => { let at = i + 1; while (still(steps[at])) at += 1; return at; };
+  const goesOn = (i, at) => steps[at]?.phase.action === steps[i].phase.action && (at === i + 1 || steps[at].stage === steps[i].stage);
   const segments = steps.map((step, i) => {
     const { action } = step.phase;
     const target = action === 'inhale' || action === 'hold-after-inhale' ? 1 : 0;
-    let left = 1;
-    while (steps[i + left]?.phase.action === action) left += 1;
-    const next = action.startsWith('hold') ? target : level + (target - level) / left;
+    let next = target;
+    if (still(step)) {
+      const before = steps.slice(0, i).findLastIndex((s) => !still(s));
+      if (before >= 0 && goesOn(before, nextMove(i))) next = level;
+    } else {
+      let left = 1;
+      for (let from = i, at = nextMove(i); goesOn(from, at); from = at, at = nextMove(at)) left += 1;
+      next = level + (target - level) / left;
+    }
     const w = (step.weight / total) * width;
     const seg = { ...step, x1: x, x2: x + w, y1: height * (1 - level), y2: height * (1 - next) };
     x += w;

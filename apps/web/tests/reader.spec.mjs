@@ -139,8 +139,11 @@ test('reader: fixture preview behaves per spec', async (t) => {
       assert.deepEqual(modes, { 'Box breathing': 'scaled', 'Fourfold Breath': 'scaled', 'Rounds demo': 'staged', 'Watching demo': 'scaled', 'Blank demo': 'blank' });
       await page.goto(`${base}techniques/tech-rounds/`, { waitUntil: 'load' });
       const text = await page.innerText('.version-block');
-      for (const expected of [/not to scale/, /Not shown: Synthetic arm movement/, /Stage 1 · 30 breaths/, /15 seconds/, /3 rounds/]) assert.match(text, expected);
-      await page.goto(`${base}patterns/pat-rest/`, { waitUntil: 'load' });
+      for (const expected of [/not to scale/, /Not shown: Synthetic arm movement/, /Stage 1 · 30 breaths/, /15 seconds/, /3 rounds/, /Let go without pushing/, /Once a day before eating/]) assert.match(text, expected);
+      const steps = await page.innerText('#rx-steps-text');
+      for (const expected of [/4–6 steps/, /until empty — In short puffs/, /Rest or breathe normally — about 2 seconds/]) assert.match(steps, expected);
+      assert.match(await page.innerText('main'), /3–4 sets · about 2–3 minutes/);
+      await page.goto(`${base}patterns/pat-sample-hold/`, { waitUntil: 'load' });
       assert.match(await page.innerText('main'), /Rounds demo[\s\S]*Stage 2 of 2/);
       await page.goto(`${base}techniques/tech-blank/`, { waitUntil: 'load' });
       assert.match(await page.innerText('main'), /does not state a breathing sequence[\s\S]*Synthetic: sequence not stated/);
@@ -233,7 +236,7 @@ test('reader: a fixture-mode bundle is refused for production build', async () =
   try {
     execFileSync(
       process.execPath,
-      [path.join(webDir, 'build.mjs'), '--bundle', 'fixtures/0.2/example.json'],
+      [path.join(webDir, 'build.mjs'), '--bundle', 'fixtures/0.3/example.json'],
       { cwd: repoRoot, stdio: 'pipe' },
     );
   } catch (err) {

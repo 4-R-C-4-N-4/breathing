@@ -1,0 +1,44 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-birth-heart"],
+  "names": [{ "text": "Reverse Valsalva maneuver", "lang": "en" }],
+  "settings": ["clinical"],
+  "guide": {
+    "for": ["heart"],
+    "summary": "Try to breathe in against a closed airway to calm a racing heart.",
+    "steps": [
+      "Sit upright.",
+      "Pinch your nose and close your mouth tightly.",
+      "Try to breathe in against the closed airway for 10 seconds.",
+      "Release, breathe normally, and rest."
+    ],
+    "rounds": 1,
+    "stages": [
+      {
+        "phases": [
+          { "do": "out", "seconds": 4 },
+          { "do": "hold", "seconds": 10, "cue": "Try to inhale" },
+          { "do": "rest", "seconds": 30, "cue": "Breathe normally" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-statpearls-reverse-valsalva",
+        "source": "statpearls-valsalva-2024",
+        "locator": "Section: 'Technique or Treatment' / 'Reverse Valsalva Maneuver'",
+        "summary": "Sitting, the patient is asked to inhale against resistance for 10 seconds while keeping the nose pinched and the mouth closed tightly, increasing vagal tone; if effective it resolves supraventricular tachycardia within 15 seconds."
+      },
+      "phases": [{ "do": "in", "seconds": 10 }],
+      "omissions": [
+        {
+          "kind": "muscular",
+          "description": "Nose pinched and mouth held tightly closed while attempting to inhale against the closed airway."
+        }
+      ],
+      "notes": "Sitting, inhale against resistance for 10 seconds with the nose pinched and mouth closed tight; this is a single sustained inspiratory effort against a closed airway, not a repeating in/out cycle."
+    }
+  ]
+}

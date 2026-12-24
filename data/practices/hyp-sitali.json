@@ -1,0 +1,49 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["clinical-collector", "traditional-collector-2"],
+  "names": [{ "text": "Śītalī", "lang": "sa-Latn" }],
+  "lineages": ["hatha-yoga"],
+  "guide": {
+    "for": ["calm"],
+    "summary": "Draw cool air in over the tongue.",
+    "steps": [
+      "Stick your tongue out a little past your lips. Curl it if you can.",
+      "Breathe in over it and feel the coolness.",
+      "Close your mouth, hold, and breathe out through your nose."
+    ],
+    "minutes": 3,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 4, "via": "mouth", "cue": "Sip cool air" },
+          { "do": "hold", "seconds": 4 },
+          { "do": "out", "seconds": 6, "via": "nose" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-hyp-ii-57",
+        "source": "src-hyp-sinh-1915",
+        "locator": "Chapter II, verse 57",
+        "summary": "In this translation the tongue extends just past the lips during the intake. Retention separates the intake from a slow nasal release."
+      },
+      "phases": [{ "do": "in", "via": "mouth" }, { "do": "hold" }, { "do": "out", "via": "nose" }],
+      "notes": "The text refers back to an earlier retention. No phase lengths are specified here. The English rendering does not require a rolled tongue."
+    },
+    {
+      "id": "rx-ghs-sitali",
+      "passage": {
+        "id": "pass-ghs-v-73-74",
+        "source": "src-ghs-vasu-1914",
+        "locator": "Gheranda Samhita, Lesson Fifth, verses 73-74 (Sitali Kumbhaka)",
+        "summary": "Air is drawn in through the mouth, filling the stomach slowly, and retained for a short time; it is then exhaled through both nostrils. The translator calls this a bliss-giving kumbhaka that relieves indigestion and bilious and phlegmatic disorders."
+      },
+      "phases": [{ "do": "in", "via": "mouth" }, { "do": "hold" }, { "do": "out", "via": "nose" }],
+      "timing": "Retained 'for a short time' after the intake; no numeric duration or ratio is given.",
+      "notes": "The breath is drawn in through the mouth, held briefly and let out through both nostrils."
+    }
+  ]
+}

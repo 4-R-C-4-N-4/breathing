@@ -1,0 +1,30 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-cultures"],
+  "names": [{ "text": "Coptic Arrow Prayer", "lang": "en" }],
+  "lineages": ["eastern-christian"],
+  "guide": {
+    "for": ["calm", "focus"],
+    "summary": "Repeat a short, heartfelt prayer phrase many times in a few quiet minutes. A Coptic contemplative practice.",
+    "steps": [
+      "Choose a quiet moment, such as before sleep or before prayer.",
+      "Say a short phrase softly, such as 'My Lord Jesus Christ, have mercy upon me.'",
+      "Repeat it slowly and attentively, many times, at your own unhurried pace.",
+      "Let the phrase settle from your lips into quiet attention, then into your heart."
+    ],
+    "minutes": 5,
+    "natural": true,
+    "stages": [{ "phases": [{ "do": "in", "seconds": 4 }, { "do": "out", "seconds": 4 }] }]
+  },
+  "versions": [
+    {
+      "passage": {
+        "source": "lacopts-arrow-prayer",
+        "locator": "\"The Exercise of the Arrow Prayer\", Practical Application",
+        "summary": "The practitioner repeats a short prayer, such as \"My Lord Jesus Christ, have mercy upon me,\" several tens of times within a few minutes, at a chosen time such as before morning or evening prayers or before sleep; the words are first spoken aloud, then taken up by the mind, then felt in the heart, so that the short phrase becomes a repeated, breath-length unit of attention rather than a counted breathing pattern."
+      },
+      "unmappedReason": "The source describes repeating a short prayer phrase several tens of times within a few minutes; it gives no inhale/exhale/hold sequence or breath routing.",
+      "notes": "Practised before morning or evening prayers, at midday rest, or at bedtime; the phrase itself (for example \"My Lord Jesus Christ, have mercy upon me\") is repeated at a natural, unhurried pace rather than a counted breath pattern."
+    }
+  ]
+}

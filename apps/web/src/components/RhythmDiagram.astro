@@ -1,10 +1,11 @@
 ---
 // Large breath line with its full text equivalent.
 import BreathLine from './BreathLine.astro';
-import { FIGURE_NOTE, phaseWord, routeWord, soundWord } from '../lib/model.mjs';
+import { FIGURE_NOTE, amountText, phaseWord, quantity, routeWord, soundWord } from '../lib/model.mjs';
 interface Props { figure: any; id: string; title: string; }
 const { figure, id, title } = Astro.props as Props;
-const amount = (part: any, i: number) => !part.values ? '' : part.unit === 'ms' ? ` — ${part.values[i] / 1000} seconds` : ` — ${part.values[i]} ${part.values[i] === 1 ? 'part' : 'parts'}`;
+const said = (part: any, i: number) => [amountText(part.timing, i), part.details[i]].filter(Boolean).map((t) => ` — ${t}`).join('');
+const how = (phase: any) => (phase.action === 'rest' ? '' : `, ${routeWord(phase.route)}, ${soundWord(phase.sound)}`);
 ---
 <figure class="rhythm-diagram">
   <BreathLine figure={figure} title={title} large />
@@ -14,9 +15,9 @@ const amount = (part: any, i: number) => !part.values ? '' : part.unit === 'ms' 
     {figure.reason && <p>{figure.reason}</p>}
     {figure.parts.map((part: any, n: number) => (
       <>
-        {figure.mode === 'staged' && <p class="stage-label">Stage {n + 1}{part.repeat && ` · ${part.repeat.value} ${part.repeat.unit}s`}</p>}
+        {figure.mode === 'staged' && <p class="stage-label">Stage {n + 1}{part.repeat && ` · ${quantity(part.repeat)}`}</p>}
         <ol class="phase-words">
-          {part.phases.map((phase: any, i: number) => <li>{phaseWord(phase.action)}, {routeWord(phase.route)}, {soundWord(phase.sound)}{amount(part, i)}</li>)}
+          {part.phases.map((phase: any, i: number) => <li>{phaseWord(phase.action)}{how(phase)}{said(part, i)}</li>)}
         </ol>
         {figure.mode === 'staged' && part.rule && <p class="scale-note">{part.rule}</p>}
       </>

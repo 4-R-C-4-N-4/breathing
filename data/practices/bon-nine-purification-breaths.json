@@ -1,0 +1,68 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-world"],
+  "names": [{ "text": "Nine Breathings of Purification", "lang": "en" }],
+  "lineages": ["bon", "tibetan-buddhist"],
+  "guide": {
+    "for": ["calm", "meditation"],
+    "summary": "Three sets of three nostril breaths from the Bon tradition, each releasing a different obstacle.",
+    "steps": [
+      "Sit cross-legged with your spine straight.",
+      "Close your right nostril and breathe in through the left; switch and breathe out through the right. Repeat three times, releasing anger.",
+      "Close your left nostril and breathe in through the right; switch and breathe out through the left. Repeat three times, releasing attachment.",
+      "Breathe in through both nostrils; breathe out through both, releasing doubt from the crown. Repeat three times.",
+      "Rest a moment in open, quiet awareness."
+    ],
+    "minutes": 2,
+    "stages": [
+      {
+        "repeat": 3,
+        "phases": [
+          { "do": "in", "seconds": 4, "via": "left nostril" },
+          { "do": "out", "seconds": 4, "via": "right nostril", "cue": "Release anger" }
+        ]
+      },
+      {
+        "repeat": 3,
+        "phases": [
+          { "do": "in", "seconds": 4, "via": "right nostril" },
+          { "do": "out", "seconds": 4, "via": "left nostril", "cue": "Release attachment" }
+        ]
+      },
+      {
+        "repeat": 3,
+        "phases": [
+          { "do": "in", "seconds": 4, "via": "nose" },
+          { "do": "out", "seconds": 4, "via": "nose", "cue": "Release doubt, confusion" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-wangyal-nine-breathings",
+        "source": "src-wangyal-nine-breathings-2011",
+        "locator": "The Nine Breathings of Purification, the first, second and third sets of three breaths",
+        "summary": "Sitting cross-legged, the practitioner visualizes three channels meeting below the navel. First set: press the right ring finger to the right nostril and inhale through the left nostril (red channel); switch the finger to the left nostril and exhale through the right (white channel), releasing anger, three times. Second set: block the left nostril and inhale through the right (white channel); block the right and exhale through the left (red channel), releasing attachment, three times. Third set: inhale through both nostrils; exhale through both, with the subtle breath released through the crown along the central channel, releasing ignorance and doubt, three times. The sequence ends by resting in open awareness."
+      },
+      "stages": [
+        { "repeat": 3, "phases": [{ "do": "in", "via": "left nostril" }, { "do": "out", "via": "right nostril" }] },
+        { "repeat": 3, "phases": [{ "do": "in", "via": "right nostril" }, { "do": "out", "via": "left nostril" }] },
+        { "repeat": 3, "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "nose" }] }
+      ],
+      "session": { "breaths": 9 },
+      "omissions": [
+        {
+          "kind": "movement",
+          "description": "A ring finger alternately presses one nostril closed while the other breathes; this record carries only the nostril used for inhale and exhale."
+        },
+        {
+          "kind": "visualisation",
+          "description": "Each set visualizes light-filled channels (white, red, central) and the dissolving of anger, attachment or doubt; not encoded here."
+        }
+      ],
+      "notes": "The source orders three sets of three breaths, each with its own nostril pattern, followed by resting in open awareness; no durations are given."
+    }
+  ]
+}

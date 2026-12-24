@@ -1,0 +1,36 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["traditional-collector-2"],
+  "names": [{ "text": "Sītkārī", "lang": "sa-Latn" }],
+  "lineages": ["hatha-yoga"],
+  "guide": {
+    "for": ["calm"],
+    "summary": "Breathe in with a hiss, out through the nose.",
+    "steps": [
+      "Place your tongue lightly between your lips or teeth.",
+      "Draw air in through your mouth with a gentle hiss.",
+      "Close your mouth and breathe out through your nose."
+    ],
+    "minutes": 3,
+    "stages": [
+      {
+        "phases": [
+          { "do": "in", "seconds": 4, "via": "mouth", "cue": "Hiss in" },
+          { "do": "out", "seconds": 6, "via": "nose" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-hyp-ii-54-56",
+        "source": "src-hyp-sinh-1915",
+        "locator": "Hatha Yoga Pradipika II.54-56",
+        "summary": "Air is drawn in through the mouth with the tongue between the lips. The technique’s name refers to the sound this makes. The breath is not let out through the mouth, but the verses do not say how it leaves. They go on to claim beauty and freedom from hunger, thirst and sleepiness."
+      },
+      "phases": [{ "do": "in", "via": "mouth", "sound": "audible" }, { "do": "out" }],
+      "notes": "The verses say the breath does not leave through the mouth, but not how it does leave."
+    }
+  ]
+}

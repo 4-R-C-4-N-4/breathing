@@ -6,7 +6,7 @@ const { figure, title, large = false } = Astro.props as Props;
 const W = large ? 360 : 200, H = large ? 84 : 44, PAD = 6;
 const { segments, stages } = layoutFigure(figure, W - PAD * 2, H - PAD * 2);
 const px = (n: number) => (n + PAD).toFixed(1);
-const WORD = { inhale: 'In', exhale: 'Out', 'hold-after-inhale': 'Hold', 'hold-after-exhale': 'Hold' };
+const WORD = { inhale: 'In', exhale: 'Out', 'hold-after-inhale': 'Hold', 'hold-after-exhale': 'Hold', rest: 'Rest' };
 const amount = (s: any) => (s.value === null ? '' : s.unit === 'ms' ? ` ${s.value / 1000}s` : ` ${s.value}`);
 const side = (route: string) => ({ 'left-nostril': 'left', 'right-nostril': 'right', mouth: 'mouth' })[route] ?? '';
 const observed = figure.mode === 'observed';

@@ -1,0 +1,72 @@
+{
+  "$schema": "../../format/0.3/practice.schema.json",
+  "collectors": ["collector-holds"],
+  "names": [{ "text": "Sudarshan Kriya Yoga (SKY)", "lang": "en" }],
+  "lineages": ["breathwork", "hatha-yoga"],
+  "guide": {
+    "for": ["calm", "meditation"],
+    "summary": "Slow throat breathing, then fast bellows breath, then three long 'Om' chants.",
+    "steps": [
+      "Sit comfortably with your spine tall.",
+      "Breathe slowly through your nose, feeling it touch your throat, a few breaths a minute.",
+      "Switch to fast, forceful nose breathing for about a minute.",
+      "Finish by chanting 'Om' three times with a long, slow exhale each time."
+    ],
+    "rounds": 1,
+    "stages": [
+      {
+        "repeat": 6,
+        "phases": [
+          { "do": "in", "seconds": 8, "via": "nose", "cue": "Slow, throat breath" },
+          { "do": "out", "seconds": 8, "via": "nose", "cue": "Slow, throat breath" }
+        ]
+      },
+      {
+        "repeat": 30,
+        "phases": [
+          { "do": "in", "seconds": 1, "via": "nose", "cue": "Fast and forceful" },
+          { "do": "out", "seconds": 1, "via": "nose", "cue": "Fast and forceful" }
+        ]
+      },
+      {
+        "repeat": 3,
+        "phases": [
+          { "do": "in", "seconds": 4, "via": "nose" },
+          { "do": "out", "seconds": 10, "via": "mouth", "cue": "Chant Om" }
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "id": "pass-sky-four-components",
+        "source": "sharma-2013-sky",
+        "locator": "Section 'Sudarshan Kriya Yoga'",
+        "summary": "Sudarshan Kriya Yoga has four taught components. Ujjayi ('Victorious Breath') is a slow breath of 2-4 breaths per minute where the practitioner feels the breath touch the throat, prolonging each inhale and exhale to an exact count. Bhastrika ('Bellows Breath') is rapid, forceful inhaling and exhaling at about 30 breaths per minute. Next, 'Om' is chanted three times with a very prolonged exhale. Finally, Sudarshan Kriya itself is an advanced rhythmic, cyclical breathing practice that moves through slow, medium and fast cycles; the paper does not give the exact phase-by-phase pattern of this fourth component."
+      },
+      "stages": [
+        {
+          "phases": [
+            { "do": "in", "via": "nose", "sound": "audible" },
+            { "do": "out", "via": "nose", "sound": "audible" }
+          ],
+          "timing": "2-4 breaths per minute."
+        },
+        {
+          "repeat": 30,
+          "phases": [{ "do": "in", "via": "nose" }, { "do": "out", "via": "nose", "sound": "audible" }],
+          "timing": "About 30 breaths per minute."
+        },
+        { "repeat": 3, "phases": [{ "do": "out", "via": "mouth", "sound": "audible" }] }
+      ],
+      "omissions": [
+        {
+          "kind": "other",
+          "description": "A fourth, advanced component -- Sudarshan Kriya proper, cycling through slow, medium and fast rhythmic breathing -- is named but its phase-by-phase pattern is not described in this source."
+        }
+      ],
+      "notes": "SKY has four taught components. Here the first three are staged: slow Ujjayi (2-4 breaths/minute, breath felt at the throat), rapid Bhastrika (about 30 breaths/minute), and 'Om' chanted three times with a long exhale. The fourth component, Sudarshan Kriya proper, is an advanced cyclical practice moving through slow, medium and fast breathing, but the paper does not state its phase-by-phase pattern, so it is left out of the stages."
+    }
+  ]
+}
