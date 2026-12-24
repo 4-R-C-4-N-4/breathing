@@ -4,14 +4,15 @@
   "private": true,
   "scripts": {
     "test:contract": "node --test tests/contract.test.mjs",
-    "test:format": "npm run test:contract && node --test tests/guides.test.mjs && tsx --test tests/format.test.ts",
+    "test:format": "npm run test:contract && tsx --test tests/format.test.ts tests/practice.test.ts tests/guides.test.ts",
     "data:check": "tsx tools/validate.ts",
     "data:export": "tsx tools/export.ts",
+    "review": "tsx tools/review.ts",
     "test:portable": "node --test tests/portable.test.mjs",
     "web:fixture": "node apps/web/build.mjs --fixture",
     "web:build": "node apps/web/build.mjs",
     "test:web": "node --test apps/web/tests/reader.spec.mjs",
-    "verify": "npm run test:format && npm run data:check && npm run data:export -- --edition pilot-3 && npm run test:portable && npm run web:fixture && npm run web:build -- --bundle dist/breathmark.json && npm run test:web && node --test tests/catalog.test.mjs"
+    "verify": "npm run test:format && npm run data:check && npm run data:export && npm run test:portable && npm run web:fixture && npm run web:build -- --bundle dist/breathmark.json && npm run test:web && node --test tests/catalog.test.mjs"
   },
   "devDependencies": {
     "@types/node": "^22",

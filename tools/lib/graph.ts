@@ -1,5 +1,6 @@
 import type { Bundle, ValidationIssue } from './types.js';
 import { prescriptionRefs } from './refs.js';
+import { didYouMean } from './explain.js';
 
 type Kind = keyof Pick<
   Bundle,
@@ -40,7 +41,7 @@ export function checkGraph(bundle: Bundle): ValidationIssue[] {
     if (typeof refId !== 'string') return;
     const actualKind = idToKind.get(refId);
     if (!actualKind) {
-      issues.push({ file: fromFile, field, reason: `dangling reference to '${refId}'` });
+      issues.push({ file: fromFile, field, reason: `no such ${wantKind.slice(0, -1)}: '${refId}'.${didYouMean(refId, [...idToKind].filter(([, k]) => k === wantKind).map(([id]) => id))}` });
     } else if (actualKind !== wantKind) {
       issues.push({
         file: fromFile,
@@ -50,11 +51,11 @@ export function checkGraph(bundle: Bundle): ValidationIssue[] {
     }
   }
 
-  const mechanics = new Set<string>();
+  const mechanics = new Map<string, unknown>();
   for(const p of bundle.patterns){
     const key=JSON.stringify((p.phases as Record<string, unknown>[]).map(x=>[x.action,x.route,x.sound]));
-    if(mechanics.has(key)) issues.push({file:`patterns/${p.id}`,field:'phases',reason:'duplicate pattern'});
-    mechanics.add(key);
+    if(mechanics.has(key)) issues.push({file:`patterns/${p.id}`,field:'phases',reason:`same mechanics as '${mechanics.get(key)}'. Use that one`});
+    else mechanics.set(key,p.id);
   }
   for(const s of bundle.sources){
     if(s.kind==='paper'&&!s.doi&&!s.doiReason) issues.push({file:`sources/${s.id}`,field:'doi',reason:'paper requires DOI or explanation'});
@@ -88,8 +89,16 @@ export function checkGraph(bundle: Bundle): ValidationIssue[] {
     }
   }
 
-  function checkTiming(file: string, field: string, timing: any, patternId: unknown) {
+  function checkTiming(file: string, field: string, use: any, patternId: unknown) {
     const phases = byKindById.get('patterns')?.get(patternId as string)?.phases as unknown[] | undefined;
+    const { timing } = use;
+    const aligned = [[field, timing?.kind === 'by-phase' ? timing.phases : null], [field.replace(/timing$/, 'phaseDetails'), use.phaseDetails]] as const;
+    for (const [at, list] of aligned) {
+      if (list && list.length !== phases?.length) issues.push({ file, field: at, reason: `${list.length} entries for a pattern of ${phases?.length ?? 0} phases` });
+    }
+    for (const amount of timing?.kind === 'by-phase' ? timing.phases : []) {
+      if (amount?.max !== undefined && amount.max <= amount.value) issues.push({ file, field, reason: 'max must be larger than value' });
+    }
     const vectors = [[field, timing?.values ? timing : null], [`${field}.ratio`, timing?.ratio]] as const;
     for (const [at, vector] of vectors) {
       if (!vector) continue;
@@ -108,17 +117,21 @@ export function checkGraph(bundle: Bundle): ValidationIssue[] {
     const stages = rx.stages as Record<string, any>[] | undefined;
     if (stages) {
       if (rx.patternId !== null) fail('patternId', 'a staged version keeps its patterns in stages; patternId must be null');
-      for (const [i, s] of stages.entries()) checkTiming(file, `stages[${i}].timing`, s.timing, s.patternId);
+      for (const [i, s] of stages.entries()) checkTiming(file, `stages[${i}].timing`, s, s.patternId);
     }
     const drawn = rx.patternId !== null || !!stages;
     if (!drawn && !rx.unmappedReason) fail('unmappedReason', 'no pattern or stages: requires a non-empty unmappedReason');
     if (drawn && rx.unmappedReason) fail('unmappedReason', 'only for versions with no pattern and no stages');
+    if (rx.patternId === null && rx.phaseDetails) fail('phaseDetails', 'belongs next to the pattern it describes');
+    for (const [field, q] of Object.entries(rx.session as Record<string, any>)) {
+      if (q?.max !== undefined && q.max <= q.value) fail(`session.${field}`, 'max must be larger than value');
+    }
     if (!drawn && rx.omissions) fail('omissions', 'only for a version with a pattern or stages');
     if (rx.patternId === null && timing.kind !== 'unspecified') fail('timing', 'without a single pattern, timing must be unspecified');
     if (rx.regulation === 'observed' && (!drawn || timing.kind !== 'unspecified' || stages)) {
       fail('regulation', 'an observed breath needs one pattern and unspecified timing');
     }
-    if (rx.patternId !== null) checkTiming(file, 'timing', timing, rx.patternId);
+    if (rx.patternId !== null) checkTiming(file, 'timing', rx, rx.patternId);
   }
 
   for (const finding of bundle.findings ?? []) {

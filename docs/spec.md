@@ -10,7 +10,7 @@ Can someone download the data, ask **“What names have people given this patter
 
 The repository is the dataset. The **Breathmark Data Format (BDF)** defines what it means. The static site is its first reader. A second, deliberately small command-line reader proves that the format works outside Astro. A future phone app should be able to bundle the same file.
 
-At `8c16556`, `dev` contains design documents and a static placeholder. There is no schema, corpus, app toolchain or test suite yet. This spec governs Phase 1 and replaces the Markdown-per-technique authoring choice in [Editorial model](design.md#editorial-model) with linked JSON records. Keep the design's distinctions between source, interpretation, finding and guidance. The [full catalog](design.md#catalog) remains a research backlog.
+At `8c16556`, `dev` contains design documents and a static placeholder. There is no schema, corpus, app toolchain or test suite yet. This spec governs Phase 1 and replaces the Markdown-per-technique authoring choice in [Editorial model](design.md#editorial-model) with linked JSON records. (Revised 2026-12-23: a practice is now written as one JSON file and expanded into those linked records. See [Add a practice](add-a-practice.md).) Keep the design's distinctions between source, interpretation, finding and guidance. The [full catalog](design.md#catalog) remains a research backlog.
 
 **Finish line:** a locally built, phone-sized library with name search, cited detail pages, static rhythm diagrams and links between related records. A visitor can see why two names match or why a comparison is uncertain. No timed guidance, safety clearance, accounts, service worker, native packaging or deployment in this phase. The website need not wait for the full catalog.
 
@@ -19,23 +19,24 @@ At `8c16556`, `dev` contains design documents and a static placeholder. There is
 ```text
 format/0.1/                 JSON Schema 2020-12, vocabulary and compatibility notes
 fixtures/0.1/               synthetic example bundle and rejected cases
-research/leads/             one public-safe collection log per lead; never exported
-data/sources/               one JSON document per work edition or paper
-data/passages/              one per located piece of evidence
-data/techniques/            one per contextual identity, including its names
-data/patterns/              one per reusable mechanical description
-data/prescriptions/         one per documented version or study arm
-data/findings/              one per outcome and comparison, when assessed
+research/leads/             open questions and blocked sources; never exported
+data/practices/             one JSON document per practice: names, guide, versions and findings
+data/reviews/               who read which text of a practice; written by `npm run review`
+data/sources/               one per work edition or paper
+data/passages/              only passages that several practices cite
+data/patterns/              ids published before 0.3; new patterns get theirs from the mechanics
+data/vocabulary.json        what the open words mean
 tools/                      validate, export and inspect without a web framework
 apps/web/                   Astro reader, presentation assets and browser tests
 dist/breathmark.json        generated portable edition; never edited by hand
+dist/guides.json            generated player instructions for the same techniques
 ```
 
 `data/` and `format/` are authoritative. No HTML, MDX, component names, CSS, animation coordinates or app routes in records. Use plain text and typed links. The exporter cannot import the site. The site takes one bundle path and cannot read `data/`, scrape articles or maintain its own name-to-pattern table. Delete `apps/web/` and validation, export and lookup must still work.
 
 ## Breathmark Data Format 0.1
 
-> The current format is [BDF 0.2](../format/0.2/README.md), which extends the model below. 0.1 stays frozen for existing editions.
+> The current format is [BDF 0.3](../format/0.3/README.md), which extends the model below. 0.1 and 0.2 stay frozen for existing editions. This section describes the published records. Nobody writes them by hand: [a practice file](add-a-practice.md) is expanded into them.
 
 ### Identity and joins
 
@@ -57,13 +58,13 @@ A **pattern** describes mechanics. A **technique** is the human identity in a co
 | Prescription | `id`, `techniqueId`, `patternId`, `passageId`, `timing`, `session`, `notes` | The passage supports the sequence. `patternId: null` requires `unmappedReason`; do not invent mechanics. Preserve distinctions between study arms or levels. |
 | Finding | `id`, `prescriptionId`, `passageId`, `population`, `sampleSize`, `comparator`, `outcome`, `timepoint`, `result`, `limitations` | Link to the tested version and results passage only. Explicit null comparator for uncontrolled observations. Absence of a finding means unassessed here. |
 
-Use immutable, globally unique lowercase ASCII IDs (`^[a-z][a-z0-9-]*$`), matching filenames. Never derive identity from display spelling or a computed rhythm. Never recycle IDs. Resolve references by kind and reject cycles in replacement links if introduced. Corrected labels keep IDs; a materially different sequence gets a new pattern and an explicit editorial correction. Do not silently change what existing links denote.
+Use immutable, globally unique lowercase ASCII IDs (`^[a-z][a-z0-9-]*$`), matching the practice's filename where one exists. Never derive identity from display spelling or a computed rhythm. Never recycle IDs. Resolve references by kind and reject cycles in replacement links if introduced. Corrected labels keep IDs; a materially different sequence gets a new pattern and an explicit editorial correction. Do not silently change what existing links denote.
 
 Each technique has one preferred display name per represented language. Other roles: `alias`, `translation`, `transliteration`, `source-term`. Keep original scripts, diacritics and punctuation. For lookup only: Unicode case-fold, decompose, remove combining marks and collapse whitespace. Store explicit transliterations across scripts. Return all matches with context; never merge records on a normalized string. Only return a version-specific name for its own prescription.
 
 ### Mechanics and timing
 
-Start with `inhale`, `exhale`, `hold-after-inhale`, `hold-after-exhale`. Keep consecutive inhales separate. Routes: `nose`, `left-nostril`, `right-nostril`, `mouth`, `unspecified`. Sound: `hum`, `audible`, `silent`, `unspecified`. Unknown is not silent. Preserve the source's starting phase; do not rotate or reverse sequences. If the vocabulary cannot faithfully represent a material action, leave the prescription unmapped and record the gap.
+Start with `inhale`, `exhale`, `hold-after-inhale`, `hold-after-exhale`. Keep consecutive inhales separate. Routes: `nose`, `left-nostril`, `right-nostril`, `mouth`, `unspecified`. Sound: `hum`, `audible`, `silent`, `unspecified`. Unknown is not silent. Preserve the source's starting phase; do not rotate or reverse sequences. If the vocabulary cannot faithfully represent a material action, say how the phase is done in its detail, name it as an omission, or leave the prescription unmapped and record the gap.
 
 Timing belongs to the sourced version. `timing.kind` is `ratio` (positive integer parts), `fixed-ms` (positive integer milliseconds), `variable` (retain the source rule as text) or `unspecified`. For the first two, `values` aligns one-to-one with phases. Cite each value by aligned `passageIds`; repeated citations are fine. For variable timing supply `rule` and `passageId`. No values for unspecified timing. Unmapped versions use unspecified timing and retain source details in notes. Record session duration and repetitions separately in `session`, each as `{value, unit, passageId}` or `null` when unknown. Never convert counts to seconds without evidence. No editorial timing defaults in prescriptions.
 
@@ -102,7 +103,7 @@ Reuse an existing pattern for an identical `patternKey`. This means identical **
 
 ### Portable edition
 
-One UTF-8 JSON object: `formatVersion: "0.1"`, `edition` (immutable release identifier), `mode` (`fixture` or `catalog`) and arrays `sources`, `passages`, `techniques`, `patterns`, `prescriptions`, `findings`. Empty collections are arrays. Authoring files contain a record and review metadata; the exporter strips workflow metadata, not provenance. Sort records by ID, preserve meaningful array order, fix key ordering and omit build timestamps. Identical inputs and edition must produce identical bytes. Commit the schema and fixtures, not generated output.
+One UTF-8 JSON object: `formatVersion: "0.1"`, `edition` (immutable release identifier), `mode` (`fixture` or `catalog`) and arrays `sources`, `passages`, `techniques`, `patterns`, `prescriptions`, `findings`. Empty collections are arrays. Practice files contain collectors and working notes, and reviews sit beside them; the exporter strips workflow metadata, not provenance. An edition nobody names gets an id from its content, so changed content can never keep an old id. Sort records by ID, preserve meaningful array order, fix key ordering and omit build timestamps. Identical inputs and edition must produce identical bytes. Commit the schema and fixtures, not generated output.
 
 Use a strict schema and a second pass for graph checks. Refuse unsupported versions, duplicate IDs or patterns, dangling or wrong-kind links, a scoped name pointing to another technique, missing provenance, invalid timing lengths and unknown actions. Report file, field and reason. Fail before replacing a valid bundle. Never load a fixture implicitly if the catalog fails. A format change requires a new schema version, an example migration and reader tests; correcting content increments the edition, not the format.
 
@@ -117,12 +118,13 @@ Begin source discovery immediately, in parallel with the contract. These are que
 | Western occult fallback | *Liber E*, section IV, identified edition | Which instructions belong to each level? Keep the source duration distinct from adaptations. |
 | Hatha yoga | *Haṭha Yoga Pradīpikā* II.7–10, named edition and translator | Which names are in the text versus later usage? Which timing details are absent? |
 
-1. **Register.** Create `research/leads/<id>.md` with owner, question, candidate work, discovery route, URL/DOI, date, edition, rights, status and next action. Check DOI or work + edition + translator for existing records first. Split work by source, not by website page.
-2. **Read.** Follow bibliographies, indexes or Guru to the primary material. Read the relevant section in context, including qualifications, tables and supplements. Record exact locators, alternate spellings and contradictions. An abstract, snippet or unverified translation stays `blocked` with a reason. Do not commit restricted scans, full copyrighted texts, credentials or private notes to this public repo.
-3. **Extract before interpreting.** Keep a row per assertion: `field | source wording or lawful paraphrase | locator | normalized value | uncertainty`. Separate names, mechanics, timing, stated purpose and measured outcomes. Preserve source units. Mark omissions explicitly. Never copy a nearby tradition's count to complete a pattern.
-4. **Map.** Add or reuse source and passage IDs. Match names in context, then match ordered mechanics independently. Reuse or propose a pattern and add a prescription. Record competing editions separately. For a study, distinguish protocol from result; if extracting outcomes, include comparator and null results, not just favorable changes.
-5. **Review.** A second reader reopens the locator, checks names, units, mapping, rights and omissions against the original, and records reviewer, date and reviewed revision. A collector cannot approve their own extraction. Return disagreements to `blocked` or preserve independently supported alternatives. Guru links follow [Read in Guru](design.md#read-in-guru); they never replace citations.
-6. **Export.** Leads progress `queued → reading → extracted → reviewed` or `blocked`. Keep only public-safe notes in leads. Records are `draft` or `reviewed`; edits invalidate review. Export only reviewed records reachable from reviewed prescriptions and their reviewed findings. Reject a reviewed record depending on a draft. Exclude orphaned records, test IDs and lead files. Editorial review never enables playback.
+[Add a practice](add-a-practice.md) is the working instruction. These are the rules behind it.
+
+1. **Look first.** Check DOI or work + edition + translator for an existing source, and the names for an existing practice. The check reports a repeated DOI and a repeated name. Split work by source, not by website page. Open a lead in `research/leads/` with the question, candidate work, URL and next action only when the work can't be finished in one go.
+2. **Read.** Follow bibliographies, indexes or Guru to the primary material. Read the relevant section in context, including qualifications, tables and supplements. Record exact locators, alternate spellings and contradictions. An abstract, snippet or unverified translation stays a blocked lead with a reason. Do not commit restricted scans, full copyrighted texts, credentials or private notes to this public repo.
+3. **Write what the source says.** Separate names, mechanics, timing, stated purpose and measured outcomes. Preserve source units. Leave out what the source leaves out, and explain a hard call in `workingNotes`. Never copy a nearby tradition's count to complete a pattern. Record competing editions as separate versions. For a study, distinguish protocol from result; if extracting outcomes, include comparator and null results, not just favorable changes.
+4. **Review.** A second reader reopens the locator and checks names, units, order, rights and omissions against the original, then records their approval with `npm run review`. A collector cannot approve their own extraction. Return disagreements to the collector or preserve independently supported alternatives. Guru links follow [Read in Guru](design.md#read-in-guru); they never replace citations.
+5. **Export.** An approval covers the exact text that was read, part by part, so an edit cancels it for the part that changed. Export only reviewed records reachable from reviewed prescriptions and their reviewed findings. Reject a reviewed record depending on a draft. Exclude orphaned records, test IDs and lead files. Editorial review never enables playback.
 
 **Round exit:** disposition for every lead, plus at least one independently reviewed clinical and one independently reviewed traditional prescription with complete citation trails. An unavailable Fourfold text does not block the reader: use another reviewed entry and keep the cross-lineage match synthetic. Do not require the real data to exhibit the hoped-for relationship.
 
@@ -151,7 +153,7 @@ npm ci
 npm run test:format
 npm run web:fixture
 npm run data:check
-npm run data:export -- --edition pilot-1
+npm run data:export
 node tools/inspect.mjs fixtures/0.1/example.json --pattern pat-four
 npm run web:build -- --bundle dist/breathmark.json
 npm run test:portable
@@ -163,5 +165,5 @@ npm run test:web
 ## Open decisions and defaults
 
 - **Dataset license:** decide before redistribution. Until then use original summaries and rights-cleared material only; do not assume a software license covers translations or excerpts.
-- **Unrepresentable mechanics:** [BDF 0.2](../format/0.2/README.md) adds stages, partial drawings, ratios at a personal pace and observed breath. Where the source states no sequence, keep a cited entry with `unmappedReason`. Extend the vocabulary only after collecting a real counterexample and a regression fixture.
+- **Unrepresentable mechanics:** BDF 0.2 added stages, partial drawings, ratios at a personal pace and observed breath. [BDF 0.3](../format/0.3/README.md) adds rests, ranges, per-phase timing and details in words, and closes a list only where a reader has to act on the word. Where the source states no sequence, keep a cited entry with `unmappedReason`. Extend the vocabulary only after collecting a real counterexample and a regression fixture.
 - **Partial coverage:** if the review minimum is missed, report the reader as fixture-ready and the collection as incomplete. Never manufacture a comparison to meet the milestone.

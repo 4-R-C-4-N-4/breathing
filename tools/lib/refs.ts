@@ -20,7 +20,7 @@ export function prescriptionRefs(rx: Rec): Ref[] {
   ];
   if (rx.patternId) out.push({ field: 'patternId', id: rx.patternId, kind: 'patterns' });
   out.push(...timingRefs(rx.timing, 'timing'));
-  for (const part of ['duration', 'repetitions']) {
+  for (const part of ['duration', 'repetitions', 'schedule']) {
     const id = rx.session?.[part]?.passageId;
     if (id) out.push({ field: `session.${part}.passageId`, id, kind: 'passages' });
   }

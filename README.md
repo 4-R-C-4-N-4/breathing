@@ -4,7 +4,7 @@ Guided breathing practices for calm, sleep, focus, energy and meditation. Pick o
 
 Behind the guides is an open dataset of where each practice comes from, usable without the website.
 
-[Browse](https://4-r-c-4-n-4.github.io/breathing/) · [Download JSON](https://4-r-c-4-n-4.github.io/breathing/breathmark.json) · [BDF 0.2](format/0.2/README.md) · [Research](research/leads/) · [Status](PROGRESS.md)
+[Browse](https://4-r-c-4-n-4.github.io/breathing/) · [Download JSON](https://4-r-c-4-n-4.github.io/breathing/breathmark.json) · [Add a practice](docs/add-a-practice.md) · [BDF 0.3](format/0.3/README.md) · [Research](research/leads/) · [Status](PROGRESS.md)
 
 ## Read without the website
 
@@ -26,7 +26,7 @@ Node 22.23.4 and npm. From the root:
 npm ci
 npm run test:format
 npm run data:check
-npm run data:export -- --edition pilot-3
+npm run data:export
 npm run test:portable
 npm run web:build -- --bundle dist/breathmark.json
 python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
@@ -34,10 +34,10 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
 
 Open http://127.0.0.1:8000/breathing/. To test everything, install Chromium with `npx playwright install chromium` or set `CHROME_BIN` to an existing compatible executable, then `npm run verify`. The synthetic preview is separate: `npm run web:fixture` builds under `preview/` and is never a deployment source. GitHub Actions only deploys the checked `dist/breathing/` from `main`.
 
-The data files and schema are the source of truth. Use a new edition for changed catalog content. Editorial checks by independent AI agents verify the cited passages, not safety or clinical suitability. External texts remain subject to their own rights; this pilot makes no blanket redistribution grant.
+The data files and schema are the source of truth. An export gets an edition id from its content; `npm run data:export -- --edition <name>` names one instead. Editorial checks by independent AI agents verify the cited passages, not safety or clinical suitability. External texts remain subject to their own rights; this pilot makes no blanket redistribution grant.
 
 [Goals](GOALS.md) · [Design](docs/design.md) · [Phase 1 specification](docs/spec.md)
 
-## Guides
+## Practices
 
-`data/guides/<techniqueId>.json` holds the instructions and default timing for each practice, published together as `guides.json`; `apps/web/src/lib/player-core.mjs` turns a guide into a timed session with no browser dependency. Default timings are ours, set to be comfortable. What each source says stays in the source records.
+Each practice is one file in `data/practices/`: its names, our guide and default timing, and what each source says. [Add a practice](docs/add-a-practice.md) shows how to write one. `apps/web/src/lib/player-core.mjs` turns a guide into a timed session with no browser dependency. Default timings are ours, set to be comfortable. What each source says stays in its versions.

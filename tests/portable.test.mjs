@@ -18,7 +18,7 @@ function sandbox(t,path){
  return {cwd,invoke,query};
 }
 test('offline CLI: both directions, context and version scoping',t=>{
- const {invoke,query,cwd}=sandbox(t,'fixtures/0.2/example.json');
+ const {invoke,query,cwd}=sandbox(t,'fixtures/0.3/example.json');
  assert.deepEqual(query('--pattern','pat-four').map(r=>r.id),['rx-a','rx-b','rx-c']);
  assert.equal(query('--name','prana demo').length,3);
  assert.deepEqual(query('--name','Variant C').map(r=>r.id),['rx-c']);
@@ -43,7 +43,7 @@ test('catalog: all records round trip with original locators',t=>{
  }
 });
 
-test('the CLI still reads a 0.1 edition',t=>{
- const {query}=sandbox(t,'fixtures/0.1/example.json');
+for(const v of ['0.1','0.2']) test(`the CLI still reads a ${v} edition`,t=>{
+ const {query}=sandbox(t,`fixtures/${v}/example.json`);
  assert.deepEqual(query('--pattern','pat-four').map(r=>r.id),['rx-a','rx-b','rx-c']);
 });
