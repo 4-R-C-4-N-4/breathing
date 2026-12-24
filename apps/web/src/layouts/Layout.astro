@@ -21,14 +21,16 @@ const base = import.meta.env.BASE_URL;
     {sampleData && (
       <p class="sample-banner">Sample data · fixture edition, not a reviewed catalog</p>
     )}
-    <header class="masthead wrap" style="padding-bottom:1rem;border-bottom:none;margin-bottom:0;">
-      <p class="wordmark" hidden={title==='Index'}><a href={base}>Breathmark</a></p>
-      <p class="kicker">{sampleData?'Sample data':<a href={`${base}breathmark.json`} download>Data ↓</a>}</p>
+    <header class="masthead wrap">
+      <a class="brand" href={base}><svg width="32" height="28" viewBox="-100 -80 200 160" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="5">
+        {Array.from({length:7},(_,i)=><ellipse rx="78" ry="32" transform={`rotate(${i*21-63})`} />)}
+      </svg>Breathmark</a>
+      {title === 'Index' ? <a href="#overview-h">Traditions</a> : <a href={base}>All practices</a>}
     </header>
-    <main class="wrap" style="padding-top:1rem;">
+    <main class="wrap">
       <slot />
       <footer class="site">
-        {!sampleData && <a download href={`${base}breathmark.json`}>Download the dataset · BDF 0.2 ↓</a>}
+        {!sampleData && <a download href={`${base}breathmark.json`}>Download data · BDF 0.2</a>}
         <p>Breathe comfortably. If you feel dizzy, stop and breathe normally.</p>
       </footer>
     </main>

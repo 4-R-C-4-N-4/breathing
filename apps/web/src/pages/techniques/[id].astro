@@ -25,7 +25,6 @@ const labels = facetIndex([facets]).filter((f) => f.id !== 'timing').flatMap((f)
 const detail = [...technique.lineages, ...technique.settings];
 ---
 <Layout title={preferred.text} sampleData={sampleData} description={`Breathmark entry for ${preferred.text}.`}>
-  <p class="breadcrumb"><a href="../../">Index</a> › {preferred.text}</p>
   <h1>{preferred.text}</h1>
 
   {guide && (
@@ -37,7 +36,7 @@ const detail = [...technique.lineages, ...technique.settings];
     </section>
   )}
 
-  <h2 class="background">Where it comes from</h2>
+  <h2 class="background">Background</h2>
   <p class="fine">{detail.map(slugLabel).join(" · ")}</p>
   <div class="pill-row" data-family={family}>
     {labels.map((l) => <a class="pill" href={`../../?${l.facet}=${l.id}#results`}>{l.facet === "tradition" && <span class="dot"></span>}{l.facet === "timing" ? `Timing: ${l.label.toLowerCase()}` : l.label}</a>)}

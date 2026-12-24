@@ -7,7 +7,7 @@ const minuteOptions = [...new Set([1, 3, 5, 10, 20, guide.minutes])].filter(Bool
   {guide.note && <p class="note">{guide.note}</p>}
   <div class="setup-row">
     {guide.rounds
-      ? <label>Rounds <select id="p-length">{[1, 2, 3, 4, 5].map((n) => <option value={n} selected={n === guide.rounds}>{n}</option>)}</select></label>
+      ? <label>Rounds <select id="p-length">{[...new Set([1, 2, 3, 4, 5, guide.rounds])].sort((a,b) => a-b).map((n) => <option value={n} selected={n === guide.rounds}>{n}</option>)}</select></label>
       : <label>Length <select id="p-length">{minuteOptions.map((n) => <option value={n} selected={n === guide.minutes}>{n} min</option>)}</select></label>}
     <label>Pace <select id="p-pace"><option value="0.75">Faster</option><option value="1" selected>Standard</option><option value="1.25">Slower</option><option value="1.5">Slowest</option></select></label>
     <label>Sound <select id="p-sound"><option value="tones">Tones</option><option value="voice">Voice</option><option value="off">Off</option></select></label>

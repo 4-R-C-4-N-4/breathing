@@ -3,7 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import BreathLine from '../components/BreathLine.astro';
 import bundle from '../data/bundle.json';
 import guideData from '../data/guides.json';
-import { indexBundle, foldName, facetsOf, facetIndex, figureOf, figureOfGuide, figureRank, GOALS, traditionLabel, slugLabel } from '../lib/model.mjs';
+import { indexBundle, foldName, facetsOf, facetIndex, figureOf, figureOfGuide, figureRank, traditionLabel, slugLabel } from '../lib/model.mjs';
 
 const idx = indexBundle(bundle);
 const sampleData = bundle.mode === 'fixture';
@@ -20,7 +20,7 @@ const cards = bundle.techniques.map((t) => {
   return {
     id: t.id, preferred: preferred.text, aliases, facets, figure, guide, versions: versions.length,
     source: works[0],
-    folded: [preferred.text, ...aliases, traditionLabel(facets.tradition[0]), ...[...t.lineages, ...t.settings].map(slugLabel),
+    folded: [preferred.text, ...aliases, guide?.summary || '', traditionLabel(facets.tradition[0]), ...[...t.lineages, ...t.settings].map(slugLabel),
       ...works.flatMap((w) => [w.title, ...w.creators, w.translator || ''])].map(foldName).join(' '),
   };
 }).sort((a, b) => a.preferred.localeCompare(b.preferred));
@@ -29,57 +29,31 @@ const facets = facetIndex(cards.map((c) => c.facets));
 const optionsOf = (id) => facets.find((f) => f.id === id)?.options ?? [];
 const traditions = optionsOf('tradition');
 const goals = optionsOf('goal');
-const starters = [['calm', 'tech-cyclic-sighing'], ['sleep', 'tech-478-breathing'], ['focus', 'tech-box-breathing'], ['energy', 'tech-hyp-bhastrika'], ['meditation', 'tech-zen-breath-counting']]
-  .map(([goal, id]) => ({ goal: GOALS.find((g) => g.id === goal), card: cards.find((c) => c.id === id) })).filter((s) => s.card);
 const shapes = optionsOf('shape');
 const labelOf = (facet, id) => optionsOf(facet).find((o) => o.id === id)?.label;
 const cell = (t, s) => cards.filter((c) => c.facets.tradition.includes(t) && c.facets.shape.includes(s)).length;
 const byline = (s) => (s.kind === 'paper' ? `${s.creators[0].split(' ').at(-1)}${s.creators.length > 1 ? ' et al.' : ''}` : s.title);
 ---
 <Layout title="Index" sampleData={sampleData} description="Guided breathing practices for calm, sleep, focus, energy and meditation.">
-  <div class="folio">
-    <div>    <h1>Breathmark</h1>
-    <p class="lede">Guided breathing, from two-minute resets to long meditations. Pick what you need and follow the circle.</p></div>
-    <svg viewBox="-100 -80 200 160" aria-hidden="true" fill="none" stroke="currentColor">
-      {Array.from({length:19},(_,i)=><ellipse rx={76-i*1.6} ry={15+i*1.8} transform={`rotate(${i*9-80})`} />)}
-    </svg>
-  </div>
-
-  {starters.length > 0 && (
-    <section class="starters" aria-labelledby="start-h">
-      <h2 id="start-h">What do you need right now?</h2>
-      <ul>
-        {starters.map(({ goal, card }) => (
-          <li data-goal={goal.id}>
-            <a href={`techniques/${card.id}/`}>
-              <span class="goal">{goal.label}</span>
-              <BreathLine figure={card.figure} title={card.preferred} />
-              <strong>{card.preferred}</strong>
-              <span class="go">{card.guide.rounds ? `${card.guide.rounds} rounds` : `${card.guide.minutes} min`} →</span>
-            </a>
-          </li>
-        ))}
-      </ul>
-    </section>
-  )}
-
-
   <section id="results" aria-labelledby="results-h">
-    <h2 id="results-h">All practices</h2>
+    <h1 id="results-h" class="vh" tabindex="-1">Practices</h1>
     <form class="search-form" id="search-form" role="search">
       <label class="vh" for="q">Search names, texts or authors</label>
-      <input type="search" id="q" name="q" placeholder="Search names, texts or authors…" autocomplete="off" />
+      <input type="search" id="q" name="q" placeholder="Search practices…" autocomplete="off" />
     </form>
     <div class="controls js-controls" hidden>
+      <div class="goals" role="group" aria-label="Goals">
+        {goals.slice(0, 5).map((g) => <button type="button" class="chip" data-facet="goal" data-value={g.id} aria-pressed="false">{g.label}</button>)}
+      </div>
+      <details class="filters">
+        <summary>More filters</summary>
       <div class="group-by" role="group" aria-label="Group techniques by">
         <span>Group by</span>
-        {[['goal', 'What it’s for'], ['tradition', 'Tradition'], ['shape', 'Shape'], ['name', 'A–Z']].map(([id, label]) => (
+        {[['goal', 'Goal'], ['tradition', 'Tradition'], ['shape', 'Shape'], ['name', 'A–Z']].map(([id, label]) => (
           <button type="button" data-group={id} aria-pressed={id === 'goal' ? 'true' : 'false'}>{label}</button>
         ))}
       </div>
-      <details class="filters">
-        <summary>Filters</summary>
-        {facets.map((f) => (
+        {facets.map(f => f.id === 'goal' ? { ...f, options: goals.slice(5), label: 'More goals' } : f).filter(f => f.options.length).map((f) => (
           <fieldset>
             <legend>{f.label}</legend>
             {f.options.map((o) => <button type="button" class="chip" data-facet={f.id} data-value={o.id} aria-pressed="false">{o.label} <span>{o.count}</span></button>)}
@@ -89,9 +63,6 @@ const byline = (s) => (s.kind === 'paper' ? `${s.creators[0].split(' ').at(-1)}$
       <div class="active" id="active"></div>
     </div>
     <p class="status" id="status" role="status">{cards.length} techniques</p>
-    <p class="key" aria-hidden="true">
-      <span>Line up: breathe in</span><span>Level: hold</span><span>Line down: breathe out</span>
-    </p>
     <p id="no-results" class="no-results" hidden>Nothing matches. <button type="button" id="clear-inline">Clear search and filters</button></p>
 
     <div id="card-list">
@@ -107,16 +78,15 @@ const byline = (s) => (s.kind === 'paper' ? `${s.creators[0].split(' ').at(-1)}$
                 </div>
                 <a class="card-title" href={`techniques/${c.id}/`}>{c.preferred}</a>
                 {c.guide && <p class="summary">{c.guide.summary}</p>}
-                {c.aliases.length > 0 && <p class="aliases">{c.aliases.join(' · ')}</p>}
                 <p class="tags">
                   <span class="tag family"><span class="dot"></span>{traditionLabel(c.facets.tradition[0])}</span>
                   {c.facets.shape.filter((s) => s !== 'unmapped').map((s) => <span class="tag">{labelOf('shape', s)}</span>)}
                   {c.facets.route.filter((r) => r !== 'nose').map((r) => <span class="tag">{labelOf('route', r)}</span>)}
                   {c.facets.sound.map((s) => <span class="tag">{labelOf('sound', s)}</span>)}
-                  {c.figure.mode === 'observed' && <span class="tag">Observed, not controlled</span>}
+                  {c.figure.mode === 'observed' && <span class="tag">Natural</span>}
                   {c.facets.evidence.length > 0 && <span class="tag study">Study result</span>}
                 </p>
-                <p class="from">{c.guide ? (c.guide.rounds ? `${c.guide.rounds} rounds` : `${c.guide.minutes} min`) : byline(c.source)}</p>
+                <p class="from">{c.guide ? (c.guide.rounds ? `${c.guide.rounds} ${c.guide.rounds === 1 ? 'round' : 'rounds'}` : `${c.guide.minutes} min`) : byline(c.source)}</p>
               </li>
             ))}
           </ul>
