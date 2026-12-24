@@ -1,0 +1,61 @@
+{
+  "$schema": "../practice.schema.json",
+  "collectors": ["collector-birth-heart"],
+  "names": [{ "text": "Golden thread breath", "lang": "en" }],
+  "lineages": ["hatha-yoga", "childbirth"],
+  "essence": [
+    {
+      "beats": [
+        [{ "do": "out", "how": ["long"], "until": "thread-falls" }, { "do": "picture", "on": "golden-thread" }]
+      ]
+    }
+  ],
+  "guide": {
+    "for": ["pregnancy", "calm"],
+    "summary": "In through the nose, out through barely parted lips like a thread.",
+    "stages": [
+      {
+        "repeat": 10,
+        "throughout": [{ "do": "kneel" }, { "do": "close", "on": "eyes" }, { "do": "relax", "on": "face" }],
+        "beats": [
+          [{ "do": "in", "via": "nose", "seconds": 4 }],
+          [
+            { "do": "out", "via": "mouth", "seconds": 6, "how": ["slow", "long"], "until": "thread-falls" },
+            { "do": "picture", "on": "golden-thread" }
+          ]
+        ]
+      },
+      { "minutes": 1, "throughout": [{ "do": "let" }] }
+    ]
+  },
+  "versions": [
+    {
+      "passage": {
+        "source": "lauracolucci-golden-thread",
+        "locator": "Section: 'How to practise the Golden Thread Breath'",
+        "summary": "Kneeling with lips slightly parted, inhale through the nose for a count of four, then exhale slowly through the parted lips for a count of six while visualising a golden thread leaving the lips. Continue for 10 to 15 rounds."
+      },
+      "aims": ["calm", "early-labour"],
+      "stages": [
+        {
+          "repeat": [10, 15],
+          "throughout": [
+            { "do": "kneel" },
+            { "do": "straighten", "on": "spine" },
+            { "do": "touch", "on": "knees", "with": "palms" },
+            { "do": "close", "on": "eyes" },
+            { "do": "relax", "on": "face" }
+          ],
+          "beats": [
+            [{ "do": "in", "via": "nose", "count": 4, "how": ["slow"] }],
+            [
+              { "do": "out", "via": "mouth", "count": 6, "how": ["slow", "long"], "until": "thread-falls" },
+              { "do": "picture", "on": "golden-thread" }
+            ]
+          ]
+        },
+        { "minutes": [1, 2], "throughout": [{ "do": "sit" }, { "do": "let" }] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1632 @@
+{
+  "32-rhythmic-running": {
+    "essence": [
+      { "throughout": [{ "do": "run" }], "beats": [[{ "do": "in", "count": 3 }], [{ "do": "out", "count": 2 }]] }
+    ],
+    "countedIn": "steps",
+    "stages": [
+      {
+        "throughout": [{ "do": "run" }],
+        "beats": [[{ "do": "in", "count": 3 }, { "do": "expand", "on": "belly" }], [{ "do": "out", "count": 2 }]]
+      }
+    ]
+  },
+  "478-breathing": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in", "via": "nose", "count": 4, "how": ["silent"] }],
+          [{ "do": "hold", "seconds": 7 }],
+          [{ "do": "out", "via": "mouth", "count": 8, "how": ["audible"] }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "throughout": [{ "do": "lie" }, { "do": "close", "on": "eyes" }],
+        "beats": [[{ "do": "out", "via": "mouth", "how": ["audible"] }]]
+      },
+      {
+        "repeat": 6,
+        "beats": [
+          [{ "do": "in", "via": "nose", "count": 4, "how": ["silent"] }],
+          [{ "do": "hold", "seconds": 7 }],
+          [{ "do": "out", "via": "mouth", "count": 8, "how": ["audible"] }]
+        ]
+      },
+      { "minutes": 1, "throughout": [{ "do": "let" }] }
+    ]
+  },
+  "abulafia-name-breath": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in", "how": ["long"] }],
+          [{ "do": "hold", "until": "able" }],
+          [{ "do": "out" }, { "do": "chant", "on": "divine-name" }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "beats": [
+          [{ "do": "in", "how": ["long"] }],
+          [{ "do": "hold", "until": "able" }, { "do": "move", "on": "head" }],
+          [{ "do": "out" }, { "do": "chant", "on": "divine-name" }, { "do": "move", "on": "hands" }]
+        ]
+      }
+    ]
+  },
+  "acbt": {
+    "essence": [
+      {
+        "throughout": [{ "do": "relax", "on": "whole-body" }],
+        "beats": [
+          [{ "do": "in", "via": "nose", "how": ["soft"] }],
+          [{ "do": "out", "via": "mouth", "how": ["soft"] }]
+        ]
+      },
+      {
+        "beats": [
+          [{ "do": "in", "via": "nose", "how": ["slow", "deep"] }],
+          [{ "do": "hold", "seconds": 5 }],
+          [{ "do": "out", "via": "mouth" }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "minutes": [1, 2],
+        "throughout": [{ "do": "relax", "on": "whole-body" }],
+        "beats": [
+          [{ "do": "in", "via": "nose", "how": ["soft"] }],
+          [{ "do": "out", "via": "mouth", "how": ["soft"] }]
+        ]
+      },
+      {
+        "beats": [
+          [{ "do": "in", "via": "nose", "how": ["slow", "deep"] }],
+          [{ "do": "hold", "seconds": 5 }],
+          [{ "do": "out", "via": "mouth" }]
+        ]
+      },
+      { "practice": "huff-cough" }
+    ]
+  },
+  "agnisara-kriya": {
+    "essence": [{ "beats": [[{ "do": "press", "on": "navel" }]] }],
+    "stages": [{ "repeat": 100, "beats": [[{ "do": "press", "on": "navel" }]] }]
+  },
+  "aikido-ki-breathing": {
+    "essence": [
+      {
+        "throughout": [{ "do": "attend", "on": "one-point" }],
+        "beats": [
+          [{ "do": "out", "via": "mouth", "seconds": 20, "how": ["soft"] }],
+          [{ "do": "in", "via": "nose", "seconds": 20 }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "throughout": [{ "do": "kneel" }, { "do": "attend", "on": "one-point" }],
+        "beats": [
+          [
+            { "do": "out", "via": "mouth", "seconds": 20, "how": ["soft"] },
+            { "do": "sound", "words": "haaa" },
+            { "do": "bend", "on": "trunk" }
+          ],
+          [{ "do": "hold", "seconds": 5 }],
+          [{ "do": "in", "via": "nose", "seconds": 20 }],
+          [{ "do": "hold", "seconds": 5 }]
+        ]
+      }
+    ]
+  },
+  "alexander-whispered-ah": {
+    "essence": [
+      {
+        "throughout": [{ "do": "open", "on": "jaw" }],
+        "beats": [
+          [{ "do": "out", "via": "mouth", "until": "before-strain" }, { "do": "whisper", "words": "ah" }],
+          [{ "do": "in", "via": "nose" }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "throughout": [
+          { "do": "raise", "on": "amusement" },
+          { "do": "open", "on": "jaw" },
+          { "do": "touch", "on": "lower-teeth", "with": "tongue" }
+        ],
+        "beats": [
+          [{ "do": "out", "via": "mouth", "until": "before-strain" }, { "do": "whisper", "words": "ah" }],
+          [{ "do": "in", "via": "nose" }]
+        ]
+      }
+    ]
+  },
+  "anapanasati-sixteen-steps": {
+    "essence": [
+      { "throughout": [{ "do": "let" }] },
+      { "throughout": [{ "do": "feel", "on": "long-breath" }] },
+      { "throughout": [{ "do": "feel", "on": "short-breath" }] },
+      { "throughout": [{ "do": "feel", "on": "whole-body" }] },
+      { "throughout": [{ "do": "calm", "on": "body" }] },
+      { "throughout": [{ "do": "feel", "on": "rapture" }] },
+      { "throughout": [{ "do": "feel", "on": "ease" }] },
+      { "throughout": [{ "do": "feel", "on": "thoughts" }] },
+      { "throughout": [{ "do": "calm", "on": "thoughts" }] },
+      { "throughout": [{ "do": "feel", "on": "mind" }] },
+      { "throughout": [{ "do": "raise", "on": "gladness" }] },
+      { "throughout": [{ "do": "attend", "on": "mind" }] },
+      { "throughout": [{ "do": "release", "on": "mind" }] },
+      { "throughout": [{ "do": "contemplate", "on": "impermanence" }] },
+      { "throughout": [{ "do": "contemplate", "on": "dispassion" }] },
+      { "throughout": [{ "do": "contemplate", "on": "cessation" }] },
+      { "throughout": [{ "do": "contemplate", "on": "relinquishment" }] }
+    ],
+    "stages": [
+      { "throughout": [{ "do": "sit" }, { "do": "let" }] },
+      { "throughout": [{ "do": "feel", "on": "long-breath" }] },
+      { "throughout": [{ "do": "feel", "on": "short-breath" }] },
+      { "throughout": [{ "do": "feel", "on": "whole-body" }] },
+      { "throughout": [{ "do": "calm", "on": "body" }] },
+      { "throughout": [{ "do": "feel", "on": "rapture" }] },
+      { "throughout": [{ "do": "feel", "on": "ease" }] },
+      { "throughout": [{ "do": "feel", "on": "thoughts" }] },
+      { "throughout": [{ "do": "calm", "on": "thoughts" }] },
+      { "throughout": [{ "do": "feel", "on": "mind" }] },
+      { "throughout": [{ "do": "raise", "on": "gladness" }] },
+      { "throughout": [{ "do": "attend", "on": "mind" }] },
+      { "throughout": [{ "do": "release", "on": "mind" }] },
+      { "throughout": [{ "do": "contemplate", "on": "impermanence" }] },
+      { "throughout": [{ "do": "contemplate", "on": "dispassion" }] },
+      { "throughout": [{ "do": "contemplate", "on": "cessation" }] },
+      { "throughout": [{ "do": "contemplate", "on": "relinquishment" }] }
+    ]
+  },
+  "anb-clinical": {
+    "essence": [{ "throughout": [{ "do": "breathe", "via": ["left-nostril", "right-nostril"] }] }],
+    "stages": [{ "throughout": [{ "do": "breathe", "via": ["left-nostril", "right-nostril"] }] }]
+  },
+  "autogenic-drainage": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in", "via": "nose", "how": ["shallow", "soft"] }],
+          [{ "do": "hold", "count": 3 }],
+          [{ "do": "out", "via": "mouth", "how": ["strong", "audible"] }]
+        ]
+      },
+      {
+        "beats": [
+          [{ "do": "in", "via": "nose", "how": ["soft"] }],
+          [{ "do": "hold", "count": 3 }],
+          [{ "do": "out", "via": "mouth", "how": ["strong", "audible"] }]
+        ]
+      },
+      {
+        "beats": [
+          [{ "do": "in", "via": "nose", "how": ["deep", "soft"] }],
+          [{ "do": "hold", "count": 3 }],
+          [{ "do": "out", "via": "mouth", "how": ["strong", "audible"] }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "until": "crackles",
+        "beats": [
+          [{ "do": "in", "via": "nose", "how": ["shallow", "soft"] }],
+          [{ "do": "hold", "count": 3 }],
+          [{ "do": "out", "via": "mouth", "how": ["strong", "audible"] }, { "do": "open", "on": "mouth" }]
+        ]
+      },
+      {
+        "until": "crackles",
+        "beats": [
+          [{ "do": "in", "via": "nose", "how": ["soft"] }],
+          [{ "do": "hold", "count": 3 }],
+          [{ "do": "out", "via": "mouth", "how": ["strong", "audible"] }]
+        ]
+      },
+      {
+        "until": "crackles",
+        "beats": [
+          [{ "do": "in", "via": "nose", "how": ["deep", "soft"] }],
+          [{ "do": "hold", "count": 3 }],
+          [{ "do": "out", "via": "mouth", "how": ["strong", "audible"] }]
+        ]
+      },
+      { "practice": "huff-cough" }
+    ]
+  },
+  "baduanjin-breath-coordination": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in", "how": ["deep"] }, { "do": "lift", "on": "hands", "to": "chest" }],
+          [{ "do": "out", "how": ["strong"] }, { "do": "push", "on": "hands" }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "throughout": [{ "do": "stand" }],
+        "beats": [
+          [
+            { "do": "in", "how": ["deep"] },
+            { "do": "lift", "on": "hands", "to": "chest" },
+            { "do": "sound", "words": "si" },
+            { "do": "expand", "on": "belly" }
+          ],
+          [{ "do": "out", "how": ["strong"] }, { "do": "push", "on": "hands" }, { "do": "sound", "words": "hu" }]
+        ]
+      }
+    ]
+  },
+  "bon-nine-purification-breaths": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in", "via": "left-nostril" }, { "do": "picture", "on": "red-channel" }],
+          [{ "do": "out", "via": "right-nostril" }, { "do": "release", "on": "anger" }]
+        ]
+      },
+      {
+        "beats": [
+          [{ "do": "in", "via": "right-nostril" }, { "do": "picture", "on": "white-channel" }],
+          [{ "do": "out", "via": "left-nostril" }, { "do": "release", "on": "attachment" }]
+        ]
+      },
+      {
+        "beats": [
+          [{ "do": "in", "via": "nose" }],
+          [
+            { "do": "out", "via": "nose" },
+            { "do": "guide", "on": "subtle-breath", "from": "navel", "to": "crown" },
+            { "do": "release", "on": "doubt" }
+          ]
+        ]
+      },
+      { "throughout": [{ "do": "attend", "on": "awareness" }] }
+    ],
+    "stages": [
+      {
+        "repeat": 3,
+        "throughout": [{ "do": "sit" }],
+        "beats": [
+          [{ "do": "in", "via": "left-nostril" }, { "do": "picture", "on": "red-channel" }],
+          [{ "do": "out", "via": "right-nostril" }, { "do": "release", "on": "anger" }]
+        ]
+      },
+      {
+        "repeat": 3,
+        "throughout": [{ "do": "sit" }],
+        "beats": [
+          [{ "do": "in", "via": "right-nostril" }, { "do": "picture", "on": "white-channel" }],
+          [{ "do": "out", "via": "left-nostril" }, { "do": "release", "on": "attachment" }]
+        ]
+      },
+      {
+        "repeat": 3,
+        "throughout": [{ "do": "sit" }],
+        "beats": [
+          [{ "do": "in", "via": "nose" }],
+          [
+            { "do": "out", "via": "nose" },
+            { "do": "guide", "on": "subtle-breath", "from": "navel", "to": "crown" },
+            { "do": "release", "on": "doubt" }
+          ]
+        ]
+      },
+      { "throughout": [{ "do": "attend", "on": "awareness" }] }
+    ]
+  },
+  "bradley-abdominal-breathing": {
+    "essence": [
+      {
+        "throughout": [{ "do": "relax", "on": "whole-body" }],
+        "beats": [[{ "do": "in" }, { "do": "expand", "on": "belly" }], [{ "do": "out" }]]
+      }
+    ],
+    "uses": ["coach"],
+    "stages": [
+      {
+        "throughout": [{ "do": "relax", "on": "whole-body" }],
+        "beats": [[{ "do": "in" }, { "do": "expand", "on": "belly" }], [{ "do": "out" }]]
+      }
+    ]
+  },
+  "buteyko-breathing": {
+    "essence": [
+      { "throughout": [{ "do": "breathe", "how": ["shallow"] }] },
+      { "beats": [[{ "do": "hold", "lungs": "empty", "until": "able" }]] }
+    ],
+    "stages": [
+      { "throughout": [{ "do": "breathe", "how": ["shallow"] }] },
+      { "beats": [[{ "do": "out", "via": "nose" }], [{ "do": "hold", "lungs": "empty", "until": "able" }]] }
+    ]
+  },
+  "calming-breath-gatha": {
+    "essence": [
+      {
+        "throughout": [{ "do": "let" }],
+        "beats": [
+          [{ "do": "in" }, { "do": "think", "on": "calming-gatha" }, { "do": "calm", "on": "body" }],
+          [{ "do": "out" }, { "do": "smile" }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "throughout": [{ "do": "let" }],
+        "beats": [
+          [{ "do": "in" }, { "do": "think", "on": "calming-gatha" }, { "do": "calm", "on": "body" }],
+          [{ "do": "out" }, { "do": "smile" }],
+          [{ "do": "in" }, { "do": "attend", "on": "present-moment" }],
+          [{ "do": "out" }]
+        ]
+      }
+    ]
+  },
+  "centering-prayer-sacred-breath": {
+    "essence": [
+      {
+        "throughout": [
+          { "do": "let" },
+          { "do": "attend", "on": "breath", "how": ["soft"] },
+          { "do": "release", "on": "thoughts" }
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "minutes": 20,
+        "throughout": [
+          { "do": "sit" },
+          { "do": "close", "on": "eyes" },
+          { "do": "let" },
+          { "do": "attend", "on": "breath", "how": ["soft"] },
+          { "do": "release", "on": "thoughts" }
+        ]
+      },
+      { "minutes": 2, "throughout": [{ "do": "let" }] }
+    ]
+  },
+  "circular-breathing-wind": {
+    "essence": [
+      {
+        "throughout": [{ "do": "sound", "on": "tone" }],
+        "beats": [
+          [{ "do": "out", "via": "mouth" }, { "do": "expand", "on": "cheeks" }],
+          [{ "do": "in", "via": "nose", "how": ["fast"] }, { "do": "press", "on": "cheeks" }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "throughout": [{ "do": "sound", "on": "tone" }],
+        "beats": [
+          [{ "do": "out", "via": "mouth" }, { "do": "expand", "on": "cheeks" }],
+          [{ "do": "in", "via": "nose", "how": ["fast"] }, { "do": "press", "on": "cheeks" }]
+        ]
+      }
+    ]
+  },
+  "cold-face-dive-reflex": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "hold", "lungs": "half", "seconds": 30 }, { "do": "lower", "on": "face", "to": "cold-water" }]
+        ]
+      }
+    ],
+    "uses": ["cold-water"],
+    "stages": [
+      { "until": "steady-heart", "throughout": [{ "do": "sit" }] },
+      {
+        "beats": [
+          [
+            { "do": "hold", "lungs": "half", "seconds": 30 },
+            { "do": "lower", "on": "face", "to": "cold-water" },
+            { "do": "bend", "on": "trunk" }
+          ]
+        ]
+      }
+    ]
+  },
+  "coptic-arrow-prayer": {
+    "essence": [
+      { "throughout": [{ "do": "say", "on": "arrow-prayer" }] },
+      { "throughout": [{ "do": "think", "on": "arrow-prayer" }] },
+      { "throughout": [{ "do": "feel", "on": "arrow-prayer" }] }
+    ],
+    "stages": [
+      { "throughout": [{ "do": "say", "on": "arrow-prayer" }] },
+      { "throughout": [{ "do": "think", "on": "arrow-prayer" }] },
+      { "throughout": [{ "do": "feel", "on": "arrow-prayer" }, { "do": "attend", "on": "heart" }] }
+    ]
+  },
+  "dadirri-deep-listening": {
+    "essence": [
+      {
+        "throughout": [
+          { "do": "let" },
+          { "do": "listen", "on": "everything-around" },
+          { "do": "calm", "on": "thoughts" }
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "throughout": [
+          { "do": "let" },
+          { "do": "listen", "on": "everything-around" },
+          { "do": "calm", "on": "thoughts" }
+        ]
+      }
+    ]
+  },
+  "diaphragmatic-breathing-physio": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in", "via": "nose", "count": 4, "how": ["slow"] }, { "do": "expand", "on": "belly" }],
+          [{ "do": "out", "via": "pursed-lips", "count": 6, "how": ["slow"] }, { "do": "lower", "on": "belly" }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "minutes": [5, 10],
+        "throughout": [{ "do": "lie" }, { "do": "touch", "on": "chest" }, { "do": "touch", "on": "belly" }],
+        "beats": [
+          [{ "do": "in", "via": "nose", "count": 4, "how": ["slow"] }, { "do": "expand", "on": "belly" }],
+          [{ "do": "out", "via": "pursed-lips", "count": 6, "how": ["slow"] }, { "do": "lower", "on": "belly" }]
+        ]
+      }
+    ]
+  },
+  "freediving-no-breathe-up": {
+    "essence": [{ "throughout": [{ "do": "relax", "on": "whole-body" }, { "do": "let" }] }],
+    "stages": [
+      {
+        "minutes": 3,
+        "throughout": [
+          { "do": "relax", "on": "whole-body" },
+          { "do": "let" },
+          { "do": "attend", "on": "breath" },
+          { "do": "calm", "on": "mind" }
+        ]
+      }
+    ]
+  },
+  "glossopharyngeal-insufflation": {
+    "essence": [{ "beats": [[{ "do": "in", "via": "mouth", "how": ["short"] }, { "do": "press", "on": "cheeks" }]] }],
+    "stages": [
+      { "beats": [[{ "do": "in", "how": ["deep"] }]] },
+      {
+        "repeat": [15, 30],
+        "beats": [
+          [
+            { "do": "in", "via": "mouth", "how": ["short"] },
+            { "do": "press", "on": "cheeks" },
+            { "do": "open", "on": "throat" }
+          ]
+        ]
+      }
+    ]
+  },
+  "golden-thread-breath": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in", "via": "nose", "count": 4 }],
+          [
+            { "do": "out", "via": "mouth", "count": 6, "until": "thread-falls" },
+            { "do": "picture", "on": "golden-thread" }
+          ]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "repeat": [10, 15],
+        "throughout": [{ "do": "kneel" }],
+        "beats": [
+          [{ "do": "in", "via": "nose", "count": 4 }],
+          [
+            { "do": "out", "via": "mouth", "count": 6, "until": "thread-falls" },
+            { "do": "picture", "on": "golden-thread" }
+          ]
+        ]
+      }
+    ]
+  },
+  "hakuin-naikan-breathing": {
+    "essence": [
+      {
+        "throughout": [{ "do": "guide", "on": "ki", "from": "head", "to": "tanden" }],
+        "beats": [
+          [{ "do": "guide", "on": "breath", "from": "nose", "to": "kidneys" }],
+          [{ "do": "guide", "on": "breath", "from": "heart", "to": "nose" }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "throughout": [{ "do": "lie" }, { "do": "guide", "on": "ki", "from": "head", "to": "tanden" }],
+        "beats": [
+          [{ "do": "in" }, { "do": "guide", "on": "breath", "from": "nose", "to": "kidneys" }],
+          [{ "do": "out" }, { "do": "guide", "on": "breath", "from": "heart", "to": "nose" }]
+        ]
+      }
+    ]
+  },
+  "holotropic-breathwork": {
+    "essence": [
+      { "throughout": [{ "do": "relax", "on": "whole-body" }] },
+      { "throughout": [{ "do": "breathe", "how": ["fast"] }, { "do": "listen", "on": "music" }] }
+    ],
+    "uses": ["sitter", "music"],
+    "stages": [
+      { "throughout": [{ "do": "relax", "on": "whole-body" }] },
+      { "until": "quiet", "throughout": [{ "do": "breathe", "how": ["fast"] }, { "do": "listen", "on": "music" }] }
+    ]
+  },
+  "hook-breathing-recovery": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in", "how": ["deep"] }],
+          [{ "do": "hold", "how": ["short"] }],
+          [{ "do": "out", "via": "pursed-lips", "how": ["slow"] }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "minutes": 2,
+        "beats": [
+          [{ "do": "in", "how": ["deep"] }],
+          [{ "do": "hold", "how": ["short"] }, { "do": "tense", "on": "chest" }],
+          [{ "do": "out", "via": "pursed-lips", "how": ["slow"] }]
+        ]
+      }
+    ]
+  },
+  "huff-cough": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in" }],
+          [{ "do": "out", "via": "mouth", "how": ["fast", "audible"] }, { "do": "open", "on": "throat" }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "beats": [
+          [{ "do": "in" }],
+          [
+            { "do": "out", "via": "mouth", "how": ["fast", "audible"] },
+            { "do": "open", "on": "throat" },
+            { "do": "tense", "on": "belly" }
+          ]
+        ]
+      }
+    ]
+  },
+  "huna-pikopiko": {
+    "essence": [
+      {
+        "throughout": [{ "do": "let" }],
+        "beats": [
+          [{ "do": "in" }, { "do": "attend", "on": "crown" }],
+          [{ "do": "out" }, { "do": "attend", "on": "navel" }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "throughout": [{ "do": "let" }],
+        "beats": [
+          [{ "do": "in" }, { "do": "attend", "on": "crown" }],
+          [{ "do": "out" }, { "do": "attend", "on": "navel" }]
+        ]
+      }
+    ]
+  },
+  "hyp-bhastrika": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in", "via": "nose", "how": ["slow"] }],
+          [{ "do": "out", "via": "nose", "how": ["fast", "audible"] }]
+        ]
+      },
+      { "beats": [[{ "do": "hold" }]] }
+    ],
+    "stages": [
+      {
+        "repeat": 20,
+        "beats": [
+          [{ "do": "in", "via": "nose", "how": ["slow"] }, { "do": "expand", "on": "belly" }],
+          [{ "do": "out", "via": "nose", "how": ["fast", "audible"] }]
+        ]
+      },
+      { "beats": [[{ "do": "hold" }]] }
+    ]
+  },
+  "hyp-bhramari": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in", "how": ["strong"] }, { "do": "hum", "on": "bee" }],
+          [{ "do": "out", "how": ["slow"] }, { "do": "hum", "on": "bee" }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "beats": [
+          [{ "do": "in", "how": ["strong"] }, { "do": "hum", "on": "bee" }],
+          [{ "do": "out", "how": ["slow"] }, { "do": "hum", "on": "bee" }]
+        ]
+      }
+    ]
+  },
+  "hyp-bhramari/gheranda": {
+    "essence": [
+      {
+        "throughout": [{ "do": "close", "on": "ears" }],
+        "beats": [[{ "do": "in" }], [{ "do": "hold" }, { "do": "listen", "on": "inner-sounds" }]]
+      }
+    ],
+    "stages": [
+      {
+        "throughout": [{ "do": "close", "on": "ears" }],
+        "beats": [[{ "do": "in" }], [{ "do": "hold" }, { "do": "listen", "on": "inner-sounds" }]]
+      }
+    ]
+  },
+  "hyp-murccha": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in" }],
+          [{ "do": "hold" }, { "do": "press", "on": "throat", "with": "chin" }],
+          [{ "do": "out", "how": ["slow"] }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "beats": [
+          [{ "do": "in" }],
+          [{ "do": "hold" }, { "do": "press", "on": "throat", "with": "chin" }],
+          [{ "do": "out", "how": ["slow"] }]
+        ]
+      }
+    ]
+  },
+  "hyp-murccha/gheranda": {
+    "essence": [{ "beats": [[{ "do": "hold" }, { "do": "attend", "on": "between-eyebrows" }]] }],
+    "stages": [
+      {
+        "beats": [
+          [
+            { "do": "hold" },
+            { "do": "attend", "on": "between-eyebrows" },
+            { "do": "release", "on": "everything-around" }
+          ]
+        ]
+      }
+    ]
+  },
+  "hypnobirthing-j-breathing": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in", "via": "nose", "how": ["short"] }],
+          [
+            { "do": "out", "via": "nose", "how": ["long"] },
+            { "do": "push", "on": "belly" },
+            { "do": "guide", "on": "breath", "from": "nose", "to": "birth-path" }
+          ]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "beats": [
+          [{ "do": "in", "via": "nose", "how": ["short"] }],
+          [
+            { "do": "out", "via": "nose", "how": ["long"] },
+            { "do": "push", "on": "belly" },
+            { "do": "guide", "on": "breath", "from": "nose", "to": "birth-path" }
+          ]
+        ]
+      }
+    ]
+  },
+  "hypnobirthing-surge-breathing": {
+    "essence": [
+      {
+        "beats": [
+          [
+            { "do": "in", "via": "nose", "how": ["slow", "long"], "until": "comfortable" },
+            { "do": "picture", "on": "balloon-filling" }
+          ],
+          [{ "do": "out", "via": "nose", "how": ["long"] }, { "do": "picture", "on": "balloon-emptying" }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "beats": [
+          [
+            { "do": "in", "via": "nose", "how": ["slow", "long"], "until": "comfortable" },
+            { "do": "picture", "on": "balloon-filling" }
+          ],
+          [{ "do": "out", "via": "nose", "how": ["long"] }, { "do": "picture", "on": "balloon-emptying" }]
+        ]
+      }
+    ]
+  },
+  "ignatius-third-method-prayer": {
+    "essence": [
+      {
+        "throughout": [{ "do": "let" }, { "do": "contemplate", "on": "word-meaning" }],
+        "beats": [
+          [{ "do": "in" }, { "do": "think", "on": "prayer-word" }],
+          [{ "do": "out" }, { "do": "think", "on": "prayer-word" }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "throughout": [{ "do": "let" }, { "do": "contemplate", "on": "word-meaning" }],
+        "beats": [
+          [{ "do": "in" }, { "do": "think", "on": "prayer-word" }],
+          [{ "do": "out" }, { "do": "think", "on": "prayer-word" }]
+        ]
+      }
+    ]
+  },
+  "karate-ibuki": {
+    "essence": [
+      {
+        "throughout": [{ "do": "tense", "on": "tanden" }],
+        "beats": [
+          [{ "do": "in", "via": "nose", "how": ["silent"] }],
+          [
+            { "do": "out", "via": "mouth", "how": ["strong", "audible"] },
+            { "do": "tense", "on": "trunk" },
+            { "do": "tense", "on": "legs" }
+          ]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "throughout": [{ "do": "stand", "on": "sanchin" }, { "do": "tense", "on": "tanden" }],
+        "beats": [
+          [{ "do": "in", "via": "nose", "how": ["silent"] }, { "do": "expand", "on": "belly" }],
+          [
+            { "do": "out", "via": "mouth", "how": ["strong", "audible"] },
+            { "do": "tense", "on": "trunk" },
+            { "do": "tense", "on": "legs" }
+          ],
+          [{ "do": "relax", "on": "trunk" }, { "do": "relax", "on": "legs" }, { "do": "move", "on": "kata" }]
+        ]
+      }
+    ]
+  },
+  "labour-exhale-pushing": {
+    "essence": [
+      { "beats": [[{ "do": "in", "how": ["deep"] }], [{ "do": "out" }, { "do": "push", "on": "pelvic-floor" }]] }
+    ],
+    "uses": ["midwife"],
+    "stages": [
+      {
+        "throughout": [{ "do": "follow", "on": "contraction" }],
+        "beats": [[{ "do": "in", "how": ["deep"] }], [{ "do": "out" }, { "do": "push", "on": "pelvic-floor" }]]
+      },
+      { "until": "next-urge", "throughout": [{ "do": "let" }, { "do": "relax", "on": "whole-body" }] }
+    ]
+  },
+  "labour-open-glottis-pushing": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in", "how": ["deep"] }],
+          [
+            { "do": "out", "how": ["long"], "until": "able" },
+            { "do": "draw-in", "on": "belly" },
+            { "do": "push", "on": "birth-path" }
+          ]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "beats": [
+          [{ "do": "in", "how": ["deep"] }],
+          [
+            { "do": "out", "how": ["long"], "until": "able" },
+            { "do": "draw-in", "on": "belly" },
+            { "do": "push", "on": "birth-path" }
+          ]
+        ]
+      }
+    ]
+  },
+  "lamaze-conscious-breathing": {
+    "essence": [{ "throughout": [{ "do": "breathe", "how": ["slow"] }, { "do": "follow", "on": "contraction" }] }],
+    "stages": [
+      {
+        "throughout": [
+          { "do": "breathe", "how": ["slow"] },
+          { "do": "move", "on": "whole-body" },
+          { "do": "follow", "on": "contraction" }
+        ]
+      }
+    ]
+  },
+  "left-nostril-breathing-bp": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in", "via": "left-nostril", "count": 5 }],
+          [{ "do": "out", "via": "left-nostril", "count": 5 }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "perMinute": 6,
+        "throughout": [
+          { "do": "sit" },
+          { "do": "close", "on": "eyes" },
+          { "do": "close", "on": "right-nostril", "with": "thumb" }
+        ],
+        "beats": [
+          [{ "do": "in", "via": "left-nostril", "count": 5 }],
+          [{ "do": "out", "via": "left-nostril", "count": 5 }]
+        ]
+      }
+    ]
+  },
+  "liu-zi-jue": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in", "via": "nose" }],
+          [{ "do": "out", "via": "mouth" }, { "do": "sound", "words": "xu" }]
+        ]
+      },
+      {
+        "beats": [
+          [{ "do": "in", "via": "nose" }],
+          [{ "do": "out", "via": "mouth" }, { "do": "sound", "words": "he" }]
+        ]
+      },
+      {
+        "beats": [
+          [{ "do": "in", "via": "nose" }],
+          [{ "do": "out", "via": "mouth" }, { "do": "sound", "words": "hu" }]
+        ]
+      },
+      {
+        "beats": [
+          [{ "do": "in", "via": "nose" }],
+          [{ "do": "out", "via": "mouth" }, { "do": "sound", "words": "si" }]
+        ]
+      },
+      {
+        "beats": [
+          [{ "do": "in", "via": "nose" }],
+          [{ "do": "out", "via": "mouth" }, { "do": "sound", "words": "chui" }]
+        ]
+      },
+      {
+        "beats": [
+          [{ "do": "in", "via": "nose" }],
+          [{ "do": "out", "via": "mouth" }, { "do": "sound", "words": "xi" }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "repeat": 6,
+        "throughout": [{ "do": "stand" }],
+        "beats": [
+          [{ "do": "in", "via": "nose" }, { "do": "touch", "on": "palate", "with": "tongue" }],
+          [{ "do": "out", "via": "mouth" }, { "do": "sound", "words": "xu" }, { "do": "move", "on": "arms" }]
+        ]
+      },
+      {
+        "repeat": 6,
+        "throughout": [{ "do": "stand" }],
+        "beats": [
+          [{ "do": "in", "via": "nose" }, { "do": "touch", "on": "palate", "with": "tongue" }],
+          [{ "do": "out", "via": "mouth" }, { "do": "sound", "words": "he" }, { "do": "move", "on": "arms" }]
+        ]
+      },
+      {
+        "repeat": 6,
+        "throughout": [{ "do": "stand" }],
+        "beats": [
+          [{ "do": "in", "via": "nose" }, { "do": "touch", "on": "palate", "with": "tongue" }],
+          [{ "do": "out", "via": "mouth" }, { "do": "sound", "words": "hu" }, { "do": "move", "on": "arms" }]
+        ]
+      },
+      {
+        "repeat": 6,
+        "throughout": [{ "do": "stand" }],
+        "beats": [
+          [{ "do": "in", "via": "nose" }, { "do": "touch", "on": "palate", "with": "tongue" }],
+          [{ "do": "out", "via": "mouth" }, { "do": "sound", "words": "si" }, { "do": "move", "on": "arms" }]
+        ]
+      },
+      {
+        "repeat": 6,
+        "throughout": [{ "do": "stand" }],
+        "beats": [
+          [{ "do": "in", "via": "nose" }, { "do": "touch", "on": "palate", "with": "tongue" }],
+          [{ "do": "out", "via": "mouth" }, { "do": "sound", "words": "chui" }, { "do": "move", "on": "arms" }]
+        ]
+      },
+      {
+        "repeat": 6,
+        "throughout": [{ "do": "stand" }],
+        "beats": [
+          [{ "do": "in", "via": "nose" }, { "do": "touch", "on": "palate", "with": "tongue" }],
+          [{ "do": "out", "via": "mouth" }, { "do": "sound", "words": "xi" }, { "do": "move", "on": "arms" }]
+        ]
+      }
+    ]
+  },
+  "mahasi-rising-falling": {
+    "essence": [
+      {
+        "throughout": [{ "do": "let" }, { "do": "attend", "on": "belly" }],
+        "beats": [
+          [{ "do": "in" }, { "do": "think", "words": "rising" }],
+          [{ "do": "out" }, { "do": "think", "words": "falling" }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "throughout": [{ "do": "let" }, { "do": "attend", "on": "belly" }],
+        "beats": [
+          [{ "do": "in" }, { "do": "think", "words": "rising" }],
+          [{ "do": "out" }, { "do": "think", "words": "falling" }]
+        ]
+      }
+    ]
+  },
+  "misogi-ibuki-breathing": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in", "via": "nose" }, { "do": "lift", "on": "arms" }],
+          [{ "do": "hold" }, { "do": "lower", "on": "hands", "to": "navel" }],
+          [{ "do": "out", "via": "mouth" }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "repeat": 3,
+        "throughout": [{ "do": "stand" }],
+        "beats": [
+          [{ "do": "in", "via": "nose" }, { "do": "lift", "on": "arms" }],
+          [{ "do": "hold" }, { "do": "lower", "on": "hands", "to": "navel" }],
+          [{ "do": "out", "via": "mouth" }, { "do": "lower", "on": "hands" }]
+        ]
+      }
+    ]
+  },
+  "modified-valsalva": {
+    "essence": [
+      { "beats": [[{ "do": "in" }], [{ "do": "out", "via": "closed", "seconds": 15, "how": ["strong"] }]] },
+      { "throughout": [{ "do": "lie" }, { "do": "lift", "on": "legs" }] }
+    ],
+    "stages": [
+      {
+        "throughout": [{ "do": "sit" }],
+        "beats": [[{ "do": "in" }], [{ "do": "out", "via": "closed", "seconds": 15, "how": ["strong"] }]]
+      },
+      { "seconds": 15, "throughout": [{ "do": "lie" }, { "do": "lift", "on": "legs" }] },
+      { "seconds": 45, "throughout": [{ "do": "sit" }] }
+    ]
+  },
+  "naqshbandi-habs-i-dam": {
+    "essence": [
+      { "beats": [[{ "do": "in", "via": "nose", "how": ["slow"] }]] },
+      {
+        "throughout": [{ "do": "listen", "on": "heartbeat" }],
+        "beats": [
+          [{ "do": "hold", "count": 1 }, { "do": "think", "words": "Al" }],
+          [{ "do": "hold", "count": 1 }, { "do": "think", "words": "lah" }]
+        ]
+      },
+      { "beats": [[{ "do": "out", "how": ["slow"] }]] }
+    ],
+    "uses": ["murshid"],
+    "countedIn": "heartbeats",
+    "stages": [
+      {
+        "throughout": [{ "do": "sit", "on": "qiblah" }, { "do": "close", "on": "eyes" }],
+        "beats": [[{ "do": "in", "via": "nose", "how": ["slow"] }]]
+      },
+      {
+        "until": "able",
+        "throughout": [{ "do": "listen", "on": "heartbeat" }],
+        "beats": [
+          [{ "do": "hold", "count": 1 }, { "do": "think", "words": "Al" }],
+          [{ "do": "hold", "count": 1 }, { "do": "think", "words": "lah" }]
+        ]
+      },
+      { "beats": [[{ "do": "out", "how": ["slow"] }]] }
+    ]
+  },
+  "neiye-breath-cultivation": {
+    "essence": [{ "throughout": [{ "do": "breathe", "how": ["smooth", "soft"] }, { "do": "calm", "on": "mind" }] }],
+    "stages": [
+      {
+        "throughout": [
+          { "do": "breathe", "how": ["smooth", "soft"] },
+          { "do": "calm", "on": "mind" },
+          { "do": "relax", "on": "whole-body" }
+        ]
+      }
+    ]
+  },
+  "om-chanting-bp": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in" }],
+          [{ "do": "out" }, { "do": "chant", "words": "O", "how": ["short"] }],
+          [{ "do": "out" }, { "do": "chant", "words": "M", "how": ["long"] }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "perMinute": 3,
+        "minutes": 5,
+        "throughout": [{ "do": "sit" }],
+        "beats": [
+          [{ "do": "in" }],
+          [{ "do": "out" }, { "do": "chant", "words": "O", "how": ["short"] }],
+          [{ "do": "out" }, { "do": "chant", "words": "M", "how": ["long"] }]
+        ]
+      }
+    ]
+  },
+  "paced-breathing-six-per-minute": {
+    "essence": [
+      { "throughout": [{ "do": "follow", "on": "metronome" }], "beats": [[{ "do": "in" }], [{ "do": "out" }]] }
+    ],
+    "uses": ["metronome"],
+    "stages": [
+      {
+        "perMinute": 6,
+        "minutes": 6,
+        "throughout": [{ "do": "follow", "on": "metronome" }],
+        "beats": [[{ "do": "in" }], [{ "do": "out" }]]
+      }
+    ]
+  },
+  "papworth-method": {
+    "essence": [
+      {
+        "throughout": [{ "do": "relax", "on": "whole-body" }],
+        "beats": [
+          [{ "do": "in", "via": "nose", "how": ["soft"] }, { "do": "expand", "on": "belly" }],
+          [{ "do": "out", "via": "nose", "how": ["soft"] }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "throughout": [{ "do": "relax", "on": "whole-body" }],
+        "beats": [
+          [{ "do": "in", "via": "nose", "how": ["soft"] }, { "do": "expand", "on": "belly" }],
+          [{ "do": "out", "via": "nose", "how": ["soft"] }]
+        ]
+      }
+    ]
+  },
+  "postpartum-diaphragmatic-breathing": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in", "via": "nose" }, { "do": "expand", "on": "lower-ribs" }],
+          [{ "do": "out", "via": "pursed-lips", "how": ["slow"] }, { "do": "lift", "on": "pelvic-floor" }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "repeat": [5, 10],
+        "throughout": [{ "do": "lie" }, { "do": "touch", "on": "lower-ribs" }, { "do": "touch", "on": "belly" }],
+        "beats": [
+          [
+            { "do": "in", "via": "nose" },
+            { "do": "expand", "on": "lower-ribs" },
+            { "do": "picture", "on": "flower-opening" }
+          ],
+          [{ "do": "out", "via": "pursed-lips", "how": ["slow"] }, { "do": "lift", "on": "pelvic-floor" }]
+        ]
+      }
+    ]
+  },
+  "prolonged-exhalation": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in", "via": "nose", "seconds": 3, "how": ["deep"] }],
+          [{ "do": "out", "via": "pursed-lips", "seconds": 6, "how": ["slow"] }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "minutes": 5,
+        "beats": [
+          [{ "do": "in", "via": "nose", "seconds": 3, "how": ["deep"] }],
+          [{ "do": "out", "via": "pursed-lips", "seconds": 6, "how": ["slow"] }],
+          [{ "do": "let", "seconds": 21 }]
+        ]
+      }
+    ]
+  },
+  "ramacharaka-cleansing-breath": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in", "how": ["deep"] }],
+          [{ "do": "hold", "how": ["short"] }],
+          [{ "do": "out", "via": "pursed-lips", "how": ["strong", "broken"] }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "beats": [
+          [{ "do": "in", "how": ["deep"] }],
+          [{ "do": "hold", "how": ["short"] }],
+          [{ "do": "out", "via": "pursed-lips", "how": ["strong", "broken"] }]
+        ]
+      }
+    ]
+  },
+  "ramacharaka-nerve-vitalizing-breath": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in", "how": ["deep"] }],
+          [
+            { "do": "hold" },
+            { "do": "lift", "on": "arms" },
+            { "do": "draw-in", "on": "fists", "how": ["slow"] },
+            { "do": "tense", "on": "arms" }
+          ],
+          [{ "do": "out", "via": "mouth", "how": ["strong"] }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "throughout": [{ "do": "stand" }],
+        "beats": [
+          [{ "do": "in", "how": ["deep"] }],
+          [
+            { "do": "hold" },
+            { "do": "lift", "on": "arms" },
+            { "do": "draw-in", "on": "fists", "how": ["slow"] },
+            { "do": "tense", "on": "arms" },
+            { "do": "push", "on": "fists", "how": ["fast"] }
+          ],
+          [{ "do": "out", "via": "mouth", "how": ["strong"] }]
+        ]
+      },
+      { "practice": "ramacharaka-cleansing-breath" }
+    ]
+  },
+  "recovery-breathing-breathlessness": {
+    "essence": [
+      {
+        "throughout": [{ "do": "bend", "on": "trunk" }],
+        "beats": [[{ "do": "in", "via": "nose" }], [{ "do": "out", "via": "pursed-lips", "how": ["long"] }]]
+      }
+    ],
+    "uses": ["fan"],
+    "stages": [
+      {
+        "throughout": [{ "do": "bend", "on": "trunk" }, { "do": "feel", "on": "cool-air" }],
+        "beats": [[{ "do": "in", "via": "nose" }], [{ "do": "out", "via": "pursed-lips", "how": ["long"] }]]
+      }
+    ]
+  },
+  "repeated-maxholds-spleen": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in" }],
+          [{ "do": "hold", "until": "able" }, { "do": "lower", "on": "face", "to": "cold-water" }]
+        ]
+      }
+    ],
+    "uses": ["cold-water"],
+    "stages": [
+      {
+        "repeat": 5,
+        "throughout": [{ "do": "lie" }],
+        "beats": [
+          [{ "do": "in" }],
+          [{ "do": "hold", "until": "able" }, { "do": "lower", "on": "face", "to": "cold-water" }],
+          [{ "do": "out" }],
+          [{ "do": "let", "seconds": 120 }]
+        ]
+      }
+    ]
+  },
+  "resonance-breathing": {
+    "essence": [{ "throughout": [{ "do": "follow", "on": "pacer" }], "beats": [[{ "do": "in" }], [{ "do": "out" }]] }],
+    "uses": ["pacer"],
+    "stages": [
+      {
+        "perMinute": [4.5, 7],
+        "minutes": [15, 20],
+        "throughout": [{ "do": "follow", "on": "pacer" }],
+        "beats": [[{ "do": "in" }], [{ "do": "out" }]]
+      }
+    ]
+  },
+  "reverse-abdominal-breathing": {
+    "essence": [
+      {
+        "beats": [
+          [
+            { "do": "in", "via": "nose" },
+            { "do": "draw-in", "on": "lower-belly" },
+            { "do": "lift", "on": "perineum" }
+          ],
+          [
+            { "do": "out", "via": "nose" },
+            { "do": "expand", "on": "lower-belly" },
+            { "do": "lower", "on": "perineum" }
+          ]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "throughout": [
+          { "do": "stand" },
+          { "do": "touch", "on": "lower-belly" },
+          { "do": "touch", "on": "palate", "with": "tongue" }
+        ],
+        "beats": [
+          [
+            { "do": "in", "via": "nose" },
+            { "do": "draw-in", "on": "lower-belly" },
+            { "do": "lift", "on": "perineum" }
+          ],
+          [
+            { "do": "out", "via": "nose" },
+            { "do": "expand", "on": "lower-belly" },
+            { "do": "lower", "on": "perineum" }
+          ]
+        ]
+      }
+    ]
+  },
+  "reverse-valsalva": {
+    "essence": [{ "beats": [[{ "do": "in", "via": "closed", "seconds": 10, "how": ["strong"] }]] }],
+    "stages": [
+      {
+        "throughout": [{ "do": "sit" }, { "do": "close", "on": "nose" }],
+        "beats": [[{ "do": "in", "via": "closed", "seconds": 10, "how": ["strong"] }]]
+      }
+    ]
+  },
+  "rosary-mantra-breathing": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in", "via": "nose" }],
+          [{ "do": "out", "via": "mouth" }, { "do": "say", "on": "ave-maria" }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "perMinute": 6,
+        "minutes": 6,
+        "beats": [
+          [{ "do": "in", "via": "nose" }],
+          [{ "do": "out", "via": "mouth" }, { "do": "say", "on": "ave-maria" }]
+        ]
+      }
+    ]
+  },
+  "segmental-costal-expansion": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in", "via": "nose", "how": ["deep"] }, { "do": "expand", "on": "lower-ribs" }],
+          [{ "do": "hold", "seconds": 3 }],
+          [{ "do": "out", "how": ["smooth"] }]
+        ]
+      }
+    ],
+    "uses": ["towel"],
+    "stages": [
+      {
+        "repeat": [6, 8],
+        "throughout": [{ "do": "sit" }, { "do": "press", "on": "lower-ribs", "with": "towel" }],
+        "beats": [
+          [{ "do": "out" }],
+          [{ "do": "in", "via": "nose", "how": ["deep"] }, { "do": "expand", "on": "lower-ribs" }],
+          [{ "do": "hold", "seconds": 3 }],
+          [{ "do": "out", "how": ["smooth"] }]
+        ]
+      }
+    ]
+  },
+  "sikh-breath-of-fire": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in", "via": "nose" }],
+          [{ "do": "out", "via": "nose", "how": ["strong"] }, { "do": "press", "on": "navel" }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "perMinute": [120, 180],
+        "minutes": [1, 3],
+        "throughout": [{ "do": "lift", "on": "chest" }, { "do": "close", "on": "mouth" }],
+        "beats": [
+          [{ "do": "in", "via": "nose" }, { "do": "relax", "on": "belly" }],
+          [{ "do": "out", "via": "nose", "how": ["strong"] }, { "do": "press", "on": "navel" }]
+        ]
+      }
+    ]
+  },
+  "standard-valsalva": {
+    "essence": [{ "beats": [[{ "do": "out", "via": "closed", "seconds": 15, "how": ["strong"] }]] }],
+    "stages": [
+      {
+        "throughout": [{ "do": "sit" }],
+        "beats": [[{ "do": "in" }], [{ "do": "out", "via": "closed", "seconds": 15, "how": ["strong"] }]]
+      }
+    ]
+  },
+  "sudarshan-kriya": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in", "via": "nose", "how": ["slow", "audible"] }, { "do": "feel", "on": "breath" }],
+          [{ "do": "out", "via": "nose", "how": ["slow", "audible"] }]
+        ]
+      },
+      { "beats": [[{ "do": "in", "how": ["strong", "fast"] }], [{ "do": "out", "how": ["strong", "fast"] }]] },
+      { "beats": [[{ "do": "out", "how": ["long"] }, { "do": "chant", "words": "Om" }]] },
+      { "throughout": [{ "do": "breathe" }] }
+    ],
+    "stages": [
+      {
+        "perMinute": [2, 4],
+        "beats": [
+          [
+            { "do": "in", "via": "nose", "how": ["slow", "audible"] },
+            { "do": "feel", "on": "breath" },
+            { "do": "attend", "on": "throat" }
+          ],
+          [{ "do": "out", "via": "nose", "how": ["slow", "audible"] }]
+        ]
+      },
+      {
+        "perMinute": 30,
+        "beats": [[{ "do": "in", "how": ["strong", "fast"] }], [{ "do": "out", "how": ["strong", "fast"] }]]
+      },
+      { "repeat": 3, "beats": [[{ "do": "out", "how": ["long"] }, { "do": "chant", "words": "Om" }]] },
+      { "throughout": [{ "do": "breathe" }] }
+    ]
+  },
+  "sufi-pas-i-anfas": {
+    "essence": [
+      {
+        "throughout": [{ "do": "let" }, { "do": "attend", "on": "breath" }],
+        "beats": [
+          [{ "do": "in" }, { "do": "think", "words": "Allah" }],
+          [{ "do": "out" }, { "do": "say", "words": "Hu" }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "throughout": [{ "do": "let" }, { "do": "attend", "on": "breath" }],
+        "beats": [
+          [{ "do": "in" }, { "do": "think", "words": "Allah" }],
+          [{ "do": "out" }, { "do": "say", "words": "Hu" }]
+        ]
+      }
+    ]
+  },
+  "taoist-tuning-breath": {
+    "essence": [
+      { "throughout": [{ "do": "let" }, { "do": "attend", "on": "breath" }, { "do": "calm", "on": "mind" }] }
+    ],
+    "stages": [
+      { "throughout": [{ "do": "let" }, { "do": "attend", "on": "breath" }, { "do": "calm", "on": "mind" }] }
+    ]
+  },
+  "tiantai-six-gates": {
+    "essence": [
+      { "throughout": [{ "do": "count", "on": "breath", "count": 10 }] },
+      { "throughout": [{ "do": "follow", "on": "breath" }] },
+      { "throughout": [{ "do": "calm", "on": "mind" }] },
+      { "throughout": [{ "do": "contemplate", "on": "aggregates" }] },
+      { "throughout": [{ "do": "contemplate", "on": "watching-mind" }] },
+      { "throughout": [{ "do": "release", "on": "false-thoughts" }] }
+    ],
+    "stages": [
+      { "until": "coarse", "throughout": [{ "do": "count", "on": "breath", "count": 10 }] },
+      { "until": "coarse", "throughout": [{ "do": "follow", "on": "breath" }] },
+      { "throughout": [{ "do": "calm", "on": "mind" }] },
+      { "throughout": [{ "do": "contemplate", "on": "aggregates" }] },
+      { "throughout": [{ "do": "contemplate", "on": "watching-mind" }] },
+      { "throughout": [{ "do": "release", "on": "false-thoughts" }] }
+    ]
+  },
+  "tsa-lung-five-breaths": {
+    "essence": [
+      {
+        "beats": [
+          [
+            { "do": "in", "via": "nose", "how": ["soft"] },
+            { "do": "guide", "on": "breath", "from": "navel", "to": "chakra" }
+          ],
+          [{ "do": "hold" }, { "do": "attend", "on": "chakra" }, { "do": "move", "on": "whole-body" }],
+          [{ "do": "in", "how": ["short"] }],
+          [{ "do": "out", "via": "nose" }, { "do": "release", "on": "obstacles" }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "repeat": [3, 5],
+        "throughout": [{ "do": "sit" }],
+        "beats": [
+          [
+            { "do": "in", "via": "nose", "how": ["soft"] },
+            { "do": "guide", "on": "breath", "from": "navel", "to": "chakra" }
+          ],
+          [{ "do": "hold" }, { "do": "attend", "on": "chakra" }, { "do": "move", "on": "whole-body" }],
+          [{ "do": "in", "how": ["short"] }],
+          [{ "do": "out", "via": "nose" }, { "do": "release", "on": "obstacles" }]
+        ]
+      }
+    ]
+  },
+  "turtle-breathing": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "out", "how": ["slow", "silent"] }, { "do": "bend", "on": "spine" }],
+          [{ "do": "in", "how": ["slow", "silent"] }, { "do": "straighten", "on": "spine" }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "repeat": 3,
+        "throughout": [{ "do": "sit" }, { "do": "close", "on": "eyes" }],
+        "beats": [
+          [{ "do": "out", "how": ["slow", "silent"] }, { "do": "bend", "on": "spine" }],
+          [{ "do": "in", "how": ["slow", "silent"] }, { "do": "straighten", "on": "spine" }]
+        ]
+      }
+    ]
+  },
+  "valsalva-bracing-breath": {
+    "essence": [
+      {
+        "beats": [
+          [{ "do": "in" }, { "do": "expand", "on": "belly" }],
+          [{ "do": "hold", "until": "hardest-part" }, { "do": "tense", "on": "trunk" }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "beats": [
+          [{ "do": "in" }, { "do": "expand", "on": "belly" }],
+          [{ "do": "hold", "until": "hardest-part" }, { "do": "tense", "on": "trunk" }],
+          [{ "do": "out" }]
+        ]
+      }
+    ]
+  },
+  "vase-breathing": {
+    "essence": [
+      {
+        "throughout": [{ "do": "picture", "on": "inner-fire" }],
+        "beats": [
+          [{ "do": "in" }],
+          [{ "do": "hold" }, { "do": "tense", "on": "belly" }, { "do": "tense", "on": "pelvic-floor" }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "throughout": [{ "do": "picture", "on": "inner-fire" }],
+        "beats": [
+          [{ "do": "in" }],
+          [{ "do": "hold" }, { "do": "tense", "on": "belly" }, { "do": "tense", "on": "pelvic-floor" }]
+        ]
+      }
+    ]
+  },
+  "yoga-sutras-vrtti-pranayama": {
+    "essence": [
+      { "beats": [[{ "do": "hold", "lungs": "empty" }]] },
+      { "beats": [[{ "do": "hold", "lungs": "full" }]] },
+      { "beats": [[{ "do": "hold" }]] }
+    ],
+    "stages": [
+      { "beats": [[{ "do": "hold", "lungs": "empty" }]] },
+      { "beats": [[{ "do": "hold", "lungs": "full" }]] },
+      { "beats": [[{ "do": "hold" }]] }
+    ]
+  },
+  "zen-breath-counting": {
+    "essence": [
+      { "throughout": [{ "do": "let" }, { "do": "count", "on": "breath" }] },
+      { "throughout": [{ "do": "let" }, { "do": "count", "on": "breath" }] }
+    ],
+    "stages": [
+      { "throughout": [{ "do": "sit" }, { "do": "let" }, { "do": "count", "on": "breath" }] },
+      { "throughout": [{ "do": "walk" }, { "do": "let" }, { "do": "count", "on": "breath" }] }
+    ]
+  },
+  "zhan-zhuang-standing-breath": {
+    "essence": [
+      {
+        "throughout": [{ "do": "stand", "on": "hug-a-tree" }, { "do": "attend", "on": "lower-belly" }],
+        "beats": [
+          [{ "do": "in", "via": "nose", "how": ["soft"] }, { "do": "expand", "on": "belly" }],
+          [{ "do": "out", "via": "nose", "how": ["soft"] }, { "do": "relax", "on": "belly" }]
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "throughout": [{ "do": "stand", "on": "hug-a-tree" }, { "do": "attend", "on": "lower-belly" }],
+        "beats": [
+          [{ "do": "in", "via": "nose", "how": ["soft"] }, { "do": "expand", "on": "belly" }],
+          [{ "do": "out", "via": "nose", "how": ["soft"] }, { "do": "relax", "on": "belly" }]
+        ]
+      },
+      {
+        "repeat": 5,
+        "throughout": [{ "do": "touch", "on": "lower-belly" }],
+        "beats": [[{ "do": "in" }], [{ "do": "out" }]]
+      }
+    ]
+  }
+}

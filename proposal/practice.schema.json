@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Breathmark practice (proposal)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["names", "essence", "versions"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "collectors": { "type": "array", "items": { "type": "string" } },
+    "names": { "type": "array", "minItems": 1, "items": { "type": "object" } },
+    "lineages": { "$ref": "#/$defs/words" },
+    "settings": { "$ref": "#/$defs/words" },
+    "essence": { "$ref": "#/$defs/stages", "description": "Ours. The least you must do for it to still be this practice." },
+    "guide": {
+      "description": "Ours. What the player runs.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["for", "summary", "stages"],
+      "properties": {
+        "for": { "type": "array", "minItems": 1, "items": { "enum": ["calm", "sleep", "focus", "energy", "meditation", "pregnancy", "heart", "breath-hold", "performance", "lungs"] } },
+        "summary": { "type": "string", "maxLength": 130 },
+        "note": { "type": "string" },
+        "minutes": { "$ref": "#/$defs/amount" },
+        "rounds": { "type": "integer", "minimum": 2, "description": "Times through all the stages. With one stage, use its repeat." },
+        "stages": { "$ref": "#/$defs/stages" }
+      }
+    },
+    "versions": {
+      "description": "Theirs. One for each source.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["passage"],
+        "anyOf": [{ "required": ["stages"] }, { "required": ["missing"] }],
+        "properties": {
+          "key": { "$ref": "#/$defs/word" },
+          "id": { "$ref": "#/$defs/word" },
+          "passage": { "type": ["object", "string"] },
+          "aims": { "$ref": "#/$defs/words", "description": "What the source says it is for, in its own terms." },
+          "uses": { "$ref": "#/$defs/words", "description": "Things and people it needs." },
+          "countedIn": { "$ref": "#/$defs/word", "description": "What one count is: a step, a heartbeat." },
+          "stages": { "$ref": "#/$defs/stages" },
+          "missing": { "type": "array", "items": { "enum": ["breath", "mind", "voice", "body"] }, "description": "The source asks for something here that nobody has recorded yet." },
+          "session": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "minutes": { "$ref": "#/$defs/amount" },
+              "rounds": { "$ref": "#/$defs/amount" },
+              "perDay": { "$ref": "#/$defs/amount" },
+              "weeks": { "$ref": "#/$defs/amount" }
+            }
+          },
+          "notes": { "type": "string" },
+          "findings": { "type": "array" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "word": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
+    "words": { "type": "array", "items": { "$ref": "#/$defs/word" } },
+    "amount": {
+      "type": ["number", "array"], "exclusiveMinimum": 0,
+      "items": { "type": "number", "exclusiveMinimum": 0 }, "minItems": 2, "maxItems": 2,
+      "description": "A number, or [from, to]."
+    },
+    "stages": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/stage" } },
+    "stage": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "repeat": { "$ref": "#/$defs/amount" },
+        "seconds": { "$ref": "#/$defs/amount" },
+        "minutes": { "$ref": "#/$defs/amount" },
+        "perMinute": { "$ref": "#/$defs/amount" },
+        "until": { "$ref": "#/$defs/word", "description": "The sign that this stage is over." },
+        "throughout": { "$ref": "#/$defs/beat", "description": "Done all the way through." },
+        "beats": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/beat" }, "description": "Done one after another." },
+        "practice": { "$ref": "#/$defs/word", "description": "This stage is another practice." }
+      }
+    },
+    "beat": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/act" }, "description": "Acts done together." },
+    "act": {
+      "type": "object",
+      "required": ["do"],
+      "properties": { "do": { "type": "string" }, "how": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "enum": ["slow", "fast", "soft", "strong", "smooth", "broken", "deep", "shallow", "long", "short", "silent", "audible"] } } },
+      "discriminator": { "propertyName": "do" },
+      "oneOf": [
+        { "$ref": "#/$defs/breath" },
+        { "$ref": "#/$defs/mind" },
+        { "$ref": "#/$defs/voice" },
+        { "$ref": "#/$defs/body" }
+      ]
+    },
+    "breath": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "do": { "enum": ["in", "out", "hold", "breathe", "let"] },
+        "how": true,
+        "via": { "type": ["string", "array"], "enum": ["nose", "mouth", "pursed-lips", "left-nostril", "right-nostril", "closed", ["nose", "mouth"], ["left-nostril", "right-nostril"]], "description": "A list means either, the preferred one first. closed means no air gets through." },
+        "seconds": { "$ref": "#/$defs/amount" },
+        "count": { "$ref": "#/$defs/amount" },
+        "until": { "$ref": "#/$defs/word" },
+        "then": { "type": "array", "items": { "type": "number" }, "description": "What the length becomes, round by round or as practice grows." },
+        "lungs": { "enum": ["full", "empty", "half"] }
+      }
+    },
+    "mind": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["on"],
+      "properties": {
+        "do": { "enum": ["attend", "follow", "count", "picture", "guide", "feel", "listen", "calm", "raise", "release", "contemplate"] },
+        "how": true,
+        "on": { "$ref": "#/$defs/word" },
+        "from": { "$ref": "#/$defs/word" },
+        "to": { "$ref": "#/$defs/word" },
+        "count": { "type": "integer", "minimum": 2 }
+      }
+    },
+    "voice": {
+      "type": "object",
+      "additionalProperties": false,
+      "anyOf": [{ "required": ["on"] }, { "required": ["words"] }],
+      "properties": {
+        "do": { "enum": ["say", "think", "chant", "sing", "hum", "whisper", "sound"] },
+        "how": true,
+        "on": { "$ref": "#/$defs/word" },
+        "words": { "type": "string", "maxLength": 60 }
+      }
+    },
+    "body": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "do": { "enum": ["sit", "stand", "lie", "kneel", "walk", "run", "tense", "relax", "expand", "draw-in", "push", "lift", "lower", "bend", "straighten", "move", "touch", "press", "close", "open", "smile"] },
+        "how": true,
+        "on": { "$ref": "#/$defs/word" },
+        "to": { "$ref": "#/$defs/word" },
+        "with": { "$ref": "#/$defs/word" }
+      }
+    }
+  }
+}
